@@ -407,6 +407,18 @@
       "duration": 48.9,
       "published_at": "2026-11-28T07:48:25.982690+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261128-202911-long",
+      "video_id": null,
+      "title": "GTA 6 Update 01.002.002 Graphics Downgrade உண்மையா? Tamil",
+      "format": "long",
+      "pillar": "comparison",
+      "topic": "GTA 6 PS5 Update Graphics Downgrade Comparison",
+      "hook": "GTA 6-ல வந்த புது Update 01.002.002 Graphics-ஐ குறைச்சிடுச்சா? நவம்பர் 19 அன்னைக்கு ரிலீஸ் ஆன நம்ம Rockstar-ஓட இந்த பிரம",
+      "duration": 469.4,
+      "published_at": "2026-11-28T20:44:18.263546+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -474,7 +486,9 @@
     "e5d2d532c243",
     "89945c1437dc",
     "4d5878c92e3c",
-    "37bc61dd6407"
+    "37bc61dd6407",
+    "f01340e29a21",
+    "57cf0fabe63e"
   ],
   "breaking_days": {
     "2026-11-18": 1,

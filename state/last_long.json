@@ -1,0 +1,163 @@
+{
+  "plan": {
+    "pillar": "comparison",
+    "topic": "GTA 6 PS5 Update Graphics Downgrade Comparison",
+    "story_key": "f01340e29a21",
+    "angle": "Side-by-side graphical comparison addressing PS5 player claims that update 01.002.002 downgraded visuals, clarifying that Rockstar has not confirmed any changes.",
+    "working_title": "GTA 6 Graphics Downgrade உண்மையா? PS5 Update 01.002.002 Comparison Tamil",
+    "hook_line": "GTA 6-ல வந்த புது Update 01.002.002 Graphics-ஐ குறைச்சிடுச்சா? உண்மை என்னனு இப்போ பாப்போம்!",
+    "footage_tags": [
+      "GTA 6 PS5 gameplay",
+      "graphics comparison side by side",
+      "Vice City lighting patch",
+      "Leonida gameplay footage"
+    ],
+    "facts": [
+      "PS5 players claim that GTA 6 update 01.002.002 looks graphically worse, sparking visual downgrade discussions.",
+      "Rockstar Games has not officially confirmed any graphics downgrade.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+    ],
+    "sources": [
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2hKYXdTaThzdWpzSVE4YS1KVWoxaDkzVXUzNnRLaUJJUlZJRmVmZC1OSVQ2bXdEeTlaeHczQ0x0ZG9DMndWZjdoODAweTZ3T0dFY0hHSjhuTkRNQUJpdGJfZEFrelVyeGdNVS1BYUhfeHpsdGw5UFJub2JxRnBGaUxrbE1DbzVKSHlzazRfb2pDdGR2Y1pzd0VDYVB5dldaUC1GZGFRUkE4ZG5XRW44QzJR?oc=5"
+    ],
+    "why": "Matches the suggested comparison pillar and addresses high-interest community debate around launch-week PS5 patch visual quality with balanced analysis.",
+    "format": "long",
+    "breaking": false
+  },
+  "script": {
+    "scenes": [
+      {
+        "narration": "GTA 6-ல வந்த புது Update 01.002.002 Graphics-ஐ குறைச்சிடுச்சா? நவம்பர் 19 அன்னைக்கு ரிலீஸ் ஆன நம்ம Rockstar-ஓட இந்த பிரம்மாண்டமான கேம்ல இப்போ PS5 players மத்தியில ஒரு பெரிய சர்ச்சை வெடிச்சிருக்கு. உண்மையாவே graphics downgrade ஆகியிருக்கா இல்ல இது வெறும் வதந்தியா? இதுக்கான அத்தனை விஷயங்களையும் புட்டு புட்டு வைக்க போறோம், ஸ்கிப் பண்ணாம பாருங்க!",
+        "visual": "vice city neon night",
+        "onscreen": "GRAPHICS DOWNGRADE?",
+        "start": 0.0,
+        "end": 28.618
+      },
+      {
+        "narration": "எல்லாருக்கும் வணக்கம் நண்பா! வெல்கம் டு GTA 6 Tamil. நம்ம Leonida ஸ்டேட்டுக்குள்ள காலடி எடுத்து வச்சு இப்போ கொஞ்ச நாள்தான் ஆகுது, அதுக்குள்ள gaming community முழுக்க ஒரே பரபரப்பு. இந்த புது update போட்டதுக்கு அப்புறம் கேம் பாக்க பழைய மாதிரி இல்லன்னு பல PS5 players சொல்ல ஆரம்பிச்சிருக்காங்க. இன்னைக்கு இந்த வீடியோல நாம 4 முக்கியமான விஷயங்களை வரிசையா பாக்க போறோம், அதுலயும் கடைசி point தான் இதுக்கு பின்னாடி இருக்கிற அசல் உண்மையை உடைக்க போகுது!",
+        "visual": "jason lucia car drive",
+        "onscreen": "UPDATE 01.002.002",
+        "start": 28.618,
+        "end": 61.004
+      },
+      {
+        "narration": "Point நம்பர் 1, PS5 players ஆக்சுவலா என்ன claim பண்றாங்கன்னு முதல்ல டீட்டெய்லா பாப்போம். நவம்பர் 19 அன்னைக்கு கேம் ரிலீஸ் ஆனப்போ, Vice City-யோட visual presentation பாத்து மொத்த உலகமே மிரண்டு போச்சு. ஆனா இந்த Update 01.002.002 இன்ஸ்டால் பண்ணதுக்கு அப்புறம், கேமோட sharpness குறைஞ்ச மாதிரி இருக்குன்னு பல players சோசியல் மீடியாவுல screen captures ஷேர் பண்ணி downgrade discussions ஆரம்பிச்சுட்டாங்க. ரோட்டோட textures, தூரத்துல தெரியுற பில்டிங்ஸ் எல்லாமே முன்னாடி இருந்த அளவுக்கு crisp-ஆ இல்லன்னு சொல்றாங்க.",
+        "visual": "vice city street daytime",
+        "onscreen": "POINT 1: PLAYER CLAIMS",
+        "start": 61.004,
+        "end": 98.118
+      },
+      {
+        "narration": "அதுமட்டும் இல்லாம, character models-ல கூட வித்தியாசம் தெரியுதுன்னு சில players சொல்றாங்க. குறிப்பா நம்ம Jason மற்றும் Lucia முகத்துல விழுகுற dynamic shadows அப்புறம் lighting details முன்னாடி இருந்ததை விட கொஞ்சம் flat-ஆ தெரியுதுங்கறது அவங்களோட வாதமா இருக்கு. கேம் launch ஆன முதல் நாள்ல இருந்த அந்த visual punch இப்போ மிஸ் ஆகுதுன்னு community முழுக்க விவாதம் அனல் பறக்குது. இதனால பல gamer-கள் நிஜமாவே visuals downgrade ஆயிடுச்சோன்னு ரொம்பவே குழம்பி போய் இருக்காங்க.",
+        "visual": "jason lucia closeup conversation",
+        "onscreen": "TEXTURE DETAILS",
+        "start": 98.118,
+        "end": 128.056
+      },
+      {
+        "narration": "Point நம்பர் 2, இந்த Update 01.002.002-ல என்னதான் நடந்துச்சுன்னு நாம புரிஞ்சுக்கணும். கேம் ரிலீஸ் ஆகி ஒரு சில நாட்களிலேயே, PlayStation 5 console-க்கு இந்த குறிப்பிட்ட update rollout ஆச்சு. Rockstar Games பொதுவா ஒரு பிரம்மாண்டமான open-world கேம் கொண்டு வரும்போது, ஆரம்பத்துல சில technical patches விடுவாங்க. ஆனா இந்த குறிப்பிட்ட update போட்ட பல PS5 players-க்கு, கேமோட overall resolution மற்றும் ambient lighting-ல ஒரு சின்ன மாற்றம் தெரியுறதா ஃபீல் பண்றாங்க.",
+        "visual": "ps5 console screen menu",
+        "onscreen": "POINT 2: THE UPDATE",
+        "start": 128.056,
+        "end": 162.434
+      },
+      {
+        "narration": "சில players என்ன சொல்றாங்கன்னா, Vice City பீச் ஓரத்துல நிக்கும்போது தூரத்துல தெரியுற மரங்கள் அப்புறம் கடலோட அலைகள் முன்னாடி மாதிரி dynamic-ஆ தெரியலையாம். அதே மாதிரி fast-ஆ car drive பண்ணிட்டு போகும்போது render ஆகுற textures கொஞ்சம் blur ஆகுற மாதிரி தோணுதுன்னு சொல்றாங்க. இந்த மாதிரி அடுத்தடுத்து வர complaints தான் இப்போ பெரிய downgrade விவாதமா உருவெடுத்திருக்கு. ஆனா இது நிஜமாவே visual downgrade தானா இல்ல வேற ஏதாச்சும் காரணமான்னு நாம அடுத்தடுத்து பாப்போம்.",
+        "visual": "vice city ocean beach",
+        "onscreen": "VISUAL BLUR?",
+        "start": 162.434,
+        "end": 193.884
+      },
+      {
+        "narration": "நண்பா, முக்கியமான அடுத்த point பாக்குறதுக்கு முன்னாடி, நீங்க நம்ம GTA 6 Tamil சேனலுக்கு இன்னும் subscribe பண்ணலனா உடனே சப்ஸ்கிரைப் பண்ணிடுங்க! அப்படியே பக்கத்துல இருக்க பெல் ஐகானையும் தட்டி, இந்த வீடியோக்கு ஒரு பெரிய Like போட்டு விடுங்க. நீங்க குடுக்குற ஒவ்வொரு சப்போர்ட்டும் தான் அடுத்தடுத்த GTA 6 content-ஐ வேகமா உங்ககிட்ட கொண்டு வந்து சேர்க்க எனக்கு பெரிய மோட்டிவேஷன். சரி வாங்க, இப்போ நாம அடுத்த முக்கியமான விஷயத்துக்குள்ள போவோம்!",
+        "visual": "gta 6 map overview",
+        "onscreen": "LIKE & SUBSCRIBE",
+        "start": 193.884,
+        "end": 224.062
+      },
+      {
+        "narration": "Point நம்பர் 3, Comparison reality மற்றும் Leonida-வோட dynamic environment பத்தி நாம கண்டிப்பா பேசணும். Leonida மேப்ங்கறது சும்மா சாதாரண மேப் இல்ல, அது ஒரு மிகப்பெரிய living world. இதுல dynamic weather system இருக்கு, அதாவது பயங்கரமான மழை, புயல், மூடுபனி அப்புறம் வெயில்னு மாறி மாறி வரும். ஒவ்வொரு weather condition-க்கும் Vice City-ல lighting டோட்டலா வேற மாதிரி behave பண்ணும். இதனால கேம் ஒவ்வொரு நேரமும் ஒவ்வொரு மாதிரி காட்சியளிக்கும்.",
+        "visual": "storm rain vice city",
+        "onscreen": "POINT 3: DYNAMIC WORLD",
+        "start": 224.062,
+        "end": 254.24
+      },
+      {
+        "narration": "உதாரணத்துக்கு, கேம்ல நல்ல bright sunny day-ல பாக்குற காட்சிகளோட clarity, ஒரு overcast அல்லது foggy weather-ல கண்டிப்பா கிடைக்காது. Foggy weather இருக்கும்போது தூரத்துல இருக்க பில்டிங்ஸ் naturally மங்கலா தான் தெரியும், அது Leonida-வோட atmosphere design. பல players வெவ்வேறு நேரத்துல, வெவ்வேறு weather-ல screen comparison பண்ணிட்டு, உடனே update-னால graphics downgrade ஆயிடுச்சுன்னு முடிவுக்கு வந்துட வாய்ப்பிருக்கு. இந்த dynamic changes-ஐ சரியா கவனிக்காம comparison பண்றதும் ஒரு பெரிய குழப்பத்துக்கு காரணமா அமையுது.",
+        "visual": "sunset vice city highway",
+        "onscreen": "LIGHTING VARIATION",
+        "start": 254.24,
+        "end": 286.506
+      },
+      {
+        "narration": "அதே மாதிரி console display settings-ம் இதுல பெரிய பங்கு வகிக்குதுங்கறத நாம மறந்துட கூடாது. உங்க TV அல்லது monitor-ல HDR settings, motion blur options, அப்புறம் sharpness level எப்படி adjust ஆகியிருக்குங்கறது கேமோட visual look-ஐ அடியோடு மாத்தும். Update வந்ததுக்கு அப்புறம் console restart ஆகும்போது சில display profiles மாறினாலும் கூட, visually கேம் கொஞ்சம் மங்கலா தெரிய வாய்ப்பிருக்கு. அதனால textures மட்டும் பாத்துட்டு உடனே Rockstar downgrade பண்ணிட்டாங்கன்னு சொல்லிட முடியாது.",
+        "visual": "gameplay driving city night",
+        "onscreen": "DISPLAY SETTINGS",
+        "start": 286.506,
+        "end": 318.796
+      },
+      {
+        "narration": "இப்போ நாம எல்லாரும் எதிர்பாத்த Point நம்பர் 4, மிக முக்கியமான உண்மைக்கு வருவோம்! Rockstar Games அதிகாரப்பூர்வமா இந்த graphics downgrade பத்தி என்ன சொல்லிருக்காங்க? உண்மையை சொல்லணும்னா, Rockstar Games இதுவரைக்கும் graphics downgrade சம்பந்தமா எந்த ஒரு official announcement-ம் உறுதிப்படுத்தவே இல்ல! ஆமா நண்பா, Rockstar Games தரப்புல இருந்து எந்த ஒரு graphics குறைப்பும் அதிகாரப்பூர்வமா confirm செய்யப்படல.",
+        "visual": "rockstar games logo style",
+        "onscreen": "POINT 4: ROCKSTAR STANCE",
+        "start": 318.796,
+        "end": 345.998
+      },
+      {
+        "narration": "Rockstar Games எப்போதுமே அவங்களோட visual standards-ல ரொம்ப கவனமா இருக்கக்கூடியவங்க. Update 01.002.002-ஐ பொருத்தவரைக்கும், Rockstar Games எந்த ஒரு visual downgrade-யும் நாங்க பண்ணியிருக்கோம்னு எங்கேயுமே சொல்லல. அதனால community-ல PS5 players மத்தியில இவ்வளவு பெரிய விவாதம் ஓடினாலும், அதிகாரப்பூர்வ தகவல் இல்லாம இத நாம உறுதியான downgrade-னு ஏத்துக்க முடியாது. இது ஒருவேளை player perception-ஆ இருக்கலாம், இல்லன்னா ஏதோ சின்ன bug அல்லது visual glitch-ஆ கூட இருக்கலாம்.",
+        "visual": "lucia walking vice city",
+        "onscreen": "NO OFFICIAL CONFIRMATION",
+        "start": 345.998,
+        "end": 379.128
+      },
+      {
+        "narration": "இன்னொரு முக்கியமான விஷயத்தையும் நாம ஞாபகத்துல வச்சுக்கணும் நண்பா. GTA 6 கேம் இப்போதைக்கு PlayStation 5 மற்றும் Xbox Series X|S ஆகிய consoles-ல மட்டும் தான் அவைலபிலா இருக்கு. Launch-ல PC version கெடையாதுங்கறது நம்ம எல்லாருக்குமே தெரிஞ்ச உண்மை. அதனால PC-ல வர்ற மாதிரி ultra settings இல்ல modding எதுவும் இங்க கெடையாது, முழுக்க முழுக்க console architecture-ஐ நம்பி தான் கேம் ரன் ஆகுது. ரெண்டு console-களிலுமே visual quality-ஐ maintain பண்றதுல Rockstar ரொம்பவே focus பண்ணிட்டு இருக்காங்க.",
+        "visual": "xbox ps5 console comparison",
+        "onscreen": "PS5 & XBOX SERIES X|S",
+        "start": 379.128,
+        "end": 411.682
+      },
+      {
+        "narration": "அதனால இப்போதைக்கு இருக்கிற நிலவரப்படி, Update 01.002.002-ல graphics downgrade உண்மையாவே நடந்துருக்காங்கற கேள்விக்கு Rockstar-ஓட official confirmation எதுவும் இல்ல. PS5 players மத்தியில் இது ஒரு மிகப்பெரிய விவாதமா இருந்தாலும், அதிகாரப்பூர்வ ஆதாரம் இல்லாதவரைக்கும் இத நாம வெறும் ஒரு community discussion-ஆ தான் பாக்கணும். கேம் ரிலீஸ் ஆகி இப்போ கொஞ்ச நாள்தான் ஆகுதுங்கறதால, முன்னாடி போக போக இன்னும் பல stability updates கண்டிப்பா வரலாம்.",
+        "visual": "jason driving vice city sunset",
+        "onscreen": "THE REAL TRUTH",
+        "start": 411.682,
+        "end": 443.804
+      },
+      {
+        "narration": "மொத்தத்துல Leonida மற்றும் Vice City-யோட உலகத்துல Jason மற்றும் Lucia-வோட அனுபவம் இன்னமும் பிரம்மாண்டமா தான் இருக்கு. சோ நண்பா, graphics பத்தி தேவையில்லாத பயம் எதுவும் இல்லாம, நிம்மதியா controller-ஐ கையில எடுத்து Vice City-யை explore பண்ணுங்க! அடுத்த வீடியோவுல Rockstar-ஓட அடுத்த புது update-ல என்னென்ன மாற்றங்கள் வர வாய்ப்பிருக்குங்கற சுவாரசியமான தகவல்களோட உங்களை சந்திக்கிறேன், stay tuned!",
+        "visual": "vice city skyline night",
+        "onscreen": "SEE YOU SOON!",
+        "start": 443.804,
+        "end": 469.422
+      }
+    ],
+    "thumbnail_text": "GRAPHICS DOWNGRADE உண்மையா?",
+    "end_question": "உங்க PS5-ல Update 01.002.002 போட்டதுக்கு அப்புறம் Graphics குறைஞ்ச மாதிரி தோணுச்சா? கமெண்ட்ல சொல்லுங்க!",
+    "word_count": 833
+  },
+  "meta": {
+    "title": "GTA 6 Update 01.002.002 Graphics Downgrade உண்மையா? Tamil",
+    "description": "GTA 6 புது update-ஆல Graphics குறைஞ்சிடுச்சானு PS5 players மத்தியில பெரிய சர்ச்சை போயிட்டு இருக்கு. இது உண்மையா இல்லையான்னு இந்த வீடியோல பாக்கலாம்.\n\nநம்ம Rockstar ரிலீஸ் பண்ண இந்த பிரம்மாண்டமான கேம்ல புது update வந்ததும் என்னலாம் மாறுச்சு? PS5 players என்னெல்லாம் complain பண்றாங்க? Jason மற்றும் Lucia-வோட graphicsல என்ன வித்தியாசம் தெரியுதுன்னு இந்த வீடியோல முழுசா அலசி இருக்கோம்.\n\nஸ்கிப் பண்ணாம கடைசி வரைக்கும் பாருங்க நண்பா!\n\n⏱️ Chapters\n0:00 GRAPHICS DOWNGRADE?\n1:01 POINT 1: PLAYER CLAIMS\n1:38 TEXTURE DETAILS\n2:42 VISUAL BLUR?\n3:13 LIKE & SUBSCRIBE\n3:44 POINT 3: DYNAMIC WORLD\n4:14 LIGHTING VARIATION\n4:46 DISPLAY SETTINGS\n5:18 POINT 4: ROCKSTAR STANCE\n6:19 PS5 & XBOX SERIES X|S\n6:51 THE REAL TRUTH\n7:23 SEE YOU SOON!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்க PS5-ல Update 01.002.002 போட்டதுக்கு அப்புறம் Graphics குறைஞ்ச மாதிரி தோணுச்சா? கமெண்ட்ல சொல்லுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "tags": [
+      "GTA 6 Tamil",
+      "gta 6 update tamil",
+      "gta 6 graphics downgrade",
+      "gta 6 ps5 tamil",
+      "gta 6 gameplay tamil",
+      "rockstar games tamil",
+      "gta vi tamil",
+      "gta 6 news tamil",
+      "gta 6 details tamil",
+      "gta 6 leaks tamil",
+      "gta 6 tamil channel",
+      "gaming tamil",
+      "tamil gamers",
+      "ps5 tamil",
+      "gta 6 updates",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
+    ]
+  }
+}
