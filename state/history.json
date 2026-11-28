@@ -419,6 +419,18 @@
       "duration": 469.4,
       "published_at": "2026-11-28T20:44:18.263546+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261128-221152-short",
+      "video_id": null,
+      "title": "GTA 6 NPC-ஐ பளார்னு அறையலாம்! #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "How to slap NPCs in GTA 6",
+      "hook": "GTA 6-ல போற வர NPC-ஐ பளார்னு கன்னத்துல அறைய முடியும்னு உங்களுக்கு தெரியுமா?",
+      "duration": 48.6,
+      "published_at": "2026-11-28T22:18:29.720900+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -488,7 +500,9 @@
     "4d5878c92e3c",
     "37bc61dd6407",
     "f01340e29a21",
-    "57cf0fabe63e"
+    "57cf0fabe63e",
+    "7abb58425e9e",
+    "a3ddb6e43cc6"
   ],
   "breaking_days": {
     "2026-11-18": 1,

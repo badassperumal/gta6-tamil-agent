@@ -104,3 +104,5 @@
 {"ts": "2026-11-28T17:32:34.797178+00:00", "run": "20261128-173136-short", "event": "rejected", "feedback": "Too short: 73 words, need at least 95. Banned phrase used: 'pc download'."}
 {"ts": "2026-11-28T20:29:11.354431+00:00", "run": "20261128-202911-long", "event": "start", "format": "long", "breaking": false}
 {"ts": "2026-11-28T20:44:18.264412+00:00", "run": "20261128-202911-long", "event": "done", "video_id": null, "title": "GTA 6 Update 01.002.002 Graphics Downgrade உண்மையா? Tamil"}
+{"ts": "2026-11-28T22:11:52.248345+00:00", "run": "20261128-221152-short", "event": "start", "format": "short", "breaking": false}
+{"ts": "2026-11-28T22:18:29.721709+00:00", "run": "20261128-221152-short", "event": "done", "video_id": null, "title": "GTA 6 NPC-ஐ பளார்னு அறையலாம்! #Shorts"}
