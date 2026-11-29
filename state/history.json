@@ -431,6 +431,18 @@
       "duration": 48.6,
       "published_at": "2026-11-28T22:18:29.720900+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261129-072240-short",
+      "video_id": null,
+      "title": "GTA 6 PC Release Date அதிர்ச்சி தகவல்! | GTA 6 Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 PC version status update",
+      "hook": "மச்சான்ஸ், GTA 6 வெளியீட்டுத் தேதி வந்துடுச்சு! ஆனா PC gamers-க்கு ஒரு முக்கியமான அப்டேட் இருக்கு.",
+      "duration": 46.2,
+      "published_at": "2026-11-29T07:27:47.914069+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -502,7 +514,9 @@
     "f01340e29a21",
     "57cf0fabe63e",
     "7abb58425e9e",
-    "a3ddb6e43cc6"
+    "a3ddb6e43cc6",
+    "7ef2c3b82557",
+    "f50b4dfb2063"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -514,6 +528,7 @@
     "2026-11-25": 2,
     "2026-11-26": 1,
     "2026-11-27": 1,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-29": 1
   }
 }

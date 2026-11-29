@@ -1,102 +1,110 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "How to slap NPCs in GTA 6",
-    "story_key": "7abb58425e9e",
-    "angle": "Showcasing the hilarious melee mechanic of slapping and smacking NPCs in GTA 6's open world.",
-    "working_title": "GTA 6-ல NPC-ஐ பளார்னு அடிக்க முடியுமா? Melee Tips Tamil #Shorts",
-    "hook_line": "GTA 6-ல போற வர NPC-ஐ பளார்னு கன்னத்துல அறைய முடியும்னு உங்களுக்கு தெரியுமா?",
+    "pillar": "news",
+    "topic": "GTA 6 PC version status update",
+    "story_key": "7ef2c3b82557",
+    "angle": "Addressing PC player concerns and what we officially know about the PC release after console launch",
+    "working_title": "GTA 6 PC-க்கு வருவது எப்போது? முழு நிலவரம்! #Shorts",
+    "hook_line": "GTA 6 PS5 மற்றும் Xbox-ல வந்தாச்சு... ஆனா PC-ல எப்போ வரும் தெரியுமா?",
     "footage_tags": [
-      "gta 6 npc slap",
-      "gta 6 melee combat",
-      "gta 6 open world gameplay",
-      "gta 6 vice city pedestrians"
+      "GTA 6 gameplay",
+      "Leonida map",
+      "Vice City",
+      "Jason and Lucia"
     ],
     "facts": [
-      "GTA 6 features a combat mechanic that allows players to slap or smack NPCs in the game."
+      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "There is no PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OcUNpUVFOeVdpUDRNYkEtandhenlub1czbVB1YWhUbDNJUjQ1TDNHeUhFVTAzTUN4bnJYYlA0Y1hha0dKWjJCUDF5VjZGb3hxUWVoZE5YZks5UUh3eUQ1RXpLTQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdTdFekVuX1VqTGx5UDU1ZnEtVzBNMjlNcDZKWEcyUllWeTFaN2JTQkRYZmNETUQ5SmdjU1N6cXl5amtBdlRqNWZVZlRremJVdHRIa29KZ05sNURieFplZUMtYzV6SHVJVFF0eU40Mk82T2htUVREU1pfVG15WF9XWVNWblQxdHNJ?oc=5"
     ],
-    "why": "Funny gameplay mechanics and NPC interactions perform exceptionally well on Tamil YouTube Shorts, driving viral engagement and high watch time.",
+    "why": "Addresses ongoing high search demand and community questions regarding the PC version status in Tamil following the console launch.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல போற வர NPC-ஐ பளார்னு கன்னத்துல அறைய முடியும்னு உங்களுக்கு தெரியுமா?",
-        "visual": "vice city npc crowd",
-        "onscreen": "SLAP MECHANIC?!",
+        "narration": "மச்சான்ஸ், GTA 6 வெளியீட்டுத் தேதி வந்துடுச்சு! ஆனா PC gamers-க்கு ஒரு முக்கியமான அப்டேட் இருக்கு.",
+        "visual": "Vice City neon skyline",
+        "onscreen": "PC Version Update",
         "start": 0.0,
-        "end": 6.154
+        "end": 7.594
       },
       {
-        "narration": "ஆமாங்க மச்சான், Leonida-ல சுத்துறப்போ சும்மா gun-ஐ வச்சு சுடுறதை விட, இந்த melee combat செம்ம fun-ஆ இருக்கு!",
-        "visual": "melee combat street",
-        "onscreen": "MELEE FUN",
-        "start": 6.154,
-        "end": 12.884
+        "narration": "Rockstar Games அதிகாரப்பூர்வமா என்ன சொல்லியிருக்காங்கன்னா, இந்த கேம் நவம்பர் 19, 2026-ல வருது.",
+        "visual": "PlayStation 5 console box",
+        "onscreen": "Nov 19 2026",
+        "start": 7.594,
+        "end": 15.788
       },
       {
-        "narration": "நாம Jason அல்லது Lucia-வா விளையாடும்போது, பக்கத்துல நிக்கிற NPC கிட்ட போய் இந்த slap பண்ற option-ஐ use பண்ணலாம்.",
-        "visual": "lucia jason walking",
-        "onscreen": "JASON & LUCIA",
-        "start": 12.884,
-        "end": 20.382
+        "narration": "ஆனா கவலை என்னன்னா, இது PlayStation 5 மற்றும் Xbox Series X மற்றும் S-க்கு மட்டும் தான் வருது.",
+        "visual": "Xbox Series X console",
+        "onscreen": "PS5 & Xbox Only",
+        "start": 15.788,
+        "end": 22.518
       },
       {
-        "narration": "சாதா punch பண்றதை விட, இந்த smack பண்றது பார்க்கவே செம்ம comedy-ஆ இருக்கும், சவுண்ட் effect-லாம் வேற லெவல்!",
-        "visual": "npc slap punch",
-        "onscreen": "FUNNY COMBAT",
-        "start": 20.382,
-        "end": 27.184
+        "narration": "அதாவது, கேம் launch ஆகும்போது PC வெர்ஷன் கிடையாதுனு கன்பார்ம் பண்ணிட்டாங்க.",
+        "visual": "PC gaming setup empty",
+        "onscreen": "No PC at Launch",
+        "start": 22.518,
+        "end": 28.024
       },
       {
-        "narration": "Vice City தெருவுல வம்பு பண்ற NPC-க்கு பளார்னு ஒரு அடிய போட்டா, அப்படியே மிரண்டு போய் ஓடிடுவாங்க!",
-        "visual": "npc running scared",
-        "onscreen": "RUN FOR LIFE",
-        "start": 27.184,
-        "end": 33.722
+        "narration": "கடந்த காலங்கள மாதிரி, PC players கொஞ்சம் காலம் வெயிட் பண்ண வேண்டியிருக்கும்.",
+        "visual": "Jason and Lucia looking",
+        "onscreen": "Wait for PC",
+        "start": 28.024,
+        "end": 33.146
       },
       {
-        "narration": "Open world-ல சும்மா explore பண்ணி டைம்பாஸ் பண்ண இது ஒரு வேற லெவல் melee mechanic தான்.",
-        "visual": "open world exploration",
-        "onscreen": "BEST TIME PASS",
-        "start": 33.722,
-        "end": 39.3
+        "narration": "அதனால PC-ல விளையாட நினைக்கிறவங்க இன்னும் கொஞ்சம் பொறுமையா இருக்கணும் மச்சான்ஸ்.",
+        "visual": "Leonida map overview",
+        "onscreen": "Patience da",
+        "start": 33.146,
+        "end": 38.412
       },
       {
-        "narration": "மறக்காம Subscribe பண்ணுங்க! அப்புறம் சொல்லுங்க, GTA 6-ல போற வர NPC-ஐ கன்னத்துல அறைய முடியும்னு உங்களுக்கு தெரியுமா?",
-        "visual": "vice city sunset",
-        "onscreen": "SUBSCRIBE",
-        "start": 39.3,
-        "end": 48.622
+        "narration": "இந்த நியூஸ் உங்களுக்கு வருத்தமா இல்ல எதிர்பார்த்ததுதானா? கமெண்ட்ல சொல்லுங்க.",
+        "visual": "Vice City beach sunset",
+        "onscreen": "Comment below",
+        "start": 38.412,
+        "end": 44.062
+      },
+      {
+        "narration": "சப்ஸ்கிரைப் பண்ணுங்க!",
+        "visual": "GTA 6 logo animation",
+        "onscreen": "Subscribe",
+        "start": 44.062,
+        "end": 46.184
       }
     ],
-    "thumbnail_text": "NPC-க்கு பளார் SLAP!",
-    "end_question": "நீங்க GTA 6-ல முதல்ல யாரை slap பண்ண போறீங்க?",
-    "word_count": 100
+    "thumbnail_text": "GTA 6 PC UPDATE",
+    "end_question": "நீங்க எந்த platform-ல GTA 6 விளையாடப் போறீங்க?",
+    "word_count": 77
   },
   "meta": {
-    "title": "GTA 6 NPC-ஐ பளார்னு அறையலாம்! #Shorts",
-    "description": "GTA 6 game-ல NPC-ஐ கன்னத்துல அறையுற செம்ம மட்டமான melee trick பத்தி பாக்க போறோம்.\nJason அல்லது Lucia வச்சு எப்படி இந்த smack trick பண்ணலாம்னு இந்த ஷார்ட்ஸ்ல இருக்கு.\nGTA 6 Leonida ஓபன் வேர்ல்ட்ல போற வரவங்க கிட்ட சண்டை போட்டு டைம்பாஸ் பண்ண இது செம்ம ஆப்ஷன்.\nVice City தெருவுல சுற்றும் போது இந்த fun mechanic-ஐ மறக்காம ட்ரை பண்ணி பாருங்க மச்சான்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ல முதல்ல யாரை slap பண்ண போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 PC Release Date அதிர்ச்சி தகவல்! | GTA 6 Tamil #Shorts",
+    "description": "GTA 6 வெளியீட்டுத் தேதி குறித்த முக்கியமான அப்டேட் இதோ!\nRockstar Games அறிவித்த ரிலீஸ் டேட் மற்றும் பிசி கேமர்களுக்கு காத்திருக்கும் ஏமாற்றம் என்ன என்பதை இந்த வீடியோவில் பார்க்கலாம்.\nஜிடிஏ 6 பிசி வெர்ஷன் எப்போது வரும்? பிளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் பிளேயர்களுக்கு என்ன ஸ்பெஷல்?\nமுழு விவரங்களை தமிழில் தெரிந்து கொள்ள உடனே பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க எந்த platform-ல GTA 6 விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 tips tamil",
-      "gta 6 shorts tamil",
-      "gta 6 npc slap",
-      "gta 6 melee combat",
-      "gta 6 jason lucia",
-      "gta 6 vice city",
-      "gta 6 tamil gaming",
-      "gta 6 tricks",
-      "gta 6 funny moments",
-      "gta 6 leaks tamil",
-      "gta 6 updates tamil",
-      "gta 6 news tamil",
-      "tamil gaming shorts",
+      "GTA 6 Tamil",
+      "GTA 6 PC release date",
+      "GTA 6 news tamil",
+      "GTA 6 tamil gameplay",
+      "GTA 6 updates tamil",
+      "Rockstar Games tamil",
+      "GTA 6 PS5 Xbox",
+      "GTA 6 Tamil gaming",
+      "GTA 6 PC version",
+      "GTA 6 leaks tamil",
+      "GTA 6 trailer tamil",
+      "GTA 6 tamil status",
+      "GTA 6 release tamil",
+      "Gaming news tamil",
+      "GTA 6 Tamil shorts",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"
