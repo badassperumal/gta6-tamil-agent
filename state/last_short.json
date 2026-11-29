@@ -1,105 +1,97 @@
 {
   "plan": {
     "pillar": "comparison",
-    "topic": "GTA 6 map size comparison with GTA 5",
+    "topic": "GTA 6 map size comparison with GTA 5 and Vice City",
     "story_key": null,
-    "angle": "Comparing the massive Leonida and Vice City map scale of GTA 6 with GTA V to show how huge the new world is.",
-    "working_title": "GTA 6 Map Size vs GTA V Tamil Comparison 🗺️ #Shorts",
-    "hook_line": "GTA 5 மேப் விட GTA 6 எவ்ளோ பெருசு தெரியுமா? இந்த তুলனை பார்த்தா ஷாக் ஆவீங்க!",
+    "angle": "Comparing the massive scale of Leonida and Vice City in GTA 6 directly against the old GTA 5 map to show Tamil gamers just how huge the new world is.",
+    "working_title": "GTA 5 மேப் விட GTA 6 எவ்ளோ பெருசு? 🤯 Map Comparison Tamil #Shorts",
+    "hook_line": "GTA 5 மேப் ஃபுல்லா சுத்தினவங்களுக்கு GTA 6 மேப் சைஸ் பாத்தா தலை சுத்துரும்!",
     "footage_tags": [
-      "GTA 6 map",
-      "Vice City",
-      "Leonida",
-      "comparison",
-      "open world"
+      "gta 6 map comparison",
+      "leonida vice city",
+      "gta 5 map side by side"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "The game releases on PlayStation 5 and Xbox Series X|S."
+      "The game is set in the state of Leonida, which includes Vice City.",
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
     ],
     "sources": [],
-    "why": "Map size comparisons drive massive curiosity and search traffic among Tamil gamers, aligning directly with top viewer requests without repeating recent titles.",
+    "why": "Map size and comparison content drives massive engagement and nostalgia, and this specific angle has not been repeated recently while directly satisfying viewer interest in the scale of Vice City and Leonida.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 5 மேப் விட GTA 6 மேப் எவ்ளோ பெருசு தெரியுமா? இந்த comparison பார்த்தா ஷாக் ஆவீங்க!",
-        "visual": "map overview contrast side by side",
-        "onscreen": "GTA 6 vs GTA 5",
+        "narration": "GTA 5 மேப் ஃபுல்லா சுத்தினவங்களுக்கு GTA 6 மேப் சைஸ் பாத்தா தலை சுத்துரும்!",
+        "visual": "map overview gta 5",
+        "onscreen": "GTA 5 vs GTA 6",
         "start": 0.0,
-        "end": 7.738
+        "end": 5.722
       },
       {
-        "narration": "Rockstar Games நம்மளுக்காக Leonida மொத்த state-யும் கொடுத்து இருக்காங்க.",
+        "narration": "Rockstar Games உருவாக்குற இந்த புதுசா வர GTA 6 மேப்ல முழு Leonida ஸ்டேட் இருக்கு.",
         "visual": "leonida state aerial view",
         "onscreen": "Leonida State",
-        "start": 7.738,
-        "end": 12.068
+        "start": 5.722,
+        "end": 11.876
       },
       {
-        "narration": "அதுல நம்ம Vice City வேற লেவல் சைஸ்ல செமயா வர்றது confirm ஆயிடுச்சு.",
-        "visual": "vice city neon lights night",
-        "onscreen": "Vice City Scale",
-        "start": 12.068,
-        "end": 17.022
+        "narration": "அதுமட்டுமில்லாம நம்ம ஃபேவரைட் Vice City இந்த உலகத்துல ரொம்ப பிரம்மாண்டமா பில்ட் பண்ணிருக்காங்க.",
+        "visual": "beach vice city",
+        "onscreen": "Vice City",
+        "start": 11.876,
+        "end": 18.246
       },
       {
-        "narration": "இந்த செம massive map-ல Jason மற்றும் Lucia வச்சு roam பண்றது வேற vibe-ஆ இருக்கும்.",
-        "visual": "jason and lucia walking city",
+        "narration": "பழைய GTA 5 மேப்போட கம்பேர் பண்ணும்போது இந்த மேப் சைஸ் நெஜமாவே நெக்ஸ்ட் லெவல் மாஸ்.",
+        "visual": "car drive highway vice city",
+        "onscreen": "Massive Map",
+        "start": 18.246,
+        "end": 24.448
+      },
+      {
+        "narration": "இந்த செம ஓப்பன் வேர்ல்டுல நம்ம Jason மற்றும் Lucia வச்சு செம மிஷன்ஸ் பண்ண போறோம்.",
+        "visual": "jason and lucia art",
         "onscreen": "Jason & Lucia",
-        "start": 17.022,
-        "end": 22.072
+        "start": 24.448,
+        "end": 30.218
       },
       {
-        "narration": "இந்த game வரும் November 19, 2026-க்கு PlayStation 5 மற்றும் Xbox Series X|S-ல release ஆகுது.",
-        "visual": "playstation 5 xbox series x consoles",
-        "onscreen": "Nov 19, 2026",
-        "start": 22.072,
-        "end": 30.53
-      },
-      {
-        "narration": "PC players launch-ku wait பண்ணனும், அது வரல.",
-        "visual": "pc gamer waiting sad",
-        "onscreen": "No PC at Launch",
-        "start": 30.53,
-        "end": 34.044
-      },
-      {
-        "narration": "GTA 5 map-லே சுத்தி tired ஆனவங்க யாரு? Subscribe பண்ணுங்க!",
-        "visual": "gta 5 highway driving fast",
+        "narration": "PS5 மற்றும் Xbox Series X|S-ல நவம்பர் 19, 2026-க்கு ரிலீஸ் ஆகுது, மிஸ் பண்ணாம Subscribe பண்ணுங்க!",
+        "visual": "ps5 controller xbox series",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 34.044,
-        "end": 39.526
+        "start": 30.218,
+        "end": 39.804
       }
     ],
-    "thumbnail_text": "GTA 6 MAP MASSIVE",
-    "end_question": "GTA 6 map-ல நீங்க ஸ்ட் எதை explore பண்ணுவீங்க?",
-    "word_count": 77
+    "thumbnail_text": "MAP SIZE COMPARE 🤯",
+    "end_question": "GTA 5 மேப்ப விட GTA 6 எவ்ளோ பெருசா இருக்கும்னு நினைக்கிறீங்க?",
+    "word_count": 76
   },
   "meta": {
-    "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts",
-    "description": "GTA 5 மேப்பை விட GTA 6 மேப் எவ்வளவு பெருசு தெரியுமா? இந்த கம்பேரிசன் பார்த்தா நீங்களே ஷாக் ஆவீங்க!\n\nRockstar Games தரும் Leonida ஸ்டேட் மற்றும் வைஸ் சிட்டி சைஸ் பத்தி இந்த வீடியோல பாக்கலாம். Jason மற்றும் Luciaவோட இந்த மேப்ல சுத்துறது செம வைப்!\n\nரெடி ஆகுங்க gamers!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 map-ல நீங்க ஸ்ட் எதை explore பண்ணுவீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Map Size vs GTA 5 Tamil 🤯 #Shorts",
+    "description": "GTA 6 map size compared to GTA 5 in Tamil! Rockstar Games-ன் இந்த புது Leonida ஸ்டேட் மற்றும் Vice City மேப் சைஸ் பத்தி பாக்கலாம்.\n\nஇந்த ஷார்ட்ஸில் GTA 6 மேப் சைஸ் எவ்வளவு பெருசுனு GTA 5-ஓட கம்பேர் பண்ணி தமிழ்ல சொல்லிருக்கோம். Jason, Lucia மிஷன்ஸ் மற்றும் ரிலீஸ் டேட் பத்தி தெரிஞ்சுக்க ஃபுல்லா பாருங்க.\n\nSubscribe பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 5 மேப்ப விட GTA 6 எவ்ளோ பெருசா இருக்கும்னு நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6 Tamil",
-      "GTA 6 Map Comparison Tamil",
-      "GTA 6 Map Size Tamil",
-      "GTA 6 Gameplay Tamil",
-      "GTA 6 Release Date Tamil",
-      "GTA 5 vs GTA 6 Tamil",
-      "GTA 6 Tamil Gaming",
-      "Rockstar Games Tamil",
-      "GTA 6 Leonida Tamil",
-      "GTA 6 Vice City Tamil",
-      "PlayStation 5 Tamil",
-      "Xbox Series X Tamil",
-      "GTA 6 News Tamil",
-      "GTA 6 Updates Tamil",
-      "GTA 6 Shorts Tamil",
+      "gta 6 tamil",
+      "gta 6 map size tamil",
+      "gta 6 map tamil",
+      "gta 5 vs gta 6 tamil",
+      "gta 6 vice city tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 release date tamil",
+      "gta 6 trailer tamil",
+      "gta 6 news tamil",
+      "gta 6 updates tamil",
+      "rockstar games tamil",
+      "ps5 gta 6 tamil",
+      "tamil gaming",
+      "gta 6 jason lucia",
+      "gta 6 short tamil",
+      "gta 6 facts tamil",
+      "gta 6 comparison tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }

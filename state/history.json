@@ -455,6 +455,18 @@
       "duration": 39.5,
       "published_at": "2026-11-29T14:32:41.275571+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261129-221243-short",
+      "video_id": null,
+      "title": "GTA 6 Map Size vs GTA 5 Tamil 🤯 #Shorts",
+      "format": "short",
+      "pillar": "comparison",
+      "topic": "GTA 6 map size comparison with GTA 5 and Vice City",
+      "hook": "GTA 5 மேப் ஃபுல்லா சுத்தினவங்களுக்கு GTA 6 மேப் சைஸ் பாத்தா தலை சுத்துரும்!",
+      "duration": 39.8,
+      "published_at": "2026-11-29T22:15:12.643445+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -529,7 +541,8 @@
     "a3ddb6e43cc6",
     "7ef2c3b82557",
     "f50b4dfb2063",
-    "842b2d47e556"
+    "842b2d47e556",
+    "1310b74371f7"
   ],
   "breaking_days": {
     "2026-11-18": 1,
