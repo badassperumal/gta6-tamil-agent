@@ -1,110 +1,102 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 PC version status update",
-    "story_key": "7ef2c3b82557",
-    "angle": "Addressing PC player concerns and what we officially know about the PC release after console launch",
-    "working_title": "GTA 6 PC-க்கு வருவது எப்போது? முழு நிலவரம்! #Shorts",
-    "hook_line": "GTA 6 PS5 மற்றும் Xbox-ல வந்தாச்சு... ஆனா PC-ல எப்போ வரும் தெரியுமா?",
+    "pillar": "comparison",
+    "topic": "GTA 6 map size comparison with GTA 5",
+    "story_key": null,
+    "angle": "Comparing the massive Leonida and Vice City map scale of GTA 6 with GTA V to show how huge the new world is.",
+    "working_title": "GTA 6 Map Size vs GTA V Tamil Comparison 🗺️ #Shorts",
+    "hook_line": "GTA 5 மேப் விட GTA 6 எவ்ளோ பெருசு தெரியுமா? இந்த তুলனை பார்த்தா ஷாக் ஆவீங்க!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Leonida map",
+      "GTA 6 map",
       "Vice City",
-      "Jason and Lucia"
+      "Leonida",
+      "comparison",
+      "open world"
     ],
     "facts": [
-      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "There is no PC version at launch."
+      "GTA 6 is set in the state of Leonida, which includes Vice City.",
+      "The game releases on PlayStation 5 and Xbox Series X|S."
     ],
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdTdFekVuX1VqTGx5UDU1ZnEtVzBNMjlNcDZKWEcyUllWeTFaN2JTQkRYZmNETUQ5SmdjU1N6cXl5amtBdlRqNWZVZlRremJVdHRIa29KZ05sNURieFplZUMtYzV6SHVJVFF0eU40Mk82T2htUVREU1pfVG15WF9XWVNWblQxdHNJ?oc=5"
-    ],
-    "why": "Addresses ongoing high search demand and community questions regarding the PC version status in Tamil following the console launch.",
+    "sources": [],
+    "why": "Map size comparisons drive massive curiosity and search traffic among Tamil gamers, aligning directly with top viewer requests without repeating recent titles.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "மச்சான்ஸ், GTA 6 வெளியீட்டுத் தேதி வந்துடுச்சு! ஆனா PC gamers-க்கு ஒரு முக்கியமான அப்டேட் இருக்கு.",
-        "visual": "Vice City neon skyline",
-        "onscreen": "PC Version Update",
+        "narration": "GTA 5 மேப் விட GTA 6 மேப் எவ்ளோ பெருசு தெரியுமா? இந்த comparison பார்த்தா ஷாக் ஆவீங்க!",
+        "visual": "map overview contrast side by side",
+        "onscreen": "GTA 6 vs GTA 5",
         "start": 0.0,
-        "end": 7.594
+        "end": 7.738
       },
       {
-        "narration": "Rockstar Games அதிகாரப்பூர்வமா என்ன சொல்லியிருக்காங்கன்னா, இந்த கேம் நவம்பர் 19, 2026-ல வருது.",
-        "visual": "PlayStation 5 console box",
-        "onscreen": "Nov 19 2026",
-        "start": 7.594,
-        "end": 15.788
+        "narration": "Rockstar Games நம்மளுக்காக Leonida மொத்த state-யும் கொடுத்து இருக்காங்க.",
+        "visual": "leonida state aerial view",
+        "onscreen": "Leonida State",
+        "start": 7.738,
+        "end": 12.068
       },
       {
-        "narration": "ஆனா கவலை என்னன்னா, இது PlayStation 5 மற்றும் Xbox Series X மற்றும் S-க்கு மட்டும் தான் வருது.",
-        "visual": "Xbox Series X console",
-        "onscreen": "PS5 & Xbox Only",
-        "start": 15.788,
-        "end": 22.518
+        "narration": "அதுல நம்ம Vice City வேற লেவல் சைஸ்ல செமயா வர்றது confirm ஆயிடுச்சு.",
+        "visual": "vice city neon lights night",
+        "onscreen": "Vice City Scale",
+        "start": 12.068,
+        "end": 17.022
       },
       {
-        "narration": "அதாவது, கேம் launch ஆகும்போது PC வெர்ஷன் கிடையாதுனு கன்பார்ம் பண்ணிட்டாங்க.",
-        "visual": "PC gaming setup empty",
+        "narration": "இந்த செம massive map-ல Jason மற்றும் Lucia வச்சு roam பண்றது வேற vibe-ஆ இருக்கும்.",
+        "visual": "jason and lucia walking city",
+        "onscreen": "Jason & Lucia",
+        "start": 17.022,
+        "end": 22.072
+      },
+      {
+        "narration": "இந்த game வரும் November 19, 2026-க்கு PlayStation 5 மற்றும் Xbox Series X|S-ல release ஆகுது.",
+        "visual": "playstation 5 xbox series x consoles",
+        "onscreen": "Nov 19, 2026",
+        "start": 22.072,
+        "end": 30.53
+      },
+      {
+        "narration": "PC players launch-ku wait பண்ணனும், அது வரல.",
+        "visual": "pc gamer waiting sad",
         "onscreen": "No PC at Launch",
-        "start": 22.518,
-        "end": 28.024
+        "start": 30.53,
+        "end": 34.044
       },
       {
-        "narration": "கடந்த காலங்கள மாதிரி, PC players கொஞ்சம் காலம் வெயிட் பண்ண வேண்டியிருக்கும்.",
-        "visual": "Jason and Lucia looking",
-        "onscreen": "Wait for PC",
-        "start": 28.024,
-        "end": 33.146
-      },
-      {
-        "narration": "அதனால PC-ல விளையாட நினைக்கிறவங்க இன்னும் கொஞ்சம் பொறுமையா இருக்கணும் மச்சான்ஸ்.",
-        "visual": "Leonida map overview",
-        "onscreen": "Patience da",
-        "start": 33.146,
-        "end": 38.412
-      },
-      {
-        "narration": "இந்த நியூஸ் உங்களுக்கு வருத்தமா இல்ல எதிர்பார்த்ததுதானா? கமெண்ட்ல சொல்லுங்க.",
-        "visual": "Vice City beach sunset",
-        "onscreen": "Comment below",
-        "start": 38.412,
-        "end": 44.062
-      },
-      {
-        "narration": "சப்ஸ்கிரைப் பண்ணுங்க!",
-        "visual": "GTA 6 logo animation",
-        "onscreen": "Subscribe",
-        "start": 44.062,
-        "end": 46.184
+        "narration": "GTA 5 map-லே சுத்தி tired ஆனவங்க யாரு? Subscribe பண்ணுங்க!",
+        "visual": "gta 5 highway driving fast",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 34.044,
+        "end": 39.526
       }
     ],
-    "thumbnail_text": "GTA 6 PC UPDATE",
-    "end_question": "நீங்க எந்த platform-ல GTA 6 விளையாடப் போறீங்க?",
+    "thumbnail_text": "GTA 6 MAP MASSIVE",
+    "end_question": "GTA 6 map-ல நீங்க ஸ்ட் எதை explore பண்ணுவீங்க?",
     "word_count": 77
   },
   "meta": {
-    "title": "GTA 6 PC Release Date அதிர்ச்சி தகவல்! | GTA 6 Tamil #Shorts",
-    "description": "GTA 6 வெளியீட்டுத் தேதி குறித்த முக்கியமான அப்டேட் இதோ!\nRockstar Games அறிவித்த ரிலீஸ் டேட் மற்றும் பிசி கேமர்களுக்கு காத்திருக்கும் ஏமாற்றம் என்ன என்பதை இந்த வீடியோவில் பார்க்கலாம்.\nஜிடிஏ 6 பிசி வெர்ஷன் எப்போது வரும்? பிளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் பிளேயர்களுக்கு என்ன ஸ்பெஷல்?\nமுழு விவரங்களை தமிழில் தெரிந்து கொள்ள உடனே பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க எந்த platform-ல GTA 6 விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts",
+    "description": "GTA 5 மேப்பை விட GTA 6 மேப் எவ்வளவு பெருசு தெரியுமா? இந்த கம்பேரிசன் பார்த்தா நீங்களே ஷாக் ஆவீங்க!\n\nRockstar Games தரும் Leonida ஸ்டேட் மற்றும் வைஸ் சிட்டி சைஸ் பத்தி இந்த வீடியோல பாக்கலாம். Jason மற்றும் Luciaவோட இந்த மேப்ல சுத்துறது செம வைப்!\n\nரெடி ஆகுங்க gamers!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 map-ல நீங்க ஸ்ட் எதை explore பண்ணுவீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "GTA 6 Tamil",
-      "GTA 6 PC release date",
-      "GTA 6 news tamil",
-      "GTA 6 tamil gameplay",
-      "GTA 6 updates tamil",
-      "Rockstar Games tamil",
-      "GTA 6 PS5 Xbox",
-      "GTA 6 Tamil gaming",
-      "GTA 6 PC version",
-      "GTA 6 leaks tamil",
-      "GTA 6 trailer tamil",
-      "GTA 6 tamil status",
-      "GTA 6 release tamil",
-      "Gaming news tamil",
-      "GTA 6 Tamil shorts",
+      "GTA 6 Map Comparison Tamil",
+      "GTA 6 Map Size Tamil",
+      "GTA 6 Gameplay Tamil",
+      "GTA 6 Release Date Tamil",
+      "GTA 5 vs GTA 6 Tamil",
+      "GTA 6 Tamil Gaming",
+      "Rockstar Games Tamil",
+      "GTA 6 Leonida Tamil",
+      "GTA 6 Vice City Tamil",
+      "PlayStation 5 Tamil",
+      "Xbox Series X Tamil",
+      "GTA 6 News Tamil",
+      "GTA 6 Updates Tamil",
+      "GTA 6 Shorts Tamil",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"

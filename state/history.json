@@ -443,6 +443,18 @@
       "duration": 46.2,
       "published_at": "2026-11-29T07:27:47.914069+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261129-142955-short",
+      "video_id": null,
+      "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts",
+      "format": "short",
+      "pillar": "comparison",
+      "topic": "GTA 6 map size comparison with GTA 5",
+      "hook": "GTA 5 மேப் விட GTA 6 மேப் எவ்ளோ பெருசு தெரியுமா? இந்த comparison பார்த்தா ஷாக் ஆவீங்க!",
+      "duration": 39.5,
+      "published_at": "2026-11-29T14:32:41.275571+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -516,7 +528,8 @@
     "7abb58425e9e",
     "a3ddb6e43cc6",
     "7ef2c3b82557",
-    "f50b4dfb2063"
+    "f50b4dfb2063",
+    "842b2d47e556"
   ],
   "breaking_days": {
     "2026-11-18": 1,
