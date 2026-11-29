@@ -110,3 +110,5 @@
 {"ts": "2026-11-29T07:27:47.915034+00:00", "run": "20261129-072240-short", "event": "done", "video_id": null, "title": "GTA 6 PC Release Date அதிர்ச்சி தகவல்! | GTA 6 Tamil #Shorts"}
 {"ts": "2026-11-29T14:29:55.532139+00:00", "run": "20261129-142955-short", "event": "start", "format": "short", "breaking": false}
 {"ts": "2026-11-29T14:32:41.276247+00:00", "run": "20261129-142955-short", "event": "done", "video_id": null, "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts"}
+{"ts": "2026-11-29T20:48:36.455704+00:00", "run": "20261129-204836-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-11-29T20:50:33.639950+00:00", "run": "20261129-204836-long", "event": "rejected", "feedback": "Too short: 345 words, need at least 900."}
