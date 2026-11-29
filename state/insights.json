@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T08:38:21.309499+00:00",
+  "updated": "2026-11-29T08:12:12.769248+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,17 +9,17 @@
     "reaction": 1
   },
   "notes": [
-    "High CTR on Shorts using bizarre Easter Eggs and myth-hunting (Python, Red Hulk, Clown)",
-    "Long-form content thrives on episodic lets-plays (Vice City, Bank Heist) by established creators",
-    "Meme crossover (THALA x THALA) and localized comedy (Parithabangal style) drive high engagement",
-    "Live streams dominate watch time for story progression and mission completion",
-    "Clickbait titles focusing on shocking discoveries (clone theory, ocean myths) perform exceptionally well in Tamil"
+    "High CTR on Tamil YouTube driven by curiosity-gap titles combining extreme events like Bank Heists, Easter Eggs, and Secret Encounters.",
+    "Shorts format is heavily utilized by regional channels (e.g., 5 RubaGamer) to capture high-velocity traffic using specific encounters like Pennywise and Ghost sightings.",
+    "Live streaming long-form content (Part 9, Part 10, Part 11) is sustaining audience retention for established local creators like Tamil Gaming.",
+    "Local slang and high-energy phrases (e.g., Lazer Jet Thookiyachu, Paavangal) significantly boost CTR for Tamil audiences.",
+    "Comparative content (GTA 6 vs Vice City) drives strong engagement via nostalgia and scale analysis."
   ],
   "title_patterns": [
-    "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi [Number] | [Channel]",
-    "GTA 6 Part [Number] [Mission/Free Roam] Live Tamil Gaming",
-    "[Shocking Myth/Animal] Spotted in GTA 6 Tamil ! #tamilgaming #gta6",
-    "GTA 6 [Easter Egg/Event]: [Hook/Action] #shorts #tamil"
+    "GTA 6 [Mission/Event Name] + [Shocking Result/Emotion] Tamil",
+    "[Action Verbs in Tamil Slang] + GTA 6 Tamil",
+    "GTA 6 NEW SECRETS & EASTER EGGS 😲❗❗",
+    "Finding [Rare Item] on the Ocean Floor! | GTA 6 Tamil"
   ],
   "competitors": [
     {
@@ -28,9 +28,9 @@
       "id": "8jsloeFlWh8"
     },
     {
-      "title": "Stealing the Most Expensive Car in GTA 6!",
-      "channel": "Sharp Tamil Gaming",
-      "id": "qLl0dX_iFj8"
+      "title": "🔴 LIVE! - GTA 6 FREE ROAM and EASTER EGGS! (PS5 PRO)",
+      "channel": "Typical Gamer",
+      "id": "nNfHuQkyins"
     },
     {
       "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 10 | Manguni Gamer",
@@ -38,19 +38,9 @@
       "id": "BpsKJqNjHSQ"
     },
     {
-      "title": "THALA x THALA &amp; GTA 6 HATE ❗ - Reddit Recap",
-      "channel": "JK",
-      "id": "K3gBuVs1gVY"
-    },
-    {
-      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 09 | Manguni Gamer",
-      "channel": "Manguni Gamer",
-      "id": "ZA0rbk_1yOQ"
-    },
-    {
-      "title": "GTA 6 Part 8 Free Roam + Story Live Tamil Gaming",
-      "channel": "Tamil Gaming தமிழ் கேமிங்",
-      "id": "u5_ycH_Kues"
+      "title": "GTA 6 Has a CRAZY Bridge Jumping Random Event! 😱",
+      "channel": "Tamil Ultimate Gaming",
+      "id": "e2SH87k8vr8"
     },
     {
       "title": "GTA 6 Part 9 Free Roam + Story Live Tamil Gaming",
@@ -58,19 +48,9 @@
       "id": "e00y4KqmZZ8"
     },
     {
-      "title": "Python🐍💀Spotted in GTA 6 Tamil ! #tamilgaming #gta6 #gta6tamil",
-      "channel": "Soorya Gaming தமிழ்",
-      "id": "yp9u-Ee2evQ"
-    },
-    {
       "title": "GTA 6 Part 10 Bank Heist + Free Roam Live Tamil Gaming",
       "channel": "Tamil Gaming தமிழ் கேமிங்",
       "id": "YoKBiP4VMsQ"
-    },
-    {
-      "title": "GTA 6 LIVE STREAM EPISODE - 2 |  24 Hrs live stream 18+ #madan #madanop #gta6",
-      "channel": "M A D A N",
-      "id": "b7F78hJAhdc"
     },
     {
       "title": "Red Hulk😦🔥Encounter in GTA 6 Tamil ! #tamilgaming #gta6 #gta6tamil",
@@ -78,19 +58,9 @@
       "id": "xLt-ooyDhEE"
     },
     {
-      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 11 | Manguni Gamer",
-      "channel": "Manguni Gamer",
-      "id": "8Vx7-DWETw0"
-    },
-    {
-      "title": "GTA 6 Pennywise Easter Egg: Clown Attacks You Then Disappears #gta6 #shorts #trending #tamil #gta",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "nSAXntFOhic"
-    },
-    {
-      "title": "GTA 6 Lucia was a CLONE",
-      "channel": "MokkaCommentry 2",
-      "id": "AJM4eCTgRig"
+      "title": "GTA 6 Part 11 Free Roam + Story Live Tamil Gaming",
+      "channel": "Tamil Gaming தமிழ் கேமிங்",
+      "id": "i1aMpqE0y4w"
     },
     {
       "title": "GTA 6 Sahara Driver Event: 3 Packages, 3 Insane Surprises #gta6 #shorts #trending #tamil #gta #ps5",
@@ -98,29 +68,59 @@
       "id": "JhXztca2G2M"
     },
     {
+      "title": "GTA 6 NEW SECRETS &amp; EASTER EGGS  😲❗❗",
+      "channel": "JK",
+      "id": "yd2_dNr4Ocw"
+    },
+    {
+      "title": "GTA 6 LIVE STREAM EPISODE - 2 |  24 Hrs live stream 18+ #madan #madanop #gta6",
+      "channel": "M A D A N",
+      "id": "b7F78hJAhdc"
+    },
+    {
+      "title": "Finding GOLD on the Ocean Floor! | GTA 6 Tamil",
+      "channel": "Sharp Tamil Gaming",
+      "id": "2thpthCUf0g"
+    },
+    {
+      "title": "GTA 6 Pennywise Easter Egg: Clown Attacks You Then Disappears #gta6 #shorts #trending #tamil #gta",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "nSAXntFOhic"
+    },
+    {
+      "title": "Lazer Jet Thookiyachu🚀🔥 GTA 6 Tamil ! #tamilgaming #gta6 #gta6tamil",
+      "channel": "Soorya Gaming தமிழ்",
+      "id": "6x1MXGcDGc0"
+    },
+    {
       "title": "🔥💥GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
       "channel": "Gaming Tamizhan",
       "id": "gd971Izqz4c"
     },
     {
-      "title": "💥😱GTA 6 ல கடல் கண்ணன் இருக்குது 💥😅😱 #gta6 #gta #gtav #gtavi #gta6funny #gta6tips #viral #shorts",
-      "channel": "Chocolate Gamer",
-      "id": "xuJUW5Z50VM"
+      "title": "GTA 6 vs GTA Vice City இதுல எது பெருசு?  Comparing Both Versions of Vice City In Tamil #mrkk #gta6",
+      "channel": "Mr. KK - GNS",
+      "id": "S3dB-xHL4Ek"
     },
     {
-      "title": "GTA 6 - Vice city Baby #7",
-      "channel": "MokkaCommentry 2",
-      "id": "AYjNF0_MOlE"
+      "title": "GTA 6 La Llorona Ghost Encounter – She Crawls Onto Your Car at Night #gta6 #shorts #trending #tamil",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "GZvmclJCZb4"
     },
     {
-      "title": "🤣 This Game is Hilarious | GTA 6 Funny Moments | #tamil #gta6 #ps5pro #live",
-      "channel": "Namma Story Gaming",
-      "id": "crxy0IWaBOM"
+      "title": "I robbed every store in GTA 6!! Grand theft auto 6 Tamil gameplay| Mr IG",
+      "channel": "Mr IG",
+      "id": "k9LW888PyaE"
     },
     {
-      "title": "GTA 6 Jumbo Plane to Fighter Jet Gone Wrong! 😱💥 #tamilgaming #gta6",
-      "channel": "Tamil Gaming தமிழ் கேமிங்",
-      "id": "ZVsdEJtWiYI"
+      "title": "My Boat Got Stuck… So I Pushed It in GTA 6! 😱 #shorts",
+      "channel": "Aboywithheadset",
+      "id": "l_wXpCQDksA"
+    },
+    {
+      "title": "I FOUND UNLIMITED MONEY IN GTA 6?! 💰 | GTA 6 Tamil #GTA6 #GTA6Tamil #Shorts",
+      "channel": "TamilPCGamer ",
+      "id": "YQfneKkgb2A"
     }
   ]
 }
