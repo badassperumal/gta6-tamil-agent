@@ -467,6 +467,18 @@
       "duration": 39.8,
       "published_at": "2026-11-29T22:15:12.643445+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261201-055730-short",
+      "video_id": null,
+      "title": "GTA 6 Map இவ்வளவு பெருசா? 🤯 Tamil #Shorts",
+      "format": "short",
+      "pillar": "comparison",
+      "topic": "GTA 6 map built for future updates vs GTA 5 map comparison",
+      "hook": "ஹலோ மக்களே! GTA 6-ன் மேப் எதிர்கால அப்டேட்டுகளுக்காகவே பிரம்மாண்டமா உருவாக்கப்பட்டுள்ளதுனு தெரியுமா?",
+      "duration": 41.4,
+      "published_at": "2026-12-01T05:59:02.132502+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -542,7 +554,9 @@
     "7ef2c3b82557",
     "f50b4dfb2063",
     "842b2d47e556",
-    "1310b74371f7"
+    "1310b74371f7",
+    "d44cfb3ba674",
+    "890aba99dcc4"
   ],
   "breaking_days": {
     "2026-11-18": 1,
