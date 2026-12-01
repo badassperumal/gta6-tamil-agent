@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:19:50.307521+00:00",
+  "updated": "2026-12-01T16:54:26.305912+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,53 +9,34 @@
     "reaction": 1
   },
   "notes": [
-    "High CTR is driven by mystery/paranormal keywords like Demon, Ghost, and Bigfoot in Tamil thumbnails and titles.",
-    "Short-form content (YouTube Shorts) dominating discovery via high-engagement event clips like random events and easter eggs.",
-    "Comparative analysis (GTA 6 vs Vice City) outperforms standard gameplay for high search intent and local relevance.",
-    "Story-driven roleplay and long-form live streams (Parts 10-12) maintain consistent baseline retention for major local channels.",
-    "Emotional hooks using Tamil colloquialisms and shock value punctuation (!, 😱, 💥) heavily boost click-through rates."
+    "High CTR is driven by emotional trigger words in Tamil script like 'SECRETS', 'FREE ROAM', and shocking emojis (😱, 💥, 🤯).",
+    "Shorts format dominates discovery for specific Easter eggs (NPC behaviors, hidden features, snake secrets) under 60 seconds.",
+    "Long-form content performs best via episodic numbering (Part 11-14) combined with 'Free Roam + Story Live' tags.",
+    "Localization angle ('Americaல GTA 6 விளையாட எவ்வளவு செலவு ஆகும்') successfully bridges high-intent gaming with relatable real-world cost metrics.",
+    "Action-oriented milestones like 'First Bank Robbery' or 'Becoming a Millionaire' yield strong retention hooks."
   ],
   "title_patterns": [
-    "GTA 6 [Secret/Ghost Event] + 😱 Tamil Hook",
-    "GTA 6 vs GTA Vice City இதுல எது பெருசு?",
-    "GTA 6 [Mission/Heist Name] + Free Roam Live Tamil Gaming",
-    "GTA 6 [Unique Action] + 😳 #shorts #tamil"
+    "GTA 6 SECRETS + FREE ROAM தமிழ் 🍿❗❗",
+    "Becoming a MILLIONAIRE in GTA 6!",
+    "Americaல GTA 6 விளையாட எவ்வளவு செலவு ஆகும்⁉️",
+    "GTA 6 Hidden Feature: Phone Camera Stops Police Arrests #shorts",
+    "I ROBBED MY FIRST BANK in GTA 6! 😱"
   ],
   "competitors": [
-    {
-      "title": "GTA 6 Has a CRAZY Bridge Jumping Random Event! 😱",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "e2SH87k8vr8"
-    },
-    {
-      "title": "😱I Saw Demon | Dark GTA 6 Secrets | #tamil #gta6 #ps5pro #live",
-      "channel": "Namma Story Gaming",
-      "id": "8sXkwz7J6ps"
-    },
-    {
-      "title": "GTA 6 NEW SECRETS &amp; EASTER EGGS  😲❗❗",
-      "channel": "JK",
-      "id": "yd2_dNr4Ocw"
-    },
-    {
-      "title": "Finding GOLD on the Ocean Floor! | GTA 6 Tamil",
-      "channel": "Sharp Tamil Gaming",
-      "id": "2thpthCUf0g"
-    },
-    {
-      "title": "GTA 6 Sahara Driver Event: 3 Packages, 3 Insane Surprises #gta6 #shorts #trending #tamil #gta #ps5",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "JhXztca2G2M"
-    },
     {
       "title": "GTA 6 SECRETS + FREE ROAM தமிழ் 🍿❗❗",
       "channel": "JK",
       "id": "J40B8jfAJiY"
     },
     {
-      "title": "GTA 6 Part 10 Bank Heist + Free Roam Live Tamil Gaming",
-      "channel": "Tamil Gaming தமிழ் கேமிங்",
-      "id": "YoKBiP4VMsQ"
+      "title": "Becoming a MILLIONAIRE in GTA 6!",
+      "channel": "Sharp Tamil Gaming",
+      "id": "bYsqRmDVqoo"
+    },
+    {
+      "title": "💥 Americaல GTA 6 🎮 விளையாட எவ்வளவு செலவு ஆகும்⁉️",
+      "channel": "Ramya's Moments",
+      "id": "6poBz--qplg"
     },
     {
       "title": "GTA 6 Part 11 Free Roam + Story Live Tamil Gaming",
@@ -63,54 +44,19 @@
       "id": "i1aMpqE0y4w"
     },
     {
+      "title": "GTA 6 Hidden Feature: Phone Camera Stops Police Arrests #gta6 #shorts #trending #tamil #gaming #gta",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "eg5hIIZCktA"
+    },
+    {
       "title": "GTA 6 Part 12 Free Roam + Story Live Tamil Gaming",
       "channel": "Tamil Gaming தமிழ் கேமிங்",
       "id": "vGu5CyR2ayg"
     },
     {
-      "title": "GTA 6 - I found bigfoot! 😱 The mysterious beast is real! | Secret location!  #gta6 #shorts",
-      "channel": "SRK GAMING TAMIL",
-      "id": "j2j9ySNt3FU"
-    },
-    {
-      "title": "GTA 6 La Llorona Ghost Encounter – She Crawls Onto Your Car at Night #gta6 #shorts #trending #tamil",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "GZvmclJCZb4"
-    },
-    {
-      "title": "🤔💥GTA 6 ல‌ லூசியா வ‌ ஜேசன் காப்பாத்து வானா 💥😱 #gta6 #gtavi #gta5 #gta#rdr2 #gta6funny #viral #shorts",
-      "channel": "Chocolate Gamer",
-      "id": "z0r_1HqKuQI"
-    },
-    {
-      "title": "GTA 6 vs GTA Vice City இதுல எது பெருசு?  Comparing Both Versions of Vice City In Tamil #mrkk #gta6",
-      "channel": "Mr. KK - GNS",
-      "id": "S3dB-xHL4Ek"
-    },
-    {
-      "title": "GTA 6 Part 8  ft. @SharpTamilGaming",
-      "channel": "AJGamestation",
-      "id": "evjCOluBwEI"
-    },
-    {
-      "title": "😂 SHERU BHAI வாங்கப் போனது GTA 6 GAME… ஆனா நடந்தது வேற LEVEL! 🤣🔥 | Tamil Comedy EP 11",
-      "channel": "Pixel Boy Animation",
-      "id": "2PnwOkKEyIQ"
-    },
-    {
-      "title": "GTA 6 - Vice city Baby #7",
-      "channel": "MokkaCommentry 2",
-      "id": "AYjNF0_MOlE"
-    },
-    {
-      "title": "I robbed every store in GTA 6!! Grand theft auto 6 Tamil gameplay| Mr IG",
-      "channel": "Mr IG",
-      "id": "k9LW888PyaE"
-    },
-    {
-      "title": "I Stole the BIGGEST Plane in GTA 6 😳",
-      "channel": "Jill Zone",
-      "id": "awA3FHrigmU"
+      "title": "GTA 6 Part 13 Free Roam + Story Live Tamil Gaming",
+      "channel": "Tamil Gaming தமிழ் கேமிங்",
+      "id": "XKnHJlxwUc4"
     },
     {
       "title": "GTA 6 Side Mission: Kyle Turns Into the Red Hulk #gta6 #shorts #trending #tamil #gta #hulk #ps5 #mcu",
@@ -118,9 +64,64 @@
       "id": "hBNVR1YoHNM"
     },
     {
-      "title": "My Boat Got Stuck… So I Pushed It in GTA 6! 😱 #shorts",
-      "channel": "Aboywithheadset",
-      "id": "l_wXpCQDksA"
+      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 12 | Manguni Gamer",
+      "channel": "Manguni Gamer",
+      "id": "v4QykUSupIs"
+    },
+    {
+      "title": "GTA VI 🥳 #gta6 #gta #reel  #bussimulatorindonesia #ambulance #gaming #trending #shorts #tamil #viral",
+      "channel": "RIDE with RAJA 👑",
+      "id": "dytPibS-8R8"
+    },
+    {
+      "title": "🔥💥GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
+      "channel": "Gaming Tamizhan",
+      "id": "GyRFE_NTkFI"
+    },
+    {
+      "title": "I Rescued Whale🫍❤️Ocra in GTA 6 Tamil ! #tamilgaming #gta6 #gta6tamil",
+      "channel": "Soorya Gaming தமிழ்",
+      "id": "eXMKlqQiOSI"
+    },
+    {
+      "title": "I Found a GOD LEVEL NPC in GTA 6! 😱💀 #shorts",
+      "channel": "Tamil Pov Gaming",
+      "id": "VWJ0lhSszMU"
+    },
+    {
+      "title": "GTA 6 watermelon price la 😂🤣🤣 #funny #comedy #tamil #colab #reaction #video #shorts",
+      "channel": "Lakshmi's Krishnan",
+      "id": "qmteCG6CxdI"
+    },
+    {
+      "title": "GTA 6 Part 14 Free Roam + Story Live Tamil Gaming",
+      "channel": "Tamil Gaming தமிழ் கேமிங்",
+      "id": "dgwLfFV3CbQ"
+    },
+    {
+      "title": "GTA 6 Jason’s Pet Snake Has a Secret! 🐍😱 #gta6 #gaming #tamil",
+      "channel": "Varun Plays",
+      "id": "0UvunV68d0I"
+    },
+    {
+      "title": "GTA 6 Part 11 Free Roam + Story Live Tamil Gaming #Shorts",
+      "channel": "Tamil Gaming Moments",
+      "id": "vnlzaejItlc"
+    },
+    {
+      "title": "I ROBBED MY FIRST BANK in GTA 6! 😱",
+      "channel": "Black FOX Tamil Gaming",
+      "id": "N-5l7ZZojrY"
+    },
+    {
+      "title": "you can enter all building&#39;s in GTA 6? #gta6tamil #gta6update #gta6news #gta6tips #gta6clips #dlux",
+      "channel": "DLUX Tamil Gaming",
+      "id": "kmigKT7rpY0"
+    },
+    {
+      "title": "😱 GTA 6-ல இந்த NPC-க்கு இவ்ளோ தைரியமா?! Sniper-ஐ பார்த்துட்டு Tower-க்கே வந்துட்டான்! 💀",
+      "channel": "VASANTH PLAYS ",
+      "id": "wNf4wx_hJII"
     }
   ]
 }
