@@ -503,6 +503,18 @@
       "duration": 45.4,
       "published_at": "2026-12-03T05:31:37.675978+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261203-171737-short",
+      "video_id": null,
+      "title": "GTA 6 புது PS5 Patch இவ்வளவு மாற்றங்களா? | GTA 6 Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 PS5 patch bug bounty",
+      "hook": "ஹலோ மக்களே, GTA 6-க்காக Rockstar வெளியிட்ட புது PS5 patch பத்தி தெரியுமா? செம அதிரடியான update வந்திருக்கு!",
+      "duration": 48.4,
+      "published_at": "2026-12-03T17:19:56.076584+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -583,7 +595,9 @@
     "890aba99dcc4",
     "6b48a7956459",
     "60de3dfa45d8",
-    "bb7b42bc0aab"
+    "bb7b42bc0aab",
+    "ec40071e9f57",
+    "01707980e3cc"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -596,6 +610,7 @@
     "2026-11-26": 1,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-12-03": 1
   }
 }
