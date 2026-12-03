@@ -491,6 +491,18 @@
       "duration": 46.7,
       "published_at": "2026-12-02T00:16:08.413242+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261203-053011-short",
+      "video_id": null,
+      "title": "GTA 6 Map பெருசாகப் போகுதா? | Tamil #Shorts",
+      "format": "short",
+      "pillar": "comparison",
+      "topic": "GTA 6 future map expansions and Leonida scale",
+      "hook": "GTA 6-ன் லியோனிடா மேப் எதிர்காலத்துல இன்னும் பெருசாகப் போகுதா?",
+      "duration": 45.4,
+      "published_at": "2026-12-03T05:31:37.675978+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -569,7 +581,9 @@
     "1310b74371f7",
     "d44cfb3ba674",
     "890aba99dcc4",
-    "6b48a7956459"
+    "6b48a7956459",
+    "60de3dfa45d8",
+    "bb7b42bc0aab"
   ],
   "breaking_days": {
     "2026-11-18": 1,
