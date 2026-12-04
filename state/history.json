@@ -527,6 +527,18 @@
       "duration": 48.8,
       "published_at": "2026-12-04T06:22:57.337678+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261204-224012-short",
+      "video_id": null,
+      "title": "GTA 6 PC-ல வருமா? செம அதிர்ச்சி தகவல்! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 PC version legal confirmation",
+      "hook": "GTA 6 PC-ல வருமா வராதா? இதோ Take-Two கொடுத்த செம அதிர்ச்சி தகவல்!",
+      "duration": 41.4,
+      "published_at": "2026-12-04T22:41:22.094246+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -611,7 +623,9 @@
     "ec40071e9f57",
     "01707980e3cc",
     "fac42123637a",
-    "1b411d6412f8"
+    "1b411d6412f8",
+    "81f84c091889",
+    "46e4995c57b9"
   ],
   "breaking_days": {
     "2026-11-18": 1,

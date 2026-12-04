@@ -1,108 +1,96 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 Physical Map and Rockstar Store Item",
-    "story_key": "fac42123637a",
-    "angle": "Highlighting the physical Leonida map available from Rockstar, great for fans wanting a tangible piece of Vice City before diving in.",
-    "working_title": "GTA 6 Physical Map வந்தாச்சு! 🗺️ Tamil #Shorts",
-    "hook_line": "GTA 6-ரோட ஒரிஜினல் பிசிக்கல் மேப் இப்போ கிடைக்குது தெரியுமா?",
+    "pillar": "news",
+    "topic": "GTA 6 PC version legal confirmation",
+    "story_key": "81f84c091889",
+    "angle": "Highlighting Take-Two's legal filing confirming a commercial PC release of GTA 6 while cracking down on unofficial ports, keeping fans updated on the official timeline.",
+    "working_title": "GTA 6 PC வெளியீடு எப்போது? அதிகாரப்பூர்வ தகவல்! 😱 #Shorts",
+    "hook_line": "GTA 6 PC-ல வருமா வராதா? இதோ Take-Two கொடுத்த செம அதிர்ச்சி தகவல்!",
     "footage_tags": [
-      "GTA 6 physical map",
-      "Rockstar store item",
-      "Leonida map",
-      "Vice City"
+      "GTA 6 trailer PC gaming legal notice",
+      "Rockstar Games logo",
+      "Vice City Leonida footage"
     ],
     "facts": [
-      "Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gift"
+      "GTA 6 is set in the state of Leonida, which includes Vice City, with main characters Jason and Lucia.",
+      "Take-Two legal filings have mentioned a commercial PC release of GTA 6 while issuing takedowns against unofficial ports."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUc1Xy1MN3NrRlZYMEhQM1o1SGt2SUw4Y21DeUFvaWJGdlJYVHhmUUZDOUxTTi1GY2dzSkkycUh4STk1eUM0bDRiTlR3cG51LW1rZFR3bmsxclFHMHp1SlpZRkIxVDJ3VV82RWJQTldCcUE3emZSUGtsdkR2eXJ0RWYtY2taZml2ckhReGxfSEJlSGlCVU9xaXF3?oc=5"
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5"
     ],
-    "why": "Capitalises on physical collector items and merchandise news which drives strong engagement and search interest among Tamil fans looking for official physical goodies.",
+    "why": "Capitalizes on the trending PC release news from Take-Two's legal filing without inventing an exact date, perfectly fitting the news pillar for Tamil gamers eager for PC updates.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "⚠️ SPOILER WARNING: GTA 6-ரோட ஒரிஜினல் பிசிக்கல் மேப் இப்போ கிடைக்குது தெரியுமா?",
-        "visual": "map teaser",
-        "onscreen": "பிசிக்கல் மேப்!",
+        "narration": "GTA 6 PC-ல வருமா வராதா? இதோ Take-Two கொடுத்த செம அதிர்ச்சி தகவல்!",
+        "visual": "GTA 6 Jason Lucia art",
+        "onscreen": "PC Version Confirmed?",
         "start": 0.0,
-        "end": 6.202
+        "end": 5.89
       },
       {
-        "narration": "Rockstar Store-ல் நீங்க order பண்ணினா, free gift-ஆன paper map வீட்டுக்கு வரும். அதனால, collector-ஆன நீங்க map-ஐ frame பண்ணி, wall-ல display பண்ணலாம்.",
-        "visual": "rockstar store unboxing",
-        "onscreen": "FREE Gift",
-        "start": 6.202,
-        "end": 16.196
+        "narration": "Rockstar-ன் parent company ஆன Take-Two, இப்போ ஒரு legal filing மூலமா முக்கியமான விஷயத்தை வெளியிட்டு இருக்காங்க.",
+        "visual": "Take Two Interactive logo",
+        "onscreen": "Legal Filing",
+        "start": 5.89,
+        "end": 12.812
       },
       {
-        "narration": "இந்த map-ல் Leonida-வின் முழு காங்கிரஸ், Vice City streets, hidden spots எல்லாமும் detailed-ஆ இருக்கு.",
-        "visual": "leonida map detail",
-        "onscreen": "All locations",
-        "start": 16.196,
-        "end": 22.062
+        "narration": "இந்த டாக்குமெண்ட்ல GTA 6-ன் அதிகாரப்பூர்வ commercial PC release பத்தி தெளிவா மென்ஷன் பண்ணி இருக்காங்க மக்களே!",
+        "visual": "PC gaming setup GTA",
+        "onscreen": "PC Release Legal",
+        "start": 12.812,
+        "end": 20.67
       },
       {
-        "narration": "Mission planning-க்கு, எங்க பறக்கலாம், car chase routes, loot spots எல்லாம் இங்கே பார்த்து decide பண்ணலாம்.",
-        "visual": "mission planning",
-        "onscreen": "Plan missions",
-        "start": 22.062,
-        "end": 28.864
+        "narration": "அதுமட்டுமில்லாம, நெட்டில் வர்ற fake unofficial ports எல்லாத்தையும் ஸ்ட்ரிக்ட்டா takedown பண்ணிட்டு வராங்க.",
+        "visual": "Vice City neon streets",
+        "onscreen": "Fake Ports Ban",
+        "start": 20.67,
+        "end": 27.28
       },
       {
-        "narration": "முன்னோடி fans-க்கு, இந்த physical map-ன் tactile feel, gameplay-இல் real immersion-ஐ give பண்ணுது.",
-        "visual": "tactile map feel",
-        "onscreen": "Real feel",
-        "start": 28.864,
-        "end": 33.962
+        "narration": "ஆனா கேம்ல நம்ம Leonida மேப்ல Jason, Lucia கூட சுத்த நம்ம இன்னும் கொஞ்சம் வெயிட் பண்ணிதான் ஆகணும்!",
+        "visual": "Jason and Lucia car",
+        "onscreen": "Wait for Leonida",
+        "start": 27.28,
+        "end": 34.514
       },
       {
-        "narration": "Release date 19 Nov 2026, PS5, Xbox Series X|S-ல் மட்டும், map-ஓம் launch day-ல free-ஆ கிடைக்கும்.",
-        "visual": "release date announcement",
-        "onscreen": "Launch day",
-        "start": 33.962,
-        "end": 42.492
-      },
-      {
-        "narration": "இப்போ வாங்கி, Vice City-ன் streets-ல் real‑world guide-ஆப் use பண்ணுங்க, ரீவாட்ச் செய்யுங்க!",
-        "visual": "wall display",
-        "onscreen": "Rewatch!",
-        "start": 42.492,
-        "end": 48.814
+        "narration": "நீங்க PC-ல விளையாட காத்துட்டு இருக்கீங்களா இல்ல PS5-லயா? கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க!",
+        "visual": "Vice City beach sunset",
+        "onscreen": "Subscribe Now",
+        "start": 34.514,
+        "end": 41.364
       }
     ],
-    "thumbnail_text": "PHYSICAL MAP!",
-    "end_question": "உங்களுக்கு எது hidden spot most exciting தெரியுது?",
-    "word_count": 96
+    "thumbnail_text": "GTA 6 PC UPDATE",
+    "end_question": "நீங்க GTA 6-ஐ எந்தப் பிளாட்ஃபார்மில் விளையாடப் போறீங்க?",
+    "word_count": 76
   },
   "meta": {
-    "title": "GTA 6 Tamil Physical Map Reveal! Free Gift? #Shorts",
-    "description": "GTA 6 Tamil fans, Rockstar Store-ல் free physical map கிடைக்குது!\nOrder now and get the detailed Vice City map for real‑world planning!\nஇந்த பிசிக்கல் மேப்-ல் Leonida-வின் காங்கிரஸ், Vice City தெருக்கள், hidden spots அனைத்தும் விரிவாக காட்டப்பட்டுள்ளன.\nMission planning, car chase routes, loot spots எல்லாவற்றையும் இந்த வரைபடம் மூலம் முன்கூட்டியே திட்டமிடலாம்.\nCollector‑ஆகப் பயன்படுத்தி, map-ஐ frame செய்து wall‑ல் display பண்ணலாம், gameplay‑இல் real immersion கிடைக்கும்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு எது hidden spot most exciting தெரியுது?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 PC-ல வருமா? செம அதிர்ச்சி தகவல்! #Shorts",
+    "description": "GTA 6 PC release பத்தி Take-Two கொடுத்த செம அதிர்ச்சி தகவல் என்னனு இந்த வீடியோல பாக்கலாம்.\n\nRockstar-ன் parent company ஆன Take-Two நிறுவனம் ஒரு புதிய legal filing மூலமா GTA 6-ன் அதிகாரப்பூர்வ commercial PC release பத்தி முக்கியமான விஷயத்தை வெளியிட்டு இருக்காங்க. நெட்டில் வர்ற fake unofficial ports பத்தியும், Leonida மேப்ல Jason மற்றும் Lucia கூட நாம விளையாட எவ்வளவு நாள் வெயிட் பண்ணனும்னு இந்த ஷார்ட்ஸ்ல தெரிஞ்சுக்கோங்க.\n\nநீங்கள் GTA 6-ஐ எந்த பிளாட்ஃபார்மில் விளையாட காத்துட்டு இருக்கீங்கனு கமெண்ட்ல சொல்லுங்க. மறக்காம சப்ஸ்கிரைப் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ஐ எந்தப் பிளாட்ஃபார்மில் விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
+      "gta 6 tamil",
+      "gta 6 pc release tamil",
+      "gta 6 news tamil",
+      "gta 6 update tamil",
+      "rockstar games tamil",
+      "gta 6 take two tamil",
+      "gta 6 pc version tamil",
+      "gta vi tamil",
+      "gta 6 leaks tamil",
+      "tamil gaming",
+      "gta 6 short tamil",
+      "jason and lucia gta 6",
+      "leonida map gta 6",
+      "gta 6 facts tamil",
+      "gaming news tamil",
       "GTA 6",
-      "GTA6 Tamil",
-      "Tamil gaming",
-      "GTA 6 map",
-      "Physical map",
-      "Rockstar Store",
-      "Vice City",
-      "Tamil tips",
-      "GTA 6 secrets",
-      "GTA 6 collector",
-      "GTA 6 guide",
-      "Tamil gamers",
-      "GTA 6 release",
-      "PS5",
-      "Xbox Series X",
-      "GTA 6 Tamil map",
-      "GTA 6 Tamil tips",
-      "GTA 6 Tamil secrets",
-      "Tamil gameplay",
-      "GTA 6 walkthrough",
-      "GTA 6 Tamil",
       "GTA VI"
     ]
   }
