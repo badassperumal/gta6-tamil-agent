@@ -136,3 +136,5 @@
 {"ts": "2026-12-03T17:25:11.919527+00:00", "run": "20261203-172439-short", "event": "rejected", "feedback": "Too short: 69 words, need at least 95."}
 {"ts": "2026-12-04T06:18:22.416785+00:00", "run": "20261204-061822-short", "event": "start", "format": "short", "breaking": false}
 {"ts": "2026-12-04T06:22:57.338347+00:00", "run": "20261204-061822-short", "event": "done", "video_id": null, "title": "GTA 6 Tamil Physical Map Reveal! Free Gift? #Shorts"}
+{"ts": "2026-12-04T21:07:13.067835+00:00", "run": "20261204-210713-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-12-04T21:07:55.245766+00:00", "run": "20261204-210713-long", "event": "rejected", "feedback": "Too short: 351 words, need at least 900."}
