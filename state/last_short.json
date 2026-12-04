@@ -1,103 +1,108 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 PS5 patch bug bounty",
-    "story_key": "ec40071e9f57",
-    "angle": "PS5 patch and ethical hackers paid for fixing bugs",
-    "working_title": "GTA 6-க்கு வந்த புது PS5 Patch! ஹேக்கர்ஸுக்கு இவ்வளவு கோடியா? 😱 #Shorts",
-    "hook_line": "GTA 6-க்காக PS5-ல வெளிவந்த முக்கியமான Patch-பத்தி தெரியுமா?",
+    "pillar": "tips",
+    "topic": "GTA 6 Physical Map and Rockstar Store Item",
+    "story_key": "fac42123637a",
+    "angle": "Highlighting the physical Leonida map available from Rockstar, great for fans wanting a tangible piece of Vice City before diving in.",
+    "working_title": "GTA 6 Physical Map வந்தாச்சு! 🗺️ Tamil #Shorts",
+    "hook_line": "GTA 6-ரோட ஒரிஜினல் பிசிக்கல் மேப் இப்போ கிடைக்குது தெரியுமா?",
     "footage_tags": [
-      "PS5 console",
-      "GTA 6 gameplay",
-      "hacker code screen",
-      "Vice City night"
+      "GTA 6 physical map",
+      "Rockstar store item",
+      "Leonida map",
+      "Vice City"
     ],
     "facts": [
-      "PS5 releases vital GTA 6 patch, ethical hackers paid thousands for finding bug"
+      "Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gift"
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1pqY3NOVndveXlIWkNNTjhBYjR4R1gxaG12bHlWWVVHcng1RG1DYkZJd1QwR2dwclpVczJNRlRlRXVSaFdHdUx2cVZQWE9fTDRFcnBtZkdvY2dhVHd0am0tX3Q3NXUwWXR3ckxMSERuSkhVQk8wc01yVDRCbDVEUUdGSVc2ZWdQdHE5R2ZyTGd2YTd5anpWai1vRTdIWFhtSXNfN05ORU54cTJ6aWlPZEZVTjRSRkxzUGZDR2J6bjg3elBSclVKRnlLYw?oc=5"
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUc1Xy1MN3NrRlZYMEhQM1o1SGt2SUw4Y21DeUFvaWJGdlJYVHhmUUZDOUxTTi1GY2dzSkkycUh4STk1eUM0bDRiTlR3cG51LW1rZFR3bmsxclFHMHp1SlpZRkIxVDJ3VV82RWJQTldCcUE3emZSUGtsdkR2eXJ0RWYtY2taZml2ckhReGxfSEJlSGlCVU9xaXF3?oc=5"
     ],
-    "why": "Covers the breaking news about the PS5 patch and bug bounty, maximizing high-urgency search traffic and CTR in Tamil.",
+    "why": "Capitalises on physical collector items and merchandise news which drives strong engagement and search interest among Tamil fans looking for official physical goodies.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மக்களே, GTA 6-க்காக Rockstar வெளியிட்ட புது PS5 patch பத்தி தெரியுமா? செம அதிரடியான update வந்திருக்கு!",
-        "visual": "ps5 console glowing red blue",
-        "onscreen": "PS5 Patch Update",
+        "narration": "⚠️ SPOILER WARNING: GTA 6-ரோட ஒரிஜினல் பிசிக்கல் மேப் இப்போ கிடைக்குது தெரியுமா?",
+        "visual": "map teaser",
+        "onscreen": "பிசிக்கல் மேப்!",
         "start": 0.0,
-        "end": 9.634
+        "end": 6.202
       },
       {
-        "narration": "இந்த update மூலமா game-ல இருக்க சில முக்கியமான bugs-அ fix பண்ண ரொம்ப மெனக்கெட்டு இருக்காங்க.",
-        "visual": "gameplay loading screen glitch",
-        "onscreen": "Bugs Fixed",
-        "start": 9.634,
-        "end": 15.524
+        "narration": "Rockstar Store-ல் நீங்க order பண்ணினா, free gift-ஆன paper map வீட்டுக்கு வரும். அதனால, collector-ஆன நீங்க map-ஐ frame பண்ணி, wall-ல display பண்ணலாம்.",
+        "visual": "rockstar store unboxing",
+        "onscreen": "FREE Gift",
+        "start": 6.202,
+        "end": 16.196
       },
       {
-        "narration": "அதுமட்டுமில்லாம, game வெளியுறதுக்கு முன்னாடி bugs கண்டுபிடிக்கிற ethical hackers-க்கு ஆயிரக்கணக்கில் பணம் பரிசாக கொடுத்திருக்காங்க.",
-        "visual": "hacker typing on laptop matrix",
-        "onscreen": "Big Cash Prize",
-        "start": 15.524,
-        "end": 23.622
+        "narration": "இந்த map-ல் Leonida-வின் முழு காங்கிரஸ், Vice City streets, hidden spots எல்லாமும் detailed-ஆ இருக்கு.",
+        "visual": "leonida map detail",
+        "onscreen": "All locations",
+        "start": 16.196,
+        "end": 22.062
       },
       {
-        "narration": "இதுல செம சுவாரஸ்யமான விஷயம் என்னன்னா, எந்தெந்த bugs கண்டுபிடிக்கப்பட்டிருக்குன்னு இன்னும் முழுசா வெளியே சொல்லல.",
-        "visual": "secret files classified screen",
-        "onscreen": "Secret Patch",
-        "start": 23.622,
-        "end": 30.904
+        "narration": "Mission planning-க்கு, எங்க பறக்கலாம், car chase routes, loot spots எல்லாம் இங்கே பார்த்து decide பண்ணலாம்.",
+        "visual": "mission planning",
+        "onscreen": "Plan missions",
+        "start": 22.062,
+        "end": 28.864
       },
       {
-        "narration": "நம்ம Vice City map குள்ள இறங்குறதுக்குள்ள இன்னும் எத்தனை glitches fix பண்ண போறாங்களோ தெரியல.",
-        "visual": "vice city neon night street",
-        "onscreen": "Vice City Hype",
-        "start": 30.904,
-        "end": 37.226
+        "narration": "முன்னோடி fans-க்கு, இந்த physical map-ன் tactile feel, gameplay-இல் real immersion-ஐ give பண்ணுது.",
+        "visual": "tactile map feel",
+        "onscreen": "Real feel",
+        "start": 28.864,
+        "end": 33.962
       },
       {
-        "narration": "சரி, நீங்க இந்த mission-லாம் PS5-ல தான் முதல்ல ட்ரை பண்ண போறீங்களா இல்லன்னா PC வெர்ஷனுக்காக வெயிட் பண்ண போறீங்களா?",
-        "visual": "jason and lucia standing together",
-        "onscreen": "Console First?",
-        "start": 37.226,
-        "end": 44.7
+        "narration": "Release date 19 Nov 2026, PS5, Xbox Series X|S-ல் மட்டும், map-ஓம் launch day-ல free-ஆ கிடைக்கும்.",
+        "visual": "release date announcement",
+        "onscreen": "Launch day",
+        "start": 33.962,
+        "end": 42.492
       },
       {
-        "narration": "கமெண்ட்ல சொல்லுங்க, அப்படியே ஒரு Subscribe பண்ணுங்க.",
-        "visual": "subscribe button animation youtube",
-        "onscreen": "Subscribe pannunga",
-        "start": 44.7,
-        "end": 48.382
+        "narration": "இப்போ வாங்கி, Vice City-ன் streets-ல் real‑world guide-ஆப் use பண்ணுங்க, ரீவாட்ச் செய்யுங்க!",
+        "visual": "wall display",
+        "onscreen": "Rewatch!",
+        "start": 42.492,
+        "end": 48.814
       }
     ],
-    "thumbnail_text": "GTA 6 PS5 PATCH",
-    "end_question": "நீங்க எந்த console-ல GTA 6 விளையாடப் போறீங்க?",
-    "word_count": 87
+    "thumbnail_text": "PHYSICAL MAP!",
+    "end_question": "உங்களுக்கு எது hidden spot most exciting தெரியுது?",
+    "word_count": 96
   },
   "meta": {
-    "title": "GTA 6 புது PS5 Patch இவ்வளவு மாற்றங்களா? | GTA 6 Tamil #Shorts",
-    "description": "GTA 6 புது PS5 patch பத்தி தெரியுமா? செம அதிரடியான update வந்திருக்கு!\nRockstar வெளியிட்ட இந்த புதிய PS5 patch மற்றும் bug fixes பற்றிய முழு விவரங்கள் தமிழ்ல.\nGame வெளியுறதுக்கு முன்னாடி bugs கண்டுபிடிக்கப்பட்ட விதம் மற்றும் ரகசிய பரிசுகள் பத்தி தெரிஞ்சுக்க வீடியோவை முழுசா பாருங்க.\nநீங்க PS5-ல ட்ரை பண்ண போறீங்களா இல்ல PC வெர்ஷனுக்காக வெயிட் பண்றீங்களானு கமெண்ட்ல சொல்லுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க எந்த console-ல GTA 6 விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil Physical Map Reveal! Free Gift? #Shorts",
+    "description": "GTA 6 Tamil fans, Rockstar Store-ல் free physical map கிடைக்குது!\nOrder now and get the detailed Vice City map for real‑world planning!\nஇந்த பிசிக்கல் மேப்-ல் Leonida-வின் காங்கிரஸ், Vice City தெருக்கள், hidden spots அனைத்தும் விரிவாக காட்டப்பட்டுள்ளன.\nMission planning, car chase routes, loot spots எல்லாவற்றையும் இந்த வரைபடம் மூலம் முன்கூட்டியே திட்டமிடலாம்.\nCollector‑ஆகப் பயன்படுத்தி, map-ஐ frame செய்து wall‑ல் display பண்ணலாம், gameplay‑இல் real immersion கிடைக்கும்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு எது hidden spot most exciting தெரியுது?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 ps5 patch",
-      "gta 6 news tamil",
-      "gta 6 update tamil",
-      "gta 6 bugs",
-      "gta 6 gameplay tamil",
-      "rockstar games tamil",
-      "gta 6 vice city",
-      "tamil gaming",
-      "gta 6 shorts",
-      "gta 6 tamil gaming",
-      "gta 6 leaks tamil",
-      "ps5 games tamil",
-      "gta 6 pc version",
-      "gta 6 details tamil",
       "GTA 6",
+      "GTA6 Tamil",
+      "Tamil gaming",
+      "GTA 6 map",
+      "Physical map",
+      "Rockstar Store",
+      "Vice City",
+      "Tamil tips",
+      "GTA 6 secrets",
+      "GTA 6 collector",
+      "GTA 6 guide",
+      "Tamil gamers",
+      "GTA 6 release",
+      "PS5",
+      "Xbox Series X",
+      "GTA 6 Tamil map",
+      "GTA 6 Tamil tips",
+      "GTA 6 Tamil secrets",
+      "Tamil gameplay",
+      "GTA 6 walkthrough",
+      "GTA 6 Tamil",
       "GTA VI"
     ]
   }

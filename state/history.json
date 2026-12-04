@@ -515,6 +515,18 @@
       "duration": 48.4,
       "published_at": "2026-12-03T17:19:56.076584+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261204-061822-short",
+      "video_id": null,
+      "title": "GTA 6 Tamil Physical Map Reveal! Free Gift? #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "GTA 6 Physical Map and Rockstar Store Item",
+      "hook": "⚠️ SPOILER WARNING: GTA 6-ரோட ஒரிஜினல் பிசிக்கல் மேப் இப்போ கிடைக்குது தெரியுமா?",
+      "duration": 48.8,
+      "published_at": "2026-12-04T06:22:57.337678+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -597,7 +609,9 @@
     "60de3dfa45d8",
     "bb7b42bc0aab",
     "ec40071e9f57",
-    "01707980e3cc"
+    "01707980e3cc",
+    "fac42123637a",
+    "1b411d6412f8"
   ],
   "breaking_days": {
     "2026-11-18": 1,
