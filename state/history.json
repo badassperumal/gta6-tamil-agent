@@ -563,6 +563,18 @@
       "duration": 47.6,
       "published_at": "2026-12-05T14:43:50.751481+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261205-204915-long",
+      "video_id": null,
+      "title": "GTA 6-ல Jason & Lucia Breakup Trick! Gameplay Secrets Tamil",
+      "format": "long",
+      "pillar": "tips",
+      "topic": "Breaking up Jason and Lucia in GTA 6",
+      "hook": "GTA 6-ல Jason மற்றும் Lucia ரெண்டு பேரையும் பிரிச்சு, தனியா பிரிஞ்சு விளையாட முடியுமா? Forbes Magazine-ல வந்திருக்கிற ஒர",
+      "duration": 381.2,
+      "published_at": "2026-12-05T20:59:51.133121+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -653,7 +665,9 @@
     "e4ccecc476de",
     "6dd4c0d29965",
     "e4ccecc476de",
-    "00feaffce623"
+    "00feaffce623",
+    "ff75fe6e09c8",
+    "b5ebea5939a6"
   ],
   "breaking_days": {
     "2026-11-18": 1,
