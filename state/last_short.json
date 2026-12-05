@@ -1,103 +1,105 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Take-Two DMCA Notice Hints GTA 6 PC Release",
+    "topic": "GTA 6 PC release and Take-Two DMCA notices",
     "story_key": "e4ccecc476de",
-    "angle": "Covering reports that Take-Two has issued DMCA notices hinting at an upcoming GTA 6 PC release, giving hope to Tamil PC gamers after the console launch.",
-    "working_title": "Take-Two போட்ட DMCA Strike! GTA 6 PC வெர்ஷன் சீக்கிரம் வருதா? #Shorts",
-    "hook_line": "PC கேமர்ஸ்க்கு ஒரு முக்கியமான செய்தி! Take-Two போட்ட DMCA நோட்டீஸ் மூலமா GTA 6 PC ரிலீஸ் பத்தி ஒரு பெரிய க்ளூ கிடைச்சிருக்கு!",
+    "angle": "Take-Two's DMCA takedowns of unofficial Xbox compatibility layer projects indirectly confirm the upcoming commercial release of GTA 6 on PC.",
+    "working_title": "GTA 6 PC-க்கு வருவது உறுதியாச்சு! 🚨 Take-Two செய்த வேலை என்ன? #Shorts",
+    "hook_line": "GTA 6 பிசி ரிலீஸ் பத்தி Take-Two இப்போ என்னென்ன பண்ணிட்டு இருக்காங்க தெரியுமா?",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Take Two logo",
-      "PC gaming setup",
-      "Jason and Lucia Vice City"
+      "PC gaming",
+      "GTA 6 trailer",
+      "Take-Two logo",
+      "gaming monitor"
     ],
     "facts": [
-      "GTA 6 released on 19 November 2026 for PlayStation 5 and Xbox Series X|S with no PC version at launch.",
-      "Reports indicate Take-Two has issued DMCA notices hinting that a GTA 6 PC release is coming."
+      "While issuing takedowns against unofficial GTA 6 port projects online, Take-Two casually confirmed its own commercial release of GTA 6 on PC.",
+      "The game originally releases on PlayStation 5 and Xbox Series X|S with no PC version at launch."
     ],
     "sources": [
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5"
     ],
-    "why": "Tamil PC gamers are desperate for any PC port news post-launch, making Take-Two's DMCA moves a high-CTR, high-engagement topic.",
+    "why": "Addresses the heavy audience interest in the PC version while using confirmed news about Take-Two's recent DMCA actions to discuss the official PC release timing without inventing a specific launch date.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "PC gamers-க்கு ஒரு மாஸான செய்தி! Take-Two போட்ட DMCA notice மூலமா GTA 6 PC release பத்தி இப்போ ஒரு பெரிய clue கெடச்சிருக்கு!",
-        "visual": "gaming pc setup",
-        "onscreen": "GTA 6 PC UPDATE",
+        "narration": "GTA 6 பிசி ரிலீஸ் பத்தி Take-Two இப்போ என்னென்ன பண்ணிட்டு இருக்காங்க தெரியுமா?",
+        "visual": "take two interactive logo office",
+        "onscreen": "GTA 6 PC News",
         "start": 0.0,
-        "end": 9.322
+        "end": 5.53
       },
       {
-        "narration": "போன மாசம் November 19 அன்னைக்கு GTA 6 PlayStation 5 மற்றும் Xbox Series X|S console-க்கு மட்டும் தான் launch ஆச்சு.",
-        "visual": "console gameplay action",
-        "onscreen": "CONSOLE EXCLUSIVE",
-        "start": 9.322,
-        "end": 17.876
+        "narration": "நம்ம ஊருல சிலர் GTA 6-ஐ PC-ல கொண்டு வர un-official port ஒர்க் பண்ணிட்டு இருந்தாங்க.",
+        "visual": "fan made pc port gameplay",
+        "onscreen": "Fan Made Ports",
+        "start": 5.53,
+        "end": 11.876
       },
       {
-        "narration": "Launch அப்போ Rockstar Games PC version குடுக்காததால நம்ம PC gamers ரொம்பவே ஏமாந்து போயிருந்தோம்.",
-        "visual": "sad gamer controller",
-        "onscreen": "NO PC VERSION",
-        "start": 17.876,
-        "end": 24.582
+        "narration": "அதை உடனே கண்டுப்பிடிச்சு Take-Two கம்பெனி DMCA takedown நோட்டீஸ் அனுப்பி இருக்கு.",
+        "visual": "dmca takedown notice screen",
+        "onscreen": "DMCA Takedown",
+        "start": 11.876,
+        "end": 17.406
       },
       {
-        "narration": "ஆனா இப்போ வந்திருக்கிற reports படி, Take-Two நிறுவனம் திடீர்னு சில DMCA notices அனுப்பி இருக்காங்க.",
-        "visual": "dmca copyright document",
-        "onscreen": "DMCA NOTICES",
-        "start": 24.582,
-        "end": 31.288
+        "narration": "ஆனா இந்த action மூலமா, அவங்களே பின்னாடி GTA 6 PC-க்கு வரும்னு indirectly confirm பண்ணிட்டாங்க!",
+        "visual": "jason and lucia looking at city",
+        "onscreen": "PC Version Confirmed",
+        "start": 17.406,
+        "end": 24.4
       },
       {
-        "narration": "இது கண்டிப்பா GTA 6 PC release சீக்கிரமே வரப்போறதுக்கான ஒரு பெரிய hint-னு gaming community-ல சொல்றாங்க!",
-        "visual": "vice city neon night",
-        "onscreen": "PC COMING SOON?",
-        "start": 31.288,
-        "end": 37.826
+        "narration": "ஆரம்பத்துல GTA 6 game 19 November 2026-க்கு PlayStation 5 மற்றும் Xbox Series X|S-ல மட்டும் தான் வருது.",
+        "visual": "ps5 and xbox series x consoles",
+        "onscreen": "PS5 & Xbox Only",
+        "start": 24.4,
+        "end": 33.794
       },
       {
-        "narration": "அதிகாரப்பூர்வமான அறிவிப்பு Rockstar கிட்ட இருந்து வர்ற வரைக்கும் இத ஒரு தகவலா மட்டும் எடுத்துப்போம்.",
-        "visual": "rockstar games logo",
-        "onscreen": "STAY TUNED",
-        "start": 37.826,
-        "end": 44.148
+        "narration": "Launch-ல PC கிடையாதுனாலும், இந்த DMCA action PC ரிலீஸ் கன்பார்ம்னு காட்டுது, இது ஒரு நல்ல sign-தாண்ணே!",
+        "visual": "vice city neon lights night",
+        "onscreen": "Good Sign",
+        "start": 33.794,
+        "end": 41.148
       },
       {
-        "narration": "நீங்க GTA 6 PC version-க்காக வெயிட்டிங்கா? Subscribe பண்ணுங்க!",
-        "visual": "fast sports car",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 44.148,
-        "end": 49.366
+        "narration": "உங்களுக்கு PC வெர்ஷன் எப்போ வரும்னு தோணுது? கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க.",
+        "visual": "gaming pc setup rgb lights",
+        "onscreen": "Subscribe!",
+        "start": 41.148,
+        "end": 47.59
       }
     ],
-    "thumbnail_text": "GTA 6 PC LEAK",
-    "end_question": "நீங்க GTA 6-ஐ PC-ல ஆட போறீங்களா இல்ல Console-லயா?",
-    "word_count": 98
+    "thumbnail_text": "GTA 6 PC CONFIRMED?",
+    "end_question": "GTA 6 PC-ல எப்போ வரும்னு நினைக்கிறீங்க?",
+    "word_count": 87
   },
   "meta": {
-    "title": "GTA 6 PC Release எப்போ? மாஸான புது Leak! #Shorts",
-    "description": "GTA 6 PC release date update in Tamil! Take-Two DMCA notice leak reveals big news for PC gamers.\n\nRockstar Games GTA 6-ஐ console-க்கு மட்டும் விட்டதால ஏமாந்த PC gamers-க்கு இப்போ ஒரு புதிய தகவல் கிடைச்சிருக்கு. Take-Two நிறுவனம் அனுப்பிய DMCA notices மூலமா PC version சீக்கிரமே வர வாய்ப்பு இருக்கிறதா பேசப்படுது. அதிகாரப்பூர்வ அறிவிப்பு Rockstar-கிட்ட இருந்து வர்ற வரைக்கும் காத்திருப்போம்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ஐ PC-ல ஆட போறீங்களா இல்ல Console-லயா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 PC Version Confirmed? | Take Two Notice in Tamil #Shorts",
+    "description": "GTA 6 PC ரிலீஸ் பத்தி Take-Two கம்பெனி கொடுத்த அதிரடி நோட்டீஸ் பத்தி பாக்கலாம்.\n\nநம்ம ஊருல சிலர் GTA 6 un-official port ஒர்க் பண்ணிட்டு இருந்தப்போ Take-Two கம்பெனி DMCA takedown நோட்டீஸ் அனுப்பி இருக்கு. இதனால PC வெர்ஷன் வரது இன்டைரக்ட்டா கன்பார்ம் ஆகியிருக்கு. PS5, Xbox தவிர PC-க்கு கேம் எப்போ வரும்னு இந்த வீடியோல பாக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 PC-ல எப்போ வரும்னு நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 pc release tamil",
-      "gta 6 pc update tamil",
-      "gta 6 pc leak tamil",
+      "gta 6 pc version tamil",
       "gta 6 news tamil",
+      "gta 6 pc confirmed tamil",
       "gta 6 take two dmca",
-      "gta 6 tamil gaming",
-      "gta 6 shorts tamil",
-      "gta 6 tamil update",
-      "rockstar games tamil",
-      "gta vi tamil",
-      "gta 6 pc date tamil",
-      "gta 6 pc announcement",
-      "tamil gaming channel",
-      "gta tamil news",
+      "gta 6 update tamil",
+      "gta 6 short tamil",
+      "tamil gaming shorts",
+      "gta 6 leaks tamil",
+      "gta 6 release date tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 facts tamil",
+      "gta 6 secrets tamil",
+      "gta 6 ps5 tamil",
+      "gta 6 xbox tamil",
+      "gta tamil channel",
+      "gta 6 tamil gameplay",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"

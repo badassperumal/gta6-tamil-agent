@@ -551,6 +551,18 @@
       "duration": 49.4,
       "published_at": "2026-12-05T11:55:35.086038+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261205-143917-short",
+      "video_id": null,
+      "title": "GTA 6 PC Version Confirmed? | Take Two Notice in Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 PC release and Take-Two DMCA notices",
+      "hook": "GTA 6 பிசி ரிலீஸ் பத்தி Take-Two இப்போ என்னென்ன பண்ணிட்டு இருக்காங்க தெரியுமா?",
+      "duration": 47.6,
+      "published_at": "2026-12-05T14:43:50.751481+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -639,7 +651,9 @@
     "81f84c091889",
     "46e4995c57b9",
     "e4ccecc476de",
-    "6dd4c0d29965"
+    "6dd4c0d29965",
+    "e4ccecc476de",
+    "00feaffce623"
   ],
   "breaking_days": {
     "2026-11-18": 1,
