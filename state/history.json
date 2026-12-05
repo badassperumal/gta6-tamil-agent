@@ -539,6 +539,18 @@
       "duration": 41.4,
       "published_at": "2026-12-04T22:41:22.094246+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261205-115322-short",
+      "video_id": null,
+      "title": "GTA 6 PC Release எப்போ? மாஸான புது Leak! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Take-Two DMCA Notice Hints GTA 6 PC Release",
+      "hook": "PC gamers-க்கு ஒரு மாஸான செய்தி! Take-Two போட்ட DMCA notice மூலமா GTA 6 PC release பத்தி இப்போ ஒரு பெரிய clue கெடச்சிருக",
+      "duration": 49.4,
+      "published_at": "2026-12-05T11:55:35.086038+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -625,7 +637,9 @@
     "fac42123637a",
     "1b411d6412f8",
     "81f84c091889",
-    "46e4995c57b9"
+    "46e4995c57b9",
+    "e4ccecc476de",
+    "6dd4c0d29965"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -639,6 +653,7 @@
     "2026-11-27": 1,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-05": 1
   }
 }

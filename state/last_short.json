@@ -1,97 +1,106 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 PC version legal confirmation",
-    "story_key": "81f84c091889",
-    "angle": "Highlighting Take-Two's legal filing confirming a commercial PC release of GTA 6 while cracking down on unofficial ports, keeping fans updated on the official timeline.",
-    "working_title": "GTA 6 PC வெளியீடு எப்போது? அதிகாரப்பூர்வ தகவல்! 😱 #Shorts",
-    "hook_line": "GTA 6 PC-ல வருமா வராதா? இதோ Take-Two கொடுத்த செம அதிர்ச்சி தகவல்!",
+    "topic": "Take-Two DMCA Notice Hints GTA 6 PC Release",
+    "story_key": "e4ccecc476de",
+    "angle": "Covering reports that Take-Two has issued DMCA notices hinting at an upcoming GTA 6 PC release, giving hope to Tamil PC gamers after the console launch.",
+    "working_title": "Take-Two போட்ட DMCA Strike! GTA 6 PC வெர்ஷன் சீக்கிரம் வருதா? #Shorts",
+    "hook_line": "PC கேமர்ஸ்க்கு ஒரு முக்கியமான செய்தி! Take-Two போட்ட DMCA நோட்டீஸ் மூலமா GTA 6 PC ரிலீஸ் பத்தி ஒரு பெரிய க்ளூ கிடைச்சிருக்கு!",
     "footage_tags": [
-      "GTA 6 trailer PC gaming legal notice",
-      "Rockstar Games logo",
-      "Vice City Leonida footage"
+      "GTA 6 gameplay",
+      "Take Two logo",
+      "PC gaming setup",
+      "Jason and Lucia Vice City"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City, with main characters Jason and Lucia.",
-      "Take-Two legal filings have mentioned a commercial PC release of GTA 6 while issuing takedowns against unofficial ports."
+      "GTA 6 released on 19 November 2026 for PlayStation 5 and Xbox Series X|S with no PC version at launch.",
+      "Reports indicate Take-Two has issued DMCA notices hinting that a GTA 6 PC release is coming."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5"
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5"
     ],
-    "why": "Capitalizes on the trending PC release news from Take-Two's legal filing without inventing an exact date, perfectly fitting the news pillar for Tamil gamers eager for PC updates.",
+    "why": "Tamil PC gamers are desperate for any PC port news post-launch, making Take-Two's DMCA moves a high-CTR, high-engagement topic.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 PC-ல வருமா வராதா? இதோ Take-Two கொடுத்த செம அதிர்ச்சி தகவல்!",
-        "visual": "GTA 6 Jason Lucia art",
-        "onscreen": "PC Version Confirmed?",
+        "narration": "PC gamers-க்கு ஒரு மாஸான செய்தி! Take-Two போட்ட DMCA notice மூலமா GTA 6 PC release பத்தி இப்போ ஒரு பெரிய clue கெடச்சிருக்கு!",
+        "visual": "gaming pc setup",
+        "onscreen": "GTA 6 PC UPDATE",
         "start": 0.0,
-        "end": 5.89
+        "end": 9.322
       },
       {
-        "narration": "Rockstar-ன் parent company ஆன Take-Two, இப்போ ஒரு legal filing மூலமா முக்கியமான விஷயத்தை வெளியிட்டு இருக்காங்க.",
-        "visual": "Take Two Interactive logo",
-        "onscreen": "Legal Filing",
-        "start": 5.89,
-        "end": 12.812
+        "narration": "போன மாசம் November 19 அன்னைக்கு GTA 6 PlayStation 5 மற்றும் Xbox Series X|S console-க்கு மட்டும் தான் launch ஆச்சு.",
+        "visual": "console gameplay action",
+        "onscreen": "CONSOLE EXCLUSIVE",
+        "start": 9.322,
+        "end": 17.876
       },
       {
-        "narration": "இந்த டாக்குமெண்ட்ல GTA 6-ன் அதிகாரப்பூர்வ commercial PC release பத்தி தெளிவா மென்ஷன் பண்ணி இருக்காங்க மக்களே!",
-        "visual": "PC gaming setup GTA",
-        "onscreen": "PC Release Legal",
-        "start": 12.812,
-        "end": 20.67
+        "narration": "Launch அப்போ Rockstar Games PC version குடுக்காததால நம்ம PC gamers ரொம்பவே ஏமாந்து போயிருந்தோம்.",
+        "visual": "sad gamer controller",
+        "onscreen": "NO PC VERSION",
+        "start": 17.876,
+        "end": 24.582
       },
       {
-        "narration": "அதுமட்டுமில்லாம, நெட்டில் வர்ற fake unofficial ports எல்லாத்தையும் ஸ்ட்ரிக்ட்டா takedown பண்ணிட்டு வராங்க.",
-        "visual": "Vice City neon streets",
-        "onscreen": "Fake Ports Ban",
-        "start": 20.67,
-        "end": 27.28
+        "narration": "ஆனா இப்போ வந்திருக்கிற reports படி, Take-Two நிறுவனம் திடீர்னு சில DMCA notices அனுப்பி இருக்காங்க.",
+        "visual": "dmca copyright document",
+        "onscreen": "DMCA NOTICES",
+        "start": 24.582,
+        "end": 31.288
       },
       {
-        "narration": "ஆனா கேம்ல நம்ம Leonida மேப்ல Jason, Lucia கூட சுத்த நம்ம இன்னும் கொஞ்சம் வெயிட் பண்ணிதான் ஆகணும்!",
-        "visual": "Jason and Lucia car",
-        "onscreen": "Wait for Leonida",
-        "start": 27.28,
-        "end": 34.514
+        "narration": "இது கண்டிப்பா GTA 6 PC release சீக்கிரமே வரப்போறதுக்கான ஒரு பெரிய hint-னு gaming community-ல சொல்றாங்க!",
+        "visual": "vice city neon night",
+        "onscreen": "PC COMING SOON?",
+        "start": 31.288,
+        "end": 37.826
       },
       {
-        "narration": "நீங்க PC-ல விளையாட காத்துட்டு இருக்கீங்களா இல்ல PS5-லயா? கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க!",
-        "visual": "Vice City beach sunset",
-        "onscreen": "Subscribe Now",
-        "start": 34.514,
-        "end": 41.364
+        "narration": "அதிகாரப்பூர்வமான அறிவிப்பு Rockstar கிட்ட இருந்து வர்ற வரைக்கும் இத ஒரு தகவலா மட்டும் எடுத்துப்போம்.",
+        "visual": "rockstar games logo",
+        "onscreen": "STAY TUNED",
+        "start": 37.826,
+        "end": 44.148
+      },
+      {
+        "narration": "நீங்க GTA 6 PC version-க்காக வெயிட்டிங்கா? Subscribe பண்ணுங்க!",
+        "visual": "fast sports car",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 44.148,
+        "end": 49.366
       }
     ],
-    "thumbnail_text": "GTA 6 PC UPDATE",
-    "end_question": "நீங்க GTA 6-ஐ எந்தப் பிளாட்ஃபார்மில் விளையாடப் போறீங்க?",
-    "word_count": 76
+    "thumbnail_text": "GTA 6 PC LEAK",
+    "end_question": "நீங்க GTA 6-ஐ PC-ல ஆட போறீங்களா இல்ல Console-லயா?",
+    "word_count": 98
   },
   "meta": {
-    "title": "GTA 6 PC-ல வருமா? செம அதிர்ச்சி தகவல்! #Shorts",
-    "description": "GTA 6 PC release பத்தி Take-Two கொடுத்த செம அதிர்ச்சி தகவல் என்னனு இந்த வீடியோல பாக்கலாம்.\n\nRockstar-ன் parent company ஆன Take-Two நிறுவனம் ஒரு புதிய legal filing மூலமா GTA 6-ன் அதிகாரப்பூர்வ commercial PC release பத்தி முக்கியமான விஷயத்தை வெளியிட்டு இருக்காங்க. நெட்டில் வர்ற fake unofficial ports பத்தியும், Leonida மேப்ல Jason மற்றும் Lucia கூட நாம விளையாட எவ்வளவு நாள் வெயிட் பண்ணனும்னு இந்த ஷார்ட்ஸ்ல தெரிஞ்சுக்கோங்க.\n\nநீங்கள் GTA 6-ஐ எந்த பிளாட்ஃபார்மில் விளையாட காத்துட்டு இருக்கீங்கனு கமெண்ட்ல சொல்லுங்க. மறக்காம சப்ஸ்கிரைப் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ஐ எந்தப் பிளாட்ஃபார்மில் விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 PC Release எப்போ? மாஸான புது Leak! #Shorts",
+    "description": "GTA 6 PC release date update in Tamil! Take-Two DMCA notice leak reveals big news for PC gamers.\n\nRockstar Games GTA 6-ஐ console-க்கு மட்டும் விட்டதால ஏமாந்த PC gamers-க்கு இப்போ ஒரு புதிய தகவல் கிடைச்சிருக்கு. Take-Two நிறுவனம் அனுப்பிய DMCA notices மூலமா PC version சீக்கிரமே வர வாய்ப்பு இருக்கிறதா பேசப்படுது. அதிகாரப்பூர்வ அறிவிப்பு Rockstar-கிட்ட இருந்து வர்ற வரைக்கும் காத்திருப்போம்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ஐ PC-ல ஆட போறீங்களா இல்ல Console-லயா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
       "gta 6 pc release tamil",
+      "gta 6 pc update tamil",
+      "gta 6 pc leak tamil",
       "gta 6 news tamil",
-      "gta 6 update tamil",
+      "gta 6 take two dmca",
+      "gta 6 tamil gaming",
+      "gta 6 shorts tamil",
+      "gta 6 tamil update",
       "rockstar games tamil",
-      "gta 6 take two tamil",
-      "gta 6 pc version tamil",
       "gta vi tamil",
-      "gta 6 leaks tamil",
-      "tamil gaming",
-      "gta 6 short tamil",
-      "jason and lucia gta 6",
-      "leonida map gta 6",
-      "gta 6 facts tamil",
-      "gaming news tamil",
+      "gta 6 pc date tamil",
+      "gta 6 pc announcement",
+      "tamil gaming channel",
+      "gta tamil news",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
