@@ -1,108 +1,97 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 PC release and Take-Two DMCA notices",
-    "story_key": "e4ccecc476de",
-    "angle": "Take-Two's DMCA takedowns of unofficial Xbox compatibility layer projects indirectly confirm the upcoming commercial release of GTA 6 on PC.",
-    "working_title": "GTA 6 PC-க்கு வருவது உறுதியாச்சு! 🚨 Take-Two செய்த வேலை என்ன? #Shorts",
-    "hook_line": "GTA 6 பிசி ரிலீஸ் பத்தி Take-Two இப்போ என்னென்ன பண்ணிட்டு இருக்காங்க தெரியுமா?",
+    "topic": "GTA 6 dethroned on Metacritic",
+    "story_key": "4394b9d55d69",
+    "angle": "Reporting the sudden news that GTA 6 has lost its top spot as the highest-rated game of all time on Metacritic, sparking huge debate among gamers.",
+    "working_title": "GTA 6 Metacritic-ல நம்பர் 1 இடத்த இழந்துடுச்சா? 😱 என்ன ஆச்சு? #Shorts",
+    "hook_line": "GTA 6 ரிலீஸ் ஆகி உலகையே மிரட்டிட்டு இருக்கும் போது, Metacritic-ல நம்பர் 1 இடத்தை இழந்துடுச்சா?!",
     "footage_tags": [
-      "PC gaming",
-      "GTA 6 trailer",
-      "Take-Two logo",
-      "gaming monitor"
+      "GTA 6 gameplay",
+      "Metacritic review score screen",
+      "Jason and Lucia Vice City",
+      "PS5 gameplay montage"
     ],
     "facts": [
-      "While issuing takedowns against unofficial GTA 6 port projects online, Take-Two casually confirmed its own commercial release of GTA 6 on PC.",
-      "The game originally releases on PlayStation 5 and Xbox Series X|S with no PC version at launch."
+      "GTA 6 has officially been dethroned as the greatest game of all time on Metacritic according to Men's Journal.",
+      "GTA 6 launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5"
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXBLdlVkSzBINkZGVGN0RGhQRmhLZ1lvQzFMVVl4WHpXejN6SmpnZERkanlIeDJKeVZfcVkwdDJqRUxJRVZyTmxNSTI4WlcxNllzQkRBN1E1SmhJNlhUcXBCa09jd0M4cERwXzNiVk8xWEJ4VEpqdUJJYTBxSmJJMkcxVHVNTkFaVW0ySTU2UDVCRWFoaV9ZWS1CVWpJaGtPVU1GeG1IMFZJV2EyeWJGektRUHppVVY4X0lIajh6QWRHUQ?oc=5"
     ],
-    "why": "Addresses the heavy audience interest in the PC version while using confirmed news about Take-Two's recent DMCA actions to discuss the official PC release timing without inventing a specific launch date.",
+    "why": "A shocking rating drop on Metacritic for the most anticipated game drives massive debate, high CTR, and instant comment engagement among Tamil fans.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 பிசி ரிலீஸ் பத்தி Take-Two இப்போ என்னென்ன பண்ணிட்டு இருக்காங்க தெரியுமா?",
-        "visual": "take two interactive logo office",
-        "onscreen": "GTA 6 PC News",
+        "narration": "GTA 6 ரிலீஸ் ஆகி உலகையே மிரட்டிட்டு இருக்கும் போது, Metacritic-ல நம்பர் 1 இடத்தை இழந்துடுச்சா?!",
+        "visual": "gta 6 logo vice city",
+        "onscreen": "NUMBER 1 LOST?!",
         "start": 0.0,
-        "end": 5.53
+        "end": 6.802
       },
       {
-        "narration": "நம்ம ஊருல சிலர் GTA 6-ஐ PC-ல கொண்டு வர un-official port ஒர்க் பண்ணிட்டு இருந்தாங்க.",
-        "visual": "fan made pc port gameplay",
-        "onscreen": "Fan Made Ports",
-        "start": 5.53,
-        "end": 11.876
+        "narration": "ஆமாங்க gamers, Men's Journal கொடுத்த shock report படி, Metacritic-ல GTA 6 அதோட top spot-ல இருந்து கீழ இறங்கிடுச்சு!",
+        "visual": "metacritic score review website",
+        "onscreen": "DETHRONED ON METACRITIC",
+        "start": 6.802,
+        "end": 14.804
       },
       {
-        "narration": "அதை உடனே கண்டுப்பிடிச்சு Take-Two கம்பெனி DMCA takedown நோட்டீஸ் அனுப்பி இருக்கு.",
-        "visual": "dmca takedown notice screen",
-        "onscreen": "DMCA Takedown",
-        "start": 11.876,
-        "end": 17.406
+        "narration": "போன மாசம் நவம்பர் 19 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S console-களுக்கு வந்த இந்த game, வந்த உடனே எல்லா historic record-ஐயும் அடிச்சு தூக்குச்சு.",
+        "visual": "ps5 gameplay trailer action",
+        "onscreen": "ALL-TIME RECORD BREAKER",
+        "start": 14.804,
+        "end": 25.614
       },
       {
-        "narration": "ஆனா இந்த action மூலமா, அவங்களே பின்னாடி GTA 6 PC-க்கு வரும்னு indirectly confirm பண்ணிட்டாங்க!",
-        "visual": "jason and lucia looking at city",
-        "onscreen": "PC Version Confirmed",
-        "start": 17.406,
-        "end": 24.4
+        "narration": "Leonida Vice City-ல Jason மற்றும் Lucia பண்ற missions, graphics எல்லாமே வேற லெவல்ல இருந்தாலும் இந்த rating drop பலரையும் அதிர்ச்சியாக்கியிருக்கு.",
+        "visual": "jason lucia drive vice city",
+        "onscreen": "JASON & LUCIA",
+        "start": 25.614,
+        "end": 34.456
       },
       {
-        "narration": "ஆரம்பத்துல GTA 6 game 19 November 2026-க்கு PlayStation 5 மற்றும் Xbox Series X|S-ல மட்டும் தான் வருது.",
-        "visual": "ps5 and xbox series x consoles",
-        "onscreen": "PS5 & Xbox Only",
-        "start": 24.4,
-        "end": 33.794
+        "narration": "இதுக்கு அப்புறமும் GTA 6 தான் Metacritic-ல all time greatest game-ஆ இருக்கணும்னு fans பயங்கரமா debate பண்ணிட்டு இருக்காங்க.",
+        "visual": "gaming community debate screens",
+        "onscreen": "BIGGEST GAMING DEBATE",
+        "start": 34.456,
+        "end": 41.834
       },
       {
-        "narration": "Launch-ல PC கிடையாதுனாலும், இந்த DMCA action PC ரிலீஸ் கன்பார்ம்னு காட்டுது, இது ஒரு நல்ல sign-தாண்ணே!",
-        "visual": "vice city neon lights night",
-        "onscreen": "Good Sign",
-        "start": 33.794,
-        "end": 41.148
-      },
-      {
-        "narration": "உங்களுக்கு PC வெர்ஷன் எப்போ வரும்னு தோணுது? கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க.",
-        "visual": "gaming pc setup rgb lights",
-        "onscreen": "Subscribe!",
-        "start": 41.148,
-        "end": 47.59
+        "narration": "உங்க மனசுல GTA 6 தான் நம்பர் 1 கேமா? கமெண்ட் பண்ணிட்டு Subscribe பண்ணுங்க!",
+        "visual": "gta 6 cinematic sunset",
+        "onscreen": "STILL NUMBER 1?",
+        "start": 41.834,
+        "end": 48.372
       }
     ],
-    "thumbnail_text": "GTA 6 PC CONFIRMED?",
-    "end_question": "GTA 6 PC-ல எப்போ வரும்னு நினைக்கிறீங்க?",
-    "word_count": 87
+    "thumbnail_text": "GTA 6 DETHRONED?!",
+    "end_question": "உங்க பார்வையில் GTA 6 தான் Metacritic-ல நம்பர் 1 இடத்துல இருக்கணுமா?",
+    "word_count": 98
   },
   "meta": {
-    "title": "GTA 6 PC Version Confirmed? | Take Two Notice in Tamil #Shorts",
-    "description": "GTA 6 PC ரிலீஸ் பத்தி Take-Two கம்பெனி கொடுத்த அதிரடி நோட்டீஸ் பத்தி பாக்கலாம்.\n\nநம்ம ஊருல சிலர் GTA 6 un-official port ஒர்க் பண்ணிட்டு இருந்தப்போ Take-Two கம்பெனி DMCA takedown நோட்டீஸ் அனுப்பி இருக்கு. இதனால PC வெர்ஷன் வரது இன்டைரக்ட்டா கன்பார்ம் ஆகியிருக்கு. PS5, Xbox தவிர PC-க்கு கேம் எப்போ வரும்னு இந்த வீடியோல பாக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 PC-ல எப்போ வரும்னு நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 No.1 இடத்தை இழந்துடுச்சா? Shocking News Tamil #Shorts",
+    "description": "GTA 6 Metacritic No 1 spot-ல இருந்து கீழ இறங்கிடுச்சா? Shocking GTA 6 Tamil gaming news update!\n\nMen's Journal வெளியிட்ட அறிக்கையின்படி Metacritic-ல் GTA 6 முதலிடத்தை இழந்துள்ளது.\nPS5 மற்றும் Xbox Series X|S-ல் Jason, Lucia missions பட்டையை கிளப்பினாலும் இந்த rating drop ரசிகர்களை அதிர்ச்சியாக்கியுள்ளது.\nஇப்போதும் GTA 6 தான் all time greatest game-ஆ? உங்க கருத்தை மறக்காம கமெண்ட் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்க பார்வையில் GTA 6 தான் Metacritic-ல நம்பர் 1 இடத்துல இருக்கணுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 pc version tamil",
-      "gta 6 news tamil",
-      "gta 6 pc confirmed tamil",
-      "gta 6 take two dmca",
-      "gta 6 update tamil",
-      "gta 6 short tamil",
-      "tamil gaming shorts",
-      "gta 6 leaks tamil",
-      "gta 6 release date tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 facts tamil",
-      "gta 6 secrets tamil",
-      "gta 6 ps5 tamil",
-      "gta 6 xbox tamil",
-      "gta tamil channel",
-      "gta 6 tamil gameplay",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA 6 Tamil",
+      "GTA 6 news Tamil",
+      "Metacritic GTA 6",
+      "GTA 6 rating drop",
+      "GTA 6 gameplay Tamil",
+      "GTA 6 PS5 Tamil",
+      "GTA VI Tamil",
+      "GTA 6 Jason Lucia",
+      "gaming news Tamil",
+      "Tamil gaming",
+      "GTA 6 Vice City",
+      "GTA 6 review Tamil",
+      "GTA Tamil",
+      "Rockstar Games Tamil",
+      "GTA VI"
     ]
   }
 }

@@ -575,6 +575,18 @@
       "duration": 381.2,
       "published_at": "2026-12-05T20:59:51.133121+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261205-222532-short",
+      "video_id": null,
+      "title": "GTA 6 No.1 இடத்தை இழந்துடுச்சா? Shocking News Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 dethroned on Metacritic",
+      "hook": "GTA 6 ரிலீஸ் ஆகி உலகையே மிரட்டிட்டு இருக்கும் போது, Metacritic-ல நம்பர் 1 இடத்தை இழந்துடுச்சா?!",
+      "duration": 48.4,
+      "published_at": "2026-12-05T22:29:10.524557+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -667,7 +679,9 @@
     "e4ccecc476de",
     "00feaffce623",
     "ff75fe6e09c8",
-    "b5ebea5939a6"
+    "b5ebea5939a6",
+    "4394b9d55d69",
+    "1ec5cb1031e7"
   ],
   "breaking_days": {
     "2026-11-18": 1,
