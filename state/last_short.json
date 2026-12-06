@@ -1,97 +1,111 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 dethroned on Metacritic",
-    "story_key": "4394b9d55d69",
-    "angle": "Reporting the sudden news that GTA 6 has lost its top spot as the highest-rated game of all time on Metacritic, sparking huge debate among gamers.",
-    "working_title": "GTA 6 Metacritic-ல நம்பர் 1 இடத்த இழந்துடுச்சா? 😱 என்ன ஆச்சு? #Shorts",
-    "hook_line": "GTA 6 ரிலீஸ் ஆகி உலகையே மிரட்டிட்டு இருக்கும் போது, Metacritic-ல நம்பர் 1 இடத்தை இழந்துடுச்சா?!",
+    "pillar": "comparison",
+    "topic": "GTA 6 vs GTA 5 Map Size Comparison",
+    "story_key": null,
+    "angle": "Comparing the physical map scale of Leonida/Vice City in GTA 6 versus Los Santos in GTA 5 using confirmed game setting facts",
+    "working_title": "GTA 5 VS GTA 6 Map Comparison Tamil 🤯 #Shorts",
+    "hook_line": "GTA 5 மேப்ப விட GTA 6-வோட லியோனிடா மேப் எவ்ளோ பெருசு தெரியுமா? செம அதிர்ச்சி தகவல்!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Metacritic review score screen",
-      "Jason and Lucia Vice City",
-      "PS5 gameplay montage"
+      "GTA 6 Vice City map view",
+      "GTA 5 Los Santos map",
+      "Side by side map comparison",
+      "Leonida state aerial view"
     ],
     "facts": [
-      "GTA 6 has officially been dethroned as the greatest game of all time on Metacritic according to Men's Journal.",
-      "GTA 6 launched on November 19, 2026 for PlayStation 5 and Xbox Series X|S."
+      "GTA 6 is set in the state of Leonida, which includes Vice City.",
+      "GTA 6 releases on PlayStation 5 and Xbox Series X|S on 19 November 2026."
     ],
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXBLdlVkSzBINkZGVGN0RGhQRmhLZ1lvQzFMVVl4WHpXejN6SmpnZERkanlIeDJKeVZfcVkwdDJqRUxJRVZyTmxNSTI4WlcxNllzQkRBN1E1SmhJNlhUcXBCa09jd0M4cERwXzNiVk8xWEJ4VEpqdUJJYTBxSmJJMkcxVHVNTkFaVW0ySTU2UDVCRWFoaV9ZWS1CVWpJaGtPVU1GeG1IMFZJV2EyeWJGektRUHppVVY4X0lIajh6QWRHUQ?oc=5"
-    ],
-    "why": "A shocking rating drop on Metacritic for the most anticipated game drives massive debate, high CTR, and instant comment engagement among Tamil fans.",
+    "sources": [],
+    "why": "Map comparison queries have massive search demand among Tamil gamers, and this short avoids recent titles while matching successful past format trends.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 ரிலீஸ் ஆகி உலகையே மிரட்டிட்டு இருக்கும் போது, Metacritic-ல நம்பர் 1 இடத்தை இழந்துடுச்சா?!",
-        "visual": "gta 6 logo vice city",
-        "onscreen": "NUMBER 1 LOST?!",
+        "narration": "GTA 5 மேப்ப விட GTA 6-வோட லியோனிடா மேப் எவ்ளோ பெருசு தெரியுமா? செம அதிர்ச்சி தகவல்!",
+        "visual": "map overview comparison side by side",
+        "onscreen": "MAP SIZE COMPARISON",
         "start": 0.0,
-        "end": 6.802
+        "end": 8.242
       },
       {
-        "narration": "ஆமாங்க gamers, Men's Journal கொடுத்த shock report படி, Metacritic-ல GTA 6 அதோட top spot-ல இருந்து கீழ இறங்கிடுச்சு!",
-        "visual": "metacritic score review website",
-        "onscreen": "DETHRONED ON METACRITIC",
-        "start": 6.802,
-        "end": 14.804
+        "narration": "நம்ம GTA 5-ல பார்த்த லாஸ் சாண்டோஸ் மேப் இப்போ வரைக்கும் செம பெருசா தான் இருக்கு, ஆனா நிலைமை மாறப்போகுது.",
+        "visual": "GTA 5 Los Santos aerial view",
+        "onscreen": "GTA 5 Los Santos",
+        "start": 8.242,
+        "end": 16.244
       },
       {
-        "narration": "போன மாசம் நவம்பர் 19 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S console-களுக்கு வந்த இந்த game, வந்த உடனே எல்லா historic record-ஐயும் அடிச்சு தூக்குச்சு.",
-        "visual": "ps5 gameplay trailer action",
-        "onscreen": "ALL-TIME RECORD BREAKER",
-        "start": 14.804,
-        "end": 25.614
+        "narration": "Rockstar Games அபிஷியலா சொல்றது என்னன்னா, GTA 6 ஃபுல்லா லியோனிடா அப்படிங்கிற புது ஸ்டேட்ல செட் பண்ணிருக்காங்க.",
+        "visual": "Leonida state landscape overview",
+        "onscreen": "Welcome to Leonida",
+        "start": 16.244,
+        "end": 24.222
       },
       {
-        "narration": "Leonida Vice City-ல Jason மற்றும் Lucia பண்ற missions, graphics எல்லாமே வேற லெவல்ல இருந்தாலும் இந்த rating drop பலரையும் அதிர்ச்சியாக்கியிருக்கு.",
-        "visual": "jason lucia drive vice city",
-        "onscreen": "JASON & LUCIA",
-        "start": 25.614,
-        "end": 34.456
+        "narration": "இந்த லியோனிடா ஸ்டேட் குள்ள தான் நம்ம ரொம்ப எதிர்பார்த்த வைஸ் சிட்டியும் வரப்போகுது நண்பா.",
+        "visual": "Vice City neon lights night",
+        "onscreen": "Vice City in Leonida",
+        "start": 24.222,
+        "end": 29.776
       },
       {
-        "narration": "இதுக்கு அப்புறமும் GTA 6 தான் Metacritic-ல all time greatest game-ஆ இருக்கணும்னு fans பயங்கரமா debate பண்ணிட்டு இருக்காங்க.",
-        "visual": "gaming community debate screens",
-        "onscreen": "BIGGEST GAMING DEBATE",
-        "start": 34.456,
-        "end": 41.834
+        "narration": "யோசிச்சு பாருங்க, பழைய வைஸ் சிட்டி மாதிரி இல்லாம, இந்த முழு ஸ்டேட் மேப்பும் எவ்ளோ பிரம்மாண்டமா இருக்க போகுதுன்னு!",
+        "visual": "Jason and Lucia driving fast car",
+        "onscreen": "Massive Map Scale",
+        "start": 29.776,
+        "end": 37.706
       },
       {
-        "narration": "உங்க மனசுல GTA 6 தான் நம்பர் 1 கேமா? கமெண்ட் பண்ணிட்டு Subscribe பண்ணுங்க!",
-        "visual": "gta 6 cinematic sunset",
-        "onscreen": "STILL NUMBER 1?",
-        "start": 41.834,
-        "end": 48.372
+        "narration": "PS5 மற்றும் Xbox Series X|S-ல வரவிருக்கும் இந்த கேம், நவம்பர் 19, 2026-க்கு ரிலீஸ் ஆகுது.",
+        "visual": "PlayStation 5 console and controller",
+        "onscreen": "Nov 19 2026",
+        "start": 37.706,
+        "end": 46.668
+      },
+      {
+        "narration": "இதுல Jason மற்றும் Lucia கேரக்டர்ஸ் வச்சு விளையாடப்போறோம், மேப் சைஸ் வேற லெவல்ல இருக்க போகுது.",
+        "visual": "Jason and Lucia walking together",
+        "onscreen": "Jason & Lucia",
+        "start": 46.668,
+        "end": 53.086
+      },
+      {
+        "narration": "நீங்க இந்த பிரம்மாண்டமான மேப்ல ஃபர்ஸ்ட் எதை எக்ஸ்ப்ளோர் பண்ணுவீங்க? கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க.",
+        "visual": "Vice City beach sunset cinematic",
+        "onscreen": "Subscribe pannunga",
+        "start": 53.086,
+        "end": 60.824
       }
     ],
-    "thumbnail_text": "GTA 6 DETHRONED?!",
-    "end_question": "உங்க பார்வையில் GTA 6 தான் Metacritic-ல நம்பர் 1 இடத்துல இருக்கணுமா?",
-    "word_count": 98
+    "thumbnail_text": "GTA 6 MAP HUGE",
+    "end_question": "GTA 6-ல ஃபர்ஸ்ட் எதை எக்ஸ்ப்ளோர் பண்ணுவீங்க?",
+    "word_count": 109
   },
   "meta": {
-    "title": "GTA 6 No.1 இடத்தை இழந்துடுச்சா? Shocking News Tamil #Shorts",
-    "description": "GTA 6 Metacritic No 1 spot-ல இருந்து கீழ இறங்கிடுச்சா? Shocking GTA 6 Tamil gaming news update!\n\nMen's Journal வெளியிட்ட அறிக்கையின்படி Metacritic-ல் GTA 6 முதலிடத்தை இழந்துள்ளது.\nPS5 மற்றும் Xbox Series X|S-ல் Jason, Lucia missions பட்டையை கிளப்பினாலும் இந்த rating drop ரசிகர்களை அதிர்ச்சியாக்கியுள்ளது.\nஇப்போதும் GTA 6 தான் all time greatest game-ஆ? உங்க கருத்தை மறக்காம கமெண்ட் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்க பார்வையில் GTA 6 தான் Metacritic-ல நம்பர் 1 இடத்துல இருக்கணுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts",
+    "description": "GTA 5 மேப்ப விட GTA 6-வோட லியோனிடா மேப் எவ்ளோ பெருசு தெரியுமா? செம அதிர்ச்சி தகவல்!\nRockstar Games அபிஷியலா GTA 6 லியோனிடா ஸ்டேட் மற்றும் வைஸ் சிட்டி பத்தி என்ன சொல்லி இருக்காங்கன்னு இந்த வீடியோல பார்க்கலாம். Jason மற்றும் Lucia கேரக்டர்ஸ் வர இந்த பிரம்மாண்டமான மேப் பத்தி தெரிஞ்சுக்க ஃபுல்லா பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல ஃபர்ஸ்ட் எதை எக்ஸ்ப்ளோர் பண்ணுவீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6",
       "GTA 6 Tamil",
-      "GTA 6 news Tamil",
-      "Metacritic GTA 6",
-      "GTA 6 rating drop",
-      "GTA 6 gameplay Tamil",
-      "GTA 6 PS5 Tamil",
-      "GTA VI Tamil",
-      "GTA 6 Jason Lucia",
-      "gaming news Tamil",
-      "Tamil gaming",
-      "GTA 6 Vice City",
-      "GTA 6 review Tamil",
-      "GTA Tamil",
-      "Rockstar Games Tamil",
-      "GTA VI"
+      "GTA 6 map size tamil",
+      "GTA 6 tamil gameplay",
+      "GTA 6 news tamil",
+      "GTA 6 trailer tamil",
+      "GTA 6 release date tamil",
+      "GTA 6 leonida map",
+      "GTA 6 vice city tamil",
+      "GTA 5 vs GTA 6 tamil",
+      "GTA 6 facts tamil",
+      "Tamil gaming channel",
+      "GTA 6 ps5 tamil",
+      "GTA 6 leaks tamil",
+      "GTA 6 jason and lucia",
+      "GTA 6 tamilshorts",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
