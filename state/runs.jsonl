@@ -152,3 +152,5 @@
 {"ts": "2026-12-06T14:43:22.821993+00:00", "run": "20261206-143836-short", "event": "done", "video_id": null, "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts"}
 {"ts": "2026-12-06T20:28:34.441192+00:00", "run": "20261206-202834-short", "event": "start", "format": "short", "breaking": true}
 {"ts": "2026-12-06T20:32:46.805204+00:00", "run": "20261206-202834-short", "event": "done", "video_id": null, "title": "GTA 6 PC Version வருமா? அதிர்ச்சி தகவல்! #Shorts"}
+{"ts": "2026-12-06T20:51:11.107238+00:00", "run": "20261206-205111-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-12-06T20:51:48.849143+00:00", "run": "20261206-205111-long", "event": "rejected", "feedback": "Too short: 498 words, need at least 900."}
