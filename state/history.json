@@ -611,6 +611,18 @@
       "duration": 39.1,
       "published_at": "2026-12-06T20:32:46.804253+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261206-222554-short",
+      "video_id": null,
+      "title": "GTA 6 Map ல GTA 7 Secret Hint இருக்கா? 😱 #Shorts",
+      "format": "short",
+      "pillar": "story",
+      "topic": "GTA 7 Liberty City hint in GTA 6",
+      "hook": "ஹலோ மக்களே! GTA 6-ல அடுத்த GTA 7 பத்தின ரகசிய Hint கெடச்சிருக்கா? Spoiler alert, கவனமா கேளுங்க!",
+      "duration": 51.0,
+      "published_at": "2026-12-06T22:31:10.140774+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -708,7 +720,9 @@
     "1ec5cb1031e7",
     "6b48a7956459",
     "c2b234d9a2b7",
-    "5883b17919ca"
+    "5883b17919ca",
+    "aa2ee161e4ce",
+    "1c386957bbfa"
   ],
   "breaking_days": {
     "2026-11-18": 1,

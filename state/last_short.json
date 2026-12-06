@@ -1,97 +1,98 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "NickEh30 GTA 6 Online and PC plans",
-    "story_key": "c2b234d9a2b7",
-    "angle": "Discussing streamer updates regarding GTA 6 PC and Online mode discussions",
-    "working_title": "GTA 6 PC & Online அப்டேட்! செம நியூஸ் Tamil #Shorts",
-    "hook_line": "காத்ல கேட்ட வெள்கம்... GTA 6 PC மத்தில வண்ணம் எண்ணுவதா!",
+    "pillar": "story",
+    "topic": "GTA 7 Liberty City hint in GTA 6",
+    "story_key": "aa2ee161e4ce",
+    "angle": "Analyzing early post-launch community reports of a potential GTA 7 Liberty City hint discovered inside GTA 6 Leonida.",
+    "working_title": "GTA 6-ல அடுத்த GTA 7 Hint-ஆ? Liberty City ரகசியம்! 😱 #Shorts",
+    "hook_line": "GTA 6 Leonida மேப்ல அடுத்த GTA 7 பத்தின ரகசிய Hint கெடச்சிருக்கா?",
     "footage_tags": [
-      "gta 6 vice city",
-      "jason lucia",
-      "ps5 gameplay"
+      "GTA 6 gameplay",
+      "Leonida map exploration",
+      "Vice City lore hint",
+      "Liberty City reference"
     ],
     "facts": [
-      "GTA 6 is set in Leonida featuring Jason and Lucia, releasing on PlayStation 5 and Xbox Series X|S on 19 November 2026."
+      "GTA 6 is set in the state of Leonida, which includes Vice City.",
+      "Reports highlight the first potential GTA 7 Liberty City hint found inside GTA 6."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeHZNR3BPaFRhM3hZa25hS3BFV01hQVo1X2Z4c3RXM1lmNWs0TS0wM3JoTTJUeExEWFFjUW5ibWY0TEtWcXhEemVlWXZ2b09kdTlDeEVUSV9nNmo1a0RRWG9Kb0l0Uml4bDVGSU9FTXBHb0otUEsyS0R4NXZLSVFLNnJwa2tZcnZvaFRfTDhnRDFMT29TV0ZEendBTUdsMzJZZEo2ZE5PNHlyNWZJcnh4Mkk3dnZ2WVJrQzhSMnFDNDB2anNDNl9aWmpnTWJBN1gtNWFCUjdLdXFDWW1qc3A0dFQ4cGMyMlpJMk5aU0Y2Tktjam85SHBtVkQyM3JUYXg0QmQ3aTlOZVJXVHPSAZACQVVfeXFMTXNkbHFFRkpWMU5hM1lKdzBsdldVSWRBd2daeEt0NF9RRTRnRzY0aFFaMjBnWFRlZVpwRVZnU21pNlNFS1ZxblB6WTN1OUYwc3lINVppU1BHeXRUY0Jfam91YVhWMFNwWUowSml4ZWhLbzJYaUppbVUwZ0JoYkptUGNpSjNXREp4RkJOVlNqYjdKWG1ycTFWQ2pTcXdEbEtlTHZGR3BxTGRqbkI1cm83SnVmR1JmdnJUWDMyTkxiUlJlUnZlVjFBa1ZIQTJ6NFNQRUc4Q2M4VUdPSmdFUGdGRDM1ZktnZ19TX1dLOU9ZSC1VYmVtR21Hd1RrUWxfRlpjbDhRSllRaXZ5XzMxUi03Nl8?oc=5"
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjMzbU5YbGtLNldHSXZmUXpsSUdYMVB2a3VvZHNTZG9uQ2NLQ3NqdEM2Wmo2c3ZweU5MeVZNYnNUYkRBQUExS0luRk1VeTdlNmV6ajNKQ2dyQTkzSWM4NVpLbVVyVGlYZ3hyLU1xYWhhR2J1VVJvbjlSZmU2S2NtajF3R3RGdzlwdVE?oc=5"
     ],
-    "why": "Addresses PC release curiosity and streaming updates which drive high search volume in Tamil.",
+    "why": "High-curiosity lore discussion linking GTA 6's map to Liberty City and future franchise hints drives massive retention and comments in Tamil Shorts.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மக்களே, GTA 6 பத்தின செம ஹைப்ல ஒரு சூப்பரான news பத்திதான் இன்னைக்கு பாக்க போறோம், spoiler alert!",
-        "visual": "Vice City beach day",
-        "onscreen": "GTA 6 News",
+        "narration": "ஹலோ மக்களே! GTA 6-ல அடுத்த GTA 7 பத்தின ரகசிய Hint கெடச்சிருக்கா? Spoiler alert, கவனமா கேளுங்க!",
+        "visual": "vice city map overview",
+        "onscreen": "GTA 7 Hint?",
         "start": 0.0,
-        "end": 8.05
+        "end": 10.042
       },
       {
-        "narration": "இந்த தடவை map ஃபுல்லா Leonida ஸ்டேட்ல இருக்க Vice City-யை வச்சு செம massive-ஆ வரப் போகுது.",
-        "visual": "Leonida map overview",
-        "onscreen": "Leonida Map",
-        "start": 8.05,
-        "end": 13.628
+        "narration": "Rockstar Games-ன் இந்த மான்ஸ்டர் கேம், நவம்பர் 19, 2026-ல PS5 மற்றும் Xbox Series X|S-ல ரிலீஸ் ஆகுதுன்னு நம்ம எல்லாருக்கும் தெரியும்.",
+        "visual": "jason and lucia trailer",
+        "onscreen": "Nov 19, 2026",
+        "start": 10.042,
+        "end": 21.116
       },
       {
-        "narration": "Jason and Lucia மத்தில இந்த dual protagonistas வச்சு வேற லெவல் mission-கள் இருக்கப் போகுது.",
-        "visual": "car chase night",
-        "onscreen": "Jason & Lucia",
-        "start": 13.628,
-        "end": 19.446
+        "narration": "ஆனா இப்போ Leonida மேப் குள்ளே ஒரு பெரிய ரகசியம் அடிபடுது. இது ஒரு theory தான்.",
+        "visual": "leonida state swamp area",
+        "onscreen": "Secret Theory",
+        "start": 21.116,
+        "end": 27.342
       },
       {
-        "narration": "ஆனா கடைசியா ஒரு sad news என்னன்னா, launch-ப்போ PC version கிடையாது, only PlayStation 5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான்.",
-        "visual": "PS5 Xbox consoles",
-        "onscreen": "No PC at Launch",
-        "start": 19.446,
-        "end": 28.696
+        "narration": "சில community reports என்ன சொல்றாங்கன்னா, இந்த Vice City உலகத்துக்குள்ள அடுத்த GTA 7-க்கான Liberty City hint உறைஞ்சிருக்குனு.",
+        "visual": "liberty city easter egg",
+        "onscreen": "Liberty City Hint",
+        "start": 27.342,
+        "end": 36.784
       },
       {
-        "narration": "PC players-க்கு என்ன ஆகப் போகுதுன்னு streamer-களும் தாறுமாறா விவாதிச்சிட்டு வராங்க.",
-        "visual": "streamer setup gaming",
-        "onscreen": "PC Update",
-        "start": 28.696,
-        "end": 33.338
+        "narration": "இது உண்மையா இல்லையான்னு கேம்ல இறங்கி தேடுறப்போ தான் தெரியும். இந்த map ல ஒருவேளை அடுத்த game-க்கு வழி இருக்கலாமோ?",
+        "visual": "jason driving car night",
+        "onscreen": "True or Fake?",
+        "start": 36.784,
+        "end": 44.738
       },
       {
-        "narration": "இந்த செம update பத்தி உங்களோட கருத்து என்ன மக்களே, மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "Vice City neon night",
+        "narration": "சரி, இந்த theory பத்தி நீங்க என்ன நினைக்கிறீங்க? மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "lucia looking sunset",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 33.338,
-        "end": 39.108
+        "start": 44.738,
+        "end": 50.988
       }
     ],
-    "thumbnail_text": "GTA 6 PC UPDATE",
-    "end_question": "நீங்க எந்த console-ல GTA 6 விளையாடப் போறீங்க?",
-    "word_count": 82
+    "thumbnail_text": "GTA 7 HINT IN GTA 6?",
+    "end_question": "GTA 6 map-ல Liberty City hint இருக்க வாய்ப்பு இருக்கா மக்களே?",
+    "word_count": 88
   },
   "meta": {
-    "title": "GTA 6 PC Version வருமா? அதிர்ச்சி தகவல்! #Shorts",
-    "description": "GTA 6 game-ல PC players-க்கு காத்திருக்கும் அதிர்ச்சி செய்தி என்னன்னு இந்த Short-ல பாக்கலாம். Leonida map, Vice City, dual protagonists பத்தின லேட்டஸ்ட் news-ஐ தெரிஞ்சுக்க உடனே பாருங்க.\n\nGTA 6 game-ன் லேட்டஸ்ட் news மற்றும் updates-ஐ இந்த வீடியோவில் பார்க்கிறோம். Vice City map மற்றும் dual protagonists பத்தின விவரங்கள். கடைசியாக PC launch பற்றிய அதிர்ச்சி செய்தி. தமிழ் gamers-க்காக பிரத்தியேகமாக.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க எந்த console-ல GTA 6 விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Map ல GTA 7 Secret Hint இருக்கா? 😱 #Shorts",
+    "description": "GTA 6 map குள்ள அடுத்த GTA 7 பத்தின ரகசிய hint ஒன்னு லீக் ஆகியிருக்குனு சொல்ல வராங்க. Rockstar Games இன் இந்த கேம்ல லியோனிடா மேப் குள்ள என்ன இருக்குனு இந்த வீடியோல பாக்கலாம். நவம்பர் 19, 2026-ல ரிலீஸ் ஆகுற இந்த GTA 6 கேம் பத்தின ஒரு தியரி இது. இந்த சீக்ரெட் உண்மையா இல்லையானு தெரிஞ்சுக்க வீடியோவை முழுசா பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 map-ல Liberty City hint இருக்க வாய்ப்பு இருக்கா மக்களே?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 pc release tamil",
-      "gta 6 news tamil",
-      "gta 6 vice city tamil",
+      "gta 6 secrets tamil",
+      "gta 7 hint gta 6",
+      "gta 6 map tamil",
+      "gta 6 release date tamil",
+      "rockstar games tamil",
+      "gta v shorts tamil",
       "gta 6 gameplay tamil",
-      "gta 6 update tamil",
-      "gta 6 tamil gaming",
-      "gta 6 jason and lucia",
-      "gta 6 leonida map",
-      "tamil gaming shorts",
-      "gta 6 ps5 xbox",
-      "gta 6 facts tamil",
-      "gta 6 launch tamil",
+      "gta tamil",
+      "tamil gaming",
+      "gta 6 news tamil",
+      "gta v tamil",
       "gta 6 leaks tamil",
-      "gta 6 tamil channel",
+      "gaming tamil",
+      "ps5 tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }
