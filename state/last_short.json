@@ -1,108 +1,94 @@
 {
   "plan": {
-    "pillar": "comparison",
-    "topic": "GTA 6 vs GTA 5 Map Size Comparison",
-    "story_key": null,
-    "angle": "Comparing the physical map scale of Leonida/Vice City in GTA 6 versus Los Santos in GTA 5 using confirmed game setting facts",
-    "working_title": "GTA 5 VS GTA 6 Map Comparison Tamil 🤯 #Shorts",
-    "hook_line": "GTA 5 மேப்ப விட GTA 6-வோட லியோனிடா மேப் எவ்ளோ பெருசு தெரியுமா? செம அதிர்ச்சி தகவல்!",
+    "pillar": "news",
+    "topic": "NickEh30 GTA 6 Online and PC plans",
+    "story_key": "c2b234d9a2b7",
+    "angle": "Discussing streamer updates regarding GTA 6 PC and Online mode discussions",
+    "working_title": "GTA 6 PC & Online அப்டேட்! செம நியூஸ் Tamil #Shorts",
+    "hook_line": "காத்ல கேட்ட வெள்கம்... GTA 6 PC மத்தில வண்ணம் எண்ணுவதா!",
     "footage_tags": [
-      "GTA 6 Vice City map view",
-      "GTA 5 Los Santos map",
-      "Side by side map comparison",
-      "Leonida state aerial view"
+      "gta 6 vice city",
+      "jason lucia",
+      "ps5 gameplay"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "GTA 6 releases on PlayStation 5 and Xbox Series X|S on 19 November 2026."
+      "GTA 6 is set in Leonida featuring Jason and Lucia, releasing on PlayStation 5 and Xbox Series X|S on 19 November 2026."
     ],
-    "sources": [],
-    "why": "Map comparison queries have massive search demand among Tamil gamers, and this short avoids recent titles while matching successful past format trends.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeHZNR3BPaFRhM3hZa25hS3BFV01hQVo1X2Z4c3RXM1lmNWs0TS0wM3JoTTJUeExEWFFjUW5ibWY0TEtWcXhEemVlWXZ2b09kdTlDeEVUSV9nNmo1a0RRWG9Kb0l0Uml4bDVGSU9FTXBHb0otUEsyS0R4NXZLSVFLNnJwa2tZcnZvaFRfTDhnRDFMT29TV0ZEendBTUdsMzJZZEo2ZE5PNHlyNWZJcnh4Mkk3dnZ2WVJrQzhSMnFDNDB2anNDNl9aWmpnTWJBN1gtNWFCUjdLdXFDWW1qc3A0dFQ4cGMyMlpJMk5aU0Y2Tktjam85SHBtVkQyM3JUYXg0QmQ3aTlOZVJXVHPSAZACQVVfeXFMTXNkbHFFRkpWMU5hM1lKdzBsdldVSWRBd2daeEt0NF9RRTRnRzY0aFFaMjBnWFRlZVpwRVZnU21pNlNFS1ZxblB6WTN1OUYwc3lINVppU1BHeXRUY0Jfam91YVhWMFNwWUowSml4ZWhLbzJYaUppbVUwZ0JoYkptUGNpSjNXREp4RkJOVlNqYjdKWG1ycTFWQ2pTcXdEbEtlTHZGR3BxTGRqbkI1cm83SnVmR1JmdnJUWDMyTkxiUlJlUnZlVjFBa1ZIQTJ6NFNQRUc4Q2M4VUdPSmdFUGdGRDM1ZktnZ19TX1dLOU9ZSC1VYmVtR21Hd1RrUWxfRlpjbDhRSllRaXZ5XzMxUi03Nl8?oc=5"
+    ],
+    "why": "Addresses PC release curiosity and streaming updates which drive high search volume in Tamil.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 5 மேப்ப விட GTA 6-வோட லியோனிடா மேப் எவ்ளோ பெருசு தெரியுமா? செம அதிர்ச்சி தகவல்!",
-        "visual": "map overview comparison side by side",
-        "onscreen": "MAP SIZE COMPARISON",
+        "narration": "ஹலோ மக்களே, GTA 6 பத்தின செம ஹைப்ல ஒரு சூப்பரான news பத்திதான் இன்னைக்கு பாக்க போறோம், spoiler alert!",
+        "visual": "Vice City beach day",
+        "onscreen": "GTA 6 News",
         "start": 0.0,
-        "end": 8.242
+        "end": 8.05
       },
       {
-        "narration": "நம்ம GTA 5-ல பார்த்த லாஸ் சாண்டோஸ் மேப் இப்போ வரைக்கும் செம பெருசா தான் இருக்கு, ஆனா நிலைமை மாறப்போகுது.",
-        "visual": "GTA 5 Los Santos aerial view",
-        "onscreen": "GTA 5 Los Santos",
-        "start": 8.242,
-        "end": 16.244
+        "narration": "இந்த தடவை map ஃபுல்லா Leonida ஸ்டேட்ல இருக்க Vice City-யை வச்சு செம massive-ஆ வரப் போகுது.",
+        "visual": "Leonida map overview",
+        "onscreen": "Leonida Map",
+        "start": 8.05,
+        "end": 13.628
       },
       {
-        "narration": "Rockstar Games அபிஷியலா சொல்றது என்னன்னா, GTA 6 ஃபுல்லா லியோனிடா அப்படிங்கிற புது ஸ்டேட்ல செட் பண்ணிருக்காங்க.",
-        "visual": "Leonida state landscape overview",
-        "onscreen": "Welcome to Leonida",
-        "start": 16.244,
-        "end": 24.222
-      },
-      {
-        "narration": "இந்த லியோனிடா ஸ்டேட் குள்ள தான் நம்ம ரொம்ப எதிர்பார்த்த வைஸ் சிட்டியும் வரப்போகுது நண்பா.",
-        "visual": "Vice City neon lights night",
-        "onscreen": "Vice City in Leonida",
-        "start": 24.222,
-        "end": 29.776
-      },
-      {
-        "narration": "யோசிச்சு பாருங்க, பழைய வைஸ் சிட்டி மாதிரி இல்லாம, இந்த முழு ஸ்டேட் மேப்பும் எவ்ளோ பிரம்மாண்டமா இருக்க போகுதுன்னு!",
-        "visual": "Jason and Lucia driving fast car",
-        "onscreen": "Massive Map Scale",
-        "start": 29.776,
-        "end": 37.706
-      },
-      {
-        "narration": "PS5 மற்றும் Xbox Series X|S-ல வரவிருக்கும் இந்த கேம், நவம்பர் 19, 2026-க்கு ரிலீஸ் ஆகுது.",
-        "visual": "PlayStation 5 console and controller",
-        "onscreen": "Nov 19 2026",
-        "start": 37.706,
-        "end": 46.668
-      },
-      {
-        "narration": "இதுல Jason மற்றும் Lucia கேரக்டர்ஸ் வச்சு விளையாடப்போறோம், மேப் சைஸ் வேற லெவல்ல இருக்க போகுது.",
-        "visual": "Jason and Lucia walking together",
+        "narration": "Jason and Lucia மத்தில இந்த dual protagonistas வச்சு வேற லெவல் mission-கள் இருக்கப் போகுது.",
+        "visual": "car chase night",
         "onscreen": "Jason & Lucia",
-        "start": 46.668,
-        "end": 53.086
+        "start": 13.628,
+        "end": 19.446
       },
       {
-        "narration": "நீங்க இந்த பிரம்மாண்டமான மேப்ல ஃபர்ஸ்ட் எதை எக்ஸ்ப்ளோர் பண்ணுவீங்க? கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க.",
-        "visual": "Vice City beach sunset cinematic",
-        "onscreen": "Subscribe pannunga",
-        "start": 53.086,
-        "end": 60.824
+        "narration": "ஆனா கடைசியா ஒரு sad news என்னன்னா, launch-ப்போ PC version கிடையாது, only PlayStation 5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான்.",
+        "visual": "PS5 Xbox consoles",
+        "onscreen": "No PC at Launch",
+        "start": 19.446,
+        "end": 28.696
+      },
+      {
+        "narration": "PC players-க்கு என்ன ஆகப் போகுதுன்னு streamer-களும் தாறுமாறா விவாதிச்சிட்டு வராங்க.",
+        "visual": "streamer setup gaming",
+        "onscreen": "PC Update",
+        "start": 28.696,
+        "end": 33.338
+      },
+      {
+        "narration": "இந்த செம update பத்தி உங்களோட கருத்து என்ன மக்களே, மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "Vice City neon night",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 33.338,
+        "end": 39.108
       }
     ],
-    "thumbnail_text": "GTA 6 MAP HUGE",
-    "end_question": "GTA 6-ல ஃபர்ஸ்ட் எதை எக்ஸ்ப்ளோர் பண்ணுவீங்க?",
-    "word_count": 109
+    "thumbnail_text": "GTA 6 PC UPDATE",
+    "end_question": "நீங்க எந்த console-ல GTA 6 விளையாடப் போறீங்க?",
+    "word_count": 82
   },
   "meta": {
-    "title": "GTA 5 விட GTA 6 மேப் எவ்ளோ பெருசு? | GTA 6 Tamil #Shorts",
-    "description": "GTA 5 மேப்ப விட GTA 6-வோட லியோனிடா மேப் எவ்ளோ பெருசு தெரியுமா? செம அதிர்ச்சி தகவல்!\nRockstar Games அபிஷியலா GTA 6 லியோனிடா ஸ்டேட் மற்றும் வைஸ் சிட்டி பத்தி என்ன சொல்லி இருக்காங்கன்னு இந்த வீடியோல பார்க்கலாம். Jason மற்றும் Lucia கேரக்டர்ஸ் வர இந்த பிரம்மாண்டமான மேப் பத்தி தெரிஞ்சுக்க ஃபுல்லா பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல ஃபர்ஸ்ட் எதை எக்ஸ்ப்ளோர் பண்ணுவீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 PC Version வருமா? அதிர்ச்சி தகவல்! #Shorts",
+    "description": "GTA 6 game-ல PC players-க்கு காத்திருக்கும் அதிர்ச்சி செய்தி என்னன்னு இந்த Short-ல பாக்கலாம். Leonida map, Vice City, dual protagonists பத்தின லேட்டஸ்ட் news-ஐ தெரிஞ்சுக்க உடனே பாருங்க.\n\nGTA 6 game-ன் லேட்டஸ்ட் news மற்றும் updates-ஐ இந்த வீடியோவில் பார்க்கிறோம். Vice City map மற்றும் dual protagonists பத்தின விவரங்கள். கடைசியாக PC launch பற்றிய அதிர்ச்சி செய்தி. தமிழ் gamers-க்காக பிரத்தியேகமாக.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க எந்த console-ல GTA 6 விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6 Tamil",
-      "GTA 6 map size tamil",
-      "GTA 6 tamil gameplay",
-      "GTA 6 news tamil",
-      "GTA 6 trailer tamil",
-      "GTA 6 release date tamil",
-      "GTA 6 leonida map",
-      "GTA 6 vice city tamil",
-      "GTA 5 vs GTA 6 tamil",
-      "GTA 6 facts tamil",
-      "Tamil gaming channel",
-      "GTA 6 ps5 tamil",
-      "GTA 6 leaks tamil",
-      "GTA 6 jason and lucia",
-      "GTA 6 tamilshorts",
+      "gta 6 tamil",
+      "gta 6 pc release tamil",
+      "gta 6 news tamil",
+      "gta 6 vice city tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 update tamil",
+      "gta 6 tamil gaming",
+      "gta 6 jason and lucia",
+      "gta 6 leonida map",
+      "tamil gaming shorts",
+      "gta 6 ps5 xbox",
+      "gta 6 facts tamil",
+      "gta 6 launch tamil",
+      "gta 6 leaks tamil",
+      "gta 6 tamil channel",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"

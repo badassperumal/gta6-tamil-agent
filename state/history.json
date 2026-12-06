@@ -599,6 +599,18 @@
       "duration": 60.8,
       "published_at": "2026-12-06T14:43:22.820985+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261206-202834-short",
+      "video_id": null,
+      "title": "GTA 6 PC Version வருமா? அதிர்ச்சி தகவல்! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "NickEh30 GTA 6 Online and PC plans",
+      "hook": "ஹலோ மக்களே, GTA 6 பத்தின செம ஹைப்ல ஒரு சூப்பரான news பத்திதான் இன்னைக்கு பாக்க போறோம், spoiler alert!",
+      "duration": 39.1,
+      "published_at": "2026-12-06T20:32:46.804253+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -694,7 +706,9 @@
     "b5ebea5939a6",
     "4394b9d55d69",
     "1ec5cb1031e7",
-    "6b48a7956459"
+    "6b48a7956459",
+    "c2b234d9a2b7",
+    "5883b17919ca"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -709,6 +723,7 @@
     "2026-11-28": 1,
     "2026-11-29": 1,
     "2026-12-03": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
   }
 }
