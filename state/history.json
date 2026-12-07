@@ -623,6 +623,18 @@
       "duration": 51.0,
       "published_at": "2026-12-06T22:31:10.140774+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261207-023242-short",
+      "video_id": null,
+      "title": "GTA 6 ஓவர் Realism-ஐ நீக்கிய Rockstar! உண்மை என்ன? #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "gta 6 realism features left out",
+      "hook": "GTA 6-ல சில ஓவர் Realism விஷயங்களை Rockstar வேண்டுமென்றே தூக்கியிருக்காங்க! அது என்னனு தெரியுமா?",
+      "duration": 42.3,
+      "published_at": "2026-12-07T02:35:20.983411+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -722,7 +734,9 @@
     "c2b234d9a2b7",
     "5883b17919ca",
     "aa2ee161e4ce",
-    "1c386957bbfa"
+    "1c386957bbfa",
+    "55378b85a352",
+    "01819ecf601c"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -738,6 +752,7 @@
     "2026-11-29": 1,
     "2026-12-03": 1,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
   }
 }
