@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:26:50.961933+00:00",
+  "updated": "2026-12-07T09:20:33.224669+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,46 +9,24 @@
     "reaction": 1
   },
   "notes": [
-    "Channel is at zero velocity (0 uploads in 28d); re-establishing baseline algorithm impressions requires an immediate 4-video weekly cadence (2 Longs + 2 Shorts).",
-    "Generic episodic series (e.g., 'Epi 1') underperform for growing channels; episodic formats only pull views for legacy creators with established fanbases like Manguni Gamer.",
-    "First-person high-stakes challenge hooks ('I Stole the RAREST...', 'I Robbed Every...') deliver highest external CTR and clickability across Tamil viewers.",
-    "Bilingual Tanglish titles using visceral Tamil emotional triggers ('அலப்பறைகள்', 'ரகசியங்கள்', 'ஆகிடுச்சு') consistently outclick pure English metadata.",
-    "Easter egg, hidden detail, and secret hunting content (e.g., pet snake details, dead bodies) drive the highest retention and comment engagement.",
-    "Nostalgia and speculative lore (connecting GTA Vice City/Tommy Vercetti characters to GTA 6) generate disproportionate discussion and share rates.",
-    "Funny emergent NPC behavior and fail compilations formatted as Shorts act as low-cost discovery funnels into main channel content."
+    "High CTR on shorts using shocking visual hooks and Tamil colloquial phrasing like அலப்பறைகள் and புலி ய விடப்போறோம்",
+    "Long-form content performs well with episodic storytelling (e.g., Manguni Gamer's Vice City series)",
+    "Mystery and hidden details (secrets, dead bodies, rare vehicles) drive high engagement",
+    "Combining pop culture references (Vijay, TVK) with GTA 6 3D visuals creates viral short-form spikes",
+    "Clickbait emojis (😱, 💥, 🤩) heavily over-index in top Tamil gaming titles",
+    "Myth-busting formats are gaining traction as a reliable short-form content pillar"
   ],
   "title_patterns": [
-    "I [Extreme Action] in GTA 6! (Tamil Gameplay)",
-    "GTA 6 [Entity/Character] HIDDEN DETAIL! 😱",
-    "GTA 6 [Topic A] முதல் [Topic B] வரை! | [Tamil Hook]",
-    "GTA 6-ல் [Nostalgic Character/Event] வந்தா எப்படி இருக்கும்? 🔥",
-    "[Funny Situation/Extreme Heist] 😂 GTA 6 அலப்பறைகள் Tamil"
+    "GTA 6 [Specific Shocking Action] Tamil Gameplay",
+    "GTA 6-ல் [Hidden Secret/Easter Egg] 😱",
+    "[Character/Name] in GTA 6 Secrets + Free Roam தமிழ் 🍿",
+    "Ultimate Fails and Funny Moments 😭😂 GTA 6 அலப்பறைகள்"
   ],
   "competitors": [
     {
-      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 15 | Manguni Gamer",
+      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 16 | Manguni Gamer",
       "channel": "Manguni Gamer",
-      "id": "FpUiKwzDiC8"
-    },
-    {
-      "title": "GTA 6 True Good Ending (Family Ending) Live Tamil Gaming",
-      "channel": "Tamil Gaming தமிழ் கேமிங்",
-      "id": "0sMyuU80avM"
-    },
-    {
-      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 14 | Manguni Gamer",
-      "channel": "Manguni Gamer",
-      "id": "WSlxNIYAV3s"
-    },
-    {
-      "title": "GTA 6 CHEAT CODES முதல் HIDDEN TRICKS வரை! | GAMERS சொன்ன ரகசியங்கள்!",
-      "channel": "Behindwoods Max",
-      "id": "r1J2BAgPFkg"
-    },
-    {
-      "title": "I Stole the RAREST Vehicles in GTA 6!",
-      "channel": "Sharp Tamil Gaming",
-      "id": "eSoCKI5UdSk"
+      "id": "4J_crZIZb_8"
     },
     {
       "title": "GTA 6 JASON&#39;S PET SNAKE HIDDEN DETAIL! 😱",
@@ -56,9 +34,9 @@
       "id": "amcd9FKoYt0"
     },
     {
-      "title": "🥳 GTA 6 PC LEAK ஆகிடுச்சு !",
-      "channel": "FG Bytes",
-      "id": "huolwkizB78"
+      "title": "I Stole the RAREST Vehicles in GTA 6!",
+      "channel": "Sharp Tamil Gaming",
+      "id": "eSoCKI5UdSk"
     },
     {
       "title": "GTA 6 Has a Dead Guy Sitting on a Toilet in Mariana County #gta6 #shorts #trending #tamil #gta #ps5",
@@ -66,14 +44,29 @@
       "id": "eHbY8CgMrM8"
     },
     {
+      "title": "ASHOK IN GTA 6 SECRETS + FREE ROAM தமிழ் 🍿❗❗",
+      "channel": "JK",
+      "id": "3jRsMUFyaSk"
+    },
+    {
+      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 14 | Manguni Gamer",
+      "channel": "Manguni Gamer",
+      "id": "WSlxNIYAV3s"
+    },
+    {
+      "title": "The CRAZIEST Challenge in GTA 5!",
+      "channel": "GTA 5 Stunt Race Tamil",
+      "id": "8JpfIl0qz08"
+    },
+    {
       "title": "GTA 6 Ending-ல் பழைய Characters வந்தா எப்படி இருக்கும்? 🔥 #short #tamil #gta6",
       "channel": "Voice Of SAJAN MA",
       "id": "m5lFge4yg6I"
     },
     {
-      "title": "😱I Met ishowspeed like NPC | GTA 6 Funny Encounters | #gta6 #tamil #live #ps5pro",
-      "channel": "Namma Story Gaming",
-      "id": "dUXAtWrVwn8"
+      "title": "GTA 6 Van Floating in Mid-Air on Mount Kalaga #gta6 #shorts #trending #tamil #gaming #gta #ps5 #xbox",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "VelXeeqF4OM"
     },
     {
       "title": "Ultimate Fails and Funny Moments 😭😂 GTA 6 அலப்பறைகள் Tamil Gaming",
@@ -81,9 +74,9 @@
       "id": "MYke0MeKIco"
     },
     {
-      "title": "GTA 6 Ending #tamilgaming #gta6",
-      "channel": "Tamil Gaming தமிழ் கேமிங்",
-      "id": "KsPxZVdbkeU"
+      "title": "😱💥GTA 6 ல இருக்க Beach ல புலி ய விடப்போறோம்💥😱 #gtavi #gta6 gtav #gta #gta6funny #rdr2 #viral #ehorts",
+      "channel": "Chocolate Gamer",
+      "id": "XOv5TmqMXMg"
     },
     {
       "title": "I robbed every Jewellery shop in GTA 6!! Grand theft auto 6 Tamil gameplay| Mr IG",
@@ -96,34 +89,39 @@
       "id": "CNYZ55SNYkk"
     },
     {
-      "title": "GTA 6 Secrets, Details and Easter eggs in Tamil Part 2 #mrkk #gta6  #gtavicecity #gtavc",
-      "channel": "Mr. KK - GNS",
-      "id": "0-5RvZ5XFTc"
+      "title": "Sheru Bhai Bought DIAMOND PS5 &amp; GTA 6! 💎😂 | Tamil AI Story #shorts",
+      "channel": "VXR Gaming...",
+      "id": "ofSNncdV1wU"
     },
     {
-      "title": "Sports Car Heist in GTA 6 Tamil #gta6 #tamilgaming",
-      "channel": "Vino Gaming World",
-      "id": "Or_k7u3rzcg"
+      "title": "Myth busting gone wrong in GTA 6 🥹 #gta6tamil #gta6clips #gta6shorts #gta6funny #gta6funnymoments",
+      "channel": "DLUX Tamil Gaming",
+      "id": "JMq6VTFeQ1g"
     },
     {
-      "title": "Tamil Gaming (TG Bro) Reacts to GTA 6 “True Good Ending” 😳🔥 #shorts",
-      "channel": "MS Gaming",
-      "id": "7ENyNYH9a38"
+      "title": "GTA VI 🥳 #gta6 #gta #reel  #bussimulatorindonesia #ambulance #gaming #trending #shorts #tamil #viral",
+      "channel": "RIDE with RAJA 👑",
+      "id": "tMEGprYnhDk"
     },
     {
-      "title": "MEETING RAUL WAS CRAZY! 😱 | GTA 6 Tamil Gameplay – Part 16",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "JHEMsIhvwC0"
+      "title": "Gta 6 Top Myths Part 3🤯| Varun Gaming Tamil #Shorts #GTA6 #Gaming",
+      "channel": "Varun Gaming Tamil",
+      "id": "vQ4zOoKe_AY"
     },
     {
-      "title": "Helped This Gaaju Monkey😭🥀GTA 6 Tamil ! #tamilgaming #gta6 #gta6tamil",
-      "channel": "Soorya Gaming தமிழ்",
-      "id": "fSsBEnUdxjA"
+      "title": "GTA 6-ல் எரியும் காருக்குள் ஒரு மனிதன்?! 😱 Burned Man Random Event! #shorts|Tamil",
+      "channel": "MAARAN",
+      "id": "To8Jl5oh4bQ"
     },
     {
       "title": "Dad&#39;s room hits different.. GTA 6 3D # #gta6 #gaming #vijay #tvk #trending #viral #tamil #3d",
       "channel": "PVG  தமிழ்",
       "id": "lmRSffbYt0Q"
+    },
+    {
+      "title": "😨 I went to Secret island | GTA 6 Survivor vs Hunter | #gta6 #ps5pro #tamil #live",
+      "channel": "Namma Story Gaming",
+      "id": "aeGx-flE6H4"
     }
   ]
 }
