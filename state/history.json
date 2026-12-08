@@ -635,6 +635,18 @@
       "duration": 42.3,
       "published_at": "2026-12-07T02:35:20.983411+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261208-170340-short",
+      "video_id": null,
+      "title": "GTA 6 Money Glitch Gone? Tamil Update 1.003.001 #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "GTA 6 money glitch patched update",
+      "hook": "⚠️ Spoiler Alert! கவனம் மக்களே! GTA 6-ல நீங்க யூஸ் பண்ண அந்த Money Glitch இப்போ officially பேட்ச் பண்ணியாச்சு!",
+      "duration": 59.5,
+      "published_at": "2026-12-08T17:05:59.845665+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -736,7 +748,9 @@
     "aa2ee161e4ce",
     "1c386957bbfa",
     "55378b85a352",
-    "01819ecf601c"
+    "01819ecf601c",
+    "6faa0687266f",
+    "a9e44310d4d1"
   ],
   "breaking_days": {
     "2026-11-18": 1,
