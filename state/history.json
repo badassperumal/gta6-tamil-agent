@@ -659,6 +659,18 @@
       "duration": 55.9,
       "published_at": "2026-12-08T18:23:31.309803+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261208-234412-long",
+      "video_id": null,
+      "title": "GTA 6 Leonida-ல Snow உண்மையா Fake-ஆ? The Truth Tamil",
+      "format": "long",
+      "pillar": "reaction",
+      "topic": "GTA 6 Snow in Leonida Myth Busted",
+      "hook": "GTA 6-ல Leonida முழுக்க பனி பெய்யுதுன்னு சோஷியல் மீடியால வைரலாகும் வீடியோக்கள் உண்மையா இல்ல அப்பட்டமான fake-ஆ? இன்டர்நெட",
+      "duration": 448.6,
+      "published_at": "2026-12-08T23:57:40.694189+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -764,7 +776,9 @@
     "6faa0687266f",
     "a9e44310d4d1",
     "fffdfd2f6fed",
-    "296210dcbc77"
+    "296210dcbc77",
+    "131616ef9c39",
+    "41a75e600096"
   ],
   "breaking_days": {
     "2026-11-18": 1,
