@@ -647,6 +647,18 @@
       "duration": 59.5,
       "published_at": "2026-12-08T17:05:59.845665+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261208-181836-short",
+      "video_id": null,
+      "title": "GTA 6 ரிலீஸ் தேதி, Online எப்போ? Tamil Update #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Online expected launch details and pricing rumors",
+      "hook": "⚠️ SPOILER ALERT! GTA 6 ரிலீஸ் ஆயிடுச்சு, ஆனா GTA 6 Online எப்போ தெரியுமா?",
+      "duration": 55.9,
+      "published_at": "2026-12-08T18:23:31.309803+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -750,7 +762,9 @@
     "55378b85a352",
     "01819ecf601c",
     "6faa0687266f",
-    "a9e44310d4d1"
+    "a9e44310d4d1",
+    "fffdfd2f6fed",
+    "296210dcbc77"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -767,6 +781,7 @@
     "2026-12-03": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   }
 }

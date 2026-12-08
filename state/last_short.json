@@ -1,112 +1,117 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 money glitch patched update",
-    "story_key": "6faa0687266f",
-    "angle": "Explain that the recent update patch has quietly fixed the infinite money glitch in GTA 6.",
-    "working_title": "GTA 6 Money Glitch மாட்டிக்கிச்சு! Rockstar போட்ட செம Semma Update 🛑 #Shorts",
-    "hook_line": "கவனம் மக்களே! GTA 6-ல நீங்க யூஸ் பண்ண அந்த Money Glitch இப்போ officially பேட்ச் பண்ணியாச்சு!",
+    "pillar": "news",
+    "topic": "GTA 6 Online expected launch details and pricing rumors",
+    "story_key": "fffdfd2f6fed",
+    "angle": "Discussing the latest updates and rumors regarding GTA 6 Online's expected release window and pricing details in Tamil",
+    "working_title": "GTA 6 Online எப்போ வருது? செம Update! 🎮 #Shorts",
+    "hook_line": "GTA 6 ரிலீஸ் ஆயிடுச்சு, ஆனா GTA 6 Online எப்போ தெரியுமா?",
     "footage_tags": [
-      "gta 6 gameplay",
-      "vice city streets",
-      "lucia and jason",
-      "patch update screen"
+      "gta 6 online",
+      "vice city",
+      "jason and lucia",
+      "ps5 gameplay"
     ],
     "facts": [
-      "GTA 6 has received a new update (version 1.003.001 / 1.0.3.1).",
-      "Reports indicate that the infinite money glitch has been patched by Rockstar Games in this latest update."
+      "GTA 6 is released on PlayStation 5 and Xbox Series X|S on 19 November 2026.",
+      "The game is set in Leonida and Vice City with protagonists Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaGtucmpvOGQ4MjBkbng5clptblROaGJ2STN1RzI0Z0x5Z1NpdnZZVHl1blo0TVVlVGhvZ21Cb0xSSjJuOEFIZkVReWV3LUpmWkd4X2h3amlEVnRweGRPU2c4OFFPMllnN1lkLWh3b1o0dFpwZlFzVWlTS1ZTQ1Etb3ZR?oc=5"
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDV5T2JNN3d3bFpkZXFmV2xVeHpWV2VLMmVVVjR0emNPZTNoV2l4bi1jWndLazZ5Q3NKVmIzODZjY2U3VURmMXFGWFB4V2Y1OFhNWlNfUjEzTVN2c09jQlVnWEVYMWJaUWpxZm85aUdSLWtQcWw4bGdMc28xYmhfWjlUeXZwRmMzd3ZwaUhsOVJyZnRwVjB5N1VkNA?oc=5"
     ],
-    "why": "Addresses a hot trending topic about the newly released update fixing a major money glitch, which has high search and viewer curiosity among Tamil gamers playing on PS5 and Xbox.",
+    "why": "Capitalizes on trending search interest regarding GTA 6 Online details using a high-performing Short format with Tamil engagement slang.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "⚠️ Spoiler Alert! கவனம் மக்களே! GTA 6-ல நீங்க யூஸ் பண்ண அந்த Money Glitch இப்போ officially பேட்ச் பண்ணியாச்சு!",
-        "visual": "glitch warning text",
+        "narration": "⚠️ SPOILER ALERT! GTA 6 ரிலீஸ் ஆயிடுச்சு, ஆனா GTA 6 Online எப்போ தெரியுமா?",
+        "visual": "spoiler alert",
         "onscreen": "⚠️ SPOILER",
         "start": 0.0,
-        "end": 9.922
+        "end": 7.33
       },
       {
-        "narration": "Rockstar just dropped update version 1.003.001 (aka 1.0.3.1) – size tiny, just a quick patch.",
-        "visual": "update patch icon",
-        "onscreen": "Update 1.003.001",
-        "start": 9.922,
-        "end": 20.996
+        "narration": "GTA 6 நம் PlayStation 5, Xbox Series X|S க்கு 19 நவம்பர் 2026 அன்று வெளியிடும், PC இல் இல்லை.",
+        "visual": "PS5 Xbox release date",
+        "onscreen": "Release 19 Nov",
+        "start": 7.33,
+        "end": 17.18
       },
       {
-        "narration": "Rockstar இதை overnight fix பண்ணிட்டாங்க, infinite money glitch-னு முழுமையாக நீக்கிட்டார்கள்.",
-        "visual": "code fix animation",
-        "onscreen": "Glitch Patched",
-        "start": 20.996,
-        "end": 26.982
+        "narration": "இந்தเกมம் Leonida மாநிலத்தில், பிரபல Vice City-யில் நடக்குது, நம்மை புது உலகத்துக்கு கொண்டு செல்லும்.",
+        "visual": "Leonida map overview",
+        "onscreen": "Leonida",
+        "start": 17.18,
+        "end": 23.358
       },
       {
-        "narration": "இப்போ எந்த player-மும் திடீரென்று கோடிக்கணக்கான cash கிடைக்க மாட்டாங்க.",
-        "visual": "no cash counter",
-        "onscreen": "No Infinite Cash",
-        "start": 26.982,
-        "end": 31.528
+        "narration": "முக்கிய கதாபாத்திரங்கள் Jason, Lucia இருவரும், ஒவ்வொருவரும் தனித்தனியாக mission-களை தாங்கும்.",
+        "visual": "Jason Lucia characters",
+        "onscreen": "Jason & Lucia",
+        "start": 23.358,
+        "end": 29.512
       },
       {
-        "narration": "Online‑ல Reddit, Twitter-ல் பலர் “cash gone back to normal” என்று சொல்லிட்டு, glitch gone அங்கவே confirm பண்ணுறாங்க.",
-        "visual": "reddit twitter posts",
-        "onscreen": "Players Confirm",
-        "start": 31.528,
-        "end": 38.618
+        "narration": "Online-ன் launch window பற்றிய rumor இருக்குது, ஆனா Rockstar இதை confirm செய்யாம்ல.",
+        "visual": "online rumor speculation",
+        "onscreen": "Rumor",
+        "start": 29.512,
+        "end": 34.754
       },
       {
-        "narration": "இப்போ cash farm பண்ண முடியாததால், grind-ல focus பண்ணி legit missions பண்ண வேண்டி வருது, new challenges வந்திருக்குது.",
-        "visual": "player grind gameplay",
-        "onscreen": "Grind Time",
-        "start": 38.618,
-        "end": 46.092
+        "narration": "Pricing-ன் பற்றிய கூட rumor தான், முந்தைய game-களா போல $70 around இருக்கலாம், ஆனால் Rockstar இதை official ஆக announce செய்யாததுனால், உறுதி இல்லை.",
+        "visual": "pricing rumor",
+        "onscreen": "Pricing?",
+        "start": 34.754,
+        "end": 44.796
       },
       {
-        "narration": "நீங்க இன்னும் cash need அப்படில், side‑jobs, ரேஸ், stock market try பண்ணுங்க – இவை legit ways.",
-        "visual": "side jobs map",
-        "onscreen": "Earn Legit",
-        "start": 46.092,
-        "end": 53.974
+        "narration": "இந்த தகவல் பிடித்தா? மீண்டும் பாருங்க, Subscribe பண்ணுங்க!",
+        "visual": "subscribe reminder",
+        "onscreen": "Subscribe",
+        "start": 44.796,
+        "end": 49.75
       },
       {
-        "narration": "மீண்டும் பார்த்து, இந்த update மீண்டும் பேசுறதா? Subscribe பண்ணுங்க!",
-        "visual": "replay loop subscribe",
-        "onscreen": "Watch Again!",
-        "start": 53.974,
-        "end": 59.48
+        "narration": "Leonida-யின் map super huge, downtown, beach, desert எல்லாமும் இருக்குது, exploration-க்கு ரொம்ப fun.",
+        "visual": "map exploration",
+        "onscreen": "Explore",
+        "start": 49.75,
+        "end": 55.88
       }
     ],
-    "thumbnail_text": "MONEY GLITCH PATCHED!",
-    "end_question": "இந்த பாட்ச் பின் உங்க favorite legit money method என்ன?",
-    "word_count": 105
+    "thumbnail_text": "GTA 6 ONLINE RUMORS",
+    "end_question": "Online எப்போது வரும்னு நினைக்கிறீர்கள்?",
+    "word_count": 101
   },
   "meta": {
-    "title": "GTA 6 Money Glitch Gone? Tamil Update 1.003.001 #Shorts",
-    "description": "GTA 6 Money Glitch Patched! Tamil Update 1.003.001\nInfinite money glitch gone, grind legit missions now\nஇந்த புதுப்பிப்பு மூலம் இனி infinite cash கிடையாது.\nஆன்லைன் வீரர்கள் cash மீண்டும் normal ஆகிவிட்டது.\nஇப்போது legitimate missions, side‑jobs, races, stock market மூலம் பணம் சம்பாதிக்க வேண்டும்.\nGTA 6-ல் புதிய challenges வந்துள்ளன, அதனால் grind செய்ய வேண்டும்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த பாட்ச் பின் உங்க favorite legit money method என்ன?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 ரிலீஸ் தேதி, Online எப்போ? Tamil Update #Shorts",
+    "description": "GTA 6 ரிலீஸ் தேதி 19 நவம்பர் 2026, Online ரிலீஸ் எப்போ?\nRockstar இன்னும் உறுதி செய்யவில்லை, ஆனா ருமர்‌ஸ் இங்கே!\nGTA 6 PlayStation 5, Xbox Series X|S க்கு 19/11/2026 அன்று வரும், PC இல் இல்லை.\nகதையம் Leonida மாநிலத்தில், Vice City vibe உடன், Jason & Lucia இருவரும் தனித்த missions.\nOnline launch window பற்றிய ருமர்‌ஸ் உள்ளது, ஆனால் Rockstar இதை confirm செய்யவில்லை.\nPricing $70 சுற்று இருக்கலாம், ஆனா official announcement இல்லை.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Online எப்போது வரும்னு நினைக்கிறீர்கள்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "GTA 6",
-      "GTA 6 Tamil",
-      "GTA 6 Money Glitch",
-      "Money Glitch",
-      "Tamil Gaming",
-      "Tamil",
-      "Tanglish",
-      "GTA 6 Update",
-      "GTA 6 Patch",
-      "GTA 6 1.003.001",
+      "GTA6 Tamil",
+      "GTA6 Tamil Update",
+      "GTA 6 Release",
       "GTA 6 Online",
-      "GTA 6 Missions",
-      "GTA 6 Side Jobs",
-      "GTA 6 Stock Market",
-      "GTA 6 Grind",
-      "GTA 6 Tamil Shorts",
-      "GTA 6 Tamil Gaming",
+      "GTA 6 rumors",
+      "GTA 6 Tamil news",
+      "GTA 6 Tamil gameplay",
+      "Rockstar Games",
+      "Tamil gaming",
+      "Tamil gamers",
+      "GTA 6 Tamil release date",
+      "GTA 6 Tamil price",
+      "GTA 6 Tamil story",
+      "GTA 6 Tamil characters",
+      "GTA 6 Tamil PS5",
+      "GTA 6 Tamil Xbox",
+      "GTA 6 Tamil PC",
+      "GTA 6 Tamil leak",
+      "GTA 6 Tamil tips",
+      "GTA 6 Tamil secrets",
+      "GTA 6 Tamil",
       "GTA VI"
     ]
   }
