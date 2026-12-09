@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:32:30.190461+00:00",
+  "updated": "2026-12-09T12:13:27.603422+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,33 +9,34 @@
     "reaction": 1
   },
   "notes": [
-    "High CTR achieved using hyper-local Tamil slang combined with shock value words like 'SHOCK', 'MASS', and emojis.",
-    "Shorts dominate discovery via glitch, myth-busting, and bizarre animal encounters (Tiger, Giant Crab).",
-    "Crossover content (CM Vijay + GTA 6) performs exceptionally well for viral reach in Tamil Nadu.",
-    "Long-form retention is driven by challenge formats like stealing rare vehicles or cargo ships.",
-    "Easter eggs and secret locations (Secret island, floating vans) yield high engagement on both long-form and shorts."
+    "High CTR is driven by mixing Tamil pop-culture references (Vijay, Ashok, Parithabangal) with GTA 6 assets.",
+    "Shorts dominate discovery: Myth-busting, physics glitches, and floating objects have the highest velocity.",
+    "Long-form content performs best with episodic series and high-stakes heist/mission gameplay (Fast & Furious style).",
+    "Live streaming formats blend multiple trending titles (Free Fire, GTA 6) to capture broader audiences.",
+    "Clickbait utilizing extreme emotional hooks (😱, 🔥, secret islands, tiger encounters) converts well in thumbnails.",
+    "Tagging strategy relies heavily on a mix of #gta6, #tamil, #shorts, and specific platform tags (#ps5, #xbox)."
   ],
   "title_patterns": [
-    "I Stole the RAREST [Item] in GTA 6! 😱",
-    "GTA 6-ல் இவ்வளவு DETAIL இருக்கா? GAMEPLAY பார்த்து SHOCK ஆனேன்!",
-    "Tiger, Giant Crab & Crazy Heists! 🔥 GTA 6 -ல நடந்த Unexpected Moments",
-    "GTA 6 x GTA SA Remix x [Local Icon] | Pure Mass Entry"
+    "GTA 6 [Pop Culture/Character Name] Secrets + Free Roam தமிழ் 🍿❗❗",
+    "GTA 6 [Local Comedy/Parody] | Tamil Reaction #shorts",
+    "😱💥GTA 6 ல இருக்க [Location] ல [Action] 💥😱",
+    "No one tried this 😱 | GTA 6 Tamil #gta"
   ],
   "competitors": [
     {
-      "title": "I Stole the RAREST Vehicles in GTA 6!",
-      "channel": "Sharp Tamil Gaming",
-      "id": "eSoCKI5UdSk"
+      "title": "GTA 6 Van Floating in Mid-Air on Mount Kalaga #gta6 #shorts #trending #tamil #gaming #gta #ps5 #xbox",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "VelXeeqF4OM"
+    },
+    {
+      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 16 | Manguni Gamer",
+      "channel": "Manguni Gamer",
+      "id": "4J_crZIZb_8"
     },
     {
       "title": "ASHOK IN GTA 6 SECRETS + FREE ROAM தமிழ் 🍿❗❗",
       "channel": "JK",
       "id": "3jRsMUFyaSk"
-    },
-    {
-      "title": "GTA 6 Van Floating in Mid-Air on Mount Kalaga #gta6 #shorts #trending #tamil #gaming #gta #ps5 #xbox",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "VelXeeqF4OM"
     },
     {
       "title": "😱💥GTA 6 ல இருக்க Beach ல புலி ய விடப்போறோம்💥😱 #gtavi #gta6 gtav #gta #gta6funny #rdr2 #viral #ehorts",
@@ -48,19 +49,19 @@
       "id": "aeGx-flE6H4"
     },
     {
-      "title": "GTA 6-ல் இவ்வளவு DETAIL இருக்கா? GAMEPLAY பார்த்து SHOCK ஆனேன்! | GAMERS INTERVIEW",
-      "channel": "Behindwoods Max",
-      "id": "G9QVFNzjeMM"
+      "title": "Gta 6 Top Myths Part 4🤯| VGT #Shorts #GTA6 #Gaming",
+      "channel": "Varun Gaming Tamil",
+      "id": "dm5UuVNA4pA"
     },
     {
-      "title": "Sheru Bhai Bought DIAMOND PS5 &amp; GTA 6! 💎😂 | Tamil AI Story #shorts",
-      "channel": "VXR Gaming...",
-      "id": "ofSNncdV1wU"
+      "title": "To The Climax🤩 Grand Theft Auto GTA 6 (60fps)| Epi 19 | Manguni Gamer",
+      "channel": "Manguni Gamer",
+      "id": "GyMEjiUiXrU"
     },
     {
-      "title": "GTA VI 🥳 #gta6 #gta #reel  #bussimulatorindonesia #ambulance #gaming #trending #shorts #tamil #viral",
-      "channel": "RIDE with RAJA 👑",
-      "id": "tMEGprYnhDk"
+      "title": "🔥Free Fire INDIA LIVE  ||GTA 6 LIVE || POT S3 UPDATE  || GIVEAWAYS LATER  #shorts #tamil #gta6 #pvs",
+      "channel": "PVS GAMING",
+      "id": "XDF27KfzPy8"
     },
     {
       "title": "GTA 6 vs Old GTA Boom Wall Test💥 #shorts #gta6 #gta6clips #gta6vsgta5 #gta6funny #tamilgaming",
@@ -68,39 +69,9 @@
       "id": "_qD5-Aa7OP0"
     },
     {
-      "title": "Gta 6 Top Myths Part 3🤯| Varun Gaming Tamil #Shorts #GTA6 #Gaming",
-      "channel": "Varun Gaming Tamil",
-      "id": "vQ4zOoKe_AY"
-    },
-    {
-      "title": "Gta 6 Top Myths Part 4🤯| VGT #Shorts #GTA6 #Gaming",
-      "channel": "Varun Gaming Tamil",
-      "id": "dm5UuVNA4pA"
-    },
-    {
-      "title": "Gta 6 Bike Driving challenge Tamil #gta6 #drivingsimulator",
-      "channel": "Vino Gaming World",
-      "id": "M_4e09SC4P8"
-    },
-    {
-      "title": "GTA 5 Vs GTA 6 Tamil#Shorts#gta6#gta5#tamil",
-      "channel": "mokka gamer sha ",
-      "id": "tzn6FmLL_Pg"
-    },
-    {
-      "title": "GTA 6 on Samsung Galaxy S26 Ultra",
-      "channel": "Kazuha😻",
-      "id": "XVuCvHWiEk0"
-    },
-    {
-      "title": "Tiger, Giant Crab &amp; Crazy Heists! 🔥 GTA 6 -ல நடந்த Unexpected Moments Tamil Gaming",
-      "channel": "Tamil Gaming தமிழ் கேமிங்",
-      "id": "B5b3V7do4gY"
-    },
-    {
-      "title": "GTA 6 x GTA SA Remix x CM Vijay | Pure Mass Entry #shorts #viral #trending #gta #gta6 #vijay",
-      "channel": "IshowArasiyal",
-      "id": "o87kKnMeDsw"
+      "title": "GTA 6 Parithabangal 😂🔥 | Tamil Reaction #shorts",
+      "channel": "Azar Clicks",
+      "id": "meQdK4QKHTY"
     },
     {
       "title": "I STOLE EVERYTHING From a CARGO SHIP in GTA 6! 😱",
@@ -108,9 +79,14 @@
       "id": "oOjYqMV5BJM"
     },
     {
-      "title": "THINGS JUST GOT INSANE 🔥| GTA 6 Tamil Gameplay – Part 19",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "bfWp51agOg8"
+      "title": "Gta 6 Bike Driving challenge Tamil #gta6 #drivingsimulator",
+      "channel": "Vino Gaming World",
+      "id": "M_4e09SC4P8"
+    },
+    {
+      "title": "GTA 6 Grassrivers Plane Crash Random Event #gta6 #shorts #trending #tamil #gaming #gta #ps5 #xbox",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "RprRcROGtVs"
     },
     {
       "title": "GTA 6&#39;S CRAZIEST TIGER ENCOUNTER! 😱",
@@ -118,9 +94,34 @@
       "id": "1S4usrEy9YY"
     },
     {
+      "title": "No one tried this 😱 | GTA 6 Tamil  #gta #gamerlyfe #gaming",
+      "channel": "TripleJLogs",
+      "id": "1ErHtLkXZUA"
+    },
+    {
+      "title": "Is this the best GTA 6 Edit? Vijay Mass Entry #shorts",
+      "channel": "IshowArasiyal",
+      "id": "o87kKnMeDsw"
+    },
+    {
       "title": "GTA 6 Super Mario Cube Easter Egg – Mario &amp; Luigi Caps #gta6 #shorts #trending #tamil #gaming #ps5",
       "channel": "5 RubaGamer தமிழ்",
       "id": "CJ-jYQeK2dE"
+    },
+    {
+      "title": "Franklin-ஐ கலாய்த்த Lamar! 😂 | GTA 5 Tamil Comedy | Part 6 #Trevor #gta5 #tamilgta5 #franklin",
+      "channel": "Gta கலகலப்பு ",
+      "id": "GOL2IkMqLvY"
+    },
+    {
+      "title": "🔥💥Chapter 3 GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
+      "channel": "Gaming Tamizhan",
+      "id": "AnGMm05xR1E"
+    },
+    {
+      "title": "FAST &amp; FURIOUS STYLE VAULT HEIST! 🔥| GTA 6 Tamil Gameplay – Part 20",
+      "channel": "Tamil Ultimate Gaming",
+      "id": "wPC6NQ68MjU"
     }
   ]
 }
