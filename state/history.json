@@ -683,6 +683,18 @@
       "duration": 47.5,
       "published_at": "2026-12-09T01:28:52.795651+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261209-191923-short",
+      "video_id": null,
+      "title": "Rockstar Secret Update: GTA 4 Remaster-אה GTA 6-אה? #Shorts",
+      "format": "short",
+      "pillar": "secrets",
+      "topic": "Mysterious Rockstar Steam updates and GTA 4 Remaster rumors",
+      "hook": "Steam-ல Rockstar ரகசியமா பண்ண சில updates-னால இப்போ புதுசா ஒரு சர்ச்சை கிளம்பியிருக்கு நண்பா!",
+      "duration": 48.0,
+      "published_at": "2026-12-09T19:25:32.755108+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -791,7 +803,9 @@
     "296210dcbc77",
     "131616ef9c39",
     "41a75e600096",
-    "81c4d7f14cf8"
+    "81c4d7f14cf8",
+    "2e537797caf0",
+    "5809361d2241"
   ],
   "breaking_days": {
     "2026-11-18": 1,

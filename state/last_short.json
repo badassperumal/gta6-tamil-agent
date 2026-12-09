@@ -1,100 +1,99 @@
 {
   "plan": {
-    "pillar": "comparison",
-    "topic": "Jason & Lucia Duo vs Past GTA Leads",
-    "story_key": null,
-    "angle": "Comparing GTA 6's dual protagonist setup of Jason and Lucia in Leonida with previous GTA games' character systems to spark debate on gameplay dynamics",
-    "working_title": "GTA 6 Jason & Lucia Duo vs பழைய GTA! எது Best? | Tamil Comparison #Shorts",
-    "hook_line": "GTA 6-ல Jason மற்றும் Lucia-ன்னு ரெண்டே main characters தான்... இந்த மாற்றம் GTA 5-ஐ விட மாஸா?",
+    "pillar": "secrets",
+    "topic": "Mysterious Rockstar Steam updates and GTA 4 Remaster rumors",
+    "story_key": "2e537797caf0",
+    "angle": "Highlighting the mystery behind Rockstar's sudden backend Steam updates that have sparked community theories about a GTA 4 Remaster alongside GTA 6 PC speculation.",
+    "working_title": "Rockstar-ன் ரகசிய Steam Updates! GTA 4 Remaster உண்மையா? #Shorts",
+    "hook_line": "Steam-ல Rockstar ரகசியமா பண்ண சில updates-னால இப்போ புதுசா ஒரு சர்ச்சை கிளம்பியிருக்கு நண்பா!",
     "footage_tags": [
-      "GTA 6 Jason and Lucia gameplay",
-      "GTA 6 Vice City cutscene",
-      "GTA 5 character switch",
-      "Leonida free roam",
-      "PS5 gameplay capture"
+      "Rockstar Games Steam page",
+      "GTA 4 gameplay",
+      "Steam database activity",
+      "GTA 6 logo"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "The two main characters of GTA 6 are Jason and Lucia.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "There is no PC version at launch."
+      "Mysterious Steam updates from Rockstar have sparked rumors about a GTA IV remaster and GTA 6 PC release.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S with no PC version at launch."
     ],
-    "sources": [],
-    "why": "Comparison videos spark intense comment section debates among Tamil gamers while staying 100% true to confirmed post-launch facts.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnJqWnJ3Wl8tYXR1SjdUbWpyYXN5NXNGakk0YjdIVnZlWTd6SkYxbWM3S3lndjRhSm82WWx1Yk5ka0lWWDFkZ3JOMXRaeWpuMFMxeFZMRWh2Q3EyYXlsTkdFWXVNRjBxWVMzVXpSUTJ4TkFzRmtuVDJNTnJKZExGdzA4c01fUGZuQzFST244Z2QtT3JxYW41YklYV05PU0Zw?oc=5"
+    ],
+    "why": "Fulfills the secrets pillar by exploring mysterious Rockstar Steam database updates and taps into strong nostalgia for GTA 4 while avoiding repetitive PC launch angles.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல Jason மற்றும் Lucia-ன்னு ரெண்டே main characters தான்... இந்த duo system பழைய GTA games-ஐ விட மாஸா?",
-        "visual": "jason lucia duo",
-        "onscreen": "JASON & LUCIA",
+        "narration": "Steam-ல Rockstar ரகசியமா பண்ண சில updates-னால இப்போ புதுசா ஒரு சர்ச்சை கிளம்பியிருக்கு நண்பா!",
+        "visual": "steam database update pc",
+        "onscreen": "Secret Steam Update!",
         "start": 0.0,
-        "end": 8.338
+        "end": 5.698
       },
       {
-        "narration": "GTA San Andreas-ல CJ, அப்புறம் GTA 5-ல மூணு leads பார்த்திருப்போம். ஆனா இப்போ GTA 6-ல ஒரு புது duo setup!",
-        "visual": "gta characters comparison",
-        "onscreen": "DUO SYSTEM",
-        "start": 8.338,
-        "end": 18.356
+        "narration": "இந்தத் திடீர் changes-க்கு பின்னாடி ஏதோ பெரிய விஷயம் இருக்குன்னு கம்யூனிட்டில பேசிக்கிறாங்க.",
+        "visual": "rockstar games logo code",
+        "onscreen": "Big Mystery",
+        "start": 5.698,
+        "end": 10.868
       },
       {
-        "narration": "இந்த Leonida state முழுக்க, Vice City உட்பட இந்த ரெண்டு characters-ஐ சுத்தி தான் மொத்த story-யும் Rockstar Games அமைச்சிருக்காங்க.",
-        "visual": "vice city neon",
-        "onscreen": "LEONIDA VICE CITY",
-        "start": 18.356,
-        "end": 25.782
+        "narration": "ஒரு பக்கம் GTA 4 Remaster வருதுன்னு rumors அடிபடுது, இன்னொரு பக்கம் இது GTA 6 PC version-க்கு முந்தைய வேலையா இருக்கலாம்னு ஒரு theory ஓடுது!",
+        "visual": "gta 4 remaster leaks",
+        "onscreen": "GTA 4 Remaster?",
+        "start": 10.868,
+        "end": 20.718
       },
       {
-        "narration": "November 19 அன்னைக்கு PS5 மற்றும் Xbox Series X|S-ல வந்த GTA 6-ல, PC version launch-ல இல்லனாலும் இந்த duo hype செம்ம!",
-        "visual": "console gameplay action",
-        "onscreen": "PS5 XBOX ONLY",
-        "start": 25.782,
-        "end": 35.992
+        "narration": "ஆனா ஒன்னு நல்லா ஞாபகம் வச்சுக்கோங்க, முக்கியமா GTA 6 game 19 November 2026-ல PlayStation 5 மற்றும் Xbox Series X|S-ல மட்டும் தான் வருது.",
+        "visual": "ps5 xbox series x trailers",
+        "onscreen": "Console Launch Only",
+        "start": 20.718,
+        "end": 32.632
       },
       {
-        "narration": "GTA 5-ஓட three characters concept-ஐ விட, Jason and Lucia-வோட இந்த duo lead structure உங்களுக்கு பிடிச்சிருக்கா?",
-        "visual": "gta 5 trio",
-        "onscreen": "GTA 5 VS GTA 6",
-        "start": 35.992,
-        "end": 43.754
+        "narration": "அப்ப launch-ப்போ PC கிடையாதுனு Rockstar தெளிவா சொல்லிட்டாங்க, இதெல்லாம் ஜஸ்ட் rumours தான்.",
+        "visual": "pc gaming crossed out",
+        "onscreen": "No PC At Launch",
+        "start": 32.632,
+        "end": 38.21
       },
       {
-        "narration": "உங்க favorite lead யாருன்னு சொல்லிட்டு Subscribe பண்ணுங்க!",
-        "visual": "lucia jason look",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 43.754,
-        "end": 47.484
+        "narration": "உங்களுக்கு என்ன தோணுது? இது GTA 4 Remaster-ஆ இல்ல வேற எதாவதா? மறக்காம கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க.",
+        "visual": "vice city neon lights loop",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 38.21,
+        "end": 47.988
       }
     ],
-    "thumbnail_text": "DUO VS TRIO",
-    "end_question": "உங்களுக்கு GTA 5 trio பிடிக்குமா இல்ல GTA 6 duo பிடிக்குமா?",
-    "word_count": 93
+    "thumbnail_text": "ROCKSTAR SECRET UPDATE",
+    "end_question": "\nஇது GTA 4 Remaster-ஆ அல்லது வேற எதாவதா நண்பா?\n",
+    "word_count": 90
   },
   "meta": {
-    "title": "GTA 6-ல Duo Characters மாஸா? GTA 5 விட Best-ஆ? #Shorts",
-    "description": "GTA 6 Jason and Lucia duo lead system vs GTA 5 trio leads comparison in Tamil!\nRockstar Games Leonida-ல கொண்டு வந்த duo concept மாஸா இல்ல GTA 5-ஆ?\n\nGTA San Andreas-ல CJ, GTA 5-ல 3 leads பார்த்தோம், ஆனா GTA 6-ல Jason மற்றும் Lucia ரெண்டு பேர் தான் main characters. Vice City மற்றும் Leonida state முழுக்க இவங்களை சுத்தி தான் கதை அமையுது. GTA 5 trio system-ஐ விட இந்த GTA 6 duo அமைப்பு உங்களுக்கு பிடிச்சிருக்கா? உங்க favorite character யாருன்னு கமெண்ட் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு GTA 5 trio பிடிக்குமா இல்ல GTA 6 duo பிடிக்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "Rockstar Secret Update: GTA 4 Remaster-אה GTA 6-אה? #Shorts",
+    "description": "Rockstar செய்த ரகசிய update-ஆல் கேமிங் உலகில் புதிய சர்ச்சை! இது GTA 4 Remaster-ஆ அல்லது GTA 6 PC வேலையா?\n\nSteam-ல் Rockstar ரகசியமாக செய்த சில updates-னால புது சர்ச்சை கிளம்பியிருக்கு நண்பா. GTA 4 Remaster வருதுன்னு rumors அடிபடுது, இன்னொரு பக்கம் GTA 6 PC version-க்கு முந்தைய வேலையா இருக்கலாம்னு பேசிக்கிறாங்க. ஆனா GTA 6 game 19 November 2026-ல PS5 மற்றும் Xbox-ல தான் வருது, அப்ப PC கிடையாதுனு Rockstar தெளிவா சொல்லிட்டாங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 \nஇது GTA 4 Remaster-ஆ அல்லது வேற எதாவதா நண்பா?\n\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6",
-      "gta 6 jason lucia",
-      "gta 6 characters tamil",
-      "gta 6 vs gta 5 tamil",
-      "gta 6 story tamil",
-      "gta 6 duo system",
-      "gta 6 vice city tamil",
-      "rockstar games tamil",
-      "tamil gaming",
-      "gta tamil",
+      "rockstar secret update tamil",
+      "gta 4 remaster tamil",
+      "gta 6 pc version",
       "gta 6 news tamil",
-      "gta 6 gameplay tamil",
+      "rockstar games tamil",
+      "gta tamil",
+      "gaming news tamil",
       "gta 6 updates tamil",
-      "gta 6 lucia tamil",
-      "jason and lucia tamil",
-      "gta 5 tamil",
-      "GTA VI"
+      "gta 6 release date",
+      "rockstar launcher update",
+      "gta 6 rumors tamil",
+      "tamil gaming shorts",
+      "gta 6 facts tamil",
+      "rockstar games secrets",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
