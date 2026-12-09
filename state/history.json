@@ -695,6 +695,18 @@
       "duration": 48.0,
       "published_at": "2026-12-09T19:25:32.755108+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261209-205156-short",
+      "video_id": null,
+      "title": "GTA 6 New Update வந்தாச்சு! | Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Update 930.087.001 patch details",
+      "hook": "நண்பா, GTA 6 விளையாடுறீங்களா? நேத்து Rockstar Games திடீர்னு ஒரு புது update இறக்கியிருக்காங்க!",
+      "duration": 56.6,
+      "published_at": "2026-12-09T20:59:17.258150+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -805,7 +817,9 @@
     "41a75e600096",
     "81c4d7f14cf8",
     "2e537797caf0",
-    "5809361d2241"
+    "5809361d2241",
+    "a904e820c360",
+    "fd893b694147"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -823,6 +837,7 @@
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   }
 }
