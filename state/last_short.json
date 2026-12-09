@@ -1,117 +1,99 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 Online expected launch details and pricing rumors",
-    "story_key": "fffdfd2f6fed",
-    "angle": "Discussing the latest updates and rumors regarding GTA 6 Online's expected release window and pricing details in Tamil",
-    "working_title": "GTA 6 Online எப்போ வருது? செம Update! 🎮 #Shorts",
-    "hook_line": "GTA 6 ரிலீஸ் ஆயிடுச்சு, ஆனா GTA 6 Online எப்போ தெரியுமா?",
+    "pillar": "comparison",
+    "topic": "Jason & Lucia Duo vs Past GTA Leads",
+    "story_key": null,
+    "angle": "Comparing GTA 6's dual protagonist setup of Jason and Lucia in Leonida with previous GTA games' character systems to spark debate on gameplay dynamics",
+    "working_title": "GTA 6 Jason & Lucia Duo vs பழைய GTA! எது Best? | Tamil Comparison #Shorts",
+    "hook_line": "GTA 6-ல Jason மற்றும் Lucia-ன்னு ரெண்டே main characters தான்... இந்த மாற்றம் GTA 5-ஐ விட மாஸா?",
     "footage_tags": [
-      "gta 6 online",
-      "vice city",
-      "jason and lucia",
-      "ps5 gameplay"
+      "GTA 6 Jason and Lucia gameplay",
+      "GTA 6 Vice City cutscene",
+      "GTA 5 character switch",
+      "Leonida free roam",
+      "PS5 gameplay capture"
     ],
     "facts": [
-      "GTA 6 is released on PlayStation 5 and Xbox Series X|S on 19 November 2026.",
-      "The game is set in Leonida and Vice City with protagonists Jason and Lucia."
+      "GTA 6 is set in the state of Leonida, which includes Vice City.",
+      "The two main characters of GTA 6 are Jason and Lucia.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "There is no PC version at launch."
     ],
-    "sources": [
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDV5T2JNN3d3bFpkZXFmV2xVeHpWV2VLMmVVVjR0emNPZTNoV2l4bi1jWndLazZ5Q3NKVmIzODZjY2U3VURmMXFGWFB4V2Y1OFhNWlNfUjEzTVN2c09jQlVnWEVYMWJaUWpxZm85aUdSLWtQcWw4bGdMc28xYmhfWjlUeXZwRmMzd3ZwaUhsOVJyZnRwVjB5N1VkNA?oc=5"
-    ],
-    "why": "Capitalizes on trending search interest regarding GTA 6 Online details using a high-performing Short format with Tamil engagement slang.",
+    "sources": [],
+    "why": "Comparison videos spark intense comment section debates among Tamil gamers while staying 100% true to confirmed post-launch facts.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "⚠️ SPOILER ALERT! GTA 6 ரிலீஸ் ஆயிடுச்சு, ஆனா GTA 6 Online எப்போ தெரியுமா?",
-        "visual": "spoiler alert",
-        "onscreen": "⚠️ SPOILER",
+        "narration": "GTA 6-ல Jason மற்றும் Lucia-ன்னு ரெண்டே main characters தான்... இந்த duo system பழைய GTA games-ஐ விட மாஸா?",
+        "visual": "jason lucia duo",
+        "onscreen": "JASON & LUCIA",
         "start": 0.0,
-        "end": 7.33
+        "end": 8.338
       },
       {
-        "narration": "GTA 6 நம் PlayStation 5, Xbox Series X|S க்கு 19 நவம்பர் 2026 அன்று வெளியிடும், PC இல் இல்லை.",
-        "visual": "PS5 Xbox release date",
-        "onscreen": "Release 19 Nov",
-        "start": 7.33,
-        "end": 17.18
+        "narration": "GTA San Andreas-ல CJ, அப்புறம் GTA 5-ல மூணு leads பார்த்திருப்போம். ஆனா இப்போ GTA 6-ல ஒரு புது duo setup!",
+        "visual": "gta characters comparison",
+        "onscreen": "DUO SYSTEM",
+        "start": 8.338,
+        "end": 18.356
       },
       {
-        "narration": "இந்தเกมம் Leonida மாநிலத்தில், பிரபல Vice City-யில் நடக்குது, நம்மை புது உலகத்துக்கு கொண்டு செல்லும்.",
-        "visual": "Leonida map overview",
-        "onscreen": "Leonida",
-        "start": 17.18,
-        "end": 23.358
+        "narration": "இந்த Leonida state முழுக்க, Vice City உட்பட இந்த ரெண்டு characters-ஐ சுத்தி தான் மொத்த story-யும் Rockstar Games அமைச்சிருக்காங்க.",
+        "visual": "vice city neon",
+        "onscreen": "LEONIDA VICE CITY",
+        "start": 18.356,
+        "end": 25.782
       },
       {
-        "narration": "முக்கிய கதாபாத்திரங்கள் Jason, Lucia இருவரும், ஒவ்வொருவரும் தனித்தனியாக mission-களை தாங்கும்.",
-        "visual": "Jason Lucia characters",
-        "onscreen": "Jason & Lucia",
-        "start": 23.358,
-        "end": 29.512
+        "narration": "November 19 அன்னைக்கு PS5 மற்றும் Xbox Series X|S-ல வந்த GTA 6-ல, PC version launch-ல இல்லனாலும் இந்த duo hype செம்ம!",
+        "visual": "console gameplay action",
+        "onscreen": "PS5 XBOX ONLY",
+        "start": 25.782,
+        "end": 35.992
       },
       {
-        "narration": "Online-ன் launch window பற்றிய rumor இருக்குது, ஆனா Rockstar இதை confirm செய்யாம்ல.",
-        "visual": "online rumor speculation",
-        "onscreen": "Rumor",
-        "start": 29.512,
-        "end": 34.754
+        "narration": "GTA 5-ஓட three characters concept-ஐ விட, Jason and Lucia-வோட இந்த duo lead structure உங்களுக்கு பிடிச்சிருக்கா?",
+        "visual": "gta 5 trio",
+        "onscreen": "GTA 5 VS GTA 6",
+        "start": 35.992,
+        "end": 43.754
       },
       {
-        "narration": "Pricing-ன் பற்றிய கூட rumor தான், முந்தைய game-களா போல $70 around இருக்கலாம், ஆனால் Rockstar இதை official ஆக announce செய்யாததுனால், உறுதி இல்லை.",
-        "visual": "pricing rumor",
-        "onscreen": "Pricing?",
-        "start": 34.754,
-        "end": 44.796
-      },
-      {
-        "narration": "இந்த தகவல் பிடித்தா? மீண்டும் பாருங்க, Subscribe பண்ணுங்க!",
-        "visual": "subscribe reminder",
-        "onscreen": "Subscribe",
-        "start": 44.796,
-        "end": 49.75
-      },
-      {
-        "narration": "Leonida-யின் map super huge, downtown, beach, desert எல்லாமும் இருக்குது, exploration-க்கு ரொம்ப fun.",
-        "visual": "map exploration",
-        "onscreen": "Explore",
-        "start": 49.75,
-        "end": 55.88
+        "narration": "உங்க favorite lead யாருன்னு சொல்லிட்டு Subscribe பண்ணுங்க!",
+        "visual": "lucia jason look",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 43.754,
+        "end": 47.484
       }
     ],
-    "thumbnail_text": "GTA 6 ONLINE RUMORS",
-    "end_question": "Online எப்போது வரும்னு நினைக்கிறீர்கள்?",
-    "word_count": 101
+    "thumbnail_text": "DUO VS TRIO",
+    "end_question": "உங்களுக்கு GTA 5 trio பிடிக்குமா இல்ல GTA 6 duo பிடிக்குமா?",
+    "word_count": 93
   },
   "meta": {
-    "title": "GTA 6 ரிலீஸ் தேதி, Online எப்போ? Tamil Update #Shorts",
-    "description": "GTA 6 ரிலீஸ் தேதி 19 நவம்பர் 2026, Online ரிலீஸ் எப்போ?\nRockstar இன்னும் உறுதி செய்யவில்லை, ஆனா ருமர்‌ஸ் இங்கே!\nGTA 6 PlayStation 5, Xbox Series X|S க்கு 19/11/2026 அன்று வரும், PC இல் இல்லை.\nகதையம் Leonida மாநிலத்தில், Vice City vibe உடன், Jason & Lucia இருவரும் தனித்த missions.\nOnline launch window பற்றிய ருமர்‌ஸ் உள்ளது, ஆனால் Rockstar இதை confirm செய்யவில்லை.\nPricing $70 சுற்று இருக்கலாம், ஆனா official announcement இல்லை.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Online எப்போது வரும்னு நினைக்கிறீர்கள்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6-ல Duo Characters மாஸா? GTA 5 விட Best-ஆ? #Shorts",
+    "description": "GTA 6 Jason and Lucia duo lead system vs GTA 5 trio leads comparison in Tamil!\nRockstar Games Leonida-ல கொண்டு வந்த duo concept மாஸா இல்ல GTA 5-ஆ?\n\nGTA San Andreas-ல CJ, GTA 5-ல 3 leads பார்த்தோம், ஆனா GTA 6-ல Jason மற்றும் Lucia ரெண்டு பேர் தான் main characters. Vice City மற்றும் Leonida state முழுக்க இவங்களை சுத்தி தான் கதை அமையுது. GTA 5 trio system-ஐ விட இந்த GTA 6 duo அமைப்பு உங்களுக்கு பிடிச்சிருக்கா? உங்க favorite character யாருன்னு கமெண்ட் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு GTA 5 trio பிடிக்குமா இல்ல GTA 6 duo பிடிக்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6",
-      "GTA6 Tamil",
-      "GTA6 Tamil Update",
-      "GTA 6 Release",
-      "GTA 6 Online",
-      "GTA 6 rumors",
-      "GTA 6 Tamil news",
-      "GTA 6 Tamil gameplay",
-      "Rockstar Games",
-      "Tamil gaming",
-      "Tamil gamers",
-      "GTA 6 Tamil release date",
-      "GTA 6 Tamil price",
-      "GTA 6 Tamil story",
-      "GTA 6 Tamil characters",
-      "GTA 6 Tamil PS5",
-      "GTA 6 Tamil Xbox",
-      "GTA 6 Tamil PC",
-      "GTA 6 Tamil leak",
-      "GTA 6 Tamil tips",
-      "GTA 6 Tamil secrets",
-      "GTA 6 Tamil",
+      "gta 6 tamil",
+      "gta 6",
+      "gta 6 jason lucia",
+      "gta 6 characters tamil",
+      "gta 6 vs gta 5 tamil",
+      "gta 6 story tamil",
+      "gta 6 duo system",
+      "gta 6 vice city tamil",
+      "rockstar games tamil",
+      "tamil gaming",
+      "gta tamil",
+      "gta 6 news tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 updates tamil",
+      "gta 6 lucia tamil",
+      "jason and lucia tamil",
+      "gta 5 tamil",
       "GTA VI"
     ]
   }

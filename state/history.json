@@ -671,6 +671,18 @@
       "duration": 448.6,
       "published_at": "2026-12-08T23:57:40.694189+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261209-012150-short",
+      "video_id": null,
+      "title": "GTA 6-ல Duo Characters மாஸா? GTA 5 விட Best-ஆ? #Shorts",
+      "format": "short",
+      "pillar": "comparison",
+      "topic": "Jason & Lucia Duo vs Past GTA Leads",
+      "hook": "GTA 6-ல Jason மற்றும் Lucia-ன்னு ரெண்டே main characters தான்... இந்த duo system பழைய GTA games-ஐ விட மாஸா?",
+      "duration": 47.5,
+      "published_at": "2026-12-09T01:28:52.795651+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -778,7 +790,8 @@
     "fffdfd2f6fed",
     "296210dcbc77",
     "131616ef9c39",
-    "41a75e600096"
+    "41a75e600096",
+    "81c4d7f14cf8"
   ],
   "breaking_days": {
     "2026-11-18": 1,
