@@ -707,6 +707,18 @@
       "duration": 56.6,
       "published_at": "2026-12-09T20:59:17.258150+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261210-055040-short",
+      "video_id": null,
+      "title": "GTA 6 Online 2027 வரை வராதா? Shocking News! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Online Mode Delayed to Summer 2027 Reports",
+      "hook": "GTA 6 Online சீக்கிரம் வரும்னு வெயிட் பண்ணிட்டு இருக்கீங்களா? உங்களுக்கு ஒரு பெரிய அதிர்ச்சி news!",
+      "duration": 44.9,
+      "published_at": "2026-12-10T05:55:41.267135+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -819,7 +831,9 @@
     "2e537797caf0",
     "5809361d2241",
     "a904e820c360",
-    "fd893b694147"
+    "fd893b694147",
+    "66e7f437ca82",
+    "50804bbd626a"
   ],
   "breaking_days": {
     "2026-11-18": 1,

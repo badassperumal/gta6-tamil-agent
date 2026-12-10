@@ -1,104 +1,108 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 Update 930.087.001 patch details",
-    "story_key": "a904e820c360",
-    "angle": "Quick breakdown of GTA 6's new December 8 update (version 930.087.001) addressing post-launch bug fixes.",
-    "working_title": "GTA 6 New Update 930.087.001 ரிலீஸ்! என்னென்ன மாற்றங்கள்? 😱 #Shorts",
-    "hook_line": "நண்பா, GTA 6-க்கு Rockstar Games ஒரு புது Update 930.087.001 இறக்கியிருக்காங்க!",
+    "topic": "GTA 6 Online Mode Delayed to Summer 2027 Reports",
+    "story_key": "66e7f437ca82",
+    "angle": "Industry reports from Kotaku and Mashable reveal that GTA 6 Online mode might not launch until Summer 2027 or later.",
+    "working_title": "GTA 6 Online 2027 வரை வராதா? Kotaku அதிர்ச்சி தகவல்! | Tamil #Shorts",
+    "hook_line": "GTA 6 Online சீக்கிரம் வரும்னு எதிர்பார்த்தா, Summer 2027 வரை வெயிட் பண்ணனுமா?",
     "footage_tags": [
-      "gta 6 gameplay patch",
-      "rockstar games update screen",
-      "vice city gameplay ps5",
-      "gta 6 bug fix"
+      "GTA 6 gameplay",
+      "GTA Online multiplayer",
+      "Vice City night drive",
+      "Kotaku report headline",
+      "Rockstar Games logo"
     ],
     "facts": [
-      "Rockstar Games rolled out GTA 6 Update 930.087.001 on December 8.",
-      "The update delivers critical bug fixes and stability improvements following launch."
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "Industry reports from Kotaku and Mashable indicate that the GTA 6 online mode might not arrive until summer 2027 or later."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVWNmU1VGZl9lTEplVDNCM0RhRlJBTWEyREFOSWFTa3NFaWFCNDFlcXpHNlBxWEk1REpTQ29nNF9VVHdaUThXOEFsNjdoU0RKNjE3LS0wbi10eGc3Z1hNN1NsTUNqVUNHMlBQNWh6SDFBZnRDcFJoaDVKSQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenFhRHl0dkRiVUlpLW9YSDduZzJjMUdsSmFCeUtwckZNMk5HMnBhLXczU1VyVDJnOTdRSUJzZlpMeGtTdWFXdXJUMzVTZGhoYmhPWjNId0VXUUtNQ01KLWFxb044dXRpQXZUekhSUWRYblhTNi1xVEZRVWd3N0F1bGlaNzN3Y3hxY1JZN2NaUUtscDhkOUh2Q0NYSUxOS0VPdnJnd1VvYk12eXR5dEtIdlRRVFlZTjRXeUE?oc=5",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVZrNmZmTDY5YlVfb0JlRzBCdU1PQXRDX0h6bzkyU2stb0Q5ckVMdmlIS29hSU9VNG1jMUwxdDd5Mll2S2NQcTRoS21scmdOMktoS1NObVlESmsxd01PeF9PX2l4R3RoalltbW5IaEVUQUZmUnlXdDlMaHd4eEN2QmRvc1JyZFoxUmJYZVR4dk84RFU1N2NuWjZrVEdLQQ?oc=5"
     ],
-    "why": "Breaking news post-launch patch alerts drive high immediate CTR and replay rate among active PS5/Xbox GTA 6 players.",
+    "why": "Kotaku and Mashable reports of a massive delay for GTA 6 Online to mid-2027 create immediate watch time and debate among Tamil players currently exploring Leonida.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "நண்பா, GTA 6 விளையாடுறீங்களா? நேத்து Rockstar Games திடீர்னு ஒரு புது update இறக்கியிருக்காங்க!",
-        "visual": "gta 6 logo gameplay",
-        "onscreen": "NEW UPDATE!",
+        "narration": "GTA 6 Online சீக்கிரம் வரும்னு வெயிட் பண்ணிட்டு இருக்கீங்களா? உங்களுக்கு ஒரு பெரிய அதிர்ச்சி news!",
+        "visual": "gta online loading",
+        "onscreen": "ONLINE DELAYED?",
         "start": 0.0,
-        "end": 7.642
+        "end": 7.402
       },
       {
-        "narration": "ஆமா, December 8 அன்னைக்கு Update version 930.087.001 console players-க்கு official-ஆ roll out ஆகியிருக்கு.",
-        "visual": "console update download",
-        "onscreen": "VERSION 930.087.001",
-        "start": 7.642,
-        "end": 17.516
+        "narration": "GTA 6 கடந்த November 19-ல PS5 மற்றும் Xbox Series X|S-க்கு release ஆகி கலக்கிட்டு இருக்கு.",
+        "visual": "vice city gameplay",
+        "onscreen": "PS5 XBOX SERIES",
+        "start": 7.402,
+        "end": 15.476
       },
       {
-        "narration": "நவம்பர் 19 launch ஆனதுல இருந்து கேம்ல வந்த சில critical bugs மற்றும் performance issues-ஐ பிக்ஸ் பண்ண தான் இந்த update.",
-        "visual": "vice city gameplay glitch",
-        "onscreen": "CRITICAL BUG FIXES",
-        "start": 17.516,
-        "end": 25.206
+        "narration": "Story mode-ஐ முடிச்சுட்டு எல்லாரும் Online mode-க்காகத்தான் ஆவலா காத்துட்டு இருக்கோம்.",
+        "visual": "jason lucia action",
+        "onscreen": "WAITING FOR ONLINE",
+        "start": 15.476,
+        "end": 20.454
       },
       {
-        "narration": "முக்கியமா கேம் stability improve பண்ணி, mission விளையாடும்போது crash ஆகாம இருக்க Rockstar Games இத ரெடி பண்ணியிருக்காங்க.",
-        "visual": "car chase night",
-        "onscreen": "STABILITY IMPROVEMENTS",
-        "start": 25.206,
-        "end": 33.256
+        "narration": "ஆனா இப்போ Kotaku மற்றும் Mashable வெளியிட்ட reports படி, Online mode வர லேட் ஆகுமாம்!",
+        "visual": "news article headline",
+        "onscreen": "KOTAKU REPORTS",
+        "start": 20.454,
+        "end": 26.488
       },
       {
-        "narration": "நம்ம PS5 மற்றும் Xbox Series X|S console-ல Leonida map-ல இருக்குற Vice City-ல frame drops இல்லாம smooth-ஆ கேம் ரன் ஆகும்.",
-        "visual": "vice city beach drive",
-        "onscreen": "SMOOTH PERFORMANCE",
-        "start": 33.256,
-        "end": 41.306
+        "narration": "GTA 6 Online mode Summer 2027 அல்லது அதுக்கு அப்புறம்தான் launch ஆகும்னு சொல்றாங்க.",
+        "visual": "vice city sunset",
+        "onscreen": "SUMMER 2027",
+        "start": 26.488,
+        "end": 33.53
       },
       {
-        "narration": "Jason மற்றும் Lucia வெச்சு கதைய என்ஜாய் பண்றதுக்கு முன்னாடி, உங்க console-ல இந்த patch-ஐ உடனே update பண்ணிடுங்க!",
-        "visual": "jason lucia cinematic",
-        "onscreen": "UPDATE NOW!",
-        "start": 41.306,
-        "end": 48.276
+        "narration": "Rockstar இன்னும் officially confirm பண்ணல, ஆனாலும் இது gamers-க்கு ஒரு ஏமாற்றம்தான்.",
+        "visual": "rockstar games logo",
+        "onscreen": "NOT CONFIRMED",
+        "start": 33.53,
+        "end": 39.204
       },
       {
-        "narration": "உங்க கேம்ல bugs fix ஆச்சான்னு கமெண்ட்ல சொல்லுங்க. Subscribe பண்ணுங்க! நண்பா, GTA 6 விளையாடுறீங்களா?",
-        "visual": "gta 6 title screen",
-        "onscreen": "SUBSCRIBE",
-        "start": 48.276,
-        "end": 56.566
+        "narration": "2027 வரை Story mode-லையே சுத்த போறீங்களா? Subscribe பண்ணுங்க!",
+        "visual": "car cruising night",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 39.204,
+        "end": 44.854
       }
     ],
-    "thumbnail_text": "NEW GTA 6 UPDATE",
-    "end_question": "உங்க console-ல Update 930.087.001 டவுன்லோட் பண்ணிட்டீங்களா, நண்பா?",
-    "word_count": 105
+    "thumbnail_text": "ONLINE DELAYED 2027?",
+    "end_question": "GTA 6 Online-க்காக 2027 வரை வெயிட் பண்ணுவீங்களா மக்களே?",
+    "word_count": 79
   },
   "meta": {
-    "title": "GTA 6 New Update வந்தாச்சு! | Tamil #Shorts",
-    "description": "Rockstar Games திடீர்னு ஒரு புது update இறக்கியிருக்காங்க! console players-க்கு official-ஆ இந்த patch roll out ஆகியிருக்கு.\n\nGTA 6 game-ல வந்த critical bugs மற்றும் performance issues-ஐ பிக்ஸ் பண்ண தான் இந்த update. முக்கியமா game stability improve பண்ணி, mission விளையாடும்போது crash ஆகாம இருக்க Rockstar Games இத ரெடி பண்ணியிருக்காங்க. Vice City-ல frame drops இல்லாம smooth-ஆ கேம் ரன் ஆகும். உடனே update பண்ணிடுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்க console-ல Update 930.087.001 டவுன்லோட் பண்ணிட்டீங்களா, நண்பா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Online 2027 வரை வராதா? Shocking News! #Shorts",
+    "description": "GTA 6 Online release date delayed to 2027? Shocking update for GTA 6 Tamil gamers!\nKotaku and Mashable report unexpected news about GTA 6 Online mode.\n\nGTA 6 Online mode Summer 2027 அல்லது அதற்குப் பிறகுதான் வரும் என்று புதிய அறிக்கைகள் தெரிவிக்கின்றன.\nStory mode முடித்துவிட்டு Online-க்காக ஆவலுடன் காத்திருந்த ரசிகர்களுக்கு இது பெரும் ஏமாற்றமாக அமைந்துள்ளது.\nRockstar Games இன்னும் அதிகாரப்பூர்வமாக உறுதிப்படுத்தவில்லை என்றாலும் எதிர்பார்ப்பு நீடிக்கிறது.\nGTA 6 பற்றிய உடனுக்குடனான தமிழ் அப்டேட்டுகளுக்கு இப்போதே Subscribe செய்யுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 Online-க்காக 2027 வரை வெயிட் பண்ணுவீங்களா மக்களே?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 update tamil",
+      "gta 6",
+      "gta 6 online tamil",
+      "gta 6 online release date",
+      "gta 6 online delayed",
       "gta 6 news tamil",
-      "gta 6 shorts tamil",
-      "gta 6 new patch tamil",
-      "gta 6 gameplay tamil",
-      "gta six tamil",
-      "gta 6 bugs fix tamil",
-      "rockstar games tamil",
-      "gta 6 ps5 tamil",
-      "gta 6 xbox tamil",
+      "gta 6 update tamil",
+      "gta tamil",
       "tamil gaming",
-      "gta 6 tamil channel",
-      "gta 6 vice city tamil",
-      "gta 6 jason lucia tamil",
-      "GTA 6",
+      "gta 6 leaks tamil",
+      "gta vi tamil",
+      "gta 6 online 2027",
+      "gta 6 gameplay tamil",
+      "rockstar games tamil",
+      "gta 6 tamil shorts",
+      "gaming shorts tamil",
+      "tamil gaming channel",
+      "gta 6 tamil news",
       "GTA VI"
     ]
   }
