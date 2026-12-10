@@ -719,6 +719,18 @@
       "duration": 44.9,
       "published_at": "2026-12-10T05:55:41.267135+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261210-093319-short",
+      "video_id": null,
+      "title": "GTA 6 Online Delayed? ஷாக்கிங் நியூஸ் தமிழில் #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Online release timing reports",
+      "hook": "GTA 6 வந்துடுச்சு, ஆனா Online எப்போ தெரியுமா? செம ஷாக்கிங் நியூஸ்!",
+      "duration": 47.2,
+      "published_at": "2026-12-10T09:34:45.900808+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -833,7 +845,9 @@
     "a904e820c360",
     "fd893b694147",
     "66e7f437ca82",
-    "50804bbd626a"
+    "50804bbd626a",
+    "94acd6a4c654",
+    "5731f7676012"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -852,6 +866,7 @@
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 1
   }
 }

@@ -1,109 +1,105 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 Online Mode Delayed to Summer 2027 Reports",
-    "story_key": "66e7f437ca82",
-    "angle": "Industry reports from Kotaku and Mashable reveal that GTA 6 Online mode might not launch until Summer 2027 or later.",
-    "working_title": "GTA 6 Online 2027 வரை வராதா? Kotaku அதிர்ச்சி தகவல்! | Tamil #Shorts",
-    "hook_line": "GTA 6 Online சீக்கிரம் வரும்னு எதிர்பார்த்தா, Summer 2027 வரை வெயிட் பண்ணனுமா?",
+    "topic": "GTA 6 Online release timing reports",
+    "story_key": "94acd6a4c654",
+    "angle": "Discussing the latest reports indicating that GTA 6 Online is still months away as Rockstar takes its time with development.",
+    "working_title": "GTA 6 Online வருவதற்கு இன்னும் பல மாதங்களா? 😱 Tamil #Shorts",
+    "hook_line": "GTA 6 வந்துடுச்சு, ஆனா Online எப்போ தெரியுமா? செம ஷாக்கிங் நியூஸ்!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "GTA Online multiplayer",
-      "Vice City night drive",
-      "Kotaku report headline",
-      "Rockstar Games logo"
+      "gta 6 online",
+      "vice city",
+      "rockstar games",
+      "ps5 gameplay"
     ],
     "facts": [
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "Industry reports from Kotaku and Mashable indicate that the GTA 6 online mode might not arrive until summer 2027 or later."
+      "GTA 6 Online is reportedly months away as Rockstar feels no need to rush."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenFhRHl0dkRiVUlpLW9YSDduZzJjMUdsSmFCeUtwckZNMk5HMnBhLXczU1VyVDJnOTdRSUJzZlpMeGtTdWFXdXJUMzVTZGhoYmhPWjNId0VXUUtNQ01KLWFxb044dXRpQXZUekhSUWRYblhTNi1xVEZRVWd3N0F1bGlaNzN3Y3hxY1JZN2NaUUtscDhkOUh2Q0NYSUxOS0VPdnJnd1VvYk12eXR5dEtIdlRRVFlZTjRXeUE?oc=5",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVZrNmZmTDY5YlVfb0JlRzBCdU1PQXRDX0h6bzkyU2stb0Q5ckVMdmlIS29hSU9VNG1jMUwxdDd5Mll2S2NQcTRoS21scmdOMktoS1NObVlESmsxd01PeF9PX2l4R3RoalltbW5IaEVUQUZmUnlXdDlMaHd4eEN2QmRvc1JyZFoxUmJYZVR4dk84RFU1N2NuWjZrVEdLQQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zN0xSbEdwdUtrZ0pKNFlmbDNBRGhzLWFXZFhaZlhJeTRlRmVOLWc2NjdnLUg3eGZ4RVN4QTJLQWdEaTJRNWpuRzJySjU2c1ZhdzFibUJ4ekZnWnhxWUpvZnZaZkJQblQwZ2c?oc=5"
     ],
-    "why": "Kotaku and Mashable reports of a massive delay for GTA 6 Online to mid-2027 create immediate watch time and debate among Tamil players currently exploring Leonida.",
+    "why": "Addresses recent trending news about GTA 6 Online timing with high search intent for Tamil gamers curious about multiplayer status.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 Online சீக்கிரம் வரும்னு வெயிட் பண்ணிட்டு இருக்கீங்களா? உங்களுக்கு ஒரு பெரிய அதிர்ச்சி news!",
-        "visual": "gta online loading",
-        "onscreen": "ONLINE DELAYED?",
+        "narration": "GTA 6 வந்துடுச்சு, ஆனா Online எப்போ தெரியுமா? செம ஷாக்கிங் நியூஸ்!",
+        "visual": "vice city neon night street",
+        "onscreen": "GTA 6 Online Delay?",
         "start": 0.0,
-        "end": 7.402
+        "end": 6.154
       },
       {
-        "narration": "GTA 6 கடந்த November 19-ல PS5 மற்றும் Xbox Series X|S-க்கு release ஆகி கலக்கிட்டு இருக்கு.",
-        "visual": "vice city gameplay",
-        "onscreen": "PS5 XBOX SERIES",
-        "start": 7.402,
-        "end": 15.476
+        "narration": "Rockstar Games-ல இருந்து வந்த லேட்டஸ்ட் reports படி, GTA 6 main game release ஆன உடனே Online mode உடனே வரமாட்டாங்களாம்!",
+        "visual": "rockstar games logo animation",
+        "onscreen": "Months Away",
+        "start": 6.154,
+        "end": 14.42
       },
       {
-        "narration": "Story mode-ஐ முடிச்சுட்டு எல்லாரும் Online mode-க்காகத்தான் ஆவலா காத்துட்டு இருக்கோம்.",
-        "visual": "jason lucia action",
-        "onscreen": "WAITING FOR ONLINE",
-        "start": 15.476,
-        "end": 20.454
+        "narration": "Jason மற்றும் Lucia வோட Leonida map-ல story-யை ஃபுல்லா என்ஜாய் பண்ணுறதுக்கு இன்னும் பல மாதங்கள் காத்திருக்க வேண்டியிருக்கும்னு சொல்ல வராங்க.",
+        "visual": "jason and lucia car ride",
+        "onscreen": "Leonida Exploration",
+        "start": 14.42,
+        "end": 22.878
       },
       {
-        "narration": "ஆனா இப்போ Kotaku மற்றும் Mashable வெளியிட்ட reports படி, Online mode வர லேட் ஆகுமாம்!",
-        "visual": "news article headline",
-        "onscreen": "KOTAKU REPORTS",
-        "start": 20.454,
-        "end": 26.488
+        "narration": "ஏன்னா Rockstar எந்த ஒரு rush-ம் இல்லாம, GTA 6 Online-ஐ வேற லெவல்ல பெர்ஃபெக்ட்டா கொண்டு வரதுக்காக பொறுமையா ஒர்க் பண்ணிட்டு இருக்காங்கலாம்.",
+        "visual": "gta online multiplayer action",
+        "onscreen": "No Rush",
+        "start": 22.878,
+        "end": 31.912
       },
       {
-        "narration": "GTA 6 Online mode Summer 2027 அல்லது அதுக்கு அப்புறம்தான் launch ஆகும்னு சொல்றாங்க.",
-        "visual": "vice city sunset",
-        "onscreen": "SUMMER 2027",
-        "start": 26.488,
-        "end": 33.53
+        "narration": "ஆனா இது இப்போதைக்கு ஒரு theory மற்றும் report தான், official confirmation இன்னும் வரல.",
+        "visual": "vice city beach sunny day",
+        "onscreen": "Just A Report",
+        "start": 31.912,
+        "end": 37.85
       },
       {
-        "narration": "Rockstar இன்னும் officially confirm பண்ணல, ஆனாலும் இது gamers-க்கு ஒரு ஏமாற்றம்தான்.",
-        "visual": "rockstar games logo",
-        "onscreen": "NOT CONFIRMED",
-        "start": 33.53,
-        "end": 39.204
+        "narration": "உங்களுக்கு Story mode முக்கியமா இல்ல Online mode-ஆ? கமெண்ட்ல சொல்லுங்க.",
+        "visual": "playstation 5 controller close up",
+        "onscreen": "What You Want?",
+        "start": 37.85,
+        "end": 43.02
       },
       {
-        "narration": "2027 வரை Story mode-லையே சுத்த போறீங்களா? Subscribe பண்ணுங்க!",
-        "visual": "car cruising night",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 39.204,
-        "end": 44.854
+        "narration": "இந்த மாதிரி செம அப்டேட்ஸ்க்கு மிஸ் பண்ணாம Subscribe பண்ணுங்க.",
+        "visual": "gaming setup neon lights",
+        "onscreen": "Subscribe Now",
+        "start": 43.02,
+        "end": 47.158
       }
     ],
-    "thumbnail_text": "ONLINE DELAYED 2027?",
-    "end_question": "GTA 6 Online-க்காக 2027 வரை வெயிட் பண்ணுவீங்களா மக்களே?",
-    "word_count": 79
+    "thumbnail_text": "GTA 6 ONLINE DELAYED?",
+    "end_question": "உங்களுக்கு Story mode பிடிக்குமா இல்லை Online mode பிடிக்குமா?",
+    "word_count": 92
   },
   "meta": {
-    "title": "GTA 6 Online 2027 வரை வராதா? Shocking News! #Shorts",
-    "description": "GTA 6 Online release date delayed to 2027? Shocking update for GTA 6 Tamil gamers!\nKotaku and Mashable report unexpected news about GTA 6 Online mode.\n\nGTA 6 Online mode Summer 2027 அல்லது அதற்குப் பிறகுதான் வரும் என்று புதிய அறிக்கைகள் தெரிவிக்கின்றன.\nStory mode முடித்துவிட்டு Online-க்காக ஆவலுடன் காத்திருந்த ரசிகர்களுக்கு இது பெரும் ஏமாற்றமாக அமைந்துள்ளது.\nRockstar Games இன்னும் அதிகாரப்பூர்வமாக உறுதிப்படுத்தவில்லை என்றாலும் எதிர்பார்ப்பு நீடிக்கிறது.\nGTA 6 பற்றிய உடனுக்குடனான தமிழ் அப்டேட்டுகளுக்கு இப்போதே Subscribe செய்யுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 Online-க்காக 2027 வரை வெயிட் பண்ணுவீங்களா மக்களே?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Online Delayed? ஷாக்கிங் நியூஸ் தமிழில் #Shorts",
+    "description": "GTA 6 ரிலீஸ் ஆன உடனே Online mode வருமா? லேட்டஸ்ட் reports சொல்லும் அதிர்ச்சி தகவல்.\n\nRockstar Games-ன் GTA 6 ரிலீஸ் மற்றும் Online mode தாமதம் குறித்த லேட்டஸ்ட் அப்டேட்டை இந்த ஷார்ட்ஸில் தமிழில் பார்க்கலாம். Jason மற்றும் Lucia வோட Leonida map-ஐ என்ஜாய் செய்ய காத்திருக்க வேண்டுமா? தெரிந்து கொள்ள உடனே பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு Story mode பிடிக்குமா இல்லை Online mode பிடிக்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6",
       "gta 6 online tamil",
-      "gta 6 online release date",
-      "gta 6 online delayed",
       "gta 6 news tamil",
-      "gta 6 update tamil",
-      "gta tamil",
-      "tamil gaming",
-      "gta 6 leaks tamil",
-      "gta vi tamil",
-      "gta 6 online 2027",
-      "gta 6 gameplay tamil",
+      "gta 6 updates tamil",
       "rockstar games tamil",
-      "gta 6 tamil shorts",
-      "gaming shorts tamil",
+      "gta 6 release date tamil",
+      "gta 6 story mode tamil",
+      "gta 6 tamil gaming",
+      "gta 6 shorts tamil",
+      "gta vi tamil",
+      "ஜிடிஏ 6",
+      "gta 6 leak tamil",
+      "gta 6 trailer tamil",
+      "gta 6 gameplay tamil",
       "tamil gaming channel",
-      "gta 6 tamil news",
-      "GTA VI"
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
