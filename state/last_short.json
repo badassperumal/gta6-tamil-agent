@@ -1,102 +1,95 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 Online release timing reports",
-    "story_key": "94acd6a4c654",
-    "angle": "Discussing the latest reports indicating that GTA 6 Online is still months away as Rockstar takes its time with development.",
-    "working_title": "GTA 6 Online வருவதற்கு இன்னும் பல மாதங்களா? 😱 Tamil #Shorts",
-    "hook_line": "GTA 6 வந்துடுச்சு, ஆனா Online எப்போ தெரியுமா? செம ஷாக்கிங் நியூஸ்!",
+    "pillar": "tips",
+    "topic": "GTA 6 money glitch patch update",
+    "story_key": "11a74575e043",
+    "angle": "Discussing the latest patch that removed the popular infinite money glitch in Tamil",
+    "working_title": "GTA 6 Money Glitch-ஐ தூக்கிய Rockstar! 💸 அதிர்ச்சி அப்டேட் Tamil #Shorts",
+    "hook_line": "டிரில்லியன் கணக்கில் பணம் சம்பாதித்த அந்த சூப்பர் மணி கிளிச்சை ராக்ஸ்டார் அதிரடியா நீக்கியாச்சு!",
     "footage_tags": [
-      "gta 6 online",
-      "vice city",
-      "rockstar games",
-      "ps5 gameplay"
+      "gta 6 gameplay",
+      "lucia money",
+      "patch update",
+      "vice city streets"
     ],
     "facts": [
-      "GTA 6 Online is reportedly months away as Rockstar feels no need to rush."
+      "GTA 6 patch removes popular infinite money glitch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zN0xSbEdwdUtrZ0pKNFlmbDNBRGhzLWFXZFhaZlhJeTRlRmVOLWc2NjdnLUg3eGZ4RVN4QTJLQWdEaTJRNWpuRzJySjU2c1ZhdzFibUJ4ekZnWnhxWUpvZnZaZkJQblQwZ2c?oc=5"
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWktqaS0tOUh0T3pHRDN0TjI1WWcteWhOUm41UERMZ3pUcklGVk5acGZKdUQ5cVFRVjZoaU1lX1Jmbk1PdExWNmZSLUFrS3k1V01WTXVNUDVzVHk1VEZWNTNBOVB6Y2RTblVacG5vVFlia2g2NzN1UEtKTjY1UHRRT1hUaThkenhkLXBhbzB3Y3NDcW1Oai1rcw?oc=5"
     ],
-    "why": "Addresses recent trending news about GTA 6 Online timing with high search intent for Tamil gamers curious about multiplayer status.",
+    "why": "Focuses on a hot-button trending tips/patch story about money glitches being patched, matching audience interest in game economy and updates.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 வந்துடுச்சு, ஆனா Online எப்போ தெரியுமா? செம ஷாக்கிங் நியூஸ்!",
-        "visual": "vice city neon night street",
-        "onscreen": "GTA 6 Online Delay?",
+        "narration": "மக்களே, GTA 6 ல அந்த பாப்புலர் ஆன இன்ஃபினிட் மணி கிளிச்சை இன்னைக்கு ராக்ஸ்டார் அதிரடியா பேட்ச் பண்ணி தூக்கியாச்சு!",
+        "visual": "vice city streets day",
+        "onscreen": "Money Glitch Patched!",
         "start": 0.0,
-        "end": 6.154
+        "end": 8.338
       },
       {
-        "narration": "Rockstar Games-ல இருந்து வந்த லேட்டஸ்ட் reports படி, GTA 6 main game release ஆன உடனே Online mode உடனே வரமாட்டாங்களாம்!",
+        "narration": "Jason மற்றும் Lucia வச்சு ஈஸியா லெவல் அப் பண்ணி কোটি கோடியா சேர்த்தது எல்லாமே இப்போ வேஸ்ட் தான்.",
+        "visual": "jason and lucia car",
+        "onscreen": "All Gone!",
+        "start": 8.338,
+        "end": 14.492
+      },
+      {
+        "narration": "புதிய update வந்ததுல இருந்து, அந்த லெஜெண்டரி மணி ட்ரிக் ஒர்க் ஆகலன்னு ப்ளேயர்ஸ் ஃபீல் பண்றாங்க.",
+        "visual": "leonida map overview",
+        "onscreen": "Update Live",
+        "start": 14.492,
+        "end": 20.91
+      },
+      {
+        "narration": "இது ஒரு செம சர்ப்ரைஸ் மூவ்னு தான் சொல்லணும், ஏன்னா இவ்வளவு சீக்கிரம் fix பண்ணுவாங்கன்னு யாரும் எதிர்பார்க்கல.",
         "visual": "rockstar games logo animation",
-        "onscreen": "Months Away",
-        "start": 6.154,
-        "end": 14.42
+        "onscreen": "Surprise Move!",
+        "start": 20.91,
+        "end": 28.12
       },
       {
-        "narration": "Jason மற்றும் Lucia வோட Leonida map-ல story-யை ஃபுல்லா என்ஜாய் பண்ணுறதுக்கு இன்னும் பல மாதங்கள் காத்திருக்க வேண்டியிருக்கும்னு சொல்ல வராங்க.",
-        "visual": "jason and lucia car ride",
-        "onscreen": "Leonida Exploration",
-        "start": 14.42,
-        "end": 22.878
+        "narration": "இனிமே உண்மையான mission பண்ணிதான் கரன்சி சம்பாதிக்கணும் போல!",
+        "visual": "police chase night",
+        "onscreen": "Do Missions",
+        "start": 28.12,
+        "end": 32.258
       },
       {
-        "narration": "ஏன்னா Rockstar எந்த ஒரு rush-ம் இல்லாம, GTA 6 Online-ஐ வேற லெவல்ல பெர்ஃபெக்ட்டா கொண்டு வரதுக்காக பொறுமையா ஒர்க் பண்ணிட்டு இருக்காங்கலாம்.",
-        "visual": "gta online multiplayer action",
-        "onscreen": "No Rush",
-        "start": 22.878,
-        "end": 31.912
-      },
-      {
-        "narration": "ஆனா இது இப்போதைக்கு ஒரு theory மற்றும் report தான், official confirmation இன்னும் வரல.",
-        "visual": "vice city beach sunny day",
-        "onscreen": "Just A Report",
-        "start": 31.912,
-        "end": 37.85
-      },
-      {
-        "narration": "உங்களுக்கு Story mode முக்கியமா இல்ல Online mode-ஆ? கமெண்ட்ல சொல்லுங்க.",
-        "visual": "playstation 5 controller close up",
-        "onscreen": "What You Want?",
-        "start": 37.85,
-        "end": 43.02
-      },
-      {
-        "narration": "இந்த மாதிரி செம அப்டேட்ஸ்க்கு மிஸ் பண்ணாம Subscribe பண்ணுங்க.",
-        "visual": "gaming setup neon lights",
+        "narration": "சரி, நீங்க இந்த கிளிச்சை ட்ரை பண்ணிங்களா இல்லையான்னு கமெண்ட்ல சொல்லுங்க, அப்புறம் மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "ps5 controller gaming",
         "onscreen": "Subscribe Now",
-        "start": 43.02,
-        "end": 47.158
+        "start": 32.258,
+        "end": 39.972
       }
     ],
-    "thumbnail_text": "GTA 6 ONLINE DELAYED?",
-    "end_question": "உங்களுக்கு Story mode பிடிக்குமா இல்லை Online mode பிடிக்குமா?",
-    "word_count": 92
+    "thumbnail_text": "MONEY GLITCH PATCHED!",
+    "end_question": "இந்த மணி கிளிச்சை நீங்க யூஸ் பண்ணிங்களா?",
+    "word_count": 78
   },
   "meta": {
-    "title": "GTA 6 Online Delayed? ஷாக்கிங் நியூஸ் தமிழில் #Shorts",
-    "description": "GTA 6 ரிலீஸ் ஆன உடனே Online mode வருமா? லேட்டஸ்ட் reports சொல்லும் அதிர்ச்சி தகவல்.\n\nRockstar Games-ன் GTA 6 ரிலீஸ் மற்றும் Online mode தாமதம் குறித்த லேட்டஸ்ட் அப்டேட்டை இந்த ஷார்ட்ஸில் தமிழில் பார்க்கலாம். Jason மற்றும் Lucia வோட Leonida map-ஐ என்ஜாய் செய்ய காத்திருக்க வேண்டுமா? தெரிந்து கொள்ள உடனே பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு Story mode பிடிக்குமா இல்லை Online mode பிடிக்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Money Glitch Patched! 🔴 அதிர்ச்சி தகவல் #Shorts",
+    "description": "GTA 6 ல இன்ஃபினிட் மணி கிளிச்சை ராக்ஸ்டார் அதிரடியா பேட்ச் பண்ணி தூக்கியாச்சு!\n\nமக்களே, GTA 6-ல Jason மற்றும் Lucia வச்சு ஈஸியா கோடிக்கணக்கில் பணம் சேர்த்த மணி கிளிச் இப்போ முழுசா வேலை செய்யல. ராக்ஸ்டார் கம்பெனி இத சடன் ஆப்ரேஷன் பண்ணி பிளாக் பண்ணிட்டாங்க. இனிமே உண்மையான மிஷன்ஸ் பண்ணிதான் மணி சம்பாதிக்கணும். இந்த மணி ட்ரிக் ஒர்க் ஆகலன்னு ப்ளேயர்ஸ் ரொம்ப ஃபீல் பண்றாங்க.\n\nஇந்த அப்டேட் பத்தி நீங்க என்ன நினைக்கிறீங்கனு கமெண்ட் பண்ணுங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த மணி கிளிச்சை நீங்க யூஸ் பண்ணிங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 online tamil",
-      "gta 6 news tamil",
-      "gta 6 updates tamil",
-      "rockstar games tamil",
-      "gta 6 release date tamil",
-      "gta 6 story mode tamil",
-      "gta 6 tamil gaming",
-      "gta 6 shorts tamil",
-      "gta vi tamil",
-      "ஜிடிஏ 6",
-      "gta 6 leak tamil",
-      "gta 6 trailer tamil",
-      "gta 6 gameplay tamil",
-      "tamil gaming channel",
+      "GTA 6 Tamil",
+      "GTA 6 money glitch tamil",
+      "GTA 6 patch update tamil",
+      "GTA 6 news tamil",
+      "GTA 6 gameplay tamil",
+      "GTA 6 tips tamil",
+      "GTA 6 secrets in tamil",
+      "GTA 6 money trick tamil",
+      "GTA 6 Tamil gaming",
+      "Rockstar games tamil",
+      "GTA 6 leaks tamil",
+      "GTA 6 update tamil",
+      "GTA 6 shorts tamil",
+      "Tamil gaming channel",
+      "GTA 6 tamil gameplay",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"

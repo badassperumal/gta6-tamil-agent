@@ -731,6 +731,18 @@
       "duration": 47.2,
       "published_at": "2026-12-10T09:34:45.900808+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261210-211418-short",
+      "video_id": null,
+      "title": "GTA 6 Money Glitch Patched! 🔴 அதிர்ச்சி தகவல் #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "GTA 6 money glitch patch update",
+      "hook": "மக்களே, GTA 6 ல அந்த பாப்புலர் ஆன இன்ஃபினிட் மணி கிளிச்சை இன்னைக்கு ராக்ஸ்டார் அதிரடியா பேட்ச் பண்ணி தூக்கியாச்சு!",
+      "duration": 40.0,
+      "published_at": "2026-12-10T21:15:44.270458+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -847,7 +859,9 @@
     "66e7f437ca82",
     "50804bbd626a",
     "94acd6a4c654",
-    "5731f7676012"
+    "5731f7676012",
+    "11a74575e043",
+    "61732da2d1cf"
   ],
   "breaking_days": {
     "2026-11-18": 1,
