@@ -1,105 +1,108 @@
 {
   "plan": {
-    "pillar": "secrets",
-    "topic": "GTA 6 map construction sites mystery",
-    "story_key": "898b57e456c9",
-    "angle": "Community theory exploring why Rockstar filled the GTA 6 Leonida map with numerous active construction sites and what it could mean for the game's future.",
-    "working_title": "GTA 6 Map-ல இத்தனை Construction Sites-ஆ? Rockstar ரகசியம்! #Shorts",
-    "hook_line": "GTA 6 மேப் முழுக்க ஏகப்பட்ட Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்க?",
+    "pillar": "tips",
+    "topic": "Unlock DSLR Camera in GTA 6",
+    "story_key": "8a1d0ec751eb",
+    "angle": "Quick gameplay tip revealing that players can officially obtain and use a DSLR camera in-game across Leonida.",
+    "working_title": "GTA 6-ல DSLR Camera எடுக்க முடியுமா? 📸 Secret Tip Tamil #Shorts",
+    "hook_line": "GTA 6-ல சும்மா போன் கேமரா மட்டும் இல்ல பாஸ், நிஜமாவே ஒரு DSLR Camera எடுக்கலாம்!",
     "footage_tags": [
-      "gta 6 construction site",
-      "vice city cranes gameplay",
-      "leonida map exploration",
-      "gta 6 building under construction"
+      "GTA 6 gameplay",
+      "Leonida photo mode",
+      "DSLR camera feature",
+      "Jason Lucia photography",
+      "Vice City exploration"
     ],
     "facts": [
-      "GTA 6's map is filled with construction sites, leading players and reports to question what Rockstar is planning."
+      "GTA 6 players can officially get a DSLR camera in-game.",
+      "The game is set in the state of Leonida, which includes Vice City.",
+      "The two main characters are Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xbWRhZmNsMG14SE5CbnlzS0VYdE14NUswSG5yMkNCREFZRW56Nks0VVc1YXNSdGJ3bWoxeTY4cEV1akpPMWpyMFdSamdWeWVCZlZsdnBTV3hRYVpzTG1pUklSVVQ5Zkl5cnZlWHJFMk9nS2RBUjVjdkJZbXo?oc=5"
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TYnBwcjlSOFZ1NlIwaHdKUHJaV0lIak1LX1F3TUsyZ2VNMWZJcDhzeW9HQXpKSVVwdTcycklFM0tYWWFNdmhrM2w3RUxEODlJeWN4SURWMURYTVFUVlZNSEl5OV9MNE5KdmFyMDhFMlpQZWxlVnRCaXJB?oc=5"
     ],
-    "why": "Matches the suggested 'secrets' pillar with a fresh post-launch map mystery, avoiding recently exhausted sales and awards topics.",
+    "why": "Matches the suggested tips pillar with a verified post-launch feature, driving curiosity while avoiding recent GOTY topic repetition.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 மேப் முழுக்க ஏகப்பட்ட Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்க?",
-        "visual": "leonida map construction site day",
-        "onscreen": "Secret Map Sites?",
+        "narration": "GTA 6-ல சும்மா normal போன் Camera மட்டும் இல்ல பாஸ், official-ஆ ஒரு DSLR Camera-வே எடுக்கலாம்னு உங்களுக்கு தெரியுமா?",
+        "visual": "character holding dslr",
+        "onscreen": "DSLR IN GTA 6?!",
         "start": 0.0,
         "end": 8.242
       },
       {
-        "narration": "Leonida மாடர்ன் மேப்ல இத்தனை இடத்துல கிரேன் மற்றும் பில்டிங் ஒர்க் போயிட்டு இருக்குன்னு பிளேயர்ஸ் நோட் பண்ணிருக்காங்க.",
-        "visual": "crane building construction vice city",
-        "onscreen": "Lots Of Cranes",
+        "narration": "ஆமா நண்பா, Rockstar Games Leonida state முழுக்க roam பண்ற நம்ம gamers-க்கு இந்த DSLR feature-அ குடுத்திருக்காங்க.",
+        "visual": "vice city neon map",
+        "onscreen": "Official DSLR Feature",
         "start": 8.242,
-        "end": 15.212
+        "end": 15.476
       },
       {
-        "narration": "இது ஒரு theory தான், ரிலீசுக்கு அப்புறம் இந்த இடங்கள்ல புது மிஷன்ஸ் வரலாம்னு ஃபேன்ஸ் அடிச்சு சொல்றாங்க.",
-        "visual": "jason lucia looking at city",
-        "onscreen": "Future Missions?",
-        "start": 15.212,
-        "end": 21.702
+        "narration": "Vice City முழுக்க நம்ம characters Jason மற்றும் Lucia-வ வச்சு crazy cinematic photos எடுக்க இது செம்ம useful-ஆ இருக்கும்.",
+        "visual": "jason and lucia posing",
+        "onscreen": "Jason & Lucia",
+        "start": 15.476,
+        "end": 22.422
       },
       {
-        "narration": "சில சைட்ஸ்ல ஒர்க்கர்ஸ் இருக்கிறதை பார்த்தா கேம்லயே கன்ஸ்ட்ரக்ஷன் மாறலாம்னு ஒரு பேச்சு அடிபடுது.",
-        "visual": "workers at construction site gta 6",
-        "onscreen": "Dynamic World",
-        "start": 21.702,
-        "end": 27.832
+        "narration": "Normal smartphone camera விட, இந்த DSLR-ல zoom பண்ணி realistic lighting-ல professional shots capture பண்ணலாம்.",
+        "visual": "dslr camera zoom lens",
+        "onscreen": "Pro Photography",
+        "start": 22.422,
+        "end": 28.72
       },
       {
-        "narration": "GTA 5 மாதிரி இதுவும் ஒரு பெரிய அப்ப்டேட் பிளான்ஸா இருக்கலாம்னு கம்யூனிட்டி செம ஹைப்ல இருக்காங்க.",
-        "visual": "vice city skyline sunset",
-        "onscreen": "Massive Update",
-        "start": 27.832,
-        "end": 34.706
+        "narration": "மொத்த Leonida map-லயும் சுத்தி, beach sunset மற்றும் neon night views-அ mass-ஆ click பண்ணி enjoy பண்ணுங்க.",
+        "visual": "vice city beach sunset",
+        "onscreen": "Leonida Views",
+        "start": 28.72,
+        "end": 35.162
       },
       {
-        "narration": "நவம்பர் 19, 2026-ல PS5 மற்றும் Xbox-ல கேம் வரும்போது இந்த மிஸ்ட்ரி எல்லாம் உடனே பிரேக் ஆகும்.",
-        "visual": "playstation 5 xbox series x console",
-        "onscreen": "Nov 19 2026",
-        "start": 34.706,
-        "end": 42.9
+        "narration": "நீங்க இந்த DSLR வச்சு Jason-அ shoot பண்ணுவீங்களா இல்ல Lucia-வா? கமெண்ட் பண்ணிட்டு Subscribe பண்ணுங்க! ஆனா யோசிச்சு பாருங்க...",
+        "visual": "player framing camera shot",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 35.162,
+        "end": 44.484
       },
       {
-        "narration": "இந்த கன்ஸ்ட்ரக்ஷன் பிளாட் பத்தி நீங்க என்ன நினைக்கிறீங்க? கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க.",
-        "visual": "lucia driving car fast",
-        "onscreen": "Subscribe Now",
-        "start": 42.9,
-        "end": 50.446
+        "narration": "...இவ்ளோ நாளா GTA 6-ல வெறும் போன் Camera மட்டும் தான் இருக்குனு நினைச்சோம்ல!",
+        "visual": "camera shutter flash vice city",
+        "onscreen": "",
+        "start": 44.484,
+        "end": 50.062
       }
     ],
-    "thumbnail_text": "GTA 6 MAP SECRET",
-    "end_question": "இந்த கன்ஸ்ட்ரக்ஷன் சைட்ஸ் பத்தி என்ன நினைக்கிறீங்க?",
-    "word_count": 91
+    "thumbnail_text": "SECRET DSLR CAMERA",
+    "end_question": "DSLR Camera-ல முதல்ல Jason-அ photo எடுப்பீங்களா இல்ல Lucia-வையா?",
+    "word_count": 104
   },
   "meta": {
-    "title": "GTA 6 Map Construction Secret Tamil #Shorts",
-    "description": "GTA 6 மேப்ல இத்தனை Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்கன்னு இந்த வீடியோவில் பார்க்கலாம்.\n\nLeonida மாடர்ன் மேப்பில் நடக்கும் இந்த கன்ஸ்ட்ரக்ஷன் ஒர்க் பின்னாடி என்ன மிஸ்ட்ரி இருக்கு? ரிலீசுக்கு அப்புறம் புது மிஷன்ஸ் வரலாம்னு ஃபேன்ஸ் சொல்ற தியரி பத்தி தெரிஞ்சுக்க முழுசா பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த கன்ஸ்ட்ரக்ஷன் சைட்ஸ் பத்தி என்ன நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6-ல Secret DSLR Camera இருக்கா? 📸 Tamil #Shorts",
+    "description": "GTA 6 Tamil secret camera feature and photography tips in Leonida!\nGTA 6-ல phone camera மட்டுமில்ல, official DSLR camera-வே எடுக்கலாம்.\n\nRockstar Games Leonida map முழுக்க cinematic photos எடுக்க DSLR feature குடுத்துருக்காங்க. Jason மற்றும் Lucia-வ வச்சு realistic lighting மற்றும் zoom-ல professional shots எடுக்க இது செம்ம useful-ஆ இருக்கும். Vice City beach sunset மற்றும் neon night views-அ மாஸா click பண்ணி enjoy பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 DSLR Camera-ல முதல்ல Jason-அ photo எடுப்பீங்களா இல்ல Lucia-வையா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 secrets tamil",
-      "gta 6 map tamil",
-      "gta 6 leaks tamil",
-      "gta 6 news tamil",
-      "gta 6 tamil gameplay",
-      "gta 6 updates tamil",
-      "gta 6 theories tamil",
-      "gta 6 facts tamil",
+      "gta 6",
+      "gta 6 camera",
+      "gta 6 dslr camera",
+      "gta 6 secrets in tamil",
+      "gta 6 tips tamil",
       "gta 6 gameplay tamil",
-      "gta 6 shorts tamil",
-      "gta 6 tamil gaming",
-      "gta six tamil",
-      "gta 6 release date tamil",
-      "rockstar games tamil",
-      "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "gta 6 jason lucia",
+      "gta 6 tamil shorts",
+      "gta 6 vice city",
+      "tamil gaming",
+      "tamil gaming channel",
+      "gta 6 features tamil",
+      "gta 6 photography",
+      "gta vi tamil",
+      "gta 6 leonida",
+      "gta 6 new leak tamil",
+      "GTA VI"
     ]
   }
 }

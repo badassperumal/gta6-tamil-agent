@@ -779,6 +779,18 @@
       "duration": 50.4,
       "published_at": "2026-12-11T07:44:42.635444+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261211-221838-short",
+      "video_id": null,
+      "title": "GTA 6-ல Secret DSLR Camera இருக்கா? 📸 Tamil #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "Unlock DSLR Camera in GTA 6",
+      "hook": "GTA 6-ல சும்மா normal போன் Camera மட்டும் இல்ல பாஸ், official-ஆ ஒரு DSLR Camera-வே எடுக்கலாம்னு உங்களுக்கு தெரியுமா?",
+      "duration": 50.1,
+      "published_at": "2026-12-11T22:22:09.024506+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -903,7 +915,9 @@
     "82e4fbb60dc7",
     "ab774d233019",
     "898b57e456c9",
-    "97090f3e921d"
+    "97090f3e921d",
+    "8a1d0ec751eb",
+    "ec06023dc3c4"
   ],
   "breaking_days": {
     "2026-11-18": 1,
