@@ -1,99 +1,105 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 Game of the Year win",
-    "story_key": "fe62747aa71c",
-    "angle": "Breaking news coverage of GTA 6 dominating The Game Awards 2026 by winning Game of the Year and 7 other awards just weeks after launch.",
-    "working_title": "The Game Awards 2026: GTA 6-க்கு Game of the Year விருது! 🏆 Mass Sweep #Shorts",
-    "hook_line": "எதிர்பார்த்த மாதிரியே The Game Awards 2026-ல GTA 6 Game of the Year அவார்ட தட்டி தூக்கிடுச்சு நண்பா!",
+    "pillar": "secrets",
+    "topic": "GTA 6 map construction sites mystery",
+    "story_key": "898b57e456c9",
+    "angle": "Community theory exploring why Rockstar filled the GTA 6 Leonida map with numerous active construction sites and what it could mean for the game's future.",
+    "working_title": "GTA 6 Map-ல இத்தனை Construction Sites-ஆ? Rockstar ரகசியம்! #Shorts",
+    "hook_line": "GTA 6 மேப் முழுக்க ஏகப்பட்ட Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்க?",
     "footage_tags": [
-      "game awards stage",
-      "gta 6 gameplay",
-      "trophy announcement",
-      "vice city montage"
+      "gta 6 construction site",
+      "vice city cranes gameplay",
+      "leonida map exploration",
+      "gta 6 building under construction"
     ],
     "facts": [
-      "GTA 6 won Game of the Year at The Game Awards 2026.",
-      "GTA 6 secured Game of the Year along with 7 other awards at the ceremony."
+      "GTA 6's map is filled with construction sites, leading players and reports to question what Rockstar is planning."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTUdXMUt5MHUyVjcyRmhfbkVxSGR4ZVNDUE9LY24tM0MtazYzckowbE9zN3AzUl9Qa1AycWREaC1CWDZCUm5VWDBUMjRlMnNHYzBUYWZLdjJRYm1qbE8tdEE2SDFCQXVrUXItNENOaUpoV015UXBzTXphV0tvU1lJYnEwZXRxd0tzbEZEaldnbm41MVhFVVFrbkMtbmZoQlpnUklhUlJ1MTBMM2t5SjhibE5rNTlXOUE5NW5GcXhWTDIyd2JVYkUwcllNMTQ5cVNOWFE?oc=5"
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xbWRhZmNsMG14SE5CbnlzS0VYdE14NUswSG5yMkNCREFZRW56Nks0VVc1YXNSdGJ3bWoxeTY4cEV1akpPMWpyMFdSamdWeWVCZlZsdnBTV3hRYVpzTG1pUklSVVQ5Zkl5cnZlWHJFMk9nS2RBUjVjdkJZbXo?oc=5"
     ],
-    "why": "Immediate, massive breaking news about GTA 6 winning GOTY and sweeping 8 total awards at The Game Awards, driving huge viral CTR among Tamil gamers.",
+    "why": "Matches the suggested 'secrets' pillar with a fresh post-launch map mystery, avoiding recently exhausted sales and awards topics.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "எதிர்பார்த்த மாதிரியே The Game Awards 2026-ல நம்ம GTA 6 Game of the Year அவார்ட கெத்தா தட்டி தூக்கிடுச்சு நண்பா!",
-        "visual": "game awards stage",
-        "onscreen": "GOTY 2026 WINNER",
+        "narration": "GTA 6 மேப் முழுக்க ஏகப்பட்ட Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்க?",
+        "visual": "leonida map construction site day",
+        "onscreen": "Secret Map Sites?",
         "start": 0.0,
-        "end": 8.746
+        "end": 8.242
       },
       {
-        "narration": "Rockstar Games பண்ண தரமான சம்பவம், கடந்த மாசம் November 19 அன்னைக்கு release ஆன உடனே மொத்த gaming உலகமுமே மிரண்டு போச்சு!",
-        "visual": "rockstar games logo",
-        "onscreen": "ROCKSTAR SAMBAVAM",
-        "start": 8.746,
-        "end": 17.708
+        "narration": "Leonida மாடர்ன் மேப்ல இத்தனை இடத்துல கிரேன் மற்றும் பில்டிங் ஒர்க் போயிட்டு இருக்குன்னு பிளேயர்ஸ் நோட் பண்ணிருக்காங்க.",
+        "visual": "crane building construction vice city",
+        "onscreen": "Lots Of Cranes",
+        "start": 8.242,
+        "end": 15.212
       },
       {
-        "narration": "Leonida state-ல இருக்கிற Vice City மேப், அதுமட்டுமில்லாம Jason அப்புறம் Lucia-வோட வேற லெவல் storyline-க்கு கிடைச்ச மாபெரும் வெற்றி இது.",
-        "visual": "jason lucia vice city",
-        "onscreen": "VICE CITY STORY",
-        "start": 17.708,
-        "end": 25.35
+        "narration": "இது ஒரு theory தான், ரிலீசுக்கு அப்புறம் இந்த இடங்கள்ல புது மிஷன்ஸ் வரலாம்னு ஃபேன்ஸ் அடிச்சு சொல்றாங்க.",
+        "visual": "jason lucia looking at city",
+        "onscreen": "Future Missions?",
+        "start": 15.212,
+        "end": 21.702
       },
       {
-        "narration": "சும்மா Game of the Year அவார்டு மட்டும் இல்ல மச்சான், இந்த ஒரு விழாலயே மொத்தம் எட்டு அவார்ட்ஸ வாரி சுருட்டி mass sweep பண்ணிட்டாங்க!",
-        "visual": "trophy award celebration",
-        "onscreen": "8 AWARDS WON",
-        "start": 25.35,
-        "end": 33.52
+        "narration": "சில சைட்ஸ்ல ஒர்க்கர்ஸ் இருக்கிறதை பார்த்தா கேம்லயே கன்ஸ்ட்ரக்ஷன் மாறலாம்னு ஒரு பேச்சு அடிபடுது.",
+        "visual": "workers at construction site gta 6",
+        "onscreen": "Dynamic World",
+        "start": 21.702,
+        "end": 27.832
       },
       {
-        "narration": "Release ஆகி வெறும் சில வாரங்கள்லயே இத்தனை அவார்ட்ஸ் அடிச்சது, PlayStation 5 அப்புறம் Xbox Series X|S console players-க்கு செம கொண்டாட்டம் தான்.",
-        "visual": "ps5 xbox gameplay",
-        "onscreen": "CONSOLE PLAYERS",
-        "start": 33.52,
-        "end": 43.106
+        "narration": "GTA 5 மாதிரி இதுவும் ஒரு பெரிய அப்ப்டேட் பிளான்ஸா இருக்கலாம்னு கம்யூனிட்டி செம ஹைப்ல இருக்காங்க.",
+        "visual": "vice city skyline sunset",
+        "onscreen": "Massive Update",
+        "start": 27.832,
+        "end": 34.706
       },
       {
-        "narration": "Game of the Year அவார்ட தூக்கி ஹிஸ்டரி create பண்ண நம்ம GTA 6 வேற லெவல் தானே? அப்படியே மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "gta 6 cinematic",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 43.106,
-        "end": 52.164
+        "narration": "நவம்பர் 19, 2026-ல PS5 மற்றும் Xbox-ல கேம் வரும்போது இந்த மிஸ்ட்ரி எல்லாம் உடனே பிரேக் ஆகும்.",
+        "visual": "playstation 5 xbox series x console",
+        "onscreen": "Nov 19 2026",
+        "start": 34.706,
+        "end": 42.9
+      },
+      {
+        "narration": "இந்த கன்ஸ்ட்ரக்ஷன் பிளாட் பத்தி நீங்க என்ன நினைக்கிறீங்க? கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க.",
+        "visual": "lucia driving car fast",
+        "onscreen": "Subscribe Now",
+        "start": 42.9,
+        "end": 50.446
       }
     ],
-    "thumbnail_text": "GTA 6 GOTY SWEEP",
-    "end_question": "GTA 6-க்கு Game of the Year கிடைச்சது பத்தி உங்க கருத்து என்ன நண்பா?",
-    "word_count": 111
+    "thumbnail_text": "GTA 6 MAP SECRET",
+    "end_question": "இந்த கன்ஸ்ட்ரக்ஷன் சைட்ஸ் பத்தி என்ன நினைக்கிறீங்க?",
+    "word_count": 91
   },
   "meta": {
-    "title": "GTA 6 GOTY Mass சம்பவம்! 8 Awards தட்டி தூக்கியாச்சு! #Shorts",
-    "description": "GTA 6 won Game of the Year at The Game Awards 2026! Rockstar Games பண்ண வரலாற்று சம்பவம் பத்தி தமிழில் தெரிஞ்சுக்கோங்க.\n\nThe Game Awards 2026-ல GTA 6 Game of the Year அவார்டோட சேர்த்து மொத்தம் 8 அவார்ட்ஸ் ஜெயிச்சு mass sweep பண்ணியிருக்கு. Leonida state Vice City மற்றும் Jason, Lucia storyline-க்கு கிடைச்ச வேற லெவல் வெற்றி இது. PS5 மற்றும் Xbox Series X|S console players-க்கு இது செம கொண்டாட்டம்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-க்கு Game of the Year கிடைச்சது பத்தி உங்க கருத்து என்ன நண்பா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Map Construction Secret Tamil #Shorts",
+    "description": "GTA 6 மேப்ல இத்தனை Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்கன்னு இந்த வீடியோவில் பார்க்கலாம்.\n\nLeonida மாடர்ன் மேப்பில் நடக்கும் இந்த கன்ஸ்ட்ரக்ஷன் ஒர்க் பின்னாடி என்ன மிஸ்ட்ரி இருக்கு? ரிலீசுக்கு அப்புறம் புது மிஷன்ஸ் வரலாம்னு ஃபேன்ஸ் சொல்ற தியரி பத்தி தெரிஞ்சுக்க முழுசா பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த கன்ஸ்ட்ரக்ஷன் சைட்ஸ் பத்தி என்ன நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6",
-      "gta 6 game of the year tamil",
-      "gta 6 goty",
-      "the game awards 2026 tamil",
-      "gta 6 awards tamil",
-      "rockstar games tamil",
+      "gta 6 secrets tamil",
+      "gta 6 map tamil",
+      "gta 6 leaks tamil",
       "gta 6 news tamil",
-      "gta 6 update tamil",
-      "gta 6 vice city tamil",
-      "gta 6 lucia jason",
-      "gta vi tamil",
-      "tamil gaming",
-      "tamil gaming shorts",
-      "gta 6 ps5 tamil",
-      "gta 6 xbox tamil",
-      "gta tamil",
-      "GTA VI"
+      "gta 6 tamil gameplay",
+      "gta 6 updates tamil",
+      "gta 6 theories tamil",
+      "gta 6 facts tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 shorts tamil",
+      "gta 6 tamil gaming",
+      "gta six tamil",
+      "gta 6 release date tamil",
+      "rockstar games tamil",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

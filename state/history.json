@@ -767,6 +767,18 @@
       "duration": 459.4,
       "published_at": "2026-12-11T06:18:33.741536+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261211-074305-short",
+      "video_id": null,
+      "title": "GTA 6 Map Construction Secret Tamil #Shorts",
+      "format": "short",
+      "pillar": "secrets",
+      "topic": "GTA 6 map construction sites mystery",
+      "hook": "GTA 6 மேப் முழுக்க ஏகப்பட்ட Construction Sites இருக்கிறதை கவனிச்சீங்களா? Rockstar என்ன பிளான் பண்றாங்க?",
+      "duration": 50.4,
+      "published_at": "2026-12-11T07:44:42.635444+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -889,7 +901,9 @@
     "fe62747aa71c",
     "53d19274f216",
     "82e4fbb60dc7",
-    "ab774d233019"
+    "ab774d233019",
+    "898b57e456c9",
+    "97090f3e921d"
   ],
   "breaking_days": {
     "2026-11-18": 1,
