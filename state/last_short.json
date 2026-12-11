@@ -1,98 +1,99 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 money glitch patch update",
-    "story_key": "11a74575e043",
-    "angle": "Discussing the latest patch that removed the popular infinite money glitch in Tamil",
-    "working_title": "GTA 6 Money Glitch-ஐ தூக்கிய Rockstar! 💸 அதிர்ச்சி அப்டேட் Tamil #Shorts",
-    "hook_line": "டிரில்லியன் கணக்கில் பணம் சம்பாதித்த அந்த சூப்பர் மணி கிளிச்சை ராக்ஸ்டார் அதிரடியா நீக்கியாச்சு!",
+    "pillar": "news",
+    "topic": "GTA 6 Game of the Year win",
+    "story_key": "fe62747aa71c",
+    "angle": "Breaking news coverage of GTA 6 dominating The Game Awards 2026 by winning Game of the Year and 7 other awards just weeks after launch.",
+    "working_title": "The Game Awards 2026: GTA 6-க்கு Game of the Year விருது! 🏆 Mass Sweep #Shorts",
+    "hook_line": "எதிர்பார்த்த மாதிரியே The Game Awards 2026-ல GTA 6 Game of the Year அவார்ட தட்டி தூக்கிடுச்சு நண்பா!",
     "footage_tags": [
+      "game awards stage",
       "gta 6 gameplay",
-      "lucia money",
-      "patch update",
-      "vice city streets"
+      "trophy announcement",
+      "vice city montage"
     ],
     "facts": [
-      "GTA 6 patch removes popular infinite money glitch."
+      "GTA 6 won Game of the Year at The Game Awards 2026.",
+      "GTA 6 secured Game of the Year along with 7 other awards at the ceremony."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWktqaS0tOUh0T3pHRDN0TjI1WWcteWhOUm41UERMZ3pUcklGVk5acGZKdUQ5cVFRVjZoaU1lX1Jmbk1PdExWNmZSLUFrS3k1V01WTXVNUDVzVHk1VEZWNTNBOVB6Y2RTblVacG5vVFlia2g2NzN1UEtKTjY1UHRRT1hUaThkenhkLXBhbzB3Y3NDcW1Oai1rcw?oc=5"
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTUdXMUt5MHUyVjcyRmhfbkVxSGR4ZVNDUE9LY24tM0MtazYzckowbE9zN3AzUl9Qa1AycWREaC1CWDZCUm5VWDBUMjRlMnNHYzBUYWZLdjJRYm1qbE8tdEE2SDFCQXVrUXItNENOaUpoV015UXBzTXphV0tvU1lJYnEwZXRxd0tzbEZEaldnbm41MVhFVVFrbkMtbmZoQlpnUklhUlJ1MTBMM2t5SjhibE5rNTlXOUE5NW5GcXhWTDIyd2JVYkUwcllNMTQ5cVNOWFE?oc=5"
     ],
-    "why": "Focuses on a hot-button trending tips/patch story about money glitches being patched, matching audience interest in game economy and updates.",
+    "why": "Immediate, massive breaking news about GTA 6 winning GOTY and sweeping 8 total awards at The Game Awards, driving huge viral CTR among Tamil gamers.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "மக்களே, GTA 6 ல அந்த பாப்புலர் ஆன இன்ஃபினிட் மணி கிளிச்சை இன்னைக்கு ராக்ஸ்டார் அதிரடியா பேட்ச் பண்ணி தூக்கியாச்சு!",
-        "visual": "vice city streets day",
-        "onscreen": "Money Glitch Patched!",
+        "narration": "எதிர்பார்த்த மாதிரியே The Game Awards 2026-ல நம்ம GTA 6 Game of the Year அவார்ட கெத்தா தட்டி தூக்கிடுச்சு நண்பா!",
+        "visual": "game awards stage",
+        "onscreen": "GOTY 2026 WINNER",
         "start": 0.0,
-        "end": 8.338
+        "end": 8.746
       },
       {
-        "narration": "Jason மற்றும் Lucia வச்சு ஈஸியா லெவல் அப் பண்ணி কোটি கோடியா சேர்த்தது எல்லாமே இப்போ வேஸ்ட் தான்.",
-        "visual": "jason and lucia car",
-        "onscreen": "All Gone!",
-        "start": 8.338,
-        "end": 14.492
+        "narration": "Rockstar Games பண்ண தரமான சம்பவம், கடந்த மாசம் November 19 அன்னைக்கு release ஆன உடனே மொத்த gaming உலகமுமே மிரண்டு போச்சு!",
+        "visual": "rockstar games logo",
+        "onscreen": "ROCKSTAR SAMBAVAM",
+        "start": 8.746,
+        "end": 17.708
       },
       {
-        "narration": "புதிய update வந்ததுல இருந்து, அந்த லெஜெண்டரி மணி ட்ரிக் ஒர்க் ஆகலன்னு ப்ளேயர்ஸ் ஃபீல் பண்றாங்க.",
-        "visual": "leonida map overview",
-        "onscreen": "Update Live",
-        "start": 14.492,
-        "end": 20.91
+        "narration": "Leonida state-ல இருக்கிற Vice City மேப், அதுமட்டுமில்லாம Jason அப்புறம் Lucia-வோட வேற லெவல் storyline-க்கு கிடைச்ச மாபெரும் வெற்றி இது.",
+        "visual": "jason lucia vice city",
+        "onscreen": "VICE CITY STORY",
+        "start": 17.708,
+        "end": 25.35
       },
       {
-        "narration": "இது ஒரு செம சர்ப்ரைஸ் மூவ்னு தான் சொல்லணும், ஏன்னா இவ்வளவு சீக்கிரம் fix பண்ணுவாங்கன்னு யாரும் எதிர்பார்க்கல.",
-        "visual": "rockstar games logo animation",
-        "onscreen": "Surprise Move!",
-        "start": 20.91,
-        "end": 28.12
+        "narration": "சும்மா Game of the Year அவார்டு மட்டும் இல்ல மச்சான், இந்த ஒரு விழாலயே மொத்தம் எட்டு அவார்ட்ஸ வாரி சுருட்டி mass sweep பண்ணிட்டாங்க!",
+        "visual": "trophy award celebration",
+        "onscreen": "8 AWARDS WON",
+        "start": 25.35,
+        "end": 33.52
       },
       {
-        "narration": "இனிமே உண்மையான mission பண்ணிதான் கரன்சி சம்பாதிக்கணும் போல!",
-        "visual": "police chase night",
-        "onscreen": "Do Missions",
-        "start": 28.12,
-        "end": 32.258
+        "narration": "Release ஆகி வெறும் சில வாரங்கள்லயே இத்தனை அவார்ட்ஸ் அடிச்சது, PlayStation 5 அப்புறம் Xbox Series X|S console players-க்கு செம கொண்டாட்டம் தான்.",
+        "visual": "ps5 xbox gameplay",
+        "onscreen": "CONSOLE PLAYERS",
+        "start": 33.52,
+        "end": 43.106
       },
       {
-        "narration": "சரி, நீங்க இந்த கிளிச்சை ட்ரை பண்ணிங்களா இல்லையான்னு கமெண்ட்ல சொல்லுங்க, அப்புறம் மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "ps5 controller gaming",
-        "onscreen": "Subscribe Now",
-        "start": 32.258,
-        "end": 39.972
+        "narration": "Game of the Year அவார்ட தூக்கி ஹிஸ்டரி create பண்ண நம்ம GTA 6 வேற லெவல் தானே? அப்படியே மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "gta 6 cinematic",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 43.106,
+        "end": 52.164
       }
     ],
-    "thumbnail_text": "MONEY GLITCH PATCHED!",
-    "end_question": "இந்த மணி கிளிச்சை நீங்க யூஸ் பண்ணிங்களா?",
-    "word_count": 78
+    "thumbnail_text": "GTA 6 GOTY SWEEP",
+    "end_question": "GTA 6-க்கு Game of the Year கிடைச்சது பத்தி உங்க கருத்து என்ன நண்பா?",
+    "word_count": 111
   },
   "meta": {
-    "title": "GTA 6 Money Glitch Patched! 🔴 அதிர்ச்சி தகவல் #Shorts",
-    "description": "GTA 6 ல இன்ஃபினிட் மணி கிளிச்சை ராக்ஸ்டார் அதிரடியா பேட்ச் பண்ணி தூக்கியாச்சு!\n\nமக்களே, GTA 6-ல Jason மற்றும் Lucia வச்சு ஈஸியா கோடிக்கணக்கில் பணம் சேர்த்த மணி கிளிச் இப்போ முழுசா வேலை செய்யல. ராக்ஸ்டார் கம்பெனி இத சடன் ஆப்ரேஷன் பண்ணி பிளாக் பண்ணிட்டாங்க. இனிமே உண்மையான மிஷன்ஸ் பண்ணிதான் மணி சம்பாதிக்கணும். இந்த மணி ட்ரிக் ஒர்க் ஆகலன்னு ப்ளேயர்ஸ் ரொம்ப ஃபீல் பண்றாங்க.\n\nஇந்த அப்டேட் பத்தி நீங்க என்ன நினைக்கிறீங்கனு கமெண்ட் பண்ணுங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த மணி கிளிச்சை நீங்க யூஸ் பண்ணிங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 GOTY Mass சம்பவம்! 8 Awards தட்டி தூக்கியாச்சு! #Shorts",
+    "description": "GTA 6 won Game of the Year at The Game Awards 2026! Rockstar Games பண்ண வரலாற்று சம்பவம் பத்தி தமிழில் தெரிஞ்சுக்கோங்க.\n\nThe Game Awards 2026-ல GTA 6 Game of the Year அவார்டோட சேர்த்து மொத்தம் 8 அவார்ட்ஸ் ஜெயிச்சு mass sweep பண்ணியிருக்கு. Leonida state Vice City மற்றும் Jason, Lucia storyline-க்கு கிடைச்ச வேற லெவல் வெற்றி இது. PS5 மற்றும் Xbox Series X|S console players-க்கு இது செம கொண்டாட்டம்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-க்கு Game of the Year கிடைச்சது பத்தி உங்க கருத்து என்ன நண்பா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6 Tamil",
-      "GTA 6 money glitch tamil",
-      "GTA 6 patch update tamil",
-      "GTA 6 news tamil",
-      "GTA 6 gameplay tamil",
-      "GTA 6 tips tamil",
-      "GTA 6 secrets in tamil",
-      "GTA 6 money trick tamil",
-      "GTA 6 Tamil gaming",
-      "Rockstar games tamil",
-      "GTA 6 leaks tamil",
-      "GTA 6 update tamil",
-      "GTA 6 shorts tamil",
-      "Tamil gaming channel",
-      "GTA 6 tamil gameplay",
-      "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "gta 6 tamil",
+      "gta 6",
+      "gta 6 game of the year tamil",
+      "gta 6 goty",
+      "the game awards 2026 tamil",
+      "gta 6 awards tamil",
+      "rockstar games tamil",
+      "gta 6 news tamil",
+      "gta 6 update tamil",
+      "gta 6 vice city tamil",
+      "gta 6 lucia jason",
+      "gta vi tamil",
+      "tamil gaming",
+      "tamil gaming shorts",
+      "gta 6 ps5 tamil",
+      "gta 6 xbox tamil",
+      "gta tamil",
+      "GTA VI"
     ]
   }
 }

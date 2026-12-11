@@ -743,6 +743,18 @@
       "duration": 40.0,
       "published_at": "2026-12-10T21:15:44.270458+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261211-055114-short",
+      "video_id": null,
+      "title": "GTA 6 GOTY Mass சம்பவம்! 8 Awards தட்டி தூக்கியாச்சு! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Game of the Year win",
+      "hook": "எதிர்பார்த்த மாதிரியே The Game Awards 2026-ல நம்ம GTA 6 Game of the Year அவார்ட கெத்தா தட்டி தூக்கிடுச்சு நண்பா!",
+      "duration": 52.2,
+      "published_at": "2026-12-11T05:53:23.819842+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -861,7 +873,9 @@
     "94acd6a4c654",
     "5731f7676012",
     "11a74575e043",
-    "61732da2d1cf"
+    "61732da2d1cf",
+    "fe62747aa71c",
+    "53d19274f216"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -881,6 +895,7 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-11": 1
   }
 }
