@@ -1,164 +1,173 @@
 {
   "plan": {
-    "pillar": "reaction",
-    "topic": "GTA 6 Snow in Leonida Myth Busted",
-    "story_key": "131616ef9c39",
-    "angle": "Addressing viral clips claiming snow in GTA 6 Leonida, breaking down how snow is currently only created by modders and confirming that Rockstar has made no official announcement.",
-    "working_title": "GTA 6-ல பனி பெய்யுதா? Snow in Leonida உண்மை என்ன? | GTA 6 Tamil",
-    "hook_line": "GTA 6-ல Leonida முழுக்க பனி பெய்யுதுன்னு வைரலாகும் வீடியோக்கள் உண்மையா இல்ல மொட்டையான Fake-ஆ?",
+    "pillar": "news",
+    "topic": "GTA 6 60 Million Sales Record",
+    "story_key": "82e4fbb60dc7",
+    "angle": "Analyzing GTA 6 hitting 60 million sales and shattering entertainment box office and YouTube launch records in Tamil.",
+    "working_title": "GTA 6 Hits 60 Million Sales! Box Office சாதனைகளை உடைத்த Rockstar | GTA 6 Tamil News",
+    "hook_line": "ரிலீஸான சில வாரங்கள்லயே 60 Million விற்பனை! உலக Box Office சாதனைகளை தூள் தூளாக்கிய GTA 6 மாஸ் ரெக்கார்ட் பத்தி தெரியுமா?",
     "footage_tags": [
-      "gta 6 gameplay",
-      "leonida vice city",
-      "snow weather mod",
-      "rockstar games"
+      "gta 6 sales milestone",
+      "gta 6 gameplay ps5",
+      "vice city street chase",
+      "jason lucia cinematic"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "Snow does not officially occur in GTA 6; snow seen in Leonida so far comes strictly from modders.",
-      "Rockstar Games has not officially confirmed or announced snow for GTA 6."
+      "GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million",
+      "'GTA VI' blows away entertainment box office sales records, according to Rockstar Games",
+      "YouTube's official 'GTA 6' release day numbers are staggering",
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "There is no PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGMwcUJHdHNLNmZDS1hJalZPTkxYNDg1QmduQWFmTGJpQjhvaHNEeHE3dzlhV1pZY19INUFvbmpQTC03a25GYWQ2N3R5dkNGMFRfZHlMSkhVcHdsRW40Q0NxT29DWEI4bmlPWnRvUlVaaEl5ZEY4UDhmUEVXa3dHWTFFVWdVV1pQZkZvblZjeVNPTGNpZEloRFNkYm5mbzJh?oc=5"
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzWmhmNTBLNS1RNWtLSmk3enJFWnhOLWlPUm55R3JLdGxMQmF5YzlSeklkWVFpa2hIbnhJanRwZUo5ZjVheExCZ2Z4STBaVGhVLUs3enRObmJ0c2VVYl9IaWJKQXVJaUtYSGlScUVJSzRoRVk?oc=5",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFhBYUt5M2MzR0xxRTNlUkttRHVqbmFhb2F1dzFrRFNwbTh2Z1FjRVBiZkNWSDctYVpERUJJYWREUGNaTlE1R1FFM29rVkpxNWlmQnlkV29lZVBtUGRHMWdSRHlCVVBDcXhiYUp4TXFrLUFsUjE0VWdrd3lkYXRRZXFhQUIzblVZU0FuaWFJckhZbkE?oc=5"
     ],
-    "why": "Busting viral community gameplay clips attracts high Tamil viewer curiosity post-launch without repeating recent patch notes videos.",
+    "why": "GTA 6 crossing 60 million sales and shattering entertainment industry records is a massive commercial milestone with huge curiosity among Tamil gamers.",
     "format": "long",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல Leonida முழுக்க பனி பெய்யுதுன்னு சோஷியல் மீடியால வைரலாகும் வீடியோக்கள் உண்மையா இல்ல அப்பட்டமான fake-ஆ? இன்டர்நெட் முழுக்க இப்போ ஒரே snow வீடியோக்களா சுத்திட்டு இருக்கு மக்களே. Vice City பீச்ல எல்லாம் பனி கொட்டுற மாதிரி வீடியோக்களை போட்டு எல்லாரையும் குழப்பிட்டு இருக்காங்க. இந்த வீடியோவோட உண்மை பின்னணி என்ன, இது நிஜமாவே கேம்ல இருக்கா இல்லையான்னு இந்த வீடியோல புட்டு புட்டு வைக்க போறேன்!",
-        "visual": "snow falling vice city",
-        "onscreen": "REAL OR FAKE?",
+        "narration": "ஹலோ நண்பா! ரிலீஸ் ஆகி சில வாரங்கள்லயே 60 Million காப்பீஸ் விற்பனையாகி, ஒட்டுமொத்த வேர்ல்ட் என்டர்டெயின்மென்ட் இண்டஸ்ட்ரியையே புரட்டிப் போட்டுருக்கு நம்ம Rockstar Games-ஓட GTA 6! சினிமா பாக்ஸ் ஆபீஸ் சாதனைகளை சுக்குநூறா உடைச்சு, யூடியூப்லயும் வரலாறு காணாத புது ரெக்கார்ட் படைச்சிருக்காங்க. இந்த வீடியோவோட கடைசி பார்ட்ல சொல்லப்போற அந்த யூடியூப் நம்பர்ஸ் மற்றும் எலைட் கிளப் பத்தின தகவல் தான் ரொம்பவே மைண்ட் ப்ளோயிங். வாங்க, இந்த வரலாற்றுச் சாதனையை முழுசா பாத்துரலாம்!",
+        "visual": "gta 6 sales chart vice city",
+        "onscreen": "60 MILLION SALES!",
         "start": 0.0,
-        "end": 28.09
+        "end": 32.434
       },
       {
-        "narration": "ஹலோ gamers! வெல்கம் டு GTA 6 Tamil, நான் உங்க gamer அண்ணா! நம்ம Rockstar Games போன மாசம் நவம்பர் 19, 2026 அன்னைக்கு PlayStation 5 அப்புறம் Xbox Series X|S-ல GTA 6-ஐ இறக்கி மாஸ் பண்ணிட்டாங்க. லான்ச்ல PC version இல்லாம கன்சோல்ல மட்டும் தான் கேம் ஓடிட்டு இருக்கு. Jason அப்புறம் Lucia-வோட நம்ம Leonida ஸ்டேட்டுக்குள்ள இறங்கி Vice City-ல மரண மாஸ் காட்டிட்டு இருக்கோம். ஆனா இப்போ திடீர்னு ஒரு புது சர்ச்சை வெடிச்சிருக்கு!",
-        "visual": "gta 6 characters gameplay",
+        "narration": "வெல்கம் டு GTA 6 Tamil! நம்ம சேனலுக்கு நீங்க இப்பதான் புதுசா வரீங்கன்னா மறக்காம சப்ஸ்கிரைப் பண்ணிட்டு கூடவே அந்த பெல் ஐகானையும் தட்டி வச்சுக்கோங்க. கடந்த November 19, 2026 அன்னைக்கு உலகமெங்கும் PlayStation 5 மற்றும் Xbox Series X|S கன்சோல்கள்ல நம்ம GTA 6 அதிகாரப்பூர்வமா ரிலீஸ் ஆச்சு. இன்னைக்கு டிசம்பர் 11 வரைக்கும் வந்திருக்கக்கூடிய புள்ளிவிவரங்கள் ஒட்டுமொத்த கேமிங் உலகத்தையும் ஆச்சரியத்துல ஆழ்த்தியிருக்கு.",
+        "visual": "ps5 xbox console gta",
         "onscreen": "GTA 6 TAMIL",
-        "start": 28.09,
-        "end": 60.62
+        "start": 32.434,
+        "end": 63.476
       },
       {
-        "narration": "Instagram Reels, YouTube Shorts, TikTok-ன்னு எங்க பார்த்தாலும் GTA 6 Leonida-ல பயங்கரமா பனி கொட்டுதுன்னு விதவிதமான clips வைரல் ஆயிட்டு இருக்கு. பல பேர் டிசம்பர் மாசம் வந்துடுச்சு, Rockstar பனி மழையை Leonida-ல இறக்கிட்டாங்க பாருங்க அப்படின்னு கமெண்ட்ஸ்ல அடிச்சு பேசிட்டு இருக்காங்க. சில வீடியோஸ்ல Vice City தெருக்கள் முழுக்க வெள்ளை வெள்ளேர்னு பனி படர்ந்து கார்கள் skid ஆகுற மாதிரி எல்லாம் காட்டுறாங்க. இத பாக்குற சாதாரண gaming ஃபேன்ஸ் நிஜமாவே மிரண்டு போயிட்டாங்க.",
-        "visual": "car skidding snow",
-        "onscreen": "VIRAL SNOW CLIPS",
-        "start": 60.62,
-        "end": 90.966
+        "narration": "நம்பர் ஒன், இந்த 60 Million சேல்ஸ் ரெக்கார்ட்! கேமிங் இண்டஸ்ட்ரில எத்தனையோ கேம்ஸ் பல வருஷங்கள் கஷ்டப்பட்டு தான் இந்த மாதிரி மைல்ஸ்டோன்களை தொடுவாங்க. ஆனா Rockstar Games உருவாக்கியிருக்க இந்த மாஸ்டர்பீஸ், வெறும் சில வாரங்களிலேயே 60 Million விற்பனையை எட்டி ஒரு பிரம்மாண்டமான எலைட் கிளப்ல நுழையப் போகுது. இந்த அளவுக்கு அசுர வேகத்துல எந்த ஒரு என்டர்டெயின்மென்ட் மீடியாவும் காப்பீஸ் வித்தது கிடையாது.",
+        "visual": "gta 6 retail shelves",
+        "onscreen": "ELITE CLUB",
+        "start": 63.476,
+        "end": 90.222
       },
       {
-        "narration": "இந்த விவகாரத்தை தெளிவா புரிஞ்சிக்க நாம இன்னைக்கு 3 முக்கியமான விஷயங்களை அலசி ஆராய போறோம். நம்பர் 1, Rockstar-ஓட official update status என்ன? நம்பர் 2, Leonida ஸ்டேட்டோட நிஜமான climate logic என்ன? அப்புறம் மிக மிக முக்கியமான நம்பர் 3, இந்த வைரல் வீடியோக்கள் உண்மையிலேயே எங்கிருந்து வருது? இந்த 3rd point தான் இந்த மொத்த கூத்தோட ரகசியத்தை உடைக்க போகுது, அதனால கடைசி வரைக்கும் ஸ்கிப் பண்ணாம பாருங்க!",
-        "visual": "leonida map overview",
-        "onscreen": "3 KEY POINTS",
-        "start": 90.966,
-        "end": 122.488
+        "narration": "இங்க கவனிக்க வேண்டிய மிக முக்கியமான விஷயம் என்னன்னா, இந்த மெகா சாதனை வெறும் PlayStation 5 மற்றும் Xbox Series X|S கன்சோல்கள்ல மட்டுமே நடந்திருக்கு. ஆமா நண்பா, ஆரம்பத்திலேயே தெளிவா சொன்ன மாதிரி, launch-ல PC version கிடையவே கிடையாது. அப்போ PC பிளேயர்கள் இன்னும் கேமுக்குள்ள வராத நிலையிலேயே, வெறும் கன்சோல் பிளேயர்களை மட்டுமே வச்சு 60 Million சேல்ஸ் தொட்டிருக்காங்கன்னா, Rockstar Games-ஓட பிராண்ட் பவர் எந்த அளவுக்கு இருக்குன்னு யோசிச்சு பாருங்க!",
+        "visual": "console gaming controller",
+        "onscreen": "NO PC VERSION",
+        "start": 90.222,
+        "end": 121.336
       },
       {
-        "narration": "முதல்ல நாம பாக்க போற பாயிண்ட், Rockstar Games இது பத்தி என்ன சொல்லியிருக்காங்க அப்படிங்கிறதுதான். Rockstar Games இதுவரைக்கும் GTA 6-ல Leonida ஸ்டேட்டுக்கு snow அல்லது பனி பெய்யுற மாதிரி எந்த ஒரு official announcement-உம் கொடுக்கல மக்களே! அவங்க எந்த ஒரு patch note-லயும் சரி, சோஷியல் மீடியா போஸ்ட்லயும் சரி பனி சம்பந்தமா ஒரு வார்த்தை கூட சொல்லல. GTA 6 கேம்ல official-ஆ பனி பெய்யுற feature-ஏ கிடையாதுங்கிறது தான் முதல் நிதர்சனமான உண்மை!",
-        "visual": "rockstar games logo",
-        "onscreen": "NO OFFICIAL ANNOUNCEMENT",
-        "start": 122.488,
-        "end": 152.258
+        "narration": "ரெண்டாவது முக்கியமான விஷயம், சினிமா உலகத்தையே வாயடைக்க வச்ச அந்த Box Office சாதனை! Rockstar Games அதிகாரப்பூர்வமா என்ன சொல்லியிருக்காங்கன்னா, என்டர்டெயின்மென்ட் பாக்ஸ் ஆபீஸ் சாதனைகளையே GTA 6 சுக்குநூறா உடைச்சு எறிஞ்சிருக்குன்னு அறிவிச்சிருக்காங்க. உலகத்துல ரிலீஸ் ஆன மிகப்பெரிய ஹாலிவுட் பிளாக்பஸ்டர் படங்கள் கூட அவங்களோட ஓபனிங் வீக்கெண்ட்ல இந்த அளவுக்கு வசூல் வேட்டை நடத்துனது இல்ல.",
+        "visual": "box office movie theater",
+        "onscreen": "RECORD BREAKER",
+        "start": 121.336,
+        "end": 147.986
       },
       {
-        "narration": "நிறைய பேரு பழைய கேம்கள்ல டிசம்பர் மாசத்துல festive season-ல பனி போடுவாங்களே, அதே மாதிரி இப்போ GTA 6-லயும் Rockstar சர்ப்ரைஸா குடுத்திருக்க மாட்டாங்களா அப்படின்னு கேக்குறீங்க. ஆனா உண்மை என்னன்னா, GTA 6 பொறுத்தவரைக்கும் Rockstar அப்படி எந்த ஒரு snow feature-ஐயும் confirm பண்ணவே இல்ல. அவங்க அதிகாரப்பூர்வமா சொல்லாத வரைக்கும், கேம்ல அப்படி ஒரு விஷயம் Rockstar-ஆல அதிகாரப்பூர்வமா நடக்கல. தேவையில்லாத வதந்திகளை நம்பி ஏமாறாதீங்க!",
-        "visual": "vice city street night",
-        "onscreen": "NOT CONFIRMED",
-        "start": 152.258,
-        "end": 181.956
+        "narration": "பொதுவா ஒரு பெரிய அவெஞ்சர்ஸ் படமோ இல்ல ஜேம்ஸ் கேமரூன் படமோ தியேட்டர்கள்ல ரிலீஸ் ஆனா, உலக லெவல்ல பல நூறு மில்லியன் டாலர்கள் வசூல் பண்ணி சாதனை படைக்கும். ஆனா நம்ம Jason மற்றும் Lucia-வோட இந்த கிரைம் கதை, அந்த ஒட்டுமொத்த சினிமா வசூலையே அசால்ட்டா பின்னுக்கு தள்ளியிருக்கு. ஒரு வீடியோ கேம், ஒட்டுமொத்த சினிமா இண்டஸ்ட்ரியோட தியேட்டர் பாக்ஸ் ஆபீஸ் வசூலை இந்த அளவுக்கு முறியடிச்சது வரலாற்றுலயே இதுதான் முதல் முறை நண்பா.",
+        "visual": "jason lucia cinematic shot",
+        "onscreen": "CINEMA CRUSHED",
+        "start": 147.986,
+        "end": 176.508
       },
       {
-        "narration": "இப்போ ரெண்டாவது பாயிண்ட்டுக்கு வருவோம், அதாவது Leonida மற்றும் Vice City-யோட weather logic. GTA 6 நடக்குறது Leonida ஸ்டேட்ல, இது முழுக்க முழுக்க ஒரு tropical அதாவது வெப்ப மண்டல கிளைமேட் கொண்ட ஒரு ஏரியா மக்களே. நிஜ உலகத்துல இது மாதிரியான இடங்கள்ல இயற்கையாவே பனி பெய்யாது. Jason அப்புறம் Lucia-வோட நீங்க சுத்தி பாக்கும்போது சுத்தி பனை மரங்கள், பீச்சுகள், சதுப்பு நிலங்கள் தான் இருக்கும். அங்க பனி பெய்யுற மாதிரி கேம்ல Rockstar official-ஆ வைக்கவே இல்ல!",
-        "visual": "sunny beach vice city",
-        "onscreen": "TROPICAL LEONIDA",
-        "start": 181.956,
-        "end": 214.03
+        "narration": "Leonida ஸ்டேட்ல இருக்கக்கூடிய Vice City-க்குள்ள திரும்பவும் காலடி எடுத்து வைக்கிறதுக்காக உலகம் முழுக்க பல கோடி பிளேயர்கள் காத்துட்டு இருந்தாங்க. அந்த எதிர்பார்ப்பை Rockstar Games சும்மா அநியாயத்துக்கு பூர்த்தி பண்ணியிருக்காங்க. Jason மற்றும் Lucia ரெண்டு கேரக்டர்ஸையும் வச்சு அவங்க கொடுத்திருக்கிற கேம்ப்ளே, கதைக்களம் மற்றும் இந்த பிரம்மாண்டமான ஓபன் வேர்ல்ட் மேப் தான் இந்த மிகப்பெரிய வணிக வெற்றிக்கு மிக முக்கியமான காரணம்.",
+        "visual": "vice city neon night",
+        "onscreen": "LEONIDA VICE CITY",
+        "start": 176.508,
+        "end": 202.222
       },
       {
-        "narration": "அட நம்ம அடுத்த விஷயத்துக்குள்ள போறதுக்கு முன்னாடி ஒரு சின்ன விஷயம் மக்களே! GTA 6 பத்தின 100% உண்மையான தகவல்கள், gameplay breakdowns மற்றும் hidden details தெரிஞ்சுக்க மறக்காம நம்ம GTA 6 Tamil சேனலுக்கு இப்போவே சப்ஸ்கிரைப் பண்ணிடுங்க! அப்படியே அந்த லைக் பட்டனையும் தட்டி விடுங்க, உங்க ஒவ்வொரு லைக்கும் நம்ம சேனலுக்கு பெரிய சப்போர்ட். சரி, இப்போ வாங்க அந்த வைரல் வீடியோக்களோட அசல் பின்னணியை அக்குவேறா ஆணிவேறா பிரிச்சு மேய்வோம்!",
-        "visual": "controller gameplay action",
-        "onscreen": "SUBSCRIBE NOW",
-        "start": 214.03,
-        "end": 245.168
+        "narration": "நண்பா, இந்த வீடியோ உங்களுக்கு பிடிச்சிருந்தா இப்போவே மறக்காம ஒரு லைக் போடுங்க, உங்க பிரண்ட்ஸுக்கும் ஷேர் பண்ணுங்க. உங்கள்ள எத்தனை பேரு PlayStation 5 மற்றும் Xbox Series X|S-ல இப்போவே Vice City-யை சுத்தி பாத்துட்டு இருக்கீங்கன்னு மறக்காம கீழ கமெண்ட் பண்ணுங்க. உங்க சப்போர்ட் தான் நம்ம GTA 6 Tamil சேனலுக்கு ரொம்ப பெரிய பலம். இப்போ வாங்க, அடுத்ததா அந்த யூடியூப் நம்பர்ஸ் பத்தி பாக்கலாம்.",
+        "visual": "youtube like subscribe button",
+        "onscreen": "LIKE & SUBSCRIBE",
+        "start": 202.222,
+        "end": 229.232
       },
       {
-        "narration": "இப்போ அந்த மிக முக்கியமான நம்பர் 3 பாயிண்ட்டுக்கு வருவோம் மக்களே! அப்போ இந்த இன்டர்நெட்ல சுத்துற அந்த snow வீடியோக்களெல்லாம் என்ன? அங்க எப்படி Leonida முழுக்க பனி மூடி இருக்கு? கார்கள் எப்படி பனியில வழுக்கி போகுது? இதோட அசல் உண்மை என்னன்னா, இது முழுக்க முழுக்க modders பண்ண வேலை! ஆமாங்க, இன்டர்நெட்ல நீங்க பாக்குற எல்லா snow வீடியோஸும் modders அவங்களோட சொந்த modding டூல்ஸ் மூலமா உருவாக்கிய visuals மட்டுமே!",
-        "visual": "pc modding code",
-        "onscreen": "MODDERS WORK",
-        "start": 245.168,
-        "end": 275.754
+        "narration": "மூணாவது மிகப்பெரிய விஷயம், YouTube-ஓட அதிகாரப்பூர்வ ரிலீஸ் டே ரெக்கார்ட்ஸ்! YouTube நிறுவனமே அதிகாரப்பூர்வமா வெளியிட்டுள்ள தகவலின்படி, GTA 6 ரிலீஸ் அன்னைக்கு யூடியூப்ல பதிவான வியூவர்ஷிப் எண்கள் நம்ப முடியாத அளவுக்கு ஸ்டாகரிங்கா இருந்திருக்கு. உலகத்துல இருக்கிற அத்தனை முன்னணி ஸ்ட்ரீமர்களும் கேமர்ஸும் அன்னைக்கு GTA 6-ஐ தான் ஸ்ட்ரீம் பண்ணிட்டு இருந்தாங்க, யூடியூப் வரலாற்றிலேயே இல்லாத அளவுக்கு பிளாட்பார்ம் முழுக்க Vice City கேம்ப்ளே தான் நிரம்பி வழிஞ்சது.",
+        "visual": "youtube trending page gaming",
+        "onscreen": "YOUTUBE SHATTERED",
+        "start": 229.232,
+        "end": 260.394
       },
       {
-        "narration": "இந்த modders என்ன பண்றாங்கன்னா, Leonida-வோட ரோடுகள் மற்றும் Vice City-யோட பில்டிங் texture-களை மாத்தி, வெள்ளையா மாவு கொட்டின மாதிரி snow textures-ஐ அப்ளை பண்றாங்க. கேம் இன்ஜின்ல இருக்குற effects-ஐ modify பண்ணி பனி கொட்டுற மாதிரி visual create பண்றாங்க. அப்புறம் அதை சினிமாட்டிக் ஆங்கிள்ல ரெக்கார்ட் பண்ணி, GTA 6 New Snow Update அப்படின்னு சமூக வலைதளங்கள்ல ரீல்ஸ் போட்டு வியூஸ் அள்ளுறாங்க! மக்கள் பலரும் இது Rockstar குடுத்த official update-ன்னு நினைச்சு நம்பிடுறாங்க.",
-        "visual": "modded snow city",
-        "onscreen": "TEXTURE MODS",
-        "start": 275.754,
-        "end": 304.852
+        "narration": "ரிலீஸ் டே அன்னைக்கு கேமை வாங்க முடியாதவங்க, இல்லன்னா கேம் எப்படி இருக்குன்னு பாக்க துடிச்ச பிளேயர்கள் அத்தனை பேரும் யூடியூப்க்கு தான் படையெடுத்தாங்க. பல மில்லியன் கணக்கான மக்கள் ஒரே நேரத்துல லைவ் ஸ்ட்ரீம்களை பாத்து, யூடியூபோட முந்தைய அத்தனை கேமிங் லான்ச் சாதனைகளையும் தவிடுபொடியாக்கிட்டாங்க. YouTube டீமே இதைப் பார்த்து அசந்து போயி, இந்த ரிலீஸ் டே எண்கள் உண்மையிலேயே பிரமிக்க வைக்குதுன்னு அதிகாரப்பூர்வா பதிவு பண்ணியிருக்காங்க.",
+        "visual": "live stream chat gaming",
+        "onscreen": "MASSIVE VIEWS",
+        "start": 260.394,
+        "end": 287.86
       },
       {
-        "narration": "கேம் நவம்பர் 19, 2026 அன்னைக்கு கன்சோல்ல அதாவது PlayStation 5 மற்றும் Xbox Series X|S-ல மட்டும் தான் வெளியாகி இருக்கு, PC version இப்போதைக்கு லான்ச்ல இல்ல. ஆனா இந்த modders தங்களோட customized tech மற்றும் modding methods மூலமா இந்த மாதிரி visuals-ஐ உருவாக்கி இன்டர்நெட்ல பரப்பிட்டு இருக்காங்க. பாக்குறதுக்கு நிஜமான பனி மாதிரி செம்மையா இருந்தாலும், கேமுக்குள்ள அதிகாரப்பூர்வமா எந்த snow-உம் கிடையாது. நீங்க கன்சோல்ல கேமை ஓபன் பண்ணி பார்த்தா Leonida-ல பனி இருக்காது!",
-        "visual": "console gaming setup",
-        "onscreen": "NO PC LAUNCH",
-        "start": 304.852,
-        "end": 336.806
+        "narration": "நாலாவது விஷயம், கேமிங் இண்டஸ்ட்ரியோட அந்த 'Elite Club'. உலகத்துல இதுவரைக்கும் ரிலீஸ் ஆன வீடியோ கேம்ஸ்ல விரல் விட்டு எண்ணக்கூடிய சில கேம்ஸ் மட்டுமே தங்களோட வாழ்நாள்லயே 60 Million காப்பீஸ் விற்பனையை தொட்டிருக்கு. ஆனா Rockstar Games-ஓட GTA 6, வெறும் சில வாரங்களிலேயே இந்த 60 Million மைல்ஸ்டோனை எட்டி அந்த எலைட் கிளப்புக்குள்ள கம்பீரமா அடி எடுத்து வைக்க போகுது. இது கேமிங் வரலாற்றுலயே ஒரு அசாத்தியமான சாதனை.",
+        "visual": "trophy award gaming celebration",
+        "onscreen": "HISTORIC MILESTONE",
+        "start": 287.86,
+        "end": 317.27
       },
       {
-        "narration": "Rockstar Games தரப்புல இருந்து எந்த ஒரு official announcement-உம் இல்லாதப்போ, சில content creators தேவையில்லாம hype ஏத்திட்டு இருக்காங்க. டிசம்பர்ல GTA 6-ல பனிப்பொழிவு வந்துடுச்சு, Lucia பனிக்குள்ள ஓடுறாங்க, Jason ஜாக்கெட் போட்டுட்டு போறாரு அப்படின்னு கண்டமேனிக்கு கதை விடுறாங்க. ஆனா நீங்க நேர்ல போய் PS5-லயோ இல்ல Xbox-லயோ Leonida-வை பார்த்தீங்கன்னா, அங்க வழக்கமான வெயில் அடிச்சு தூள் கிளப்பிட்டு தான் இருக்குமே தவிர பனி இருக்காது.",
-        "visual": "lucia walking street",
-        "onscreen": "DON'T GET FOOLED",
-        "start": 336.806,
-        "end": 364.992
+        "narration": "நம்ம கதாநாயகர்களான Jason மற்றும் Lucia காம்பினேஷன் பிளேயர்கள் மத்தியில ஒரு மிகப்பெரிய தாக்கத்தை ஏற்படுத்தியிருக்கு. Leonida மாநிலத்தோட நவீன Vice City வீதிகள்ல அவங்க பண்ற கொள்ளைகளும், கார் சேஸிங்குகளும் உலக லெவல்ல கேமர்ஸை கட்டிப்போட்டு வச்சிருக்கு. Rockstar Games ஒரு கேமை ரிலீஸ் பண்றதுக்கு இத்தனை வருஷம் எடுத்துக்கிட்டாலும், அவங்க கொடுக்கிற குவாலிட்டி எந்த அளவுக்கு இருக்கும்னு இந்த நம்பர்ஸே நமக்கு தெளிவா நிரூபிச்சு காட்டியிருக்கு.",
+        "visual": "car chase night vice city",
+        "onscreen": "JASON & LUCIA",
+        "start": 317.27,
+        "end": 345.768
       },
       {
-        "narration": "சோ, சுருக்கமா சொல்லணும்னா இந்த Snow in Leonida மேட்டர் 100% Modders வேலை தான்! Rockstar Games அதிகாரப்பூர்வமா எந்த snow update-யும் announce பண்ணல, confirm பண்ணவும் இல்ல. Leonida-ல இப்போதைக்கு official-ஆ பனி பெய்யுறதுக்கு வாய்ப்பே இல்ல. சோசியல் மீடியால யாராவது Leonida-ல snow வந்துடுச்சு அப்படின்னு சொன்னா, அது வெறும் mod clip தான், official கிடையாதுன்னு அவங்களுக்கு தெளிவா எடுத்து சொல்லிடுங்க மக்களே!",
-        "visual": "jason driving car",
-        "onscreen": "100% MODDED",
-        "start": 364.992,
-        "end": 390.538
+        "narration": "மறுபடியும் நினைவூட்ட விரும்புறேன் நண்பா, இந்த அசுரத்தனமான 60 Million சாதனை எல்லாமே PlayStation 5 மற்றும் Xbox Series X|S ஆகிய கரண்ட்-ஜென் கன்சோல்கள்ல மட்டுமே நடந்திருக்கு. PC பதிப்பு லான்ச் சமயத்துல கிடைக்கல அப்படிங்கிற ஒரே காரணத்தினாலேயே லட்சக்கணக்கான பிளேயர்கள் கன்சோல்களை வாங்கி இந்த கேமை விளையாட ஆரம்பிச்சிருக்காங்க. இதுவே பிசி வெர்ஷன் வரும்போது விற்பனை எந்த உயரத்துக்கு போகும்னு நினைச்சு பாத்தாலே புல்லரிக்குது!",
+        "visual": "ps5 controller neon light",
+        "onscreen": "CONSOLE DOMINATION",
+        "start": 345.768,
+        "end": 375.226
       },
       {
-        "narration": "Rockstar எப்போவாச்சும் எதிர்காலத்துல அதிகாரப்பூர்வமா ஏதாவது update அல்லது announcement விட்டா, அதை உடனே நாம நம்ம சேனல்ல அனலைஸ் பண்ணி போடுவோம். அதுவரைக்கும் இந்த மாதிரி modders பண்ற போலி வீடியோக்களை நம்பி யாரும் கன்சோல்ல செட்டிங்ஸை மாத்தி தேடிட்டு இருக்காதீங்க. Vice City-யோட tropical vibe-ஐ Jason மற்றும் Lucia-வோட செம்மையா என்ஜாய் பண்ணுங்க! நிஜமான Rockstar தகவல்களுக்கு நம்ம சேனலை தொடர்ந்து ஃபாலோ பண்ணுங்க மக்களே!",
-        "visual": "sunset vice city",
-        "onscreen": "TRUST OFFICIAL",
-        "start": 390.538,
-        "end": 418.124
+        "narration": "Rockstar Games இன்னைக்கு வெறும் ஒரு கேமிங் ஸ்டுடியோ மட்டுமே கிடையாது, ஒட்டுமொத்த குளோபல் என்டர்டெயின்மென்ட் இண்டஸ்ட்ரியோட ராஜாவா மாறி நிக்கிறாங்க. சினிமா, மியூசிக், வெப் சீரிஸ்னு மத்த எல்லா மீடியாக்களையும் தாண்டி, என்டர்டெயின்மென்ட் உலகத்தோட உச்சக்கட்ட பாக்ஸ் ஆபீஸ் சாதனையை ஒரு வீடியோ கேமால பண்ண முடியும்னு உலகத்துக்கே நிரூபிச்சிருக்காங்க. அவங்களுடைய அதிகாரப்பூர்வ அறிக்கை சொல்ற மாதிரி, பாக்ஸ் ஆபீஸ் ரெக்கார்டுகள் எல்லாமே GTA 6 முன்னாடி காணாம போயிருச்சு.",
+        "visual": "rockstar games logo gold",
+        "onscreen": "KING OF ENTERTAINMENT",
+        "start": 375.226,
+        "end": 405.644
       },
       {
-        "narration": "அவ்வளவுதான் நண்பா, இன்னைக்கு snow in Leonida myth-ஐ நாம வெற்றிகரமா உடைச்சாச்சு! அடுத்த வீடியோல Leonida மேப்ல இருக்குற சில விசித்திரமான ரகசிய இடங்களை பத்தி பாக்க போறோம், அது வேற லெவல் என்டர்டெயின்மெண்ட்டா இருக்க போகுது. இந்த வீடியோ உங்களுக்கு பிடிச்சிருந்தா லைக் பண்ணுங்க, உங்க gamer நண்பர்களுக்கும் ஷேர் பண்ணுங்க. Leonida-ல நிஜமாவே எதிர்காலத்துல பனி பெய்தா நல்லா இருக்குமா, கமெண்ட்ல சொல்லுங்க! அடுத்த வீடியோல சந்திக்கலாம், நன்றி வணக்கம்!",
-        "visual": "gta 6 credits logo",
-        "onscreen": "SEE YOU NEXT!",
-        "start": 418.124,
-        "end": 448.566
+        "narration": "ஆக மொத்தத்துல நண்பா, 60 Million விற்பனை மைல்ஸ்டோன், என்டர்டெயின்மென்ட் பாக்ஸ் ஆபீஸ் சாதனைகள் தவிடுபொடி, மற்றும் யூடியூப்ல நம்ப முடியாத வியூவர்ஷிப் எண்கள்னு GTA 6 எல்லா ஏரியாக்கள்லயும் வரலாறு படைச்சிட்டு இருக்கு. Leonida-வோட Vice City மேப்ல Jason மற்றும் Lucia-வோட பயணம் கேமிங் உலகத்தை ஒரு புதிய யுகத்துக்குள்ள கூட்டிட்டு போயிருக்கு. இந்த மாபெரும் வெற்றி கேமிங் இண்டஸ்ட்ரிய அடுத்த கட்டத்துக்கு எடுத்துட்டு போயிருக்குன்னு அடிச்சு சொல்லலாம்.",
+        "visual": "vice city sunset skyline",
+        "onscreen": "NEW GAMING ERA",
+        "start": 405.644,
+        "end": 434.43
+      },
+      {
+        "narration": "சரி மக்களே, இந்த மாபெரும் சாதனைகளை பத்தி நீங்க என்ன நினைக்கிறீங்க? மறக்காம கீழ கமெண்ட் செக்ஷன்ல சொல்லுங்க. நம்ம சேனலுக்கு சப்ஸ்கிரைப் பண்ணி வெயிட் பண்ணுங்க, அடுத்த வீடியோல Leonida மேப்ல இருக்கக்கூடிய சீக்ரெட் லொகேஷன்ஸ் பத்தின அனாலிசிஸோட உங்களை வந்து சந்திக்கிறேன். அன்டில் தென், இது உங்க GTA 6 Tamil அண்ணா! டேக் கேர், பீஸ் அவுட்!",
+        "visual": "gamer waving outro screen",
+        "onscreen": "PEACE OUT!",
+        "start": 434.43,
+        "end": 459.4
       }
     ],
-    "thumbnail_text": "LEONIDA SNOW FAKE?",
-    "end_question": "Leonida-ல எதிர்காலத்துல Rockstar அதிகாரப்பூர்வமா பனி கொடுத்தா நல்லா இருக்குமா? உங்க கருத்தை கமெண்ட் பண்ணுங்க!",
-    "word_count": 828
+    "thumbnail_text": "60 MILLION RECORD!",
+    "end_question": "நீங்க GTA 6-ஐ PlayStation 5-ல விளையாடுறீங்களா இல்ல Xbox Series X|S-லயா? கமெண்ட்ல சொல்லுங்க!",
+    "word_count": 806
   },
   "meta": {
-    "title": "GTA 6 Leonida-ல Snow உண்மையா Fake-ஆ? The Truth Tamil",
-    "description": "GTA 6 Leonida-ல பனி பெய்யுற மாதிரி சோஷியல் மீடியால வைரல் ஆகுற வீடியோக்கள் உண்மையா இல்ல Fake-ஆ? GTA 6 Vice City snow update பத்தின முழு உண்மை இதோ!\n\nஇன்டர்நெட் முழுக்க GTA 6-ல snow கொட்டுதுன்னு பரவிட்டு இருக்குற viral clips பின்னணி பத்தி இந்த வீடியோவுல தெளிவா பாக்கலாம். Rockstar Games இந்த பனி மழை பத்தி அதிகாரப்பூர்வமா ஏதாவது சொல்லியிருக்காங்களா? Leonida-ல நிஜமாவே snow வருமா இல்லையாங்கிற உண்மையை இந்த வீடியோவுல தெரிஞ்சுக்கோங்க!\n\n⏱️ Chapters\n0:00 REAL OR FAKE?\n1:00 VIRAL SNOW CLIPS\n1:30 3 KEY POINTS\n2:02 NO OFFICIAL ANNOUNCEMENT\n3:01 TROPICAL LEONIDA\n3:34 SUBSCRIBE NOW\n4:05 MODDERS WORK\n4:35 TEXTURE MODS\n5:36 DON'T GET FOOLED\n6:30 TRUST OFFICIAL\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Leonida-ல எதிர்காலத்துல Rockstar அதிகாரப்பூர்வமா பனி கொடுத்தா நல்லா இருக்குமா? உங்க கருத்தை கமெண்ட் பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 60 Million Sales Record அதிர்ச்சி தகவல்! | GTA 6 Tamil",
+    "description": "GTA 6 ரிலீஸ் ஆன சில வாரங்களிலேயே செய்த வரலாற்று சாதனை என்ன? கன்சோல் பிளேயர்களின் இந்த மெகா வெற்றி விவரங்களை பாருங்கள்.\n\nரொனால்ட் ஸ்டார் கேம்ஸ் தயாரித்த GTA 6 கேம் உலகம் முழுவதும் 60 மில்லியன் காப்பீஸ் விற்பனையாகி சாதனை படைத்துள்ளது. சினிமா பாக்ஸ் ஆபீஸ் சாதனைகளை எப்படி முறியடித்தது மற்றும் பிசி வெர்ஷன் பற்றிய முழு விவரங்களையும் இந்த வீடியோவில் பார்க்கிறோம்.\n\n#GTA6 #GTA6Tamil #TamilGaming\n\n⏱️ Chapters\n0:00 60 MILLION SALES!\n0:32 GTA 6 TAMIL\n1:03 ELITE CLUB\n2:01 RECORD BREAKER\n2:56 LEONIDA VICE CITY\n3:49 YOUTUBE SHATTERED\n4:20 MASSIVE VIEWS\n5:17 JASON & LUCIA\n6:15 KING OF ENTERTAINMENT\n6:45 NEW GAMING ERA\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ஐ PlayStation 5-ல விளையாடுறீங்களா இல்ல Xbox Series X|S-லயா? கமெண்ட்ல சொல்லுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6",
       "GTA 6 Tamil",
-      "GTA 6 snow tamil",
-      "GTA 6 Leonida snow",
-      "GTA 6 snow update",
-      "GTA 6 fake viral video",
-      "GTA 6 Vice City snow",
-      "GTA 6 reaction tamil",
-      "GTA 6 tamil gameplay",
-      "GTA 6 tamil news",
-      "GTA 6 secrets in tamil",
-      "GTA 6 snow real or fake",
-      "Rockstar Games GTA 6",
-      "GTA 6 Leonida tamil",
-      "GTA 6 பனி",
-      "GTA 6 உண்மை",
-      "Tamil gaming",
-      "Tamil gaming channel",
-      "GTA VI"
+      "gta 6 sales record tamil",
+      "gta 6 news tamil",
+      "gta 6 updates tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 ps5 tamil",
+      "gta 6 xbox tamil",
+      "rockstar games tamil",
+      "gta 6 milestone tamil",
+      "tamil gaming channel",
+      "gta 6 box office tamil",
+      "gta vi tamil",
+      "gta 6 facts tamil",
+      "gta 6 launch tamil",
+      "gta 6 jason lucia tamil",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

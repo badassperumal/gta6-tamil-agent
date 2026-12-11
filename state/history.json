@@ -755,6 +755,18 @@
       "duration": 52.2,
       "published_at": "2026-12-11T05:53:23.819842+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261211-060458-long",
+      "video_id": null,
+      "title": "GTA 6 60 Million Sales Record அதிர்ச்சி தகவல்! | GTA 6 Tamil",
+      "format": "long",
+      "pillar": "news",
+      "topic": "GTA 6 60 Million Sales Record",
+      "hook": "ஹலோ நண்பா! ரிலீஸ் ஆகி சில வாரங்கள்லயே 60 Million காப்பீஸ் விற்பனையாகி, ஒட்டுமொத்த வேர்ல்ட் என்டர்டெயின்மென்ட் இண்டஸ்ட்ரி",
+      "duration": 459.4,
+      "published_at": "2026-12-11T06:18:33.741536+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -875,7 +887,9 @@
     "11a74575e043",
     "61732da2d1cf",
     "fe62747aa71c",
-    "53d19274f216"
+    "53d19274f216",
+    "82e4fbb60dc7",
+    "ab774d233019"
   ],
   "breaking_days": {
     "2026-11-18": 1,
