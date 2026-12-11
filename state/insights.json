@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:57:45.645801+00:00",
+  "updated": "2026-12-11T15:59:40.067765+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,38 +9,45 @@
     "reaction": 1
   },
   "notes": [
-    "High CTR observed on localized pop-culture hybrid titles (e.g., 'TV Samiyar', 'House Rent Katta Mudiyama').",
-    "Episodic storytelling (Parts/Episodes 17-22) is saturating the market; standalone high-concept challenges outperform long playthroughs.",
-    "Shorts leveraging specific game physics and myths ('Sticky Bomb Wall Trick', 'Plane Crash Random Event') are driving discovery.",
-    "Live streaming is dominated by massive free-fire crossover channels (PVS Gaming) rather than pure GTA 6 channels.",
-    "Narrative cliffhangers ('IT WAS ALL A SETUP!', 'GOOD ENDING') drive high retention in story gameplay."
+    "Zero uploads in the last 28 days has stalled algorithmic momentum; re-establishing baseline cadence (minimum 4 Shorts + 1 Long-form weekly) is critical.",
+    "Shorts featuring physics experiments, animal chaos, and quick myth-busting ('Tiger in Vice City', 'Sticky Bomb Wall Trick') drive the highest organic discovery in Tamil gaming.",
+    "Tamil pop-culture and regional meme hooks (e.g., 'Vandalur Tiger', 'TV Samiyar') consistently outperform generic gaming titles in CTR.",
+    "Episodic mod/roleplay content framed as 'GTA 6 Tamil Gameplay Chapter/Part' sustains dedicated long-form viewership (Tamil Ultimate Gaming, Manguni Gamer).",
+    "High-curiosity binary question titles ('WILL IT CRASH OR OPEN? 😱') outperform generic mission names.",
+    "Avoid low-effort multi-game stream keyword stuffing (e.g., Free Fire + GTA 6 live tags); focus exclusively on high-concept GTA 6 modded storylines and shorts."
   ],
   "title_patterns": [
-    "GTA 6-la [Relatable Tamil situation/meme] 😱",
-    "[Shocking Discovery] in GTA 6?! 😱 #[tamilgaming]",
-    "GTA 6 vs GTA 5 [Appa Magan/Gaming War] 🔥 | Episode X",
-    "[Specific Easter Egg/Myth] Part X 🤯| VGT #Shorts"
+    "[HIGH STAKES DISASTER/QUESTION] 😱 | GTA 6 TAMIL",
+    "We Found &quot;[Tamil Cultural/Meme Figure]&quot; in GTA 6?! 😱 #tamilgaming #gta6",
+    "GTA 6 [Item/Vehicle] Trick – Does [Specific Outcome] Happen? 🤯 #shorts #tamil",
+    "THE [TARGET NAME] HEIST 🔥 | GTA 6 Tamil Gameplay – Part [X]",
+    "I FOUND [MYTH/CREATURE] IN GTA 6... 😱"
   ],
   "competitors": [
     {
-      "title": "GOOD ENDING🤩 Grand Theft Auto GTA 6 (60fps)| Epi 19 | Manguni Gamer",
+      "title": "Vandalur Tiger GTA 6 kolaarugal part 03 😂😂 #shorts",
       "channel": "Manguni Gamer",
-      "id": "GyMEjiUiXrU"
+      "id": "pZrtZQa_yUE"
     },
     {
-      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 17 | Manguni Gamer",
+      "title": "Vimzz in Vice city🤩 Grand Theft Auto GTA 6 (60fps)| Epi 18 | Manguni Gamer",
       "channel": "Manguni Gamer",
-      "id": "X3-X8ET4znU"
+      "id": "tXK6fAPxV8o"
     },
     {
-      "title": "Gta 6 Top Myths Part 4🤯| VGT #Shorts #GTA6 #Gaming",
-      "channel": "Varun Gaming Tamil",
-      "id": "dm5UuVNA4pA"
+      "title": "GTA 6 Secret: The Fall Movie Tower + Hidden Easter Egg #gta6 am#shorts #trending #tamil #gta #ps5",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "TY15GzIvt9I"
     },
     {
-      "title": "GTA 6 vs GTA 5 😂 அப்பா மகன் Gaming War! 🔥 | Episode 1 Part 1",
-      "channel": "SHERU BHAI WORLD",
-      "id": "0nfSwHTuy88"
+      "title": "👹I Summoned the Evil | GTA 6 Secrets | #gta6 #tamil #ps5pro #live",
+      "channel": "Namma Story Gaming",
+      "id": "9VhSdyXi_rs"
+    },
+    {
+      "title": "GTA 6 Fans எதிர்பார்க்கும் அந்த ஒரு மாற்றம்!🤯 - Manguni Gamer Interview",
+      "channel": "Color Kannadi Media",
+      "id": "Y9IYvO7MC9I"
     },
     {
       "title": "GTA 6 Sticky Bomb Wall Trick – Does Blast Hurt You? #gta6 #shorts #trending #tamil #gaming #gta #ps5",
@@ -53,54 +60,24 @@
       "id": "XDF27KfzPy8"
     },
     {
-      "title": "🔥Free Fire INDIA LIVE  ||GTA 6 LIVE || POT S3 UPDATE  || GIVEAWAYS LATER  #shorts #tamil #gta6 #pvs",
-      "channel": "PVS GAMING",
-      "id": "Y0-DYKgtpvY"
-    },
-    {
-      "title": "👹I Summoned the Evil | GTA 6 Secrets | #gta6 #tamil #ps5pro #live",
-      "channel": "Namma Story Gaming",
-      "id": "9VhSdyXi_rs"
-    },
-    {
-      "title": "GTA 6 Grassrivers Plane Crash Random Event #gta6 #shorts #trending #tamil #gaming #gta #ps5 #xbox",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "RprRcROGtVs"
-    },
-    {
       "title": "WILL THE BRIDGE OPEN OR WILL MY BIG BOAT CRASH? 😱 | GTA 6 TAMIL",
       "channel": "Aboywithheadset",
       "id": "XQBgbZGNOho"
     },
     {
-      "title": "GTA 6-la House Rent Katta Mudiyama  Kadaisila... 😱🚐",
-      "channel": "Krish Plays Tamil",
-      "id": "C1Popn-f4x0"
+      "title": "🔥Free Fire INDIA LIVE  ||GTA 6 LIVE || POT S3 UPDATE  || GIVEAWAYS LATER  #shorts #tamil #gta6 #pvs",
+      "channel": "PVS GAMING",
+      "id": "Y0-DYKgtpvY"
     },
     {
-      "title": "🔥💥Chapter 3 GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
-      "channel": "Gaming Tamizhan",
-      "id": "AnGMm05xR1E"
+      "title": "🔥Free Fire INDIA LIVE  ||GTA 6 LIVE || POT S3 UPDATE  || GIVEAWAYS LATER  #shorts #tamil #gta6 #pvs",
+      "channel": "PVS GAMING",
+      "id": "g56Bht0vkLc"
     },
     {
-      "title": "LUCIA MUST SAVE HER LOVED ONES! 😱 | GTA 6 Tamil Gameplay – Part 21",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "1MjWpo3i-hk"
-    },
-    {
-      "title": "I JUMPED FROM THE TALLEST BUILDING IN GTA 6! 😱🚗 #shorts",
-      "channel": "Aboywithheadset",
-      "id": "mULm-_nwMwg"
-    },
-    {
-      "title": "IT WAS ALL A SETUP! 😱 | GTA 6 Tamil Gameplay – Part 22",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "q9HQUCPpiB0"
-    },
-    {
-      "title": "GTA 6 PC Port Leak – Rockstar மறைக்கும் உண்மை! | Tamil",
-      "channel": "Tech Arasan",
-      "id": "ejFiY6XqEis"
+      "title": "Gta 6 Top Myths Part 5🤯| VGT #Shorts #GTA6 #Gaming",
+      "channel": "Varun Gaming Tamil",
+      "id": "SjBWw8wkAy0"
     },
     {
       "title": "We Found &quot;TV Samiyar&quot; in GTA 6?! 😱 #tamilgaming #gta6",
@@ -108,19 +85,44 @@
       "id": "FhtKiIYmeJk"
     },
     {
+      "title": "IT WAS ALL A SETUP! 😱 | GTA 6 Tamil Gameplay – Part 22",
+      "channel": "Tamil Ultimate Gaming",
+      "id": "q9HQUCPpiB0"
+    },
+    {
+      "title": "GTA 6 MAP EXPLORE 💚🦖",
+      "channel": "Sharp Tamil Gaming",
+      "id": "rAr49sQPgFI"
+    },
+    {
+      "title": "GTA 6 vs GTA 5 #gta6 #gta #shorts #gta5",
+      "channel": "ShivX Gaming ",
+      "id": "-wSnqkr-7zk"
+    },
+    {
       "title": "I FOUND AN ALIEN IN GTA 6... 😱",
       "channel": "Black FOX Tamil Gaming",
       "id": "cA_BPIPdAGQ"
     },
     {
+      "title": "THE CARTEL HEIST 🔥 | GTA 6 Tamil Gameplay – Part 23",
+      "channel": "Tamil Ultimate Gaming",
+      "id": "xjfXWMmUI0k"
+    },
+    {
+      "title": "🔥💥Chapter 3 GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
+      "channel": "Gaming Tamizhan",
+      "id": "eVRy-eQ7K7M"
+    },
+    {
+      "title": "GTA 6: Released a Tiger on Vice City Beach – Chaos #gta6 #shorts #trending #tamil #gaming #gta #ps5",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "ebID0fBuveI"
+    },
+    {
       "title": "CARTEL HEIST 10,500,000 $ Bank Rob 🔥 | GTA 6 Story Gameplay in Tamil | Chapter 3 | End | Earth Gamer",
       "channel": "Gaming With Earth",
       "id": "46cNBWijVuU"
-    },
-    {
-      "title": "Most hardest scene in gta 6 #gta6 #gta #shorts #tamil #tamilmemes #bgmitamil #pubgtamil",
-      "channel": "Princo's World",
-      "id": "1AWmFCVVcdk"
     }
   ]
 }
