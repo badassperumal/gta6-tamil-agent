@@ -803,6 +803,18 @@
       "duration": 433.8,
       "published_at": "2026-12-12T06:16:03.276567+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261212-074633-short",
+      "video_id": null,
+      "title": "GTA 6-ல ரகசிய Dog Island இருக்கா? Secret Location Tamil #Shorts",
+      "format": "short",
+      "pillar": "secrets",
+      "topic": "GTA 6 Dog Island secret location and tips",
+      "hook": "GTA 6 மேப்ல Dog Island-னு ஒரு ரகசிய Island இருக்கா? அங்க என்னென்ன crazy secrets இருக்கு தெரியுமா?",
+      "duration": 50.4,
+      "published_at": "2026-12-12T07:50:46.053218+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -931,7 +943,9 @@
     "8a1d0ec751eb",
     "ec06023dc3c4",
     "54aeaa299940",
-    "56f8e3136c99"
+    "56f8e3136c99",
+    "b90f50bae113",
+    "f62a44ed005e"
   ],
   "breaking_days": {
     "2026-11-18": 1,
