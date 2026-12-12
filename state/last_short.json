@@ -1,107 +1,108 @@
 {
   "plan": {
-    "pillar": "secrets",
-    "topic": "GTA 6 Dog Island secret location and tips",
-    "story_key": "b90f50bae113",
-    "angle": "Exploring the hidden Dog Island location in Leonida, highlighting early secrets and exploration tips for players.",
-    "working_title": "GTA 6-ல ஒரு Dog Island இருக்கா? 🏝️ Secret Location Tamil #Shorts",
-    "hook_line": "GTA 6 மேப்ல Dog Island-னு ஒரு ரகசிய தீவு இருக்கா? அங்க என்ன இருக்கு தெரியுமா?",
+    "pillar": "news",
+    "topic": "GTA 6 Online release date rumours and wait",
+    "story_key": "13b0e193dbea",
+    "angle": "Covering new rumours about GTA 6 Online launch timing and clearly labelling it as community speculation for fans currently playing the main game.",
+    "working_title": "GTA 6 Online எப்போ வரும்? Fans-க்கு Long Wait-ஆ? #Shorts",
+    "hook_line": "GTA 6 கதை முடிச்சிட்டு Online-க்கு வெயிட் பண்றீங்களா? உங்களுக்கு ஒரு முக்கியமான நியூஸ்!",
     "footage_tags": [
-      "gta 6 dog island",
-      "gta 6 secret location",
-      "leonida map exploration",
-      "gta 6 boat cruising"
+      "GTA 6 gameplay",
+      "Vice City freeroam",
+      "Jason and Lucia",
+      "GTA Online teaser"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "GTA 6 includes a secret location known as Dog Island with gameplay tips and secrets.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+      "Rumours indicate GTA 6 Online release date might involve a long wait for Rockstar fans.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "The game is set in the state of Leonida, which includes Vice City, starring Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weDdzNjNGSWhSR1NCNjItc0h0eTB5OHgxWkd1WVRUTVVSUVZQdDhYMzJUa2l4N0U2cG5nM1BjLWkwQnZHYng2TVNNS2xkT1FjRENsMk41T2taZFJWQi1pRUZ4ZE9CaXZ1Zm0zalQzY0hROWhsdDlVTkxmVy0?oc=5"
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1duLUFqYWhYeGhYMHlCanJLSDBhOTd5REd0cDNnMmRFQ3Z4Nml0V0lsMmRRQ0FFaGxWeXAwQzNiQ2t2WFhfUXJIbVQ5Rk5RWU5DNFNGUmJDdEpuSWJ3cnZZcHpMZ3VtZHh3bmljTHRHUDN6OVdtQTF1anF4XzNGVXdhd05wWF9ic0s5MnI2aGlTekxiY1lOTThFU3JkeHYta0VoSkJERDU?oc=5"
     ],
-    "why": "Secret map locations generate massive curiosity among post-launch Tamil gamers eager to uncover hidden spots in Leonida.",
+    "why": "High-interest trending rumour addresses post-launch players eagerly anticipating multiplayer without making unverified promises.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 மேப்ல Dog Island-னு ஒரு ரகசிய Island இருக்கா? அங்க என்னென்ன crazy secrets இருக்கு தெரியுமா?",
-        "visual": "map overview ocean",
-        "onscreen": "SECRET DOG ISLAND?",
+        "narration": "GTA 6 story முடிச்சிட்டு Online mode-க்காக ஆவலா வெயிட் பண்றீங்களா? அப்போ உங்களுக்கு ஒரு முக்கியமான rumour நியூஸ் இருக்கு!",
+        "visual": "vice city neon night",
+        "onscreen": "GTA 6 ONLINE?",
         "start": 0.0,
-        "end": 7.618
+        "end": 8.626
       },
       {
-        "narration": "Leonida state-ல Vice City சுத்தி நாம explore பண்ணும்போது, கடல் நடுவுல இந்த Dog Island secret location அமைஞ்சிருக்கு.",
-        "visual": "boat ocean travel",
-        "onscreen": "LEONIDA SECRETS",
-        "start": 7.618,
-        "end": 15.452
+        "narration": "Leonida map-ல Vice City முழுக்க Jason மற்றும் Lucia வச்சு main story missions-ஐ நாம இப்போ ரசிச்சு விளையாடிட்டு இருக்கோம்.",
+        "visual": "jason lucia driving car",
+        "onscreen": "LEONIDA VICE CITY",
+        "start": 8.626,
+        "end": 15.98
       },
       {
-        "narration": "Jason இல்லனா Lucia கூட ஒரு speed boat எடுத்துட்டு இந்த hidden தீவுக்கு போனா, செம்மையான exploration gameplay experience கிடைக்கும்.",
-        "visual": "jason lucia boat",
-        "onscreen": "BOAT EXPLORATION",
-        "start": 15.452,
-        "end": 24.222
+        "narration": "ஆனா ரீசண்டா வெளியாகி இருக்கிற rumours படி, GTA 6 Online release ஆக Rockstar fans இன்னும் ரொம்ப காலம் வெயிட் பண்ணனும்னு சொல்றாங்க.",
+        "visual": "gta online loading screen",
+        "onscreen": "LONG WAIT RUMOUR",
+        "start": 15.98,
+        "end": 25.134
       },
       {
-        "narration": "இந்த Dog Island-ல பல ரகசிய gameplay tips மற்றும் மறைஞ்சிருக்க பல secrets-ஐ நீங்க சுலபமா கண்டுபிடிக்கலாம்.",
-        "visual": "tropical island shoreline",
-        "onscreen": "HIDDEN TIPS",
-        "start": 24.222,
-        "end": 30.64
+        "narration": "நல்லா நோட் பண்ணிக்கோங்க, இது Rockstar சொன்னது இல்ல, முழுக்க முழுக்க community-ல பேசப்படுற ஒரு rumour தான்!",
+        "visual": "community discussion text",
+        "onscreen": "JUST A RUMOUR",
+        "start": 25.134,
+        "end": 31.936
       },
       {
-        "narration": "PS5 மற்றும் Xbox Series X|S-ல Leonida world முழுக்க explore பண்றவங்க கண்டிப்பா இந்த secret Island-ஐ மிஸ் பண்ணிடாதீங்க.",
-        "visual": "island aerial view",
-        "onscreen": "EXPLORE NOW",
-        "start": 30.64,
-        "end": 39.386
+        "narration": "Rockstar Games இன்னும் GTA 6 Online release date பத்தி எந்த ஒரு official confirmation-ம் குடுக்கல.",
+        "visual": "rockstar games logo",
+        "onscreen": "NO OFFICIAL DATE",
+        "start": 31.936,
+        "end": 37.898
       },
       {
-        "narration": "மறக்காம உங்க கருத்துக்களை கமெண்ட்ல சொல்லுங்க, Subscribe பண்ணுங்க!",
-        "visual": "gta 6 logo",
+        "narration": "அதனால கவலைப்படாம, Leonida Vice City-ல இருக்கிற missions-ஐ முழுசா explore பண்ணி ஜாலியா என்ஜாய் பண்ணுங்க!",
+        "visual": "vice city beach daylight",
+        "onscreen": "ENJOY STORY MODE",
+        "start": 37.898,
+        "end": 44.916
+      },
+      {
+        "narration": "நீங்க Online-க்காக வெயிட் பண்றீங்களா? Subscribe பண்ணுங்க! அதான் கேக்குறேன்...",
+        "visual": "fast cut gameplay",
         "onscreen": "SUBSCRIBE",
-        "start": 39.386,
-        "end": 43.98
-      },
-      {
-        "narration": "மறுபடியும் யோசிச்சு பாருங்க, GTA 6 மேப்ல Dog Island-னு ஒரு தீவு நிஜமாவே இருக்கா?",
-        "visual": "island fog mystery",
-        "onscreen": "DOG ISLAND",
-        "start": 43.98,
-        "end": 50.446
+        "start": 44.916,
+        "end": 50.974
       }
     ],
-    "thumbnail_text": "SECRET DOG ISLAND",
-    "end_question": "நீங்க Dog Island-ஐ மேப்ல கண்டுபிடிச்சுட்டீங்களா?",
-    "word_count": 97
+    "thumbnail_text": "ONLINE LONG WAIT?",
+    "end_question": "நீங்க GTA 6 Online-க்காக வெயிட் பண்றீங்களா இல்ல Story Mode போதுமா?",
+    "word_count": 101
   },
   "meta": {
-    "title": "GTA 6-ல ரகசிய Dog Island இருக்கா? Secret Location Tamil #Shorts",
-    "description": "GTA 6 Dog Island Secret Location in Tamil! Leonida Vice City மேப்ல இப்படி ஒரு ரகசிய தீவு இருக்கா?\nGTA 6 Leonida state-ல Vice City சுத்தி கடல் நடுவுல மறைஞ்சிருக்க Dog Island ரகசியங்கள் பத்தி இந்த வீடியோல பாருங்க.\nJason மற்றும் Lucia கூட speed boat எடுத்துட்டு போய் explore பண்ற இந்த secret island gameplay details-ஐ தெரிஞ்சுக்கோங்க!\nPS5 மற்றும் Xbox Series X|S Leonida world-ல இந்த தீவை கண்டிப்பா explore பண்ணி பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க Dog Island-ஐ மேப்ல கண்டுபிடிச்சுட்டீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Online Release Delay ஆகுதா? உண்மை என்ன? #Shorts",
+    "description": "GTA 6 Online release date rumour update in Tamil! Rockstar Games எப்போ Online கொண்டு வருவாங்க?\n\nGTA 6 Online வர இன்னும் ரொம்ப காலம் ஆகும்னு community-ல ஒரு rumour போயிட்டு இருக்கு. ஆனா Rockstar Games இதுபத்தி எந்த official தகவலும் சொல்லல. அதுவரைக்கும் Leonida Vice City-ல Jason & Lucia missions-ஐ ஜாலியா விளையாடி explore பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6 Online-க்காக வெயிட் பண்றீங்களா இல்ல Story Mode போதுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6",
-      "GTA 6 Tamil",
-      "GTA 6 secrets in Tamil",
-      "GTA 6 Dog Island",
-      "GTA 6 map Tamil",
-      "GTA 6 secret locations",
-      "GTA 6 Leonida",
-      "GTA 6 Vice City Tamil",
-      "GTA 6 gameplay Tamil",
-      "GTA 6 Tamil gaming",
-      "GTA 6 PS5 Tamil",
-      "GTA 6 Jason Lucia Tamil",
-      "GTA 6 hidden island",
-      "GTA 6 exploration Tamil",
-      "GTA 6 secrets Tamil",
-      "Tamil Gaming",
-      "GTA Tamil",
-      "GTA VI"
+      "gta 6",
+      "gta 6 tamil",
+      "gta 6 online tamil",
+      "gta 6 online release date tamil",
+      "gta 6 news tamil",
+      "gta 6 online rumour tamil",
+      "gta 6 updates tamil",
+      "gta 6 tamil gaming",
+      "gta vi tamil",
+      "gta 6 online delay",
+      "gta 6 leonida",
+      "gta 6 vice city tamil",
+      "gta 6 jason lucia tamil",
+      "tamil gaming shorts",
+      "gta vi online news",
+      "gta 6 tamil shorts",
+      "gta tamil",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
