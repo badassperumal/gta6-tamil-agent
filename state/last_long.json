@@ -1,173 +1,170 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 60 Million Sales Record",
-    "story_key": "82e4fbb60dc7",
-    "angle": "Analyzing GTA 6 hitting 60 million sales and shattering entertainment box office and YouTube launch records in Tamil.",
-    "working_title": "GTA 6 Hits 60 Million Sales! Box Office சாதனைகளை உடைத்த Rockstar | GTA 6 Tamil News",
-    "hook_line": "ரிலீஸான சில வாரங்கள்லயே 60 Million விற்பனை! உலக Box Office சாதனைகளை தூள் தூளாக்கிய GTA 6 மாஸ் ரெக்கார்ட் பத்தி தெரியுமா?",
+    "pillar": "story",
+    "topic": "GTA 6 post-story content and main story tease",
+    "story_key": "54aeaa299940",
+    "angle": "Analyzing reports of Rockstar teasing what comes after the GTA 6 main story and what this hints at for Jason and Lucia in Leonida",
+    "working_title": "GTA 6 Main Story முடிஞ்சதும் அடுத்தது என்ன? Post-Story Tease Explained Tamil",
+    "hook_line": "GTA 6-ஓட main story முடிஞ்ச அப்புறம் அடுத்தது என்ன நடக்கப்போகுதுன்னு Rockstar இப்போவே tease பண்ண ஆரம்பிச்சிட்டாங்க!",
     "footage_tags": [
-      "gta 6 sales milestone",
-      "gta 6 gameplay ps5",
-      "vice city street chase",
-      "jason lucia cinematic"
+      "gta 6 lucia and jason cutscenes",
+      "gta 6 leonida vice city gameplay",
+      "gta 6 story mission cinematic",
+      "gta 6 post game exploration"
     ],
     "facts": [
-      "GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million",
-      "'GTA VI' blows away entertainment box office sales records, according to Rockstar Games",
-      "YouTube's official 'GTA 6' release day numbers are staggering",
-      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "There is no PC version at launch."
+      "GTA 6 has already started teasing what comes after the main story",
+      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia.",
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzWmhmNTBLNS1RNWtLSmk3enJFWnhOLWlPUm55R3JLdGxMQmF5YzlSeklkWVFpa2hIbnhJanRwZUo5ZjVheExCZ2Z4STBaVGhVLUs3enRObmJ0c2VVYl9IaWJKQXVJaUtYSGlScUVJSzRoRVk?oc=5",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFhBYUt5M2MzR0xxRTNlUkttRHVqbmFhb2F1dzFrRFNwbTh2Z1FjRVBiZkNWSDctYVpERUJJYWREUGNaTlE1R1FFM29rVkpxNWlmQnlkV29lZVBtUGRHMWdSRHlCVVBDcXhiYUp4TXFrLUFsUjE0VWdrd3lkYXRRZXFhQUIzblVZU0FuaWFJckhZbkE?oc=5"
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qd24xZUFXN2lRb3hXcXRPdXRnNFdrMF9PR3JlQTVhQVZKb2cyR3Z0ZFo1VHBJTlkzUWtZQkdFdFlzaGR4Z0lsaWZWcnFmQzV2SS1CNU1wbTl3T2FucDJtQWpnSFRXbnQ4S1M0dE43clhOaVls?oc=5"
     ],
-    "why": "GTA 6 crossing 60 million sales and shattering entertainment industry records is a massive commercial milestone with huge curiosity among Tamil gamers.",
+    "why": "Capitalises on the requested story pillar post-launch to address high viewer interest in what follows the Jason and Lucia main storyline in Leonida.",
     "format": "long",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ நண்பா! ரிலீஸ் ஆகி சில வாரங்கள்லயே 60 Million காப்பீஸ் விற்பனையாகி, ஒட்டுமொத்த வேர்ல்ட் என்டர்டெயின்மென்ட் இண்டஸ்ட்ரியையே புரட்டிப் போட்டுருக்கு நம்ம Rockstar Games-ஓட GTA 6! சினிமா பாக்ஸ் ஆபீஸ் சாதனைகளை சுக்குநூறா உடைச்சு, யூடியூப்லயும் வரலாறு காணாத புது ரெக்கார்ட் படைச்சிருக்காங்க. இந்த வீடியோவோட கடைசி பார்ட்ல சொல்லப்போற அந்த யூடியூப் நம்பர்ஸ் மற்றும் எலைட் கிளப் பத்தின தகவல் தான் ரொம்பவே மைண்ட் ப்ளோயிங். வாங்க, இந்த வரலாற்றுச் சாதனையை முழுசா பாத்துரலாம்!",
-        "visual": "gta 6 sales chart vice city",
-        "onscreen": "60 MILLION SALES!",
+        "narration": "GTA 6-ஓட main story முடிஞ்ச அப்புறம் அடுத்தது என்ன நடக்கப்போகுதுன்னு Rockstar இப்போவே tease பண்ண ஆரம்பிச்சிட்டாங்க! ஆரம்பிக்கிறதுக்கு முன்னாடி ஒரு முக்கியமான spoiler warning மக்களே, story பத்தி நாம பேசப்போறோம். Main campaign முடிஞ்ச அப்புறம் Leonida-ல நமக்கு என்ன காத்திருக்கு, Jason மற்றும் Lucia-வோட நிலைமை என்னாகும்னு தெரிஞ்சிக்கணுமா? இந்த வீடியோவை கடைசி வரைக்கும் முழுசா பாருங்க, கடைசில பாக்கப்போற விஷயம் தான் ரொம்பவே முக்கியம்!",
+        "visual": "gta 6 cinematic trailer",
+        "onscreen": "SPOILER WARNING",
         "start": 0.0,
-        "end": 32.434
+        "end": 29.77
       },
       {
-        "narration": "வெல்கம் டு GTA 6 Tamil! நம்ம சேனலுக்கு நீங்க இப்பதான் புதுசா வரீங்கன்னா மறக்காம சப்ஸ்கிரைப் பண்ணிட்டு கூடவே அந்த பெல் ஐகானையும் தட்டி வச்சுக்கோங்க. கடந்த November 19, 2026 அன்னைக்கு உலகமெங்கும் PlayStation 5 மற்றும் Xbox Series X|S கன்சோல்கள்ல நம்ம GTA 6 அதிகாரப்பூர்வமா ரிலீஸ் ஆச்சு. இன்னைக்கு டிசம்பர் 11 வரைக்கும் வந்திருக்கக்கூடிய புள்ளிவிவரங்கள் ஒட்டுமொத்த கேமிங் உலகத்தையும் ஆச்சரியத்துல ஆழ்த்தியிருக்கு.",
-        "visual": "ps5 xbox console gta",
-        "onscreen": "GTA 6 TAMIL",
-        "start": 32.434,
-        "end": 63.476
-      },
-      {
-        "narration": "நம்பர் ஒன், இந்த 60 Million சேல்ஸ் ரெக்கார்ட்! கேமிங் இண்டஸ்ட்ரில எத்தனையோ கேம்ஸ் பல வருஷங்கள் கஷ்டப்பட்டு தான் இந்த மாதிரி மைல்ஸ்டோன்களை தொடுவாங்க. ஆனா Rockstar Games உருவாக்கியிருக்க இந்த மாஸ்டர்பீஸ், வெறும் சில வாரங்களிலேயே 60 Million விற்பனையை எட்டி ஒரு பிரம்மாண்டமான எலைட் கிளப்ல நுழையப் போகுது. இந்த அளவுக்கு அசுர வேகத்துல எந்த ஒரு என்டர்டெயின்மென்ட் மீடியாவும் காப்பீஸ் வித்தது கிடையாது.",
-        "visual": "gta 6 retail shelves",
-        "onscreen": "ELITE CLUB",
-        "start": 63.476,
-        "end": 90.222
-      },
-      {
-        "narration": "இங்க கவனிக்க வேண்டிய மிக முக்கியமான விஷயம் என்னன்னா, இந்த மெகா சாதனை வெறும் PlayStation 5 மற்றும் Xbox Series X|S கன்சோல்கள்ல மட்டுமே நடந்திருக்கு. ஆமா நண்பா, ஆரம்பத்திலேயே தெளிவா சொன்ன மாதிரி, launch-ல PC version கிடையவே கிடையாது. அப்போ PC பிளேயர்கள் இன்னும் கேமுக்குள்ள வராத நிலையிலேயே, வெறும் கன்சோல் பிளேயர்களை மட்டுமே வச்சு 60 Million சேல்ஸ் தொட்டிருக்காங்கன்னா, Rockstar Games-ஓட பிராண்ட் பவர் எந்த அளவுக்கு இருக்குன்னு யோசிச்சு பாருங்க!",
-        "visual": "console gaming controller",
-        "onscreen": "NO PC VERSION",
-        "start": 90.222,
-        "end": 121.336
-      },
-      {
-        "narration": "ரெண்டாவது முக்கியமான விஷயம், சினிமா உலகத்தையே வாயடைக்க வச்ச அந்த Box Office சாதனை! Rockstar Games அதிகாரப்பூர்வமா என்ன சொல்லியிருக்காங்கன்னா, என்டர்டெயின்மென்ட் பாக்ஸ் ஆபீஸ் சாதனைகளையே GTA 6 சுக்குநூறா உடைச்சு எறிஞ்சிருக்குன்னு அறிவிச்சிருக்காங்க. உலகத்துல ரிலீஸ் ஆன மிகப்பெரிய ஹாலிவுட் பிளாக்பஸ்டர் படங்கள் கூட அவங்களோட ஓபனிங் வீக்கெண்ட்ல இந்த அளவுக்கு வசூல் வேட்டை நடத்துனது இல்ல.",
-        "visual": "box office movie theater",
-        "onscreen": "RECORD BREAKER",
-        "start": 121.336,
-        "end": 147.986
-      },
-      {
-        "narration": "பொதுவா ஒரு பெரிய அவெஞ்சர்ஸ் படமோ இல்ல ஜேம்ஸ் கேமரூன் படமோ தியேட்டர்கள்ல ரிலீஸ் ஆனா, உலக லெவல்ல பல நூறு மில்லியன் டாலர்கள் வசூல் பண்ணி சாதனை படைக்கும். ஆனா நம்ம Jason மற்றும் Lucia-வோட இந்த கிரைம் கதை, அந்த ஒட்டுமொத்த சினிமா வசூலையே அசால்ட்டா பின்னுக்கு தள்ளியிருக்கு. ஒரு வீடியோ கேம், ஒட்டுமொத்த சினிமா இண்டஸ்ட்ரியோட தியேட்டர் பாக்ஸ் ஆபீஸ் வசூலை இந்த அளவுக்கு முறியடிச்சது வரலாற்றுலயே இதுதான் முதல் முறை நண்பா.",
-        "visual": "jason lucia cinematic shot",
-        "onscreen": "CINEMA CRUSHED",
-        "start": 147.986,
-        "end": 176.508
-      },
-      {
-        "narration": "Leonida ஸ்டேட்ல இருக்கக்கூடிய Vice City-க்குள்ள திரும்பவும் காலடி எடுத்து வைக்கிறதுக்காக உலகம் முழுக்க பல கோடி பிளேயர்கள் காத்துட்டு இருந்தாங்க. அந்த எதிர்பார்ப்பை Rockstar Games சும்மா அநியாயத்துக்கு பூர்த்தி பண்ணியிருக்காங்க. Jason மற்றும் Lucia ரெண்டு கேரக்டர்ஸையும் வச்சு அவங்க கொடுத்திருக்கிற கேம்ப்ளே, கதைக்களம் மற்றும் இந்த பிரம்மாண்டமான ஓபன் வேர்ல்ட் மேப் தான் இந்த மிகப்பெரிய வணிக வெற்றிக்கு மிக முக்கியமான காரணம்.",
+        "narration": "எல்லாருக்கும் வணக்கம் நண்பா, நான் உங்க gamer அண்ணா, வெல்கம் பேக் டு GTA 6 Tamil! Rockstar Games-ஓட அடுத்த மிகப்பெரிய creation-ஆன GTA 6 மேல உலகமே பயங்கர hype-ல இருக்கு. Leonida state மற்றும் நம்ம Vice City முழுக்க Jason மற்றும் Lucia பண்ற அதிரடிகள் பத்தி நெறைய விஷயங்கள் பேசிட்டோம். ஆனா இப்போ Rockstar தரப்புல இருந்து main story முடிஞ்ச அப்புறம் வரப்போற விஷயங்களை பத்தின ஒரு tease வெளியாகி gamer circle-ல பயங்கர பரபரப்பை கிளப்பியிருக்கு.",
         "visual": "vice city neon night",
-        "onscreen": "LEONIDA VICE CITY",
-        "start": 176.508,
-        "end": 202.222
+        "onscreen": "POST STORY TEASE",
+        "start": 29.77,
+        "end": 60.476
       },
       {
-        "narration": "நண்பா, இந்த வீடியோ உங்களுக்கு பிடிச்சிருந்தா இப்போவே மறக்காம ஒரு லைக் போடுங்க, உங்க பிரண்ட்ஸுக்கும் ஷேர் பண்ணுங்க. உங்கள்ள எத்தனை பேரு PlayStation 5 மற்றும் Xbox Series X|S-ல இப்போவே Vice City-யை சுத்தி பாத்துட்டு இருக்கீங்கன்னு மறக்காம கீழ கமெண்ட் பண்ணுங்க. உங்க சப்போர்ட் தான் நம்ம GTA 6 Tamil சேனலுக்கு ரொம்ப பெரிய பலம். இப்போ வாங்க, அடுத்ததா அந்த யூடியூப் நம்பர்ஸ் பத்தி பாக்கலாம்.",
-        "visual": "youtube like subscribe button",
-        "onscreen": "LIKE & SUBSCRIBE",
-        "start": 202.222,
-        "end": 229.232
+        "narration": "முதல்ல, Rockstar என்ன tease பண்ணிருக்காங்கன்னு தெளிவா பாப்போம். GTA 6-ல main story முடிஞ்சதும் ஆட்டம் முடிஞ்சிடாது, அதுக்கு அப்புறமும் கதையோட தாக்கம் Leonida முழுக்க தொடரும்னு Rockstar tease பண்ண ஆரம்பிச்சிருக்காங்க. பொதுவா GTA games-ல credits ஓடி முடிஞ்சதும் நாம சும்மா free roam தான் பண்ணுவோம். ஆனா இந்த முறை story-க்கு அப்புறம் வரக்கூடிய content-ஐ Rockstar ரொம்பவே வித்தியாசமா tease பண்றாங்க.",
+        "visual": "rockstar games logo intro",
+        "onscreen": "POINT 1 THE TEASE",
+        "start": 60.476,
+        "end": 86.91
       },
       {
-        "narration": "மூணாவது மிகப்பெரிய விஷயம், YouTube-ஓட அதிகாரப்பூர்வ ரிலீஸ் டே ரெக்கார்ட்ஸ்! YouTube நிறுவனமே அதிகாரப்பூர்வமா வெளியிட்டுள்ள தகவலின்படி, GTA 6 ரிலீஸ் அன்னைக்கு யூடியூப்ல பதிவான வியூவர்ஷிப் எண்கள் நம்ப முடியாத அளவுக்கு ஸ்டாகரிங்கா இருந்திருக்கு. உலகத்துல இருக்கிற அத்தனை முன்னணி ஸ்ட்ரீமர்களும் கேமர்ஸும் அன்னைக்கு GTA 6-ஐ தான் ஸ்ட்ரீம் பண்ணிட்டு இருந்தாங்க, யூடியூப் வரலாற்றிலேயே இல்லாத அளவுக்கு பிளாட்பார்ம் முழுக்க Vice City கேம்ப்ளே தான் நிரம்பி வழிஞ்சது.",
-        "visual": "youtube trending page gaming",
-        "onscreen": "YOUTUBE SHATTERED",
-        "start": 229.232,
-        "end": 260.394
+        "narration": "இந்த post-story tease மூலமா Rockstar என்ன சொல்ல வராங்கன்னா, Leonida-ல நாம பண்ற முக்கிய முடிவுகள் கதை முடிஞ்ச பிறகும் உலகத்தை பாதிக்கும். Vice City-யோட வீதிகள்ல நாம சுத்தும் போது, main story events-ஓட பின்விளைவுகள் கேம்ல அப்படியே எதிரொலிக்கும்னு சொல்றாங்க. இது உண்மையிலேயே ஒரு massive move நண்பா. ஏன்னா ஒரு open world game-ல story முடிஞ்ச பிறகும் இந்த அளவுக்கு உலகத்துல புது மாற்றங்கள் வரது சாதாரண விஷயம் கிடையாது.",
+        "visual": "vice city street crowd",
+        "onscreen": "DYNAMIC WORLD",
+        "start": 86.91,
+        "end": 114.232
       },
       {
-        "narration": "ரிலீஸ் டே அன்னைக்கு கேமை வாங்க முடியாதவங்க, இல்லன்னா கேம் எப்படி இருக்குன்னு பாக்க துடிச்ச பிளேயர்கள் அத்தனை பேரும் யூடியூப்க்கு தான் படையெடுத்தாங்க. பல மில்லியன் கணக்கான மக்கள் ஒரே நேரத்துல லைவ் ஸ்ட்ரீம்களை பாத்து, யூடியூபோட முந்தைய அத்தனை கேமிங் லான்ச் சாதனைகளையும் தவிடுபொடியாக்கிட்டாங்க. YouTube டீமே இதைப் பார்த்து அசந்து போயி, இந்த ரிலீஸ் டே எண்கள் உண்மையிலேயே பிரமிக்க வைக்குதுன்னு அதிகாரப்பூர்வா பதிவு பண்ணியிருக்காங்க.",
-        "visual": "live stream chat gaming",
-        "onscreen": "MASSIVE VIEWS",
-        "start": 260.394,
-        "end": 287.86
+        "narration": "ரெண்டாவதா, Jason மற்றும் Lucia-வோட எதிர்காலம் main story-க்கு அப்புறம் என்னாகும்ங்கிறது தான் இப்போதைக்கு மிகப்பெரிய கேள்வி. இது முழுக்க முழுக்க ஒரு theory தான் மக்களே, அதிகாரப்பூர்வ தகவல் கிடையாது. ஆனா Rockstar tease பண்ணியிருக்க விஷயங்களை வெச்சு பாக்கும்போது, கதை முடிஞ்ச அப்புறம் ரெண்டு பேரும் ஒண்ணா இருப்பாங்களா இல்ல தனித்தனி வழியில பிரிவாங்களான்னு ரசிகர்கள் விவாதிக்க ஆரம்பிச்சிட்டாங்க. இந்த tease அவங்களோட dynamic-ஐ தான் focus பண்ணுதுன்னு பல பேர் நம்புறாங்க.",
+        "visual": "jason lucia car ride",
+        "onscreen": "JASON & LUCIA THEORY",
+        "start": 114.232,
+        "end": 143.834
       },
       {
-        "narration": "நாலாவது விஷயம், கேமிங் இண்டஸ்ட்ரியோட அந்த 'Elite Club'. உலகத்துல இதுவரைக்கும் ரிலீஸ் ஆன வீடியோ கேம்ஸ்ல விரல் விட்டு எண்ணக்கூடிய சில கேம்ஸ் மட்டுமே தங்களோட வாழ்நாள்லயே 60 Million காப்பீஸ் விற்பனையை தொட்டிருக்கு. ஆனா Rockstar Games-ஓட GTA 6, வெறும் சில வாரங்களிலேயே இந்த 60 Million மைல்ஸ்டோனை எட்டி அந்த எலைட் கிளப்புக்குள்ள கம்பீரமா அடி எடுத்து வைக்க போகுது. இது கேமிங் வரலாற்றுலயே ஒரு அசாத்தியமான சாதனை.",
-        "visual": "trophy award gaming celebration",
-        "onscreen": "HISTORIC MILESTONE",
-        "start": 287.86,
-        "end": 317.27
+        "narration": "ஒருவேளை main story முடிஞ்சதுக்கு அப்புறம் Jason மற்றும் Lucia-வுக்கு தனித்தனியான post-story mission-கள் Leonida-ல கிடைக்க வாய்ப்பிருக்குங்கிறது ஒரு ஸ்ட்ராங்கான theory. ரெண்டு character-களும் Vice City-ல தங்களோட சொந்த சாம்ராஜ்யத்தை உருவாக்குவாங்களா, இல்ல போலீஸ் கிட்ட இருந்து தப்பிச்சு வேற இடத்துக்கு போவாங்களான்னு நெறைய theories ஓடிட்டு இருக்கு. Rockstar இப்போ குடுத்திருக்கிற சின்ன tease இந்த மாதிரி பல சுவாரசியமான கேள்விகளை எழுப்பிருக்கு.",
+        "visual": "police chase night action",
+        "onscreen": "SEPARATE PATHS?",
+        "start": 143.834,
+        "end": 169.716
       },
       {
-        "narration": "நம்ம கதாநாயகர்களான Jason மற்றும் Lucia காம்பினேஷன் பிளேயர்கள் மத்தியில ஒரு மிகப்பெரிய தாக்கத்தை ஏற்படுத்தியிருக்கு. Leonida மாநிலத்தோட நவீன Vice City வீதிகள்ல அவங்க பண்ற கொள்ளைகளும், கார் சேஸிங்குகளும் உலக லெவல்ல கேமர்ஸை கட்டிப்போட்டு வச்சிருக்கு. Rockstar Games ஒரு கேமை ரிலீஸ் பண்றதுக்கு இத்தனை வருஷம் எடுத்துக்கிட்டாலும், அவங்க கொடுக்கிற குவாலிட்டி எந்த அளவுக்கு இருக்கும்னு இந்த நம்பர்ஸே நமக்கு தெளிவா நிரூபிச்சு காட்டியிருக்கு.",
-        "visual": "car chase night vice city",
-        "onscreen": "JASON & LUCIA",
-        "start": 317.27,
-        "end": 345.768
+        "narration": "மூணாவதா, Leonida state மற்றும் Vice City-யோட map dynamic பத்தி பாப்போம். Main story முடியும்போது Vice City மற்றும் Leonida-வோட பல பகுதிகள்ல பெரிய மாற்றங்கள் நடக்கலாம்னு ஒரு theory இருக்கு மக்களே. கேம் ஆரம்பிக்கும் போது இருந்த அதே Leonida, story முடிஞ்ச அப்புறம் இருக்காதுன்னு பேசப்படுது. Rockstar பண்ண இந்த tease, Leonida-வோட dynamic environment கதைக்கு அப்புறமும் உயிர்ப்போட இருக்கும்ங்கிறத காட்டுது.",
+        "visual": "leonida map aerial view",
+        "onscreen": "POINT 3 MAP CHANGES",
+        "start": 169.716,
+        "end": 196.318
       },
       {
-        "narration": "மறுபடியும் நினைவூட்ட விரும்புறேன் நண்பா, இந்த அசுரத்தனமான 60 Million சாதனை எல்லாமே PlayStation 5 மற்றும் Xbox Series X|S ஆகிய கரண்ட்-ஜென் கன்சோல்கள்ல மட்டுமே நடந்திருக்கு. PC பதிப்பு லான்ச் சமயத்துல கிடைக்கல அப்படிங்கிற ஒரே காரணத்தினாலேயே லட்சக்கணக்கான பிளேயர்கள் கன்சோல்களை வாங்கி இந்த கேமை விளையாட ஆரம்பிச்சிருக்காங்க. இதுவே பிசி வெர்ஷன் வரும்போது விற்பனை எந்த உயரத்துக்கு போகும்னு நினைச்சு பாத்தாலே புல்லரிக்குது!",
-        "visual": "ps5 controller neon light",
-        "onscreen": "CONSOLE DOMINATION",
-        "start": 345.768,
-        "end": 375.226
+        "narration": "Leonida முழுக்க இருக்கிற swamps, beaches, அப்புறம் Vice City-யோட neon streets-ல story முடிஞ்ச அப்புறமும் புது விதமான events நடக்க வாய்ப்பிருக்குன்னு எதிர்பார்க்கப்படுது. இதுவும் ஒரு theory தான் என்றாலும், Rockstar-ஓட tease இதத்தான் குறிக்குதுன்னு community நம்புது. Main campaign முடிச்ச பிறகும் Leonida உலகத்துல நாம எக்ஸ்ப்ளோர் பண்ண வேண்டிய மர்மங்கள் குறையவே குறையாதுங்கிறது தான் இதுல இருக்கிற செம்ம விஷயம்.",
+        "visual": "swamp airboat wildlife",
+        "onscreen": "LEONIDA SECRETS",
+        "start": 196.318,
+        "end": 221.912
       },
       {
-        "narration": "Rockstar Games இன்னைக்கு வெறும் ஒரு கேமிங் ஸ்டுடியோ மட்டுமே கிடையாது, ஒட்டுமொத்த குளோபல் என்டர்டெயின்மென்ட் இண்டஸ்ட்ரியோட ராஜாவா மாறி நிக்கிறாங்க. சினிமா, மியூசிக், வெப் சீரிஸ்னு மத்த எல்லா மீடியாக்களையும் தாண்டி, என்டர்டெயின்மென்ட் உலகத்தோட உச்சக்கட்ட பாக்ஸ் ஆபீஸ் சாதனையை ஒரு வீடியோ கேமால பண்ண முடியும்னு உலகத்துக்கே நிரூபிச்சிருக்காங்க. அவங்களுடைய அதிகாரப்பூர்வ அறிக்கை சொல்ற மாதிரி, பாக்ஸ் ஆபீஸ் ரெக்கார்டுகள் எல்லாமே GTA 6 முன்னாடி காணாம போயிருச்சு.",
-        "visual": "rockstar games logo gold",
-        "onscreen": "KING OF ENTERTAINMENT",
-        "start": 375.226,
-        "end": 405.644
+        "narration": "மக்களே, அடுத்த முக்கியமான post-story விஷயத்துக்கு போறதுக்கு முன்னாடி, உங்ககிட்ட ஒரு சின்ன அன்பான வேண்டுகோள்! நம்ம GTA 6 Tamil சேனலுக்கு இன்னும் subscribe பண்ணலனா உடனே அந்த red button-ஐ அழுத்தி subscribe பண்ணிக்கோங்க. அப்படியே பக்கத்துல இருக்கிற bell icon-ஐ தட்டி all போட்டுக்கோங்க நண்பா. உங்க ஒவ்வொருத்தரோட like மற்றும் support தான் எனக்கு அடுத்தடுத்த தரமான வீடியோ போட மிகப்பெரிய energy தருது!",
+        "visual": "gta 6 logo animation",
+        "onscreen": "SUBSCRIBE FOR MORE",
+        "start": 221.912,
+        "end": 248.466
       },
       {
-        "narration": "ஆக மொத்தத்துல நண்பா, 60 Million விற்பனை மைல்ஸ்டோன், என்டர்டெயின்மென்ட் பாக்ஸ் ஆபீஸ் சாதனைகள் தவிடுபொடி, மற்றும் யூடியூப்ல நம்ப முடியாத வியூவர்ஷிப் எண்கள்னு GTA 6 எல்லா ஏரியாக்கள்லயும் வரலாறு படைச்சிட்டு இருக்கு. Leonida-வோட Vice City மேப்ல Jason மற்றும் Lucia-வோட பயணம் கேமிங் உலகத்தை ஒரு புதிய யுகத்துக்குள்ள கூட்டிட்டு போயிருக்கு. இந்த மாபெரும் வெற்றி கேமிங் இண்டஸ்ட்ரிய அடுத்த கட்டத்துக்கு எடுத்துட்டு போயிருக்குன்னு அடிச்சு சொல்லலாம்.",
-        "visual": "vice city sunset skyline",
-        "onscreen": "NEW GAMING ERA",
-        "start": 405.644,
-        "end": 434.43
+        "narration": "நாலாவதா, post-story gameplay எப்படி இருக்கும்? Main campaign முடிஞ்ச அப்புறம் வரக்கூடிய content பத்தி Rockstar tease பண்ணியிருக்கிறதுனால, end-game content ரொம்பவே பெருசா இருக்கும்னு தெரியுது. Jason மற்றும் Lucia ரெண்டு பேரையும் மாத்தி மாத்தி play பண்ற character switching mechanism கதை முடிஞ்ச அப்புறமும் எந்த மாதிரி வேலை செய்யும்ங்கிறது ஒரு முக்கியமான விஷயம். கேம் முடியும்போது ரெண்டு பேரும் உயிரோட இருப்பாங்களாங்கிறதும் பெரிய சஸ்பென்ஸ் தான் மக்களே!",
+        "visual": "character switch mechanic",
+        "onscreen": "POINT 4 END GAME",
+        "start": 248.466,
+        "end": 277.684
       },
       {
-        "narration": "சரி மக்களே, இந்த மாபெரும் சாதனைகளை பத்தி நீங்க என்ன நினைக்கிறீங்க? மறக்காம கீழ கமெண்ட் செக்ஷன்ல சொல்லுங்க. நம்ம சேனலுக்கு சப்ஸ்கிரைப் பண்ணி வெயிட் பண்ணுங்க, அடுத்த வீடியோல Leonida மேப்ல இருக்கக்கூடிய சீக்ரெட் லொகேஷன்ஸ் பத்தின அனாலிசிஸோட உங்களை வந்து சந்திக்கிறேன். அன்டில் தென், இது உங்க GTA 6 Tamil அண்ணா! டேக் கேர், பீஸ் அவுட்!",
-        "visual": "gamer waving outro screen",
-        "onscreen": "PEACE OUT!",
-        "start": 434.43,
-        "end": 459.4
+        "narration": "இதுவும் ஒரு theory தான் மக்களே, ஆனா கதை முடிஞ்ச பிறகும் Leonida-ல high-stakes activities பண்றதுக்கான வாய்ப்புகள் அதிகமா இருக்கும்னு சொல்லப்படுது. Rockstar tease பண்ணின அந்த hints-ஐ கவனிச்சா, story முடிஞ்சதும் Vice City வெறும் empty playground-ஆ மாறாம, தொடர்ந்து mission-கள் மற்றும் events வர வாய்ப்பிருக்கு. ஒருவேளை story முடிஞ்ச அப்புறம் புது syndicate அல்லது gang threats உருவாகலாம்ங்கிறது ஒரு சுவாரசியமான theory.",
+        "visual": "vice city luxury mansion",
+        "onscreen": "NEW THREATS THEORY",
+        "start": 277.684,
+        "end": 302.99
+      },
+      {
+        "narration": "அஞ்சாவதா, Rockstar ஏன் இப்போவே post-story content-ஐ tease பண்ண ஆரம்பிக்கணும்? வழக்கமா Rockstar தங்களோட கதை முடிவுகளை ரொம்ப ரகசியமா வச்சிருப்பாங்க. ஆனா GTA 6-ல story முடிஞ்ச பிறகும் ஏதோ பெருசா காத்திருக்குன்னு tease பண்றதுக்கு காரணம், Leonida உலகத்தை அவங்க பல வருஷங்களுக்கு உயிர்ப்போட வச்சிருக்க பிளான் பண்றாங்கன்னு தோணுது. இது கேமர்களோட எதிர்பார்ப்பை வேற லெவலுக்கு கொண்டு போயிருக்கு.",
+        "visual": "rockstar games building exterior",
+        "onscreen": "POINT 5 WHY TEASE?",
+        "start": 302.99,
+        "end": 330.384
+      },
+      {
+        "narration": "Story-ஓட climax Jason மற்றும் Lucia-வை எந்த எல்லைக்கு கொண்டு போகும்னு யாருக்கும் தெரியல. ஆனா இந்த tease மூலமா Rockstar ஒன்னை மட்டும் தெளிவா புரிய வச்சிட்டாங்க, main story-ங்கிறது Leonida-ல ஆரம்பம் மட்டும்தான், அதுக்கு அப்புறம் தான் அசல் அனுபவமே இருக்கப்போகுது. கதையோட முடிவு எப்படி இருந்தாலும், post-story content Leonida-ல நமக்கு பல மணி நேர புதுமையான gameplay-ஐ கொடுக்கும்னு உறுதியா நம்பலாம்.",
+        "visual": "sunset vice city beach",
+        "onscreen": "JUST THE BEGINNING",
+        "start": 330.384,
+        "end": 355.018
+      },
+      {
+        "narration": "இந்த இடத்துல கண்டிப்பா நாம மறக்கக்கூடாத அதிகாரப்பூர்வ உண்மை என்னன்னா, Rockstar Games-ஓட GTA 6 கேம் 19 November 2026 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S console-களுக்கு மட்டும் தான் launch ஆகுது. Launch அப்போ PC version கிடையாது மக்களே. Console gamer-களுக்கு இந்த அனுபவம் ஒரு மிகப்பெரிய திருவிழாவா அமையப்போகுது. Jason மற்றும் Lucia-வோட இந்த Leonida பயணம் gaming உலகத்தையே புரட்டிப்போட போகுது!",
+        "visual": "ps5 xbox console render",
+        "onscreen": "19 NOV 2026",
+        "start": 355.018,
+        "end": 384.596
+      },
+      {
+        "narration": "மொத்தத்துல, Rockstar இப்போ குடுத்திருக்கிற post-story tease GTA 6 மேல இருக்கிற எதிர்பார்ப்பை விண்ணை முட்ட வச்சிருக்கு. Main story முடிஞ்ச அப்புறம் Jason மற்றும் Lucia ஒண்ணா தப்பிப்பாங்களா இல்ல அவங்களுக்குள்ள மோதல் வருமான்னு நீங்க என்ன நினைக்கிறீங்க? Leonida-ல story முடிஞ்சதும் நீங்க என்ன மாதிரி post-story content எதிர்பார்க்குறீங்கன்னு மறக்காம கீழ கமெண்ட் பண்ணுங்க மக்களே. உங்க கருத்துக்களை பாக்க நான் ரொம்ப ஆர்வமா காத்துட்டு இருக்கேன்!",
+        "visual": "jason lucia standing together",
+        "onscreen": "WHAT DO YOU THINK?",
+        "start": 384.596,
+        "end": 413.478
+      },
+      {
+        "narration": "இந்த வீடியோ உங்களுக்கு பிடிச்சிருந்தா கண்டிப்பா like பண்ணுங்க, உங்க GTA நண்பர்களுக்கும் share பண்ணுங்க. அடுத்த வீடியோவுல Leonida state-ல இருக்கக்கூடிய hidden secrets பத்தின வேற லெவல் analysis-ஓட உங்களை சந்திக்கிறேன். அதுவரைக்கும் உங்களிடம் இருந்து விடைபெறுவது உங்க gamer அண்ணா, நன்றி, வணக்கம், stay hyped மக்களே!",
+        "visual": "gta 6 end screen banner",
+        "onscreen": "STAY HYPED",
+        "start": 413.478,
+        "end": 433.84
       }
     ],
-    "thumbnail_text": "60 MILLION RECORD!",
-    "end_question": "நீங்க GTA 6-ஐ PlayStation 5-ல விளையாடுறீங்களா இல்ல Xbox Series X|S-லயா? கமெண்ட்ல சொல்லுங்க!",
-    "word_count": 806
+    "thumbnail_text": "STORY முடிஞ்சதும் அடுத்தது?",
+    "end_question": "GTA 6 main story முடிஞ்ச அப்புறம் Jason & Lucia ஒண்ணா இருப்பாங்களா இல்ல பிரிஞ்சிடுவாங்களா? உங்க theory-ஐ சொல்லுங்க மக்களே!",
+    "word_count": 803
   },
   "meta": {
-    "title": "GTA 6 60 Million Sales Record அதிர்ச்சி தகவல்! | GTA 6 Tamil",
-    "description": "GTA 6 ரிலீஸ் ஆன சில வாரங்களிலேயே செய்த வரலாற்று சாதனை என்ன? கன்சோல் பிளேயர்களின் இந்த மெகா வெற்றி விவரங்களை பாருங்கள்.\n\nரொனால்ட் ஸ்டார் கேம்ஸ் தயாரித்த GTA 6 கேம் உலகம் முழுவதும் 60 மில்லியன் காப்பீஸ் விற்பனையாகி சாதனை படைத்துள்ளது. சினிமா பாக்ஸ் ஆபீஸ் சாதனைகளை எப்படி முறியடித்தது மற்றும் பிசி வெர்ஷன் பற்றிய முழு விவரங்களையும் இந்த வீடியோவில் பார்க்கிறோம்.\n\n#GTA6 #GTA6Tamil #TamilGaming\n\n⏱️ Chapters\n0:00 60 MILLION SALES!\n0:32 GTA 6 TAMIL\n1:03 ELITE CLUB\n2:01 RECORD BREAKER\n2:56 LEONIDA VICE CITY\n3:49 YOUTUBE SHATTERED\n4:20 MASSIVE VIEWS\n5:17 JASON & LUCIA\n6:15 KING OF ENTERTAINMENT\n6:45 NEW GAMING ERA\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6-ஐ PlayStation 5-ல விளையாடுறீங்களா இல்ல Xbox Series X|S-லயா? கமெண்ட்ல சொல்லுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Story முடிஞ்சதும் அடுத்தது என்ன? Post Game Tease Tamil",
+    "description": "GTA 6 main story முடிஞ்ச அப்புறம் Leonida-ல என்ன நடக்கப்போகுது? Rockstar கொடுத்த post-story tease பற்றிய முழு விவரங்கள் தமிழில்!\n\nஇந்த வீடியோவில் GTA 6 main campaign முடிந்த பிறகும் Vice City-யில் உலகம் எப்படி மாறும் என்பதைப் பற்றி பார்க்கிறோம். Jason மற்றும் Lucia-வின் எதிர்காலம் என்னாகும், இருவருக்கும் தனித்தனி post-story mission-கள் கிடைக்குமா என்ற சுவாரஸ்யமான theories மற்றும் Rockstar tease செய்த தகவல்களை இந்த வீடியோவில் விரிவாகப் பேசியுள்ளோம்.\n\n⏱️ Chapters\n0:00 SPOILER WARNING\n1:00 POINT 1 THE TEASE\n1:54 JASON & LUCIA THEORY\n2:49 POINT 3 MAP CHANGES\n3:41 SUBSCRIBE FOR MORE\n4:37 NEW THREATS THEORY\n5:30 JUST THE BEGINNING\n6:24 WHAT DO YOU THINK?\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 main story முடிஞ்ச அப்புறம் Jason & Lucia ஒண்ணா இருப்பாங்களா இல்ல பிரிஞ்சிடுவாங்களா? உங்க theory-ஐ சொல்லுங்க மக்களே!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6 Tamil",
-      "gta 6 sales record tamil",
-      "gta 6 news tamil",
-      "gta 6 updates tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 ps5 tamil",
-      "gta 6 xbox tamil",
-      "rockstar games tamil",
-      "gta 6 milestone tamil",
-      "tamil gaming channel",
-      "gta 6 box office tamil",
-      "gta vi tamil",
-      "gta 6 facts tamil",
-      "gta 6 launch tamil",
+      "gta 6 tamil",
+      "gta 6 story tamil",
+      "gta 6",
+      "gta 6 ending tamil",
+      "gta 6 post story tamil",
+      "gta 6 theories tamil",
+      "gta 6 leaks tamil",
       "gta 6 jason lucia tamil",
-      "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "gta vi tamil",
+      "tamil gaming",
+      "gta tamil",
+      "rockstar games tamil",
+      "gta 6 vice city tamil",
+      "gta 6 details tamil",
+      "gta 6 news tamil",
+      "gta 6 story explanation tamil",
+      "gta 6 leonida tamil",
+      "GTA VI"
     ]
   }
 }

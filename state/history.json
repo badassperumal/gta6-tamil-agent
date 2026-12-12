@@ -791,6 +791,18 @@
       "duration": 50.1,
       "published_at": "2026-12-11T22:22:09.024506+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261212-060238-long",
+      "video_id": null,
+      "title": "GTA 6 Story முடிஞ்சதும் அடுத்தது என்ன? Post Game Tease Tamil",
+      "format": "long",
+      "pillar": "story",
+      "topic": "GTA 6 post-story content and main story tease",
+      "hook": "GTA 6-ஓட main story முடிஞ்ச அப்புறம் அடுத்தது என்ன நடக்கப்போகுதுன்னு Rockstar இப்போவே tease பண்ண ஆரம்பிச்சிட்டாங்க! ஆரம்",
+      "duration": 433.8,
+      "published_at": "2026-12-12T06:16:03.276567+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -917,7 +929,9 @@
     "898b57e456c9",
     "97090f3e921d",
     "8a1d0ec751eb",
-    "ec06023dc3c4"
+    "ec06023dc3c4",
+    "54aeaa299940",
+    "56f8e3136c99"
   ],
   "breaking_days": {
     "2026-11-18": 1,
