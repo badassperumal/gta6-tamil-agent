@@ -1,106 +1,104 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 Online release date rumours and wait",
-    "story_key": "13b0e193dbea",
-    "angle": "Covering new rumours about GTA 6 Online launch timing and clearly labelling it as community speculation for fans currently playing the main game.",
-    "working_title": "GTA 6 Online எப்போ வரும்? Fans-க்கு Long Wait-ஆ? #Shorts",
-    "hook_line": "GTA 6 கதை முடிச்சிட்டு Online-க்கு வெயிட் பண்றீங்களா? உங்களுக்கு ஒரு முக்கியமான நியூஸ்!",
+    "pillar": "reaction",
+    "topic": "Modder runs GTA Vice City on GTA 6 in-game phone",
+    "story_key": "14e5cd08c6bb",
+    "angle": "Reacting to the viral community mod where a player managed to run the classic GTA Vice City inside GTA 6's in-game mobile phone",
+    "working_title": "GTA 6 In-Game Phone-ல GTA Vice City-ஆ? 🤯 Viral Mod Tamil #Shorts",
+    "hook_line": "GTA 6-ல இருக்கிற செல்போன்ல ஒரிஜினல் GTA Vice City கேமையே ரன் பண்ணியிருக்காங்க தெரியுமா?",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Vice City freeroam",
-      "Jason and Lucia",
-      "GTA Online teaser"
+      "GTA 6 in-game phone",
+      "GTA Vice City",
+      "GTA 6 viral mod",
+      "Vice City gameplay"
     ],
     "facts": [
-      "Rumours indicate GTA 6 Online release date might involve a long wait for Rockstar fans.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "The game is set in the state of Leonida, which includes Vice City, starring Jason and Lucia."
+      "A modder managed to get GTA Vice City running on GTA 6's in-game phone.",
+      "GTA 6 is set in the state of Leonida, which includes Vice City."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1duLUFqYWhYeGhYMHlCanJLSDBhOTd5REd0cDNnMmRFQ3Z4Nml0V0lsMmRRQ0FFaGxWeXAwQzNiQ2t2WFhfUXJIbVQ5Rk5RWU5DNFNGUmJDdEpuSWJ3cnZZcHpMZ3VtZHh3bmljTHRHUDN6OVdtQTF1anF4XzNGVXdhd05wWF9ic0s5MnI2aGlTekxiY1lOTThFU3JkeHYta0VoSkJERDU?oc=5"
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUkwYmVkM2dKdHBiMTRVSHViczJBRjhSSXQwbzJFb2xaWkdZcmlSVlBhVi0xMU05RDlqc0w3aWxWTEZyS0RRYTNDU0Q1cTZ0QVo4RVFVMHotNWlxaWx3emZuUkhNa0QyaFVtNVd2SDhxT0NGenIwNzB5X2RvNmJ3QldDME9mLUxCZmVWVkFuVG9Bc3RRT3dJ0gGcAUFVX3lxTE9GcG5jVVJFaXBnMUNkN0ExMEpuQWJnZ2FHVzl1aHBiaHItX05GZ0V3cEJvWVpVWFhmeHp3eUp4ZmJlc0hwaTctUUMtY3VkMzAzX3hCV3RfbFVlRVdOY1M0TkpqRHVqY3E3SUZZdWtnb1VWQ3QzaDk5TlFyQnd4YVJYdFVDX3BZSU5ralZ1aWtZMGV3OWdzdmdvUFBQdA?oc=5"
     ],
-    "why": "High-interest trending rumour addresses post-launch players eagerly anticipating multiplayer without making unverified promises.",
+    "why": "Nostalgic cross-over between classic Vice City and GTA 6 in-game mechanics drives instant curiosity and high rewatch rates on Shorts.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 story முடிச்சிட்டு Online mode-க்காக ஆவலா வெயிட் பண்றீங்களா? அப்போ உங்களுக்கு ஒரு முக்கியமான rumour நியூஸ் இருக்கு!",
-        "visual": "vice city neon night",
-        "onscreen": "GTA 6 ONLINE?",
+        "narration": "GTA 6-ல வர்ற in-game phone-ல நம்ம பழைய கிளாசிக் GTA Vice City கேமையே ரன் பண்ணியிருக்காங்கன்னா உங்களால நம்ப முடியுதா மக்களே?",
+        "visual": "in game smartphone screen",
+        "onscreen": "PHONE-ல VICE CITY?!",
         "start": 0.0,
-        "end": 8.626
+        "end": 9.586
       },
       {
-        "narration": "Leonida map-ல Vice City முழுக்க Jason மற்றும் Lucia வச்சு main story missions-ஐ நாம இப்போ ரசிச்சு விளையாடிட்டு இருக்கோம்.",
-        "visual": "jason lucia driving car",
+        "narration": "ஆமாங்க, ரீசன்ட்டா ஒரு modder செஞ்ச இந்த viral mod இப்போ இன்டர்நெட் முழுக்க செம ட்ரெண்டிங்கா போயிட்டு இருக்கு!",
+        "visual": "viral gameplay mod",
+        "onscreen": "VIRAL MOD!",
+        "start": 9.586,
+        "end": 16.796
+      },
+      {
+        "narration": "நம்ம GTA 6 முழுசா Leonida state-ல இருக்குற Vice City-லதான் நடக்குதுன்னு நமக்கு நல்லாவே தெரியும்.",
+        "visual": "leonida vice city map",
         "onscreen": "LEONIDA VICE CITY",
-        "start": 8.626,
-        "end": 15.98
+        "start": 16.796,
+        "end": 23.094
       },
       {
-        "narration": "ஆனா ரீசண்டா வெளியாகி இருக்கிற rumours படி, GTA 6 Online release ஆக Rockstar fans இன்னும் ரொம்ப காலம் வெயிட் பண்ணனும்னு சொல்றாங்க.",
-        "visual": "gta online loading screen",
-        "onscreen": "LONG WAIT RUMOUR",
-        "start": 15.98,
-        "end": 25.134
+        "narration": "ஆனா அதே Vice City ஸ்ட்ரீட்ல நின்னுட்டே, கேரக்டர் கையில் இருக்குற smartphone-ல மறுபடியும் Vice City விளையாடுறது வேற லெவல் சம்பவம்!",
+        "visual": "character holding phone playing",
+        "onscreen": "GAME INSIDE GAME",
+        "start": 23.094,
+        "end": 31.096
       },
       {
-        "narration": "நல்லா நோட் பண்ணிக்கோங்க, இது Rockstar சொன்னது இல்ல, முழுக்க முழுக்க community-ல பேசப்படுற ஒரு rumour தான்!",
-        "visual": "community discussion text",
-        "onscreen": "JUST A RUMOUR",
-        "start": 25.134,
-        "end": 31.936
+        "narration": "ஒரு கேமுக்குள்ள இன்னொரு கேம், அதுவும் phone screen-ல அது smooth-ஆ ரன் ஆகுறத பாக்கவே செம கூஸ்பம்ப்ஸா இருக்கு boss.",
+        "visual": "mobile screen gameplay close-up",
+        "onscreen": "PURE NOSTALGIA",
+        "start": 31.096,
+        "end": 38.234
       },
       {
-        "narration": "Rockstar Games இன்னும் GTA 6 Online release date பத்தி எந்த ஒரு official confirmation-ம் குடுக்கல.",
-        "visual": "rockstar games logo",
-        "onscreen": "NO OFFICIAL DATE",
-        "start": 31.936,
-        "end": 37.898
+        "narration": "இந்த மாதிரி crazy ideas எல்லாம் பாக்கும்போது community-யோட creativity வேற லெவல்ல மிரட்டுது!",
+        "visual": "vice city night neon",
+        "onscreen": "NEXT LEVEL CREATIVITY",
+        "start": 38.234,
+        "end": 43.98
       },
       {
-        "narration": "அதனால கவலைப்படாம, Leonida Vice City-ல இருக்கிற missions-ஐ முழுசா explore பண்ணி ஜாலியா என்ஜாய் பண்ணுங்க!",
-        "visual": "vice city beach daylight",
-        "onscreen": "ENJOY STORY MODE",
-        "start": 37.898,
-        "end": 44.916
-      },
-      {
-        "narration": "நீங்க Online-க்காக வெயிட் பண்றீங்களா? Subscribe பண்ணுங்க! அதான் கேக்குறேன்...",
-        "visual": "fast cut gameplay",
-        "onscreen": "SUBSCRIBE",
-        "start": 44.916,
-        "end": 50.974
+        "narration": "நீங்களும் இந்த phone mod-ஐ ட்ரை பண்ண ஆசைப்படுறீங்களா? Subscribe பண்ணுங்க!",
+        "visual": "gta 6 logo outro",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 43.98,
+        "end": 49.63
       }
     ],
-    "thumbnail_text": "ONLINE LONG WAIT?",
-    "end_question": "நீங்க GTA 6 Online-க்காக வெயிட் பண்றீங்களா இல்ல Story Mode போதுமா?",
-    "word_count": 101
+    "thumbnail_text": "PHONE-ல VICE CITY?!",
+    "end_question": "GTA 6 போன்ல Vice City விளையாட நீங்க ரெடியா?",
+    "word_count": 99
   },
   "meta": {
-    "title": "GTA 6 Online Release Delay ஆகுதா? உண்மை என்ன? #Shorts",
-    "description": "GTA 6 Online release date rumour update in Tamil! Rockstar Games எப்போ Online கொண்டு வருவாங்க?\n\nGTA 6 Online வர இன்னும் ரொம்ப காலம் ஆகும்னு community-ல ஒரு rumour போயிட்டு இருக்கு. ஆனா Rockstar Games இதுபத்தி எந்த official தகவலும் சொல்லல. அதுவரைக்கும் Leonida Vice City-ல Jason & Lucia missions-ஐ ஜாலியா விளையாடி explore பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6 Online-க்காக வெயிட் பண்றீங்களா இல்ல Story Mode போதுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Phone-ல Vice City கேமா? Crazy Mod in Tamil! #Shorts",
+    "description": "GTA 6 in-game phone-ல classic GTA Vice City விளையாட முடியுமா? Watch this crazy viral mod reaction in Tamil!\n\nGTA 6 Leonida Vice City ஸ்ட்ரீட்ல நின்னுட்டே, கேரக்டர் கையில் இருக்குற smartphone-ல பழைய Vice City கேமை ஒரு modder ரன் பண்ணியிருக்காரு. ஒரு கேமுக்குள்ள இன்னொரு கேம் அதுவும் போன் ஸ்கிரீன்ல ஸ்மூத்தா ரன் ஆகுற இந்த வைரல் சம்பவத்தை பாருங்க boss! நீங்களும் இந்த phone mod-ஐ ட்ரை பண்ண ஆசைப்படுறீங்களா? மேலும் பல GTA 6 Tamil வீடியோக்களுக்கு Subscribe பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 போன்ல Vice City விளையாட நீங்க ரெடியா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6",
       "gta 6 tamil",
-      "gta 6 online tamil",
-      "gta 6 online release date tamil",
-      "gta 6 news tamil",
-      "gta 6 online rumour tamil",
+      "gta 6 vice city tamil",
+      "gta 6 phone mod",
+      "gta 6 viral mod",
+      "gta vice city in gta 6",
+      "gta 6 gameplay tamil",
+      "tamil gaming shorts",
+      "gta 6 shorts tamil",
+      "gta 6 leaks tamil",
+      "gta tamil",
+      "vice city tamil",
+      "gta 6 facts tamil",
+      "gta 6 reaction tamil",
       "gta 6 updates tamil",
       "gta 6 tamil gaming",
-      "gta vi tamil",
-      "gta 6 online delay",
-      "gta 6 leonida",
-      "gta 6 vice city tamil",
-      "gta 6 jason lucia tamil",
-      "tamil gaming shorts",
-      "gta vi online news",
-      "gta 6 tamil shorts",
-      "gta tamil",
       "GTA VI",
       "Tamil Gaming"
     ]

@@ -827,6 +827,18 @@
       "duration": 51.0,
       "published_at": "2026-12-12T14:51:56.387697+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261212-205917-short",
+      "video_id": null,
+      "title": "GTA 6 Phone-ல Vice City கேமா? Crazy Mod in Tamil! #Shorts",
+      "format": "short",
+      "pillar": "reaction",
+      "topic": "Modder runs GTA Vice City on GTA 6 in-game phone",
+      "hook": "GTA 6-ல வர்ற in-game phone-ல நம்ம பழைய கிளாசிக் GTA Vice City கேமையே ரன் பண்ணியிருக்காங்கன்னா உங்களால நம்ப முடியுதா மக்க",
+      "duration": 49.6,
+      "published_at": "2026-12-12T21:04:19.763023+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -959,7 +971,9 @@
     "b90f50bae113",
     "f62a44ed005e",
     "13b0e193dbea",
-    "e66605567a02"
+    "e66605567a02",
+    "14e5cd08c6bb",
+    "abf23d7e499e"
   ],
   "breaking_days": {
     "2026-11-18": 1,
