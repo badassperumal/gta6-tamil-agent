@@ -839,6 +839,18 @@
       "duration": 49.6,
       "published_at": "2026-12-12T21:04:19.763023+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261213-044947-long",
+      "video_id": null,
+      "title": "GTA 6 Narcos Cards எப்படி தேடுவது? | GTA 6 Tamil Tips",
+      "format": "long",
+      "pillar": "tips",
+      "topic": "Vice City Narcos Cards collectible guide",
+      "hook": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ எப்படி ஈஸியா கண்டுபிடிக்கிறது? வாங்க பாக்கலாம்! மொத்த Vice City மேப் முழ",
+      "duration": 428.0,
+      "published_at": "2026-12-13T05:05:31.388547+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -973,7 +985,9 @@
     "13b0e193dbea",
     "e66605567a02",
     "14e5cd08c6bb",
-    "abf23d7e499e"
+    "abf23d7e499e",
+    "e75160ccf7bf",
+    "56a6ff4adfeb"
   ],
   "breaking_days": {
     "2026-11-18": 1,

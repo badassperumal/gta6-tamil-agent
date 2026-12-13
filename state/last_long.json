@@ -1,170 +1,186 @@
 {
   "plan": {
-    "pillar": "story",
-    "topic": "GTA 6 post-story content and main story tease",
-    "story_key": "54aeaa299940",
-    "angle": "Analyzing reports of Rockstar teasing what comes after the GTA 6 main story and what this hints at for Jason and Lucia in Leonida",
-    "working_title": "GTA 6 Main Story முடிஞ்சதும் அடுத்தது என்ன? Post-Story Tease Explained Tamil",
-    "hook_line": "GTA 6-ஓட main story முடிஞ்ச அப்புறம் அடுத்தது என்ன நடக்கப்போகுதுன்னு Rockstar இப்போவே tease பண்ண ஆரம்பிச்சிட்டாங்க!",
+    "pillar": "tips",
+    "topic": "Vice City Narcos Cards collectible guide",
+    "story_key": "e75160ccf7bf",
+    "angle": "A practical guide helping players track down the collectible Narcos Cards scattered throughout Vice City in Leonida.",
+    "working_title": "GTA 6 Vice City Narcos Card Locations! எங்கே கிடைக்கும்? Collectible Guide Tamil",
+    "hook_line": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ எப்படி ஈஸியா கண்டுபிடிக்கிறது? வாங்க பாக்கலாம்!",
     "footage_tags": [
-      "gta 6 lucia and jason cutscenes",
-      "gta 6 leonida vice city gameplay",
-      "gta 6 story mission cinematic",
-      "gta 6 post game exploration"
+      "GTA 6 gameplay",
+      "Vice City exploration",
+      "Narcos Card collectible",
+      "Jason and Lucia free roam",
+      "Leonida map navigation"
     ],
     "facts": [
-      "GTA 6 has already started teasing what comes after the main story",
-      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia.",
-      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+      "GTA 6 is set in the state of Leonida, which includes Vice City, featuring protagonists Jason and Lucia.",
+      "GTA 6 features collectible Narcos Cards scattered across Vice City.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S with no PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qd24xZUFXN2lRb3hXcXRPdXRnNFdrMF9PR3JlQTVhQVZKb2cyR3Z0ZFo1VHBJTlkzUWtZQkdFdFlzaGR4Z0lsaWZWcnFmQzV2SS1CNU1wbTl3T2FucDJtQWpnSFRXbnQ4S1M0dE43clhOaVls?oc=5"
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XNUNsQVBzajV5ZjRjaFJqX1o4NXBYcml5UTlHaXhlZ3kwbjZTRlpuaHJ0cWV2RjB5WlF4MVQ0MEw0MmQ4cnlwRkxhTmYwSU1JS0Q3RGh5eVk1WHloajZOQVJGdFhmbkF4dmlZdWZJbnNYanIwbVBEWEppYw?oc=5"
     ],
-    "why": "Capitalises on the requested story pillar post-launch to address high viewer interest in what follows the Jason and Lucia main storyline in Leonida.",
+    "why": "Post-launch players actively seek completion guides, making a Vice City Narcos Cards location video an evergreen search-friendly tips topic.",
     "format": "long",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ஓட main story முடிஞ்ச அப்புறம் அடுத்தது என்ன நடக்கப்போகுதுன்னு Rockstar இப்போவே tease பண்ண ஆரம்பிச்சிட்டாங்க! ஆரம்பிக்கிறதுக்கு முன்னாடி ஒரு முக்கியமான spoiler warning மக்களே, story பத்தி நாம பேசப்போறோம். Main campaign முடிஞ்ச அப்புறம் Leonida-ல நமக்கு என்ன காத்திருக்கு, Jason மற்றும் Lucia-வோட நிலைமை என்னாகும்னு தெரிஞ்சிக்கணுமா? இந்த வீடியோவை கடைசி வரைக்கும் முழுசா பாருங்க, கடைசில பாக்கப்போற விஷயம் தான் ரொம்பவே முக்கியம்!",
-        "visual": "gta 6 cinematic trailer",
-        "onscreen": "SPOILER WARNING",
+        "narration": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ எப்படி ஈஸியா கண்டுபிடிக்கிறது? வாங்க பாக்கலாம்! மொத்த Vice City மேப் முழுக்க இந்த கார்ட்ஸை Rockstar Games ஒளிச்சு வச்சிருக்காங்க. இதையெல்லாம் தேடி எடுக்கிறதுக்கு ஒரு சரியான ஸ்ட்ராட்டஜி இல்லன்னா கண்டிப்பா திணறிடுவோம், ஆனா இந்த வீடியோவை முழுசா பாத்தீங்கன்னா உங்க வேட்டை ரொம்பவே சுலபமாயிடும்.",
+        "visual": "vice city skyline night",
+        "onscreen": "NARCOS CARDS GUIDE",
         "start": 0.0,
-        "end": 29.77
+        "end": 23.05
       },
       {
-        "narration": "எல்லாருக்கும் வணக்கம் நண்பா, நான் உங்க gamer அண்ணா, வெல்கம் பேக் டு GTA 6 Tamil! Rockstar Games-ஓட அடுத்த மிகப்பெரிய creation-ஆன GTA 6 மேல உலகமே பயங்கர hype-ல இருக்கு. Leonida state மற்றும் நம்ம Vice City முழுக்க Jason மற்றும் Lucia பண்ற அதிரடிகள் பத்தி நெறைய விஷயங்கள் பேசிட்டோம். ஆனா இப்போ Rockstar தரப்புல இருந்து main story முடிஞ்ச அப்புறம் வரப்போற விஷயங்களை பத்தின ஒரு tease வெளியாகி gamer circle-ல பயங்கர பரபரப்பை கிளப்பியிருக்கு.",
-        "visual": "vice city neon night",
-        "onscreen": "POST STORY TEASE",
-        "start": 29.77,
-        "end": 60.476
+        "narration": "எல்லாருக்கும் வணக்கம் நண்பா, வெல்கம் பேக் டு GTA 6 Tamil! November 19, 2026 அன்னைக்கு நம்ம Rockstar Games GTA 6-ஐ PlayStation 5 மற்றும் Xbox Series X|S கன்சோல்கள்ல அதிரடியா ரிலீஸ் பண்ணிட்டாங்க. லான்ச் டைம்ல PC version இல்லனாலும் கூட, கன்சோல் பிளேயர்ஸ் இப்போ மொத்த Leonida ஸ்டேட்டையும் அலசி ஆராய்ஞ்சுட்டு இருக்கோம்.",
+        "visual": "gta 6 protagonists drive",
+        "onscreen": "GTA 6 TAMIL",
+        "start": 23.05,
+        "end": 48.308
       },
       {
-        "narration": "முதல்ல, Rockstar என்ன tease பண்ணிருக்காங்கன்னு தெளிவா பாப்போம். GTA 6-ல main story முடிஞ்சதும் ஆட்டம் முடிஞ்சிடாது, அதுக்கு அப்புறமும் கதையோட தாக்கம் Leonida முழுக்க தொடரும்னு Rockstar tease பண்ண ஆரம்பிச்சிருக்காங்க. பொதுவா GTA games-ல credits ஓடி முடிஞ்சதும் நாம சும்மா free roam தான் பண்ணுவோம். ஆனா இந்த முறை story-க்கு அப்புறம் வரக்கூடிய content-ஐ Rockstar ரொம்பவே வித்தியாசமா tease பண்றாங்க.",
-        "visual": "rockstar games logo intro",
-        "onscreen": "POINT 1 THE TEASE",
-        "start": 60.476,
-        "end": 86.91
+        "narration": "இந்த கேம்ல நம்ம Leonida ஸ்டேட்டுக்குள்ள இருக்குற பிரம்மாண்டமான Vice City நகரத்துல Jason மற்றும் Lucia ரெண்டு பேரும் கலக்கிட்டு இருக்காங்க. இந்த Vice City முழுக்க தேடி கண்டுபிடிக்க Narcos Cards அப்படிங்கிற ஒரு அட்டகாசமான collectible ஐட்டத்தை Rockstar வச்சிருக்காங்க. இந்த Narcos Cards சிட்டியோட மூலை முடுக்குகள்ல பயங்கர புத்திசாலித்தனமா மறைச்சு வைக்கப்பட்டிருக்கு.",
+        "visual": "vice city streets neon",
+        "onscreen": "LEONIDA VICE CITY",
+        "start": 48.308,
+        "end": 72.078
       },
       {
-        "narration": "இந்த post-story tease மூலமா Rockstar என்ன சொல்ல வராங்கன்னா, Leonida-ல நாம பண்ற முக்கிய முடிவுகள் கதை முடிஞ்ச பிறகும் உலகத்தை பாதிக்கும். Vice City-யோட வீதிகள்ல நாம சுத்தும் போது, main story events-ஓட பின்விளைவுகள் கேம்ல அப்படியே எதிரொலிக்கும்னு சொல்றாங்க. இது உண்மையிலேயே ஒரு massive move நண்பா. ஏன்னா ஒரு open world game-ல story முடிஞ்ச பிறகும் இந்த அளவுக்கு உலகத்துல புது மாற்றங்கள் வரது சாதாரண விஷயம் கிடையாது.",
-        "visual": "vice city street crowd",
-        "onscreen": "DYNAMIC WORLD",
-        "start": 86.91,
-        "end": 114.232
+        "narration": "இந்த Narcos Cards-ஐ நம்ம எப்படி முறையா தேடி கண்டுபிடிக்கலாம், மேப்ல எந்தெந்த இடங்களுக்கு நாம முக்கியத்துவம் கொடுக்கணும்னு இந்த வீடியோல ஸ்டெப் பை ஸ்டெப்பா பாக்க போறோம். பல கேமர்ஸ் யூஸ் பண்ற சூப்பரான exploration tips-ஐ இங்க ஷேர் பண்றேன். முக்கியமா வீடியோவோட கடைசில சொல்லப்போற அந்த பைனல் டிப் தான் ரொம்பவே முக்கியமானது, அதனால கொஞ்சம் கூட ஸ்கிப் பண்ணாம கடைசி வரைக்கும் பாருங்க!",
+        "visual": "map overview exploration",
+        "onscreen": "TOP TIPS",
+        "start": 72.078,
+        "end": 97.288
       },
       {
-        "narration": "ரெண்டாவதா, Jason மற்றும் Lucia-வோட எதிர்காலம் main story-க்கு அப்புறம் என்னாகும்ங்கிறது தான் இப்போதைக்கு மிகப்பெரிய கேள்வி. இது முழுக்க முழுக்க ஒரு theory தான் மக்களே, அதிகாரப்பூர்வ தகவல் கிடையாது. ஆனா Rockstar tease பண்ணியிருக்க விஷயங்களை வெச்சு பாக்கும்போது, கதை முடிஞ்ச அப்புறம் ரெண்டு பேரும் ஒண்ணா இருப்பாங்களா இல்ல தனித்தனி வழியில பிரிவாங்களான்னு ரசிகர்கள் விவாதிக்க ஆரம்பிச்சிட்டாங்க. இந்த tease அவங்களோட dynamic-ஐ தான் focus பண்ணுதுன்னு பல பேர் நம்புறாங்க.",
-        "visual": "jason lucia car ride",
-        "onscreen": "JASON & LUCIA THEORY",
-        "start": 114.232,
-        "end": 143.834
+        "narration": "நம்பர் ஒன், Vice City-யோட நீண்ட கடற்கரை பகுதிகள் மற்றும் oceanfront boardwalks. பொதுவா ஓபன் மணல் பரப்புல collectibles இருக்காதுன்னாலும், பீச் பக்கத்துல இருக்குற lifeguard huts, boardwalk தூண்கள் மற்றும் பெஞ்சுகளுக்கு அடியில கார்ட்ஸ் ஒளிச்சு வச்சிருக்க சான்ஸ் இருக்குன்னு பிளேயர்ஸ் மத்தியில் ஒரு பரவலான theory இருக்கு. அதனால பீச் சைடு போகும்போது கொஞ்சம் உன்னிப்பா கவனிக்கிறது நல்லது.",
+        "visual": "beach vice city sunset",
+        "onscreen": "TIP 1 BEACH",
+        "start": 97.288,
+        "end": 122.426
       },
       {
-        "narration": "ஒருவேளை main story முடிஞ்சதுக்கு அப்புறம் Jason மற்றும் Lucia-வுக்கு தனித்தனியான post-story mission-கள் Leonida-ல கிடைக்க வாய்ப்பிருக்குங்கிறது ஒரு ஸ்ட்ராங்கான theory. ரெண்டு character-களும் Vice City-ல தங்களோட சொந்த சாம்ராஜ்யத்தை உருவாக்குவாங்களா, இல்ல போலீஸ் கிட்ட இருந்து தப்பிச்சு வேற இடத்துக்கு போவாங்களான்னு நெறைய theories ஓடிட்டு இருக்கு. Rockstar இப்போ குடுத்திருக்கிற சின்ன tease இந்த மாதிரி பல சுவாரசியமான கேள்விகளை எழுப்பிருக்கு.",
-        "visual": "police chase night action",
-        "onscreen": "SEPARATE PATHS?",
-        "start": 143.834,
-        "end": 169.716
+        "narration": "Jason அல்லது Lucia-வை வச்சு நீங்க பீச் பக்கத்துல உலாத்தும் போது, வெறுமனே மெயின் பாதையில மட்டும் போகாம அந்த ஓரத்துல இருக்குற மரப்பாலங்கள் மற்றும் சின்ன சின்ன கடையோட பின் பக்கங்களை நோட்டம் விடுங்க. ஏதாவது அமைதியான, ஆள் நடமாட்டம் கம்மியா இருக்குற கார்னர் தென்பட்டா, அங்க கண்டிப்பா வண்டிய நிறுத்திட்டு ஒருவாட்டி நடந்து போய் எட்டி பாருங்க. இந்த மாதிரி hidden corners-ல தான் கார்ட்ஸ் கிடக்க வாய்ப்பு அதிகம்.",
+        "visual": "lucia walking beach boardwalk",
+        "onscreen": "CHECK CORNERS",
+        "start": 122.426,
+        "end": 148.068
       },
       {
-        "narration": "மூணாவதா, Leonida state மற்றும் Vice City-யோட map dynamic பத்தி பாப்போம். Main story முடியும்போது Vice City மற்றும் Leonida-வோட பல பகுதிகள்ல பெரிய மாற்றங்கள் நடக்கலாம்னு ஒரு theory இருக்கு மக்களே. கேம் ஆரம்பிக்கும் போது இருந்த அதே Leonida, story முடிஞ்ச அப்புறம் இருக்காதுன்னு பேசப்படுது. Rockstar பண்ண இந்த tease, Leonida-வோட dynamic environment கதைக்கு அப்புறமும் உயிர்ப்போட இருக்கும்ங்கிறத காட்டுது.",
-        "visual": "leonida map aerial view",
-        "onscreen": "POINT 3 MAP CHANGES",
-        "start": 169.716,
-        "end": 196.318
+        "narration": "நம்பர் டூ, Vice City-யோட குறுகிய urban alleys மற்றும் பழைய motels. Leonida-ல இருக்குற Vice City ஒரு மாடர்ன் சிட்டியா இருந்தாலும், அதுக்குள்ள எக்கச்சக்கமான பழைய தெருக்களும், சந்து பொந்துகளும் நிறைஞ்சு இருக்கு. இந்த சந்துக்குள்ள இருக்குற dumpsters, பழைய தீயணைப்பு ஏணிகள் மற்றும் பில்டிங் இடுக்குகள் collectibles தேடுறதுக்கு ஏத்த முக்கியமான இடங்கள்.",
+        "visual": "dark alley urban street",
+        "onscreen": "TIP 2 ALLEYWAYS",
+        "start": 148.068,
+        "end": 170.446
       },
       {
-        "narration": "Leonida முழுக்க இருக்கிற swamps, beaches, அப்புறம் Vice City-யோட neon streets-ல story முடிஞ்ச அப்புறமும் புது விதமான events நடக்க வாய்ப்பிருக்குன்னு எதிர்பார்க்கப்படுது. இதுவும் ஒரு theory தான் என்றாலும், Rockstar-ஓட tease இதத்தான் குறிக்குதுன்னு community நம்புது. Main campaign முடிச்ச பிறகும் Leonida உலகத்துல நாம எக்ஸ்ப்ளோர் பண்ண வேண்டிய மர்மங்கள் குறையவே குறையாதுங்கிறது தான் இதுல இருக்கிற செம்ம விஷயம்.",
-        "visual": "swamp airboat wildlife",
-        "onscreen": "LEONIDA SECRETS",
-        "start": 196.318,
-        "end": 221.912
+        "narration": "Narcos Cards அப்படிங்கிற தீமே ஒரு அண்டர்கிரவுண்ட் க்ரைம் பின்னணியை குறிக்கிறதுனால, சிட்டியோட அமைதியான மற்றும் பழைய motels பக்கத்துல கார்ட்ஸ் இருக்க நிறைய சான்ஸ் இருக்குன்னு community-ல பேசிக்கிறாங்க. அதனால மெயின் ரோடு வழியா ஸ்பீடா பறக்காம, சிட்டிக்குள்ள இருக்குற சின்ன சின்ன சந்துக்குள்ள Jason அல்லது Lucia-வை கூட்டிட்டு போய் சர்ச் பண்ணுங்க. பொறுமையா தேடுனா தான் இந்த மறைவான கார்ட்ஸ் நம்ம கண்ணுல மாட்டும்.",
+        "visual": "motel parking vice city",
+        "onscreen": "SEARCH MOTELS",
+        "start": 170.446,
+        "end": 196.016
       },
       {
-        "narration": "மக்களே, அடுத்த முக்கியமான post-story விஷயத்துக்கு போறதுக்கு முன்னாடி, உங்ககிட்ட ஒரு சின்ன அன்பான வேண்டுகோள்! நம்ம GTA 6 Tamil சேனலுக்கு இன்னும் subscribe பண்ணலனா உடனே அந்த red button-ஐ அழுத்தி subscribe பண்ணிக்கோங்க. அப்படியே பக்கத்துல இருக்கிற bell icon-ஐ தட்டி all போட்டுக்கோங்க நண்பா. உங்க ஒவ்வொருத்தரோட like மற்றும் support தான் எனக்கு அடுத்தடுத்த தரமான வீடியோ போட மிகப்பெரிய energy தருது!",
-        "visual": "gta 6 logo animation",
-        "onscreen": "SUBSCRIBE FOR MORE",
-        "start": 221.912,
-        "end": 248.466
+        "narration": "நண்பா, நம்ம சேனல் GTA 6 Tamil-க்கு நீங்க இப்பதான் முதல் முறையா வரீங்கன்னா, உடனே மறக்காம அந்த லைக் பட்டனை தட்டிட்டு சப்ஸ்கிரைப் பண்ணிடுங்க! அப்படியே பக்கத்துல இருக்குற பெல் ஐகானையும் கிளிக் பண்ணி ஆல்-ல போட்டு வச்சுக்கோங்க. அப்போ தான் Rockstar Games-ஓட GTA 6 பத்தின நம்மளோட அடுத்தடுத்த சூப்பரான tips அண்ட் guides உங்களுக்கு நோட்டிபிகேஷன்ல டான்-னு வந்து சேரும்.",
+        "visual": "jason driving sports car",
+        "onscreen": "LIKE AND SUBSCRIBE",
+        "start": 196.016,
+        "end": 221.082
       },
       {
-        "narration": "நாலாவதா, post-story gameplay எப்படி இருக்கும்? Main campaign முடிஞ்ச அப்புறம் வரக்கூடிய content பத்தி Rockstar tease பண்ணியிருக்கிறதுனால, end-game content ரொம்பவே பெருசா இருக்கும்னு தெரியுது. Jason மற்றும் Lucia ரெண்டு பேரையும் மாத்தி மாத்தி play பண்ற character switching mechanism கதை முடிஞ்ச அப்புறமும் எந்த மாதிரி வேலை செய்யும்ங்கிறது ஒரு முக்கியமான விஷயம். கேம் முடியும்போது ரெண்டு பேரும் உயிரோட இருப்பாங்களாங்கிறதும் பெரிய சஸ்பென்ஸ் தான் மக்களே!",
-        "visual": "character switch mechanic",
-        "onscreen": "POINT 4 END GAME",
-        "start": 248.466,
-        "end": 277.684
+        "narration": "நம்பர் த்ரீ, Vice City துறைமுக பகுதிகள் மற்றும் industrial warehouse zones. Narcos கார்ட்ஸ் தேடுறவங்களுக்கு போர்ட் மற்றும் இண்டஸ்ட்ரியல் ஏரியா ஒரு மிக முக்கியமான ஹாட்ஸ்பாட். Leonida-வோட ஏற்றுமதி இறக்குமதி நடக்குற docks மற்றும் பெரிய பெரிய கிடங்குகள் அமைஞ்சிருக்கிற பகுதிகள்ல கண்டிப்பா பல ரகசியங்கள் புதைஞ்சு கிடக்கலாம்.",
+        "visual": "industrial shipping docks cranes",
+        "onscreen": "TIP 3 DOCKS",
+        "start": 221.082,
+        "end": 241.9
       },
       {
-        "narration": "இதுவும் ஒரு theory தான் மக்களே, ஆனா கதை முடிஞ்ச பிறகும் Leonida-ல high-stakes activities பண்றதுக்கான வாய்ப்புகள் அதிகமா இருக்கும்னு சொல்லப்படுது. Rockstar tease பண்ணின அந்த hints-ஐ கவனிச்சா, story முடிஞ்சதும் Vice City வெறும் empty playground-ஆ மாறாம, தொடர்ந்து mission-கள் மற்றும் events வர வாய்ப்பிருக்கு. ஒருவேளை story முடிஞ்ச அப்புறம் புது syndicate அல்லது gang threats உருவாகலாம்ங்கிறது ஒரு சுவாரசியமான theory.",
-        "visual": "vice city luxury mansion",
-        "onscreen": "NEW THREATS THEORY",
-        "start": 277.684,
-        "end": 302.99
+        "narration": "இந்த போர்ட் பகுதிகள்ல அடுக்கி வைக்கப்பட்டிருக்கிற shipping containers-க்கு நடுவுல இருக்குற கேப் மற்றும் பழைய படகுகள் நிக்கிற docking ramps-ஐ கண்டிப்பா செக் பண்ணுங்க. நீங்க ஏதாவது மெயின் story mission பண்ணும் போது கூட இந்த இடங்களை ஒரு கண் வச்சு பாத்து வச்சுக்கோங்க. ஃப்ரீ டைம் கிடைக்கும் போது அங்க திரும்பி போய் அந்த மொத்த ஏரியாவையும் நல்லா ஒரு ரவுண்டு சுத்தி பாருங்க.",
+        "visual": "cargo containers port area",
+        "onscreen": "CHECK CONTAINERS",
+        "start": 241.9,
+        "end": 263.462
       },
       {
-        "narration": "அஞ்சாவதா, Rockstar ஏன் இப்போவே post-story content-ஐ tease பண்ண ஆரம்பிக்கணும்? வழக்கமா Rockstar தங்களோட கதை முடிவுகளை ரொம்ப ரகசியமா வச்சிருப்பாங்க. ஆனா GTA 6-ல story முடிஞ்ச பிறகும் ஏதோ பெருசா காத்திருக்குன்னு tease பண்றதுக்கு காரணம், Leonida உலகத்தை அவங்க பல வருஷங்களுக்கு உயிர்ப்போட வச்சிருக்க பிளான் பண்றாங்கன்னு தோணுது. இது கேமர்களோட எதிர்பார்ப்பை வேற லெவலுக்கு கொண்டு போயிருக்கு.",
-        "visual": "rockstar games building exterior",
-        "onscreen": "POINT 5 WHY TEASE?",
-        "start": 302.99,
-        "end": 330.384
+        "narration": "நம்பர் ஃபோர், Vice City-யோட கலர்ஃபுல்லான neon nightclubs மற்றும் entertainment strips. Jason மற்றும் Lucia ரெண்டு பேரும் சிட்டியோட நைட்லைஃப் பகுதிகள்ல என்ஜாய் பண்ணும் போது, கிளப்புகளுக்கு வெளியில இருக்குற fire escape படிக்கட்டுகள் அல்லது VIP பார்க்கிங் ஏரியாக்களை மறக்காம செக் பண்ணுங்க. ஏன்னா இதுபோன்ற கிளப் கார்னர்கள் வழக்கமாவே கேம் டெவலப்பர்ஸ்க்கு ரொம்ப பிடிச்ச இடங்கள்.",
+        "visual": "nightclub neon vice city",
+        "onscreen": "TIP 4 CLUBS",
+        "start": 263.462,
+        "end": 287.088
       },
       {
-        "narration": "Story-ஓட climax Jason மற்றும் Lucia-வை எந்த எல்லைக்கு கொண்டு போகும்னு யாருக்கும் தெரியல. ஆனா இந்த tease மூலமா Rockstar ஒன்னை மட்டும் தெளிவா புரிய வச்சிட்டாங்க, main story-ங்கிறது Leonida-ல ஆரம்பம் மட்டும்தான், அதுக்கு அப்புறம் தான் அசல் அனுபவமே இருக்கப்போகுது. கதையோட முடிவு எப்படி இருந்தாலும், post-story content Leonida-ல நமக்கு பல மணி நேர புதுமையான gameplay-ஐ கொடுக்கும்னு உறுதியா நம்பலாம்.",
-        "visual": "sunset vice city beach",
-        "onscreen": "JUST THE BEGINNING",
-        "start": 330.384,
-        "end": 355.018
+        "narration": "Rockstar Games எப்போதுமே பப்ளிக் கூட்டம் அதிகமா நடமாடுற மெயின் என்ட்ரன்ஸ்ல collectibles வைக்க மாட்டாங்க. மாறாக, அந்த கிளப்புகளோட சர்வீஸ் டோர், குப்பை கொட்டுற பின் பக்க வழிகள் அல்லது இருட்டான பேசேஜ் பகுதிகள்ல தான் பொருட்களை மறைப்பாங்க. அதனால நியான் லைட்ஸ் மினுமினுக்குற ஏரியாவுல சுத்தும் போது, அந்த பில்டிங்குகளோட பின் பக்க வழிகளை ஒரு ரவுண்டு அடிக்கிறது நல்ல ஐடியா.",
+        "visual": "back alley club entrance",
+        "onscreen": "HIDDEN ENTRANCES",
+        "start": 287.088,
+        "end": 311.314
       },
       {
-        "narration": "இந்த இடத்துல கண்டிப்பா நாம மறக்கக்கூடாத அதிகாரப்பூர்வ உண்மை என்னன்னா, Rockstar Games-ஓட GTA 6 கேம் 19 November 2026 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S console-களுக்கு மட்டும் தான் launch ஆகுது. Launch அப்போ PC version கிடையாது மக்களே. Console gamer-களுக்கு இந்த அனுபவம் ஒரு மிகப்பெரிய திருவிழாவா அமையப்போகுது. Jason மற்றும் Lucia-வோட இந்த Leonida பயணம் gaming உலகத்தையே புரட்டிப்போட போகுது!",
-        "visual": "ps5 xbox console render",
-        "onscreen": "19 NOV 2026",
-        "start": 355.018,
-        "end": 384.596
+        "narration": "நம்பர் ஃபைவ், Vice City எல்லைக்கு வெளியில Leonida-வுல அமைஞ்சிருக்கிற swamplands மற்றும் சதுப்பு நில பகுதிகள். சிட்டியை தாண்டி வெளியில போனா அங்கே ஆள் நடமாட்டமே இல்லாத அடர்ந்த காடுகளும், ஏரிகளும், பழைய பாழடைந்த குடிசைகளும் நிறைய இருக்கு. இந்த சதுப்பு நில பகுதிகள் Narcos Cards தேடுறதுக்கு ஏதுவான ஒரு த்ரில்லான ஏரியாவா அமைய சான்ஸ் இருக்கு.",
+        "visual": "swamp airboat leonida nature",
+        "onscreen": "TIP 5 SWAMPLANDS",
+        "start": 311.314,
+        "end": 334.724
       },
       {
-        "narration": "மொத்தத்துல, Rockstar இப்போ குடுத்திருக்கிற post-story tease GTA 6 மேல இருக்கிற எதிர்பார்ப்பை விண்ணை முட்ட வச்சிருக்கு. Main story முடிஞ்ச அப்புறம் Jason மற்றும் Lucia ஒண்ணா தப்பிப்பாங்களா இல்ல அவங்களுக்குள்ள மோதல் வருமான்னு நீங்க என்ன நினைக்கிறீங்க? Leonida-ல story முடிஞ்சதும் நீங்க என்ன மாதிரி post-story content எதிர்பார்க்குறீங்கன்னு மறக்காம கீழ கமெண்ட் பண்ணுங்க மக்களே. உங்க கருத்துக்களை பாக்க நான் ரொம்ப ஆர்வமா காத்துட்டு இருக்கேன்!",
-        "visual": "jason lucia standing together",
-        "onscreen": "WHAT DO YOU THINK?",
-        "start": 384.596,
-        "end": 413.478
+        "narration": "இந்த ஸ்வாம்ப் பகுதிகள்ல பாதியளவு மூழ்கியிருக்கிற பழைய போட்ஸ், மரப்பாலங்கள் மற்றும் மரங்களுக்கு நடுவுல இருக்குற பாழடைந்த ஷெட்களை தீவிரமா தேடுங்க. இந்த மாதிரி விசித்திரமான இடங்கள்ல கண்டிப்பா ஏதாவது சஸ்பிஷியஸான ஸ்பாட் மாட்டும். அங்க Jason அல்லது Lucia-வை மெதுவா நடக்க வச்சு கவனிச்சு பாருங்க, சிட்டியை விட இந்த அவுட்டர் ஏரியாக்கள்ல தேடுறது செம அட்வென்ச்சரா இருக்கும்.",
+        "visual": "abandoned shack swamp area",
+        "onscreen": "OUTER LEONIDA",
+        "start": 334.724,
+        "end": 358.95
       },
       {
-        "narration": "இந்த வீடியோ உங்களுக்கு பிடிச்சிருந்தா கண்டிப்பா like பண்ணுங்க, உங்க GTA நண்பர்களுக்கும் share பண்ணுங்க. அடுத்த வீடியோவுல Leonida state-ல இருக்கக்கூடிய hidden secrets பத்தின வேற லெவல் analysis-ஓட உங்களை சந்திக்கிறேன். அதுவரைக்கும் உங்களிடம் இருந்து விடைபெறுவது உங்க gamer அண்ணா, நன்றி, வணக்கம், stay hyped மக்களே!",
-        "visual": "gta 6 end screen banner",
-        "onscreen": "STAY HYPED",
-        "start": 413.478,
-        "end": 433.84
+        "narration": "இப்போ நாம வீடியோவோட ஆரம்பத்துல சொன்ன மிக முக்கியமான கடைசி டிப், systematic grid search முறை. மொத்த Vice City மேப்பையும் ஒரே நேரத்துல சுத்தி குழப்பிக்காம, மேப்பை சின்ன சின்ன பகுதிகளா அல்லது neighborhoods-ஆ உங்க மனசுல பிரிச்சுக்கோங்க. ஒரு குறிப்பிட்ட ஏரியாவை Jason மற்றும் Lucia-வை வச்சு முழுசா அலசி முடிச்ச பிறகு தான் அடுத்த ஏரியாவுக்குள்ள கால் எடுத்து வைக்கணும்.",
+        "visual": "gta 6 map grid",
+        "onscreen": "TIP 6 GRID SEARCH",
+        "start": 358.95,
+        "end": 382.36
+      },
+      {
+        "narration": "இந்த மாதிரி ஒரு ஏரியாவை க்ரிட் பண்ணி தேடும் போது எந்த ஒரு Narcos கார்டும் உங்க கண்ணுல இருந்து தப்பிக்க வாய்ப்பே இல்ல. கார்ல மெதுவா டிரைவ் பண்ணி முக்கிய லொகேஷன்ஸை மார்க் பண்ணிக்கிட்டு, அப்புறமா கால்நடையா போய் தேடுறது தான் உண்மையான ப்ரோ கேமர்ஸோட ஸ்டைல். இந்த ஸ்ட்ராட்டஜிய ஃபாலோ பண்ணா Vice City-ல இருக்குற கார்ட்ஸை நீங்க அசால்ட்டா கலெக்ட் பண்ணிடலாம்.",
+        "visual": "player walking exploration city",
+        "onscreen": "PRO SEARCH METHOD",
+        "start": 382.36,
+        "end": 404.762
+      },
+      {
+        "narration": "Rockstar Games Vice City-ல கொடுத்திருக்கிற இந்த Narcos Cards-ல நீங்க இதுவரைக்கும் எத்தனை கார்ட்ஸை கண்டுபிடிச்சு வச்சிருக்கீங்கன்னு கீழ கமெண்ட் பாக்ஸ்ல சொல்லுங்க! அடுத்த வீடியோல Leonida-வோட இன்னொரு சூப்பரான exploration tips-ஓட உங்களை சந்திக்கிறேன். இந்த வீடியோ பிடிச்சிருந்தா உங்க பிரெண்ட்ஸ்க்கும் ஷேர் பண்ணுங்க, தொடர்ந்து நம்ம GTA 6 Tamil சேனலோட இணைஞ்சிருங்க, பாய் நண்பா!",
+        "visual": "vice city sunset skyline",
+        "onscreen": "GTA 6 TAMIL",
+        "start": 404.762,
+        "end": 428.028
       }
     ],
-    "thumbnail_text": "STORY முடிஞ்சதும் அடுத்தது?",
-    "end_question": "GTA 6 main story முடிஞ்ச அப்புறம் Jason & Lucia ஒண்ணா இருப்பாங்களா இல்ல பிரிஞ்சிடுவாங்களா? உங்க theory-ஐ சொல்லுங்க மக்களே!",
-    "word_count": 803
+    "thumbnail_text": "NARCOS CARDS GUIDE",
+    "end_question": "Vice City-ல நீங்க இதுவரைக்கும் எத்தனை Narcos Cards கண்டுபிடிச்சிருக்கீங்க?",
+    "word_count": 808
   },
   "meta": {
-    "title": "GTA 6 Story முடிஞ்சதும் அடுத்தது என்ன? Post Game Tease Tamil",
-    "description": "GTA 6 main story முடிஞ்ச அப்புறம் Leonida-ல என்ன நடக்கப்போகுது? Rockstar கொடுத்த post-story tease பற்றிய முழு விவரங்கள் தமிழில்!\n\nஇந்த வீடியோவில் GTA 6 main campaign முடிந்த பிறகும் Vice City-யில் உலகம் எப்படி மாறும் என்பதைப் பற்றி பார்க்கிறோம். Jason மற்றும் Lucia-வின் எதிர்காலம் என்னாகும், இருவருக்கும் தனித்தனி post-story mission-கள் கிடைக்குமா என்ற சுவாரஸ்யமான theories மற்றும் Rockstar tease செய்த தகவல்களை இந்த வீடியோவில் விரிவாகப் பேசியுள்ளோம்.\n\n⏱️ Chapters\n0:00 SPOILER WARNING\n1:00 POINT 1 THE TEASE\n1:54 JASON & LUCIA THEORY\n2:49 POINT 3 MAP CHANGES\n3:41 SUBSCRIBE FOR MORE\n4:37 NEW THREATS THEORY\n5:30 JUST THE BEGINNING\n6:24 WHAT DO YOU THINK?\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 main story முடிஞ்ச அப்புறம் Jason & Lucia ஒண்ணா இருப்பாங்களா இல்ல பிரிஞ்சிடுவாங்களா? உங்க theory-ஐ சொல்லுங்க மக்களே!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Narcos Cards எப்படி தேடுவது? | GTA 6 Tamil Tips",
+    "description": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ கண்டுபிடிக்க ஈஸியான வழிகள் மற்றும் exploration tips! GTA 6 Tamil Narcos Cards collectible guide in Tamil.\n\nநம்ம GTA 6 Vice City மேப் முழுக்க Rockstar Games ஒளிச்சு வச்சிருக்கிற Narcos Cards-ஐ எப்படி தேடி எடுக்கிறதுன்னு இந்த வீடியோவில் தெளிவா பாக்கலாம். Oceanfront boardwalks, beach huts மற்றும் பழைய நகர்ப்புற சந்து பொந்துகளில் இந்த collectibles-ஐ தேட வேண்டிய முக்கியமான வழிமுறைகள் இதில் கொடுக்கப்பட்டுள்ளன. Jason மற்றும் Lucia கூட Vice City-யை அலசி ஆராய இந்த டிப்ஸை முழுசா பாருங்க!\n\n⏱️ Chapters\n0:00 NARCOS CARDS GUIDE\n0:48 LEONIDA VICE CITY\n1:37 TIP 1 BEACH\n2:28 TIP 2 ALLEYWAYS\n3:16 LIKE AND SUBSCRIBE\n4:01 CHECK CONTAINERS\n4:47 HIDDEN ENTRANCES\n5:34 OUTER LEONIDA\n6:22 PRO SEARCH METHOD\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Vice City-ல நீங்க இதுவரைக்கும் எத்தனை Narcos Cards கண்டுபிடிச்சிருக்கீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 story tamil",
-      "gta 6",
-      "gta 6 ending tamil",
-      "gta 6 post story tamil",
-      "gta 6 theories tamil",
-      "gta 6 leaks tamil",
-      "gta 6 jason lucia tamil",
-      "gta vi tamil",
-      "tamil gaming",
-      "gta tamil",
-      "rockstar games tamil",
-      "gta 6 vice city tamil",
-      "gta 6 details tamil",
-      "gta 6 news tamil",
-      "gta 6 story explanation tamil",
-      "gta 6 leonida tamil",
-      "GTA VI"
+      "GTA 6",
+      "GTA 6 Tamil",
+      "GTA 6 Narcos cards Tamil",
+      "GTA 6 tips Tamil",
+      "GTA 6 collectibles Tamil",
+      "GTA 6 Vice City Tamil",
+      "GTA 6 cards location Tamil",
+      "GTA 6 gameplay Tamil",
+      "GTA 6 Narcos cards",
+      "Narcos cards GTA 6",
+      "GTA 6 Tamil guide",
+      "Vice City Narcos cards",
+      "GTA 6 secrets Tamil",
+      "GTA VI Tamil",
+      "GTA 6 Leonida Tamil",
+      "GTA 6 Tamil gaming",
+      "GTA 6 tips and tricks Tamil",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
