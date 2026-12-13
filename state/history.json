@@ -875,6 +875,18 @@
       "duration": 53.3,
       "published_at": "2026-12-13T20:17:57.744757+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261213-212845-short",
+      "video_id": null,
+      "title": "The Game Awards 2026-ல GTA 6 மாஸ் சம்பவம்! Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 at The Game Awards 2026",
+      "hook": "The Game Awards 2026-ல ஒட்டுமொத்த கேமிங் உலகத்தையும் திரும்பிப் பார்க்க வச்ச நம்ம GTA 6! அங்க அப்படி என்ன சம்பவம் நடந்தத",
+      "duration": 55.7,
+      "published_at": "2026-12-13T21:31:36.730029+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1015,7 +1027,9 @@
     "5e30f332fa8e",
     "f56f7cda6a95",
     "31c1ef104be7",
-    "6ec98c8322cb"
+    "6ec98c8322cb",
+    "6ed77b901171",
+    "67d539751eca"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1037,6 +1051,7 @@
     "2026-12-09": 1,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-13": 1
   }
 }
