@@ -863,6 +863,18 @@
       "duration": 54.1,
       "published_at": "2026-12-13T06:04:23.942208+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261213-201519-short",
+      "video_id": null,
+      "title": "GTA 6-ல Bobby Lee NPC & Pay Details! 😱 Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Bobby Lee NPC role and pay in GTA 6",
+      "hook": "GTA 6-ல வர்ற ஒரு flashy NPC கேரக்டருக்கு பிரபல comedian Bobby Lee தான் நடிச்சிருக்காராம், தெரியுமா மக்களே?",
+      "duration": 53.3,
+      "published_at": "2026-12-13T20:17:57.744757+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1001,7 +1013,9 @@
     "e75160ccf7bf",
     "56a6ff4adfeb",
     "5e30f332fa8e",
-    "f56f7cda6a95"
+    "f56f7cda6a95",
+    "31c1ef104be7",
+    "6ec98c8322cb"
   ],
   "breaking_days": {
     "2026-11-18": 1,
