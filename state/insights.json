@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:02:20.865421+00:00",
+  "updated": "2026-12-14T15:05:44.494981+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,35 +9,23 @@
     "reaction": 1
   },
   "notes": [
-    "Zero uploads logged in 28 days; algorithmic momentum is dead and channel authority requires immediate 14-day reactivation.",
-    "Competitors dominate Tamil reach by leveraging GTA 5 modded Vice City engines framed as playable GTA 6 challenges.",
-    "High-performing titles pair extreme Tamil curiosity hooks ('திகில் சம்பவங்கள்', 'ரகசியம்') with high-arousal chaos (train derailments, wild animal releases).",
-    "Myth-busting and secret-hunting series ('Top Myths', 'Mystery Island') show consistent episodic viewership across rival channels.",
-    "Shorts serve as the primary discovery engine for competitor growth; full gameplay must be chopped into 30-50s stunt/fail clips.",
-    "Stop relying on passive news updates; shift production entirely to challenge runs, vehicle rescues, and impossible stunt scenarios."
+    "Shorts format dominates Tamil GTA 6 viewership with easter eggs, myths, and comparisons.",
+    "Top competitor hooks rely on extreme curiosity: SOS signals, mystery islands, and secret locations.",
+    "High-performing titles use hyper-local Tamil slang combined with high-intent English keywords like #gta6 #tamil.",
+    "Comparison videos (GTA 5 vs GTA 6) drive massive short-form engagement and replayability.",
+    "Peripheral experiments (like playing with a Logitech G29 steering wheel) capture unique novelty clicks."
   ],
   "title_patterns": [
-    "I Found [Mystery/Secret/Supercar] in GTA 6! (Tamil Gameplay)",
-    "GTA 6 -ன் ஒட்டுமொத்த [திகில்/மர்ம] சம்பவங்கள்! 😱",
-    "Can We [Impossible Stunt/Destruction Challenge] in GTA 6? 💥",
-    "GTA 6: [Wild Action/Animal/Vehicle Stunt] – Chaos #shorts #tamil",
-    "GTA 6 Top Myths Part [Number] 🤯 | Tamil"
+    "GTA 6 Hidden Message: [Secret] & [Action] #gta6 #shorts #tamil",
+    "GTA 6 VS GTA 5 - [Mechanic] Comparison #gta6shorts #tamil",
+    "I Found [Mystery/Island] | GTA 6 Secrets | #gta6 #tamil",
+    "GTA 6 -ன் ஒட்டுமொத்த [Shocking Theme]! 😱 Tamil Gaming"
   ],
   "competitors": [
     {
-      "title": "GTA 6: Released a Tiger on Vice City Beach – Chaos #gta6 #shorts #trending #tamil #gaming #gta #ps5",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "ebID0fBuveI"
-    },
-    {
-      "title": "GTA 6&#39;s CRAZIEST Jet Stealing Challenge!",
-      "channel": "Sharp Tamil Gaming",
-      "id": "nu4qAY7Koh0"
-    },
-    {
-      "title": "💥😱GTA 6 ல இரயில் அ‌ கவுக்க போறோம் 😱💥 #gta6 #gtavi #gta5 #gtafunny #rdr2 #viral #gtaroleplay #shorts",
-      "channel": "Chocolate Gamer",
-      "id": "DRjPRhiMBsw"
+      "title": "How to escape for GTA 6 Map... #gta6 #gaming #tamil",
+      "channel": "Nisan",
+      "id": "yPHuwcAOxV8"
     },
     {
       "title": "GTA 6: The Boat Outside Jason’s Home is From GTA 5 #gta6 #shorts #trending #tamil #gaming #gta #ps5",
@@ -45,14 +33,9 @@
       "id": "36_XrpWzfEc"
     },
     {
-      "title": "GTA 6 Hunting the escaped tiger",
-      "channel": "MokkaCommentry 2",
-      "id": "EA215uPvWgc"
-    },
-    {
-      "title": "How to escape for GTA 6 Map... #gta6 #gaming #tamil",
-      "channel": "Nisan",
-      "id": "yPHuwcAOxV8"
+      "title": "GTA 6 Hidden Message: SOS &amp; Send Beer on a Tiny Island #gta6 #shorts #trending #tamil #gaming #gta",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "3lqWabyV8Rc"
     },
     {
       "title": "I Found Mystery Island | GTA 6 Secrets | #gta6 #tamil #ps5pro #live",
@@ -60,34 +43,19 @@
       "id": "TAxtwbZPE2Y"
     },
     {
-      "title": "GTA 6 MAP EXPLORE 💚🦖",
-      "channel": "Sharp Tamil Gaming",
-      "id": "rAr49sQPgFI"
-    },
-    {
-      "title": "🔥Free Fire INDIA LIVE  ||GTA 6 LIVE || POT S3 UPDATE  || GIVEAWAYS LATER  #shorts #tamil #gta6 #pvs",
-      "channel": "PVS GAMING",
-      "id": "g56Bht0vkLc"
-    },
-    {
-      "title": "60 FPS 🔥 How to Play GTA 6 on PC Smoothly ( FULL GUIDE )",
-      "channel": "FG Bytes",
-      "id": "sA5RCnPAlAI"
-    },
-    {
-      "title": "I became a serial killer in GTA 6! GTA 6 tamil gameplay |Mr IG",
-      "channel": "Mr IG",
-      "id": "nWggGfGDGAc"
-    },
-    {
       "title": "I Played GTA 6 With Logitech G29 Steering Wheel! 😱🔥 #shorts",
       "channel": "Aboywithheadset",
       "id": "v6pzi5VIK34"
     },
     {
-      "title": "I Found &amp; Repaired Abandoned Supercars in GTA 6",
-      "channel": "Black FOX Tamil Gaming",
-      "id": "DpS-PCmR-C4"
+      "title": "GTA 6 Easter Egg &amp; High Jump 😱🔥 #Shorts",
+      "channel": "TAMIL GAMING CLIP ZONE ",
+      "id": "WQGAYy3rj9A"
+    },
+    {
+      "title": "GTA 6 VS GTA 5 - Car stealing  Comparison   gta 6 shorts tamil  #gta6 #gta6shorts  #gta6  #tamil",
+      "channel": "original npc gaming",
+      "id": "4U36hxGkNOI"
     },
     {
       "title": "GTA 6 -ன் ஒட்டுமொத்த திகில் சம்பவங்கள்! 😱 (Ghosts, Aliens, Serial Killers &amp; Hell Boss) Tamil Gaming",
@@ -95,24 +63,19 @@
       "id": "KR1ve7FjWbU"
     },
     {
-      "title": "BACK TO WHERE IT ALL STARTED ❤️ | GTA 6 Tamil Gameplay – Part 24",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "xZbe1bhhw7Q"
-    },
-    {
       "title": "Gta 6 Top Myths Part 6🤯| VGT #Shorts #GTA6 #Gaming",
       "channel": "Varun Gaming Tamil",
       "id": "rI54zrn2VKA"
     },
     {
-      "title": "8 awards for GTA 6 🤯 #gta6 #gta6tamil #gta6goty #gta6awards #gta6clips #gta6shorts #gta6tamilgaming",
-      "channel": "DLUX Tamil Gaming",
-      "id": "Qpfh7t35EKE"
+      "title": "ROB the store in GTA 6 with BEER👿  gta 6 facts tamil  #gta6 #gta6shorts #gta6funny",
+      "channel": "original npc gaming",
+      "id": "Szuw2XFhsWw"
     },
     {
-      "title": "GTA 6 Secret Gold Snipers &amp; $27,000 Vault Code  #gta6 #gta6secrets #tamilgaming",
-      "channel": "Brother's YT",
-      "id": "Qh8w4YzGS5U"
+      "title": "Stealing MILLIONAIRE SUPERCARS in GTA 6 (PART 2)",
+      "channel": "Black FOX Tamil Gaming",
+      "id": "40aHHqPIYWU"
     },
     {
       "title": "WORKING FOR THE BIG SHOTS 🔥 | GTA 6 Tamil Gameplay – Part 25",
@@ -120,9 +83,44 @@
       "id": "ZIo6PJRJl08"
     },
     {
-      "title": "🔥💥Chapter 3 GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
-      "channel": "Gaming Tamizhan",
-      "id": "eVRy-eQ7K7M"
+      "title": "Insane Differences btw GTA 5 Vs GTA 6 #gta6 #gta #shorts",
+      "channel": "ShivX Gaming ",
+      "id": "2u94dxWflLw"
+    },
+    {
+      "title": "I Tried GTA 6 Fanmade Game on Mobile Tamil",
+      "channel": "mokka gamer sha ",
+      "id": "R4tcKuqRBj4"
+    },
+    {
+      "title": "Found DODO Extinct Bird🦤😩GTA 6 Tamil ! #tamilgaming #gta6 #gta6tamil",
+      "channel": "Soorya Gaming தமிழ்",
+      "id": "T2TVNurL0EA"
+    },
+    {
+      "title": "GTA 6 crazy features tamil   gta 6 facts tamil  #gta6 #gta6shorts",
+      "channel": "original npc gaming",
+      "id": "mCxc-S6bmA0"
+    },
+    {
+      "title": "💥😱GTA 6 ல‌ காரோட ஜேசன் அ மலை உச்சியில் இருந்து தள்ளியாச்சி💥😱#gtavi #gta6 #gta5 #gtafunny  #shorts",
+      "channel": "Chocolate Gamer",
+      "id": "HKtb6Gedxt8"
+    },
+    {
+      "title": "Lucia 6 Pack 🔥 | GTA 6 Story Gameplay in Tamil  Chapter 4  Part 2 |  Earth Gamer",
+      "channel": "Gaming With Earth",
+      "id": "e0DQWyFMmYM"
+    },
+    {
+      "title": "This Chasseing is Fire 🔥 | GTA 6 Story Gameplay in Tamil Chapter 4  Part 3 | Earth Gamer",
+      "channel": "Gaming With Earth",
+      "id": "JRGndKX_IpA"
+    },
+    {
+      "title": "I PLAYED GTA 6 WITH A REAL STEERING WHEEL! 😱 | Logitech G29 | GTA 6 Tamil",
+      "channel": "Aboywithheadset",
+      "id": "4YGvhWCtP_0"
     }
   ]
 }
