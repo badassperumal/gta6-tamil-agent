@@ -899,6 +899,18 @@
       "duration": 56.1,
       "published_at": "2026-12-14T05:51:18.178989+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261214-135914-short",
+      "video_id": null,
+      "title": "GTA 6 Tamil: Ultimate Edition ரம்? உண்மையா? #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Pricing and Editions Reports",
+      "hook": "⚠️ ஸ்பாய்லர் எச்சரிக்கை! GTA 6-க்கு புதுசா Ultimate Edition வருதா? இணையத்துல பரவுற செய்தி உண்மையா?",
+      "duration": 69.1,
+      "published_at": "2026-12-14T14:05:18.595711+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1043,7 +1055,9 @@
     "6ed77b901171",
     "67d539751eca",
     "006c02ba7694",
-    "367210638457"
+    "367210638457",
+    "8114716c9265",
+    "b4e441beff51"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1066,6 +1080,7 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   }
 }

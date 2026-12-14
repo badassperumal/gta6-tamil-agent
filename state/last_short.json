@@ -1,106 +1,114 @@
 {
   "plan": {
-    "pillar": "secrets",
-    "topic": "Paranormal and secret missions in GTA 6",
-    "story_key": "006c02ba7694",
-    "angle": "Highlighting reports of paranormal, hidden, and secret missions scattered across the Leonida map in GTA 6.",
-    "working_title": "GTA 6-ல Paranormal Secret Missions இருக்கா? 😱 #Shorts",
-    "hook_line": "GTA 6 Leonida மேப்ல மர்மமான பேய் மற்றும் Paranormal சீக்ரெட் மிஷன்கள் ஒளிஞ்சிருக்கா?",
+    "pillar": "news",
+    "topic": "GTA 6 Pricing and Editions Reports",
+    "story_key": "8114716c9265",
+    "angle": "Examining recent reports and rumors surrounding GTA 6 pricing tiers and editions, clarifying what is confirmed versus unverified claims for Tamil console players.",
+    "working_title": "GTA 6 Ultimate Edition & Price News! உண்மை என்ன? #Shorts",
+    "hook_line": "GTA 6-க்கு புதுசா Ultimate Edition வருதா? இணையத்துல பரவுற செய்தி உண்மையா?",
     "footage_tags": [
-      "gta 6 paranormal missions",
-      "gta 6 secret locations",
-      "gta 6 nighttime swamp gameplay",
-      "gta 6 mystery"
+      "gta 6 gameplay",
+      "vice city neon night",
+      "ps5 gameplay footage",
+      "jason and lucia"
     ],
     "facts": [
-      "GTA 6 features paranormal, hidden, and secret missions across its world.",
-      "The game is set in the state of Leonida, which includes Vice City.",
-      "Playable protagonists are Jason and Lucia."
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia.",
+      "There is no PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDYzam5OY0xrNHB6eVNONXdRdEdudTJuZ3NEb3FDMGZER3NPUEtWa1c5b2pLOGZiVExZakQ5Wkk4YzJTYjBLd01NY18zS00zSmN6bUpnbjdGXy1SbTFCOEd6dlpTWW9DTE9wN21RN3hhSmVMOU5zTFNyOHdYNFJkUXdlaDVEZ0FRQmpyeEI4SQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xTk1Xc0tTd0JCUkNyWlB3aFMzcWxhRGZCZ2dReTVsaktVM2ZFakd5SEszU2sxSklRdFNQdTJ5T0FjTk1kZUREdHU2N3MzNjhWNjI2eDZFVQ?oc=5"
     ],
-    "why": "Matches the requested 'secrets' pillar and leverages Tamil audiences' strong interest in spooky myths and paranormal Easter eggs in open-world games.",
+    "why": "Captures high viewer interest on breaking price and edition claims while accurately separating unconfirmed reports from official Rockstar console availability.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 Leonida மேப்ல மர்மமான பேய் மற்றும் Paranormal சீக்ரெட் மிஷன்கள் ஒளிஞ்சிருக்கா? கண்டிப்பா இருக்குங்க மக்களே!",
-        "visual": "dark swamp night",
-        "onscreen": "PARANORMAL MISSIONS?",
+        "narration": "⚠️ ஸ்பாய்லர் எச்சரிக்கை! GTA 6-க்கு புதுசா Ultimate Edition வருதா? இணையத்துல பரவுற செய்தி உண்மையா?",
+        "visual": "warning text",
+        "onscreen": "Ultimate Edition?",
         "start": 0.0,
-        "end": 8.626
+        "end": 9.154
       },
       {
-        "narration": "நம்ம Rockstar வழக்கம் போல இந்த கேம் உலகத்துல ஆச்சரியமான எக்கச்சக்க மறைமுக மர்மங்களை ஒளிச்சு வச்சிருக்காங்க.",
-        "visual": "rockstar games mystery",
-        "onscreen": "ROCKSTAR SECRETS",
-        "start": 8.626,
-        "end": 16.58
+        "narration": "Rockstar Games 19 நவம்பர் 2026-ஆம் தேதி PlayStation 5, Xbox Series X|S-ல் GTA 6-ஐ வெளியிடுகிறது; விளையாட்டு Leonida மாநிலம், Vice City-யை உள்ளடக்கியது, ஜேசன், லூசியா இரு நாயகர்களும்.",
+        "visual": "GTA6 release PS5 Xbox",
+        "onscreen": "Release Date",
+        "start": 9.154,
+        "end": 25.292
       },
       {
-        "narration": "ஒட்டுமொத்த Leonida மேப் முழுக்க நீங்க தேடும்போது, பல மர்மமான hidden மற்றும் paranormal missions உங்களுக்கு விளையாட கிடைக்கும்.",
-        "visual": "leonida map exploration",
-        "onscreen": "HIDDEN MISSIONS",
-        "start": 16.58,
-        "end": 24.846
+        "narration": "இந்த வெளியீட்டில் PC பதிப்பு எதுவும் கிடையாது, இதனால் பல ரசிகர்கள் கமெண்ட் சென்ட் செய்தாலும், Rockstar இதை உறுதி செய்துள்ளது; அதனால் கன்சோல் வீரர்களுக்கு மட்டும் தான்.",
+        "visual": "no PC console",
+        "onscreen": "No PC",
+        "start": 25.292,
+        "end": 36.198
       },
       {
-        "narration": "Vice City தாண்டி Leonida-வோட அடர்ந்த காட்டுப் பகுதிகள்லயும் பல விசித்திரமான அமானுஷ்ய சம்பவங்களை நாம நேர்லயே பாக்க முடியும்.",
-        "visual": "vice city swamp",
-        "onscreen": "CREEPY LOCATIONS",
-        "start": 24.846,
-        "end": 32.608
+        "narration": "சில இணையம் சொல்றது Ultimate Edition-ல் 3-tier pricing: Standard, Deluxe, Ultra, ஒவ்வொன்றும் $199, $299, $399 என்று இது ஒரு rumor தான்.",
+        "visual": "Ultimate Edition rumor pricing",
+        "onscreen": "Rumor",
+        "start": 36.198,
+        "end": 50.944
       },
       {
-        "narration": "நம்ம ஹீரோ Jason மற்றும் Lucia ரெண்டு பேரையும் வச்சு, இந்த மர்மமான சீக்ரெட் மிஷன்களை நாம முழுசா தேடி கண்டுபிடிக்கலாம்.",
-        "visual": "jason lucia car",
-        "onscreen": "JASON & LUCIA",
-        "start": 32.608,
-        "end": 41.138
+        "narration": "அதற்கு Rockstar-இன் அதிகாரப்பூர்வ அறிவிப்பு இன்னும் வராததால், தற்போதைய நிலை: Standard Edition மட்டுமே உறுதியாக உறுதிசெய்யப்பட்டுள்ளது.",
+        "visual": "official announcement standard edition",
+        "onscreen": "Standard Only",
+        "start": 50.944,
+        "end": 59.354
       },
       {
-        "narration": "நள்ளிரவு நேரத்துல இந்த மாதிரி பயங்கரமான மிஷன்களை தனியா கார் எடுத்துட்டு போய் முடிக்க உங்களுக்கு நிஜமாவே தைரியம் இருக்கா?",
-        "visual": "creepy night drive",
-        "onscreen": "DARE TO PLAY?",
-        "start": 41.138,
-        "end": 49.044
+        "narration": "நீங்கள் காத்திருப்பது நல்லது – முதல் update-ல் எல்லா edition விவரங்களும் தெளிவாக வரும்.",
+        "visual": "wait for update news",
+        "onscreen": "Wait",
+        "start": 59.354,
+        "end": 64.524
       },
       {
-        "narration": "இந்த திகிலான இடங்களை கண்டுபிடிக்க உடனே Subscribe பண்ணுங்க! ஆனா நிஜமாவே யோசிச்சு பாத்தா,",
-        "visual": "character flashlight woods",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 49.044,
-        "end": 56.134
+        "narration": "இதை மீண்டும் பார்க்கலாம், நண்பா! Subscribe பண்ணுங்க!",
+        "visual": "replay loop subscribe",
+        "onscreen": "Subscribe!",
+        "start": 64.524,
+        "end": 69.07
       }
     ],
-    "thumbnail_text": "PARANORMAL MISSIONS IN GTA6?",
-    "end_question": "இந்த paranormal missions-அ Jason வச்சு பண்ணுவீங்களா இல்ல Lucia கூடவா? Comment பண்ணுங்க!",
-    "word_count": 99
+    "thumbnail_text": "ULTIMATE EDITION?",
+    "end_question": "நீங்கள் எந்த edition வாங்குவீர்கள்?",
+    "word_count": 107
   },
   "meta": {
-    "title": "GTA 6-ல் Paranormal மிஷன்கள் இருக்கா? 😱 Tamil #Shorts",
-    "description": "GTA 6 Leonida மேப்ல ஒளிஞ்சிருக்கும் Paranormal Secret மிஷன்கள்!\nExplore hidden mysteries and ghost secrets in GTA 6 Tamil.\n\nRockstar Games உருவாக்கியுள்ள Leonida மற்றும் Vice City காடுகளில் பல மர்மமான அமானுஷ்ய சம்பவங்கள் காத்திருக்கின்றன.\nJason மற்றும் Lucia-வை வைத்து நள்ளிரவில் இந்த சீக்ரெட் மிஷன்களை எப்படி தேடி கண்டுபிடிப்பது என்று பாருங்கள்.\nஉங்களுக்கு இந்த திகிலான இடங்களை தனியா போய் முடிக்க தைரியம் இருக்கா?\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த paranormal missions-அ Jason வச்சு பண்ணுவீங்களா இல்ல Lucia கூடவா? Comment பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil: Ultimate Edition ரம்? உண்மையா? #Shorts",
+    "description": "⚠️ GTA 6 Tamil ரம்! Ultimate Edition வருமா? உண்மையைப் பார்க்கலாம்!\nRockstar இன் 19 நவம்பர் 2026 வெளியீட்டு தகவல் மற்றும் edition விவரங்கள்.\nRockstar 19 நவம்பர் 2026 அன்று PS5, Xbox Series X|S-ல் GTA 6-ஐ வெளியிடும், Leonida மாநிலம் மற்றும் Vice City-யை உள்ளடக்கியது.\nPC பதிப்பு இல்லை, கன்சோல் வீரர்களுக்கே மட்டுமே.\nUltimate Edition-ல் 3-tier pricing ($199, $299, $399) என்பது rumor மட்டுமே; அதிகாரப்பூர்வமாக Standard Edition மட்டுமே உறுதியாக உள்ளது.\nஅதனால், எல்லா edition விவரங்களும் முதல் அப்டேட்டில் தெளிவாக வரும் வரை காத்திருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்கள் எந்த edition வாங்குவீர்கள்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 secrets in tamil",
-      "gta 6 leonida secrets",
-      "gta 6 paranormal tamil",
-      "gta 6 ghost missions",
-      "gta 6 mysteries tamil",
-      "gta 6 secret missions tamil",
-      "gta 6 gameplay tamil",
-      "gta vi tamil",
-      "gta 6 jason lucia tamil",
-      "tamil gaming shorts",
-      "gta 6 vice city secrets",
-      "gta 6 tamil update",
-      "gta 6 tamil gaming",
-      "gta 6 tamil news",
-      "gta 6 shorts tamil",
+      "GTA6",
+      "GTA6Tamil",
+      "TamilGaming",
+      "GTA6UltimateEdition",
+      "GTA6Rumor",
+      "RockstarGames",
+      "GTA6Release",
+      "GTA6News",
+      "GTA6TamilNews",
+      "GTA6Update",
+      "GTA6Tips",
+      "GTA6TamilTips",
+      "GTA6Secrets",
+      "GTA6TamilSecrets",
+      "GTA6Gameplay",
+      "GTA6TamilGameplay",
+      "GTA6TamilShorts",
+      "GTA6PS5",
+      "GTA6XboxSeriesX",
+      "GTA6Console",
+      "GTA6TamilReview",
+      "GTA6TamilInfo",
+      "GTA6TamilRumor",
       "GTA 6",
+      "GTA 6 Tamil",
       "GTA VI",
       "Tamil Gaming"
     ]
