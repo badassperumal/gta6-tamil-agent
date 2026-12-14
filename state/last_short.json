@@ -1,116 +1,106 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 Pricing and Editions Reports",
-    "story_key": "8114716c9265",
-    "angle": "Examining recent reports and rumors surrounding GTA 6 pricing tiers and editions, clarifying what is confirmed versus unverified claims for Tamil console players.",
-    "working_title": "GTA 6 Ultimate Edition & Price News! உண்மை என்ன? #Shorts",
-    "hook_line": "GTA 6-க்கு புதுசா Ultimate Edition வருதா? இணையத்துல பரவுற செய்தி உண்மையா?",
+    "pillar": "tips",
+    "topic": "GTA 6 Chapter 3 Missable Rare Car",
+    "story_key": "2505e08536e2",
+    "angle": "Highlighting the missable free rare car in Chapter 3 of GTA 6 so Tamil players don't skip past it during the story.",
+    "working_title": "GTA 6 Chapter 3-ல Free Rare Car! மிஸ் பண்ணிடாதீங்க | Tips Tamil #Shorts",
+    "hook_line": "GTA 6 Chapter 3 விளையாடும்போது இந்த Rare காரை பல பேர் மிஸ் பண்ணிட்டாங்க! இங்கதான் Secret-ஆ நிக்குது!",
     "footage_tags": [
       "gta 6 gameplay",
-      "vice city neon night",
-      "ps5 gameplay footage",
-      "jason and lucia"
+      "vice city driving",
+      "rare car location",
+      "jason chapter 3"
     ],
     "facts": [
-      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia.",
-      "There is no PC version at launch."
+      "GTA 6 hides a rare, free car that players can completely miss in Chapter 3.",
+      "GTA 6 features main characters Jason and Lucia and is set in Leonida."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xTk1Xc0tTd0JCUkNyWlB3aFMzcWxhRGZCZ2dReTVsaktVM2ZFakd5SEszU2sxSklRdFNQdTJ5T0FjTk1kZUREdHU2N3MzNjhWNjI2eDZFVQ?oc=5"
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5"
     ],
-    "why": "Captures high viewer interest on breaking price and edition claims while accurately separating unconfirmed reports from official Rockstar console availability.",
+    "why": "Matches the requested 'tips' pillar perfectly and provides actionable post-launch advice to players progressing through Chapter 3.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "⚠️ ஸ்பாய்லர் எச்சரிக்கை! GTA 6-க்கு புதுசா Ultimate Edition வருதா? இணையத்துல பரவுற செய்தி உண்மையா?",
-        "visual": "warning text",
-        "onscreen": "Ultimate Edition?",
+        "narration": "Spoiler alert மக்களே! GTA 6 Chapter 3 விளையாடும்போது இந்த secret rare காரை பல பேர் கவனிக்காம மிஸ் பண்ணிட்டாங்க!",
+        "visual": "gameplay spoiler alert",
+        "onscreen": "SPOILER ALERT!",
         "start": 0.0,
-        "end": 9.154
+        "end": 9.394
       },
       {
-        "narration": "Rockstar Games 19 நவம்பர் 2026-ஆம் தேதி PlayStation 5, Xbox Series X|S-ல் GTA 6-ஐ வெளியிடுகிறது; விளையாட்டு Leonida மாநிலம், Vice City-யை உள்ளடக்கியது, ஜேசன், லூசியா இரு நாயகர்களும்.",
-        "visual": "GTA6 release PS5 Xbox",
-        "onscreen": "Release Date",
-        "start": 9.154,
-        "end": 25.292
+        "narration": "நம்ம Leonida map-ல எத்தனையோ super cars இருந்தாலும், இந்த car ரொம்பவே special-ஆன free rare vehicle!",
+        "visual": "leonida map vice city",
+        "onscreen": "FREE RARE CAR",
+        "start": 9.394,
+        "end": 15.74
       },
       {
-        "narration": "இந்த வெளியீட்டில் PC பதிப்பு எதுவும் கிடையாது, இதனால் பல ரசிகர்கள் கமெண்ட் சென்ட் செய்தாலும், Rockstar இதை உறுதி செய்துள்ளது; அதனால் கன்சோல் வீரர்களுக்கு மட்டும் தான்.",
-        "visual": "no PC console",
-        "onscreen": "No PC",
-        "start": 25.292,
-        "end": 36.198
+        "narration": "Chapter 3 story mission-ல Jason இல்லனா Lucia-வா நீங்க விளையாடும்போது, ஒரு specific garage பக்கத்துலதான் இது நிக்கும்.",
+        "visual": "jason lucia mission",
+        "onscreen": "CHAPTER 3 SECRET",
+        "start": 15.74,
+        "end": 22.998
       },
       {
-        "narration": "சில இணையம் சொல்றது Ultimate Edition-ல் 3-tier pricing: Standard, Deluxe, Ultra, ஒவ்வொன்றும் $199, $299, $399 என்று இது ஒரு rumor தான்.",
-        "visual": "Ultimate Edition rumor pricing",
-        "onscreen": "Rumor",
-        "start": 36.198,
-        "end": 50.944
+        "narration": "அந்த mission மட்டும் முடிச்சிட்டீங்கன்னா, இந்த car permanently despawn ஆகிடும், அதுக்கப்புறம் கேம் முழுக்க தேடினாலும் கிடைக்காது!",
+        "visual": "rare car garage",
+        "onscreen": "MISSABLE FOREVER",
+        "start": 22.998,
+        "end": 31.216
       },
       {
-        "narration": "அதற்கு Rockstar-இன் அதிகாரப்பூர்வ அறிவிப்பு இன்னும் வராததால், தற்போதைய நிலை: Standard Edition மட்டுமே உறுதியாக உறுதிசெய்யப்பட்டுள்ளது.",
-        "visual": "official announcement standard edition",
-        "onscreen": "Standard Only",
-        "start": 50.944,
-        "end": 59.354
+        "narration": "அதனால mission போற வழியிலேயே அந்த காரை உடனே எடுத்து உங்க safe house garage-க்கு கொண்டு போய் save பண்ணிடுங்க.",
+        "visual": "driving rare car",
+        "onscreen": "SAVE IT FAST",
+        "start": 31.216,
+        "end": 38.018
       },
       {
-        "narration": "நீங்கள் காத்திருப்பது நல்லது – முதல் update-ல் எல்லா edition விவரங்களும் தெளிவாக வரும்.",
-        "visual": "wait for update news",
-        "onscreen": "Wait",
-        "start": 59.354,
-        "end": 64.524
+        "narration": "Missable car-னு தெரியாம போயிட்டா அப்புறம் வருத்தப்படுவீங்க, இப்போவே உங்க கேம்ல போய் செக் பண்ணி பாருங்க!",
+        "visual": "car safehouse garage",
+        "onscreen": "CHECK NOW",
+        "start": 38.018,
+        "end": 44.7
       },
       {
-        "narration": "இதை மீண்டும் பார்க்கலாம், நண்பா! Subscribe பண்ணுங்க!",
-        "visual": "replay loop subscribe",
-        "onscreen": "Subscribe!",
-        "start": 64.524,
-        "end": 69.07
+        "narration": "நீங்க இந்த rare காரை எடுத்துட்டீங்களா இல்ல மிஸ் பண்ணீங்களா? Subscribe பண்ணுங்க!",
+        "visual": "rare car showcase",
+        "onscreen": "SUBSCRIBE",
+        "start": 44.7,
+        "end": 50.758
       }
     ],
-    "thumbnail_text": "ULTIMATE EDITION?",
-    "end_question": "நீங்கள் எந்த edition வாங்குவீர்கள்?",
-    "word_count": 107
+    "thumbnail_text": "CHAPTER 3 RARE CAR!",
+    "end_question": "நீங்க Chapter 3-ல இந்த rare காரை எடுத்துட்டீங்களா இல்ல மிஸ் பண்ணிட்டீங்களா?",
+    "word_count": 99
   },
   "meta": {
-    "title": "GTA 6 Tamil: Ultimate Edition ரம்? உண்மையா? #Shorts",
-    "description": "⚠️ GTA 6 Tamil ரம்! Ultimate Edition வருமா? உண்மையைப் பார்க்கலாம்!\nRockstar இன் 19 நவம்பர் 2026 வெளியீட்டு தகவல் மற்றும் edition விவரங்கள்.\nRockstar 19 நவம்பர் 2026 அன்று PS5, Xbox Series X|S-ல் GTA 6-ஐ வெளியிடும், Leonida மாநிலம் மற்றும் Vice City-யை உள்ளடக்கியது.\nPC பதிப்பு இல்லை, கன்சோல் வீரர்களுக்கே மட்டுமே.\nUltimate Edition-ல் 3-tier pricing ($199, $299, $399) என்பது rumor மட்டுமே; அதிகாரப்பூர்வமாக Standard Edition மட்டுமே உறுதியாக உள்ளது.\nஅதனால், எல்லா edition விவரங்களும் முதல் அப்டேட்டில் தெளிவாக வரும் வரை காத்திருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்கள் எந்த edition வாங்குவீர்கள்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Chapter 3 Secret Rare Car Miss பண்ணாதீங்க! #Shorts",
+    "description": "GTA 6 Chapter 3 secret rare car miss பண்ணிட்டீங்களா?\nLeonida map-ல கிடைக்கிற இந்த free rare vehicle-ஐ எப்படி miss பண்ணாம எடுக்கணும்னு இந்த வீடியோல பாருங்க!\n\nChapter 3 story mission-ல Jason அல்லது Lucia-வா விளையாடும்போது specific garage பக்கத்துல இந்த rare car இருக்கும்.\nஇந்த mission முடிச்சிட்டீங்கன்னா car permanently despawn ஆகிடும், அப்புறம் கேம்ல கிடைக்காது.\nMission முடியுறதுக்கு முன்னாடியே காரை எடுத்து உங்க safe house garage-ல save பண்ணிடுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க Chapter 3-ல இந்த rare காரை எடுத்துட்டீங்களா இல்ல மிஸ் பண்ணிட்டீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA6",
-      "GTA6Tamil",
-      "TamilGaming",
-      "GTA6UltimateEdition",
-      "GTA6Rumor",
-      "RockstarGames",
-      "GTA6Release",
-      "GTA6News",
-      "GTA6TamilNews",
-      "GTA6Update",
-      "GTA6Tips",
-      "GTA6TamilTips",
-      "GTA6Secrets",
-      "GTA6TamilSecrets",
-      "GTA6Gameplay",
-      "GTA6TamilGameplay",
-      "GTA6TamilShorts",
-      "GTA6PS5",
-      "GTA6XboxSeriesX",
-      "GTA6Console",
-      "GTA6TamilReview",
-      "GTA6TamilInfo",
-      "GTA6TamilRumor",
-      "GTA 6",
-      "GTA 6 Tamil",
-      "GTA VI",
-      "Tamil Gaming"
+      "gta 6 tamil",
+      "gta 6",
+      "gta 6 tips tamil",
+      "gta 6 rare car tamil",
+      "gta 6 secrets in tamil",
+      "gta 6 chapter 3 secret car",
+      "gta 6 missable car",
+      "gta 6 tamil gameplay",
+      "gta vi tamil",
+      "gta 6 secret car location",
+      "gta 6 jason lucia",
+      "gta 6 leonida",
+      "tamil gaming",
+      "tamil gaming shorts",
+      "gta tamil",
+      "gta 6 car location tamil",
+      "gta 6 vehicle secret",
+      "GTA VI"
     ]
   }
 }

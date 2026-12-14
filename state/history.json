@@ -911,6 +911,18 @@
       "duration": 69.1,
       "published_at": "2026-12-14T14:05:18.595711+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261214-231239-short",
+      "video_id": null,
+      "title": "GTA 6 Chapter 3 Secret Rare Car Miss பண்ணாதீங்க! #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "GTA 6 Chapter 3 Missable Rare Car",
+      "hook": "Spoiler alert மக்களே! GTA 6 Chapter 3 விளையாடும்போது இந்த secret rare காரை பல பேர் கவனிக்காம மிஸ் பண்ணிட்டாங்க!",
+      "duration": 50.8,
+      "published_at": "2026-12-14T23:15:55.056782+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1057,7 +1069,9 @@
     "006c02ba7694",
     "367210638457",
     "8114716c9265",
-    "b4e441beff51"
+    "b4e441beff51",
+    "2505e08536e2",
+    "c5ad98d3992c"
   ],
   "breaking_days": {
     "2026-11-18": 1,
