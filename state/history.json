@@ -887,6 +887,18 @@
       "duration": 55.7,
       "published_at": "2026-12-13T21:31:36.730029+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261214-054747-short",
+      "video_id": null,
+      "title": "GTA 6-ல் Paranormal மிஷன்கள் இருக்கா? 😱 Tamil #Shorts",
+      "format": "short",
+      "pillar": "secrets",
+      "topic": "Paranormal and secret missions in GTA 6",
+      "hook": "GTA 6 Leonida மேப்ல மர்மமான பேய் மற்றும் Paranormal சீக்ரெட் மிஷன்கள் ஒளிஞ்சிருக்கா? கண்டிப்பா இருக்குங்க மக்களே!",
+      "duration": 56.1,
+      "published_at": "2026-12-14T05:51:18.178989+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1029,7 +1041,9 @@
     "31c1ef104be7",
     "6ec98c8322cb",
     "6ed77b901171",
-    "67d539751eca"
+    "67d539751eca",
+    "006c02ba7694",
+    "367210638457"
   ],
   "breaking_days": {
     "2026-11-18": 1,

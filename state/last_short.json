@@ -1,102 +1,108 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 at The Game Awards 2026",
-    "story_key": "6ed77b901171",
-    "angle": "Highlighting GTA 6 turning heads and stealing the spotlight at The Game Awards 2026 alongside big titles like The Witcher 4.",
-    "working_title": "The Game Awards 2026-ல GTA 6 செம சம்பவம்! என்ன ஆச்சு? #Shorts",
-    "hook_line": "The Game Awards 2026-ல ஒட்டுமொத்த கேமிங் உலகத்தையும் திரும்பிப் பார்க்க வச்ச GTA 6! என்ன நடந்தது தெரியுமா?",
+    "pillar": "secrets",
+    "topic": "Paranormal and secret missions in GTA 6",
+    "story_key": "006c02ba7694",
+    "angle": "Highlighting reports of paranormal, hidden, and secret missions scattered across the Leonida map in GTA 6.",
+    "working_title": "GTA 6-ல Paranormal Secret Missions இருக்கா? 😱 #Shorts",
+    "hook_line": "GTA 6 Leonida மேப்ல மர்மமான பேய் மற்றும் Paranormal சீக்ரெட் மிஷன்கள் ஒளிஞ்சிருக்கா?",
     "footage_tags": [
-      "the game awards ceremony",
-      "gta 6 vice city gameplay",
-      "jason and lucia cutscene",
-      "the witcher 4 highlight",
-      "ps5 gameplay footage"
+      "gta 6 paranormal missions",
+      "gta 6 secret locations",
+      "gta 6 nighttime swamp gameplay",
+      "gta 6 mystery"
     ],
     "facts": [
-      "GTA 6 was officially highlighted as one of the standout games that turned heads at The Game Awards 2026 alongside The Witcher 4.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "The game is set in the state of Leonida, which includes Vice City, with Jason and Lucia as dual protagonists."
+      "GTA 6 features paranormal, hidden, and secret missions across its world.",
+      "The game is set in the state of Leonida, which includes Vice City.",
+      "Playable protagonists are Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUFBIT3RCVzZ2STY3di1fQU1nYVN5aG9BVHd4aERpcTdHcFFoMUxtbnhQaDhCZl9HTXdpOHlwWDVyS3diT1N2SHFZMnNxZ251dlpQZ3RUSUsxREVWbnBMTWhUZFB4X0ROWUNYSl95RjFfQk1aR2M5bVdSTnBsVGFqSDJReHNvamlJMFliOHpCalZkUTFoT3JJZV96Q2drOXVOOFlheFhCdjFvZDFzQXZQeld5R2prajFoWlhvUVh5R1VMVEl5LVdlMVFnN1jSAdIBQVVfeXFMUEVJNW5GdG5ySVFkZE14eEpUVEVLRjNNaHNsZmZxb2pwZnpkQ0ZQOHBSUURqajAwald4d2xMMDRSR25RSmRLN1RMOENtTkxfZmNTYWJqa045dWZTUndMQUNnRzlvR3ljd3l6eVNhWXVDZXpndDBLdm5sUGNGM0dNcFVMa2dMSmdDcmxFd04tZ0NLVnVHSGNrQU52RzV0em1KM1VoRHlaaFEtNjIwVlQ5X19Oc01Tdk93cUFpdm53ZUhJcTN2OERUWXQxU0lNUnpIdG5R?oc=5"
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDYzam5OY0xrNHB6eVNONXdRdEdudTJuZ3NEb3FDMGZER3NPUEtWa1c5b2pLOGZiVExZakQ5Wkk4YzJTYjBLd01NY18zS00zSmN6bUpnbjdGXy1SbTFCOEd6dlpTWW9DTE9wN21RN3hhSmVMOU5zTFNyOHdYNFJkUXdlaDVEZ0FRQmpyeEI4SQ?oc=5"
     ],
-    "why": "Capitalizes on fresh breaking buzz from The Game Awards 2026 using verified news without repeating past GOTY awards angles.",
+    "why": "Matches the requested 'secrets' pillar and leverages Tamil audiences' strong interest in spooky myths and paranormal Easter eggs in open-world games.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "The Game Awards 2026-ல ஒட்டுமொத்த கேமிங் உலகத்தையும் திரும்பிப் பார்க்க வச்ச நம்ம GTA 6! அங்க அப்படி என்ன சம்பவம் நடந்தது தெரியுமா?",
-        "visual": "game awards stage",
-        "onscreen": "TGA 2026 GTA 6",
+        "narration": "GTA 6 Leonida மேப்ல மர்மமான பேய் மற்றும் Paranormal சீக்ரெட் மிஷன்கள் ஒளிஞ்சிருக்கா? கண்டிப்பா இருக்குங்க மக்களே!",
+        "visual": "dark swamp night",
+        "onscreen": "PARANORMAL MISSIONS?",
         "start": 0.0,
-        "end": 10.786
+        "end": 8.626
       },
       {
-        "narration": "The Witcher 4 மாதிரியான பெரிய big titles நடுவுலயும், அந்த award மேடையில நம்ம GTA 6 செம spotlight புடிச்சு மாஸ் காட்டியிருக்கு!",
-        "visual": "gaming awards crowd",
-        "onscreen": "MASS SPOTLIGHT",
-        "start": 10.786,
-        "end": 20.06
+        "narration": "நம்ம Rockstar வழக்கம் போல இந்த கேம் உலகத்துல ஆச்சரியமான எக்கச்சக்க மறைமுக மர்மங்களை ஒளிச்சு வச்சிருக்காங்க.",
+        "visual": "rockstar games mystery",
+        "onscreen": "ROCKSTAR SECRETS",
+        "start": 8.626,
+        "end": 16.58
       },
       {
-        "narration": "போன மாசம் November 19 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S console-கள்ல release ஆகி, இப்போ gaming world-லயே trend ஆகிட்டு இருக்கு.",
-        "visual": "console controller gameplay",
-        "onscreen": "CONSOLE RELEASE",
-        "start": 20.06,
-        "end": 29.862
+        "narration": "ஒட்டுமொத்த Leonida மேப் முழுக்க நீங்க தேடும்போது, பல மர்மமான hidden மற்றும் paranormal missions உங்களுக்கு விளையாட கிடைக்கும்.",
+        "visual": "leonida map exploration",
+        "onscreen": "HIDDEN MISSIONS",
+        "start": 16.58,
+        "end": 24.846
       },
       {
-        "narration": "Leonida state-ல இருக்குற Vice City map-ல Jason மற்றும் Lucia ஜோடி பண்ற mission-கள் ஒட்டுமொத்த கேமர்ஸையும் ரொம்பவே impress பண்ணியிருக்கு.",
-        "visual": "jason lucia vice city",
+        "narration": "Vice City தாண்டி Leonida-வோட அடர்ந்த காட்டுப் பகுதிகள்லயும் பல விசித்திரமான அமானுஷ்ய சம்பவங்களை நாம நேர்லயே பாக்க முடியும்.",
+        "visual": "vice city swamp",
+        "onscreen": "CREEPY LOCATIONS",
+        "start": 24.846,
+        "end": 32.608
+      },
+      {
+        "narration": "நம்ம ஹீரோ Jason மற்றும் Lucia ரெண்டு பேரையும் வச்சு, இந்த மர்மமான சீக்ரெட் மிஷன்களை நாம முழுசா தேடி கண்டுபிடிக்கலாம்.",
+        "visual": "jason lucia car",
         "onscreen": "JASON & LUCIA",
-        "start": 29.862,
-        "end": 38.176
+        "start": 32.608,
+        "end": 41.138
       },
       {
-        "narration": "Rockstar Games செஞ்ச தரமான visual work மற்றும் gameplay details-ஐ பார்த்து The Game Awards-ல இருந்த எல்லாரும் வாயடைச்சு நின்னுட்டாங்க!",
-        "visual": "rockstar vice city graphics",
-        "onscreen": "ROCKSTAR MAGIC",
-        "start": 38.176,
-        "end": 45.818
+        "narration": "நள்ளிரவு நேரத்துல இந்த மாதிரி பயங்கரமான மிஷன்களை தனியா கார் எடுத்துட்டு போய் முடிக்க உங்களுக்கு நிஜமாவே தைரியம் இருக்கா?",
+        "visual": "creepy night drive",
+        "onscreen": "DARE TO PLAY?",
+        "start": 41.138,
+        "end": 49.044
       },
       {
-        "narration": "இதனாலதான் The Game Awards 2026-ல ஒட்டுமொத்த gaming world-மே GTA 6-ஐ திரும்பிப் பாக்குது! மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "vice city neon night",
-        "onscreen": "SUBSCRIBE பண்ணுங்க!",
-        "start": 45.818,
-        "end": 55.74
+        "narration": "இந்த திகிலான இடங்களை கண்டுபிடிக்க உடனே Subscribe பண்ணுங்க! ஆனா நிஜமாவே யோசிச்சு பாத்தா,",
+        "visual": "character flashlight woods",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 49.044,
+        "end": 56.134
       }
     ],
-    "thumbnail_text": "TGA 2026 MASS!",
-    "end_question": "TGA 2026-ல GTA 6 காட்டுன இந்த mass-ஐ நீங்க பார்த்தீங்களா மக்களே?",
-    "word_count": 107
+    "thumbnail_text": "PARANORMAL MISSIONS IN GTA6?",
+    "end_question": "இந்த paranormal missions-அ Jason வச்சு பண்ணுவீங்களா இல்ல Lucia கூடவா? Comment பண்ணுங்க!",
+    "word_count": 99
   },
   "meta": {
-    "title": "The Game Awards 2026-ல GTA 6 மாஸ் சம்பவம்! Tamil #Shorts",
-    "description": "The Game Awards 2026 மேடையில GTA 6 பண்ணிய மாஸ் சம்பவம் பற்றி தமிழில் பாருங்க! GTA 6 Tamil news and awards spotlight.\n\nThe Witcher 4 மாதிரியான பெரிய கேம்களுக்கு நடுவே The Game Awards 2026-ல் GTA 6 ஒட்டுமொத்த spotlight-ஐயும் பிடிச்சிருக்கு.\nLeonida மற்றும் Vice City map-ல் Jason, Lucia பண்ற mission-கள் மற்றும் Rockstar Games-ன் visual work அனைவரையும் கவர்ந்துள்ளது.\nPS5 மற்றும் Xbox Series X|S-ல் கலக்கிக்கொண்டிருக்கும் GTA 6-ன் முழு விபரம்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 TGA 2026-ல GTA 6 காட்டுன இந்த mass-ஐ நீங்க பார்த்தீங்களா மக்களே?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6-ல் Paranormal மிஷன்கள் இருக்கா? 😱 Tamil #Shorts",
+    "description": "GTA 6 Leonida மேப்ல ஒளிஞ்சிருக்கும் Paranormal Secret மிஷன்கள்!\nExplore hidden mysteries and ghost secrets in GTA 6 Tamil.\n\nRockstar Games உருவாக்கியுள்ள Leonida மற்றும் Vice City காடுகளில் பல மர்மமான அமானுஷ்ய சம்பவங்கள் காத்திருக்கின்றன.\nJason மற்றும் Lucia-வை வைத்து நள்ளிரவில் இந்த சீக்ரெட் மிஷன்களை எப்படி தேடி கண்டுபிடிப்பது என்று பாருங்கள்.\nஉங்களுக்கு இந்த திகிலான இடங்களை தனியா போய் முடிக்க தைரியம் இருக்கா?\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த paranormal missions-அ Jason வச்சு பண்ணுவீங்களா இல்ல Lucia கூடவா? Comment பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6",
-      "gta 6 game awards",
-      "gta 6 news tamil",
-      "gta 6 ps5 tamil",
-      "gta vi tamil",
-      "gta 6 vice city",
-      "gta 6 jason lucia",
-      "gta 6 update tamil",
-      "the game awards 2026",
+      "gta 6 secrets in tamil",
+      "gta 6 leonida secrets",
+      "gta 6 paranormal tamil",
+      "gta 6 ghost missions",
+      "gta 6 mysteries tamil",
+      "gta 6 secret missions tamil",
       "gta 6 gameplay tamil",
-      "rockstar games tamil",
-      "gta tamil gaming",
-      "gta 6 tamil review",
-      "gta 6 release tamil",
-      "tamil gaming",
-      "gta 6 shorts",
-      "gta 6 leonida",
-      "GTA VI"
+      "gta vi tamil",
+      "gta 6 jason lucia tamil",
+      "tamil gaming shorts",
+      "gta 6 vice city secrets",
+      "gta 6 tamil update",
+      "gta 6 tamil gaming",
+      "gta 6 tamil news",
+      "gta 6 shorts tamil",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
