@@ -947,6 +947,18 @@
       "duration": 45.1,
       "published_at": "2026-12-15T12:02:40.928732+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261215-120705-short",
+      "video_id": null,
+      "title": "GTA 6 மார்ச் 2027 உண்மை இதுதான்! 😱 Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Vice City soundtrack album March 2027",
+      "hook": "டேய் மச்சான்ஸ்! GTA 6-க்கு மார்ச் 2027-ல என்னமோ பெரிய விஷயம் வரப்போகுதுன்னு ஒரு செய்தி அடிபடுதே, அது என்னன்னு தெரியுமா?",
+      "duration": 53.3,
+      "published_at": "2026-12-15T12:08:51.587219+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1099,7 +1111,9 @@
     "f7e79b0ef288",
     "a8837818e408",
     "17ac1083a79b",
-    "1d3942b7773a"
+    "1d3942b7773a",
+    "642bc892de72",
+    "8a36d2b44502"
   ],
   "breaking_days": {
     "2026-11-18": 1,

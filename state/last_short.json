@@ -1,103 +1,104 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 March 2027 release rumor debunked",
-    "story_key": "17ac1083a79b",
-    "angle": "Clarify that the March 2027 date circulating is actually for a Vice City Soundtrack Album, not the PC version or a game delay.",
-    "working_title": "GTA 6 March 2027 ரிலீசா? உண்மை என்ன? 🛑 Tamil #Shorts",
-    "hook_line": "GTA 6 பத்தி மார்ச் 2027 ரிலீஸ்னு ஒரு நியூஸ் வைரல் ஆகுதே... அது உண்மையா?",
+    "topic": "GTA 6 Vice City soundtrack album March 2027",
+    "story_key": "642bc892de72",
+    "angle": "Clarify that the March 2027 date circulating in news is for the Vice City Dreamin music album, not a game release or PC port.",
+    "working_title": "GTA 6 மார்ச் 2027 ரிலீஸ்? உண்மை என்ன? | GTA 6 Tamil #Shorts",
+    "hook_line": "GTA 6-க்கு மார்ச் 2027-ல என்ன வரப்போகுது தெரியுமா? செம அதிர்ச்சி தகவல்!",
     "footage_tags": [
       "gta 6 vice city",
+      "rockstar games logo",
       "jason and lucia",
-      "soundtrack vinyl",
-      "rockstar games logo"
+      "soundtrack music"
     ],
     "facts": [
-      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "Reports indicate that a March 2027 date associated with GTA 6 is actually for a Vice City Soundtrack Album, not the PC version."
+      "Rockstar Games announced a 'Vice City Dreamin' music album scheduled for March 2027.",
+      "This is a music album, not the game's PC version release."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJqQ1JxckNZVGpZWVJ0Ykg0NjdHdU1VOElhelRtS2xjZW9FMGtKWEhyQ1p4SGg5Nm5NVnFiRXJBZWcxWjFXOU9uRHNwakFzNDhhOURKMlZFYkgwcFBDaF9zbHp3RkI5MVZnLXBWaHFJZWZkeVp0MXFwV2lsVkVLSzIzQlFncTBpaGpmOHludWdzeDlfTVR0c2lMNVMtMW40WXZSWEVoOFpxOE43ckxZVG9jZC1qdGpzdzFQYw?oc=5"
+      "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSWNKdzM5bWdoS2Z6bS1uU1JudWJQcTI0dU13SWNjQWp5ajBwb09hT3VYb241c2Nodm1mNjlyMFlPdE1zTFVzdU43cXRVUURHQ3ZxR0NlRzVJaWZzbUNfNkJfdnBfenZJNWtwRThpYkhFM0R5ZFZDMjhQSzZzVktfdTRRNW5La29LMG1oNFlOWWNnc05qbkRqZC1jN0hGRE9RX05EeGNLSFM3bWMyb0lORUNUWkRQNktoR3JLYXMzVFJEUWlrdDAyanBmUDhKbjR0WHpEM1l3Y3V2RkEwNThhSElpVWRBTGY2aVF0ZzExRU1JU3R0Y3c1MW04UlF2dWF5dXJfSGU5ZkNKSzlMVWtrUjVjTm5PenpQYjQ00gGgAkFVX3lxTE1jcGVMRnpmd09leHpYbXhQME9zQ3JzLV8zRDczTkM3eURMcHprLWtfb3ZsTzNHV0dXUk5tc08zRmg3M2dKRURQXzhLN0JYMl9lQVBPQVJ0cG1JYWEzMzdhaWVKVURDSkg3aDVhWVdITXhqRVd4Q0VmYzF4bmRkbzV6dVVsbDJEa2FHdTdvdzBkVzV4Wkg0cnpQTnV1SEJKd1pjU3FsUjd0MjNmSG5VRzkxaS1lTTlKRG9pQ1dScTl4eDA3WWE5bDBBQW1LYnhWLVROWVk2SGdmMEtwUEt5OEFRbHpLRGtnNXFDd1JUaEdjR2hRamNxTHRjQUxzYURDYXhxR2ZuY3hGanp6bTJzaDQ3NTZEZkdOb1BvaTllT1p2dg"
     ],
-    "why": "Addresses a fresh trending rumor directly, preventing misinformation while capturing high search intent with a clear debunking angle in Tamil shorts format.",
+    "why": "Addresses the trending confusion around March 2027 headlines cleanly using factual data without breaking rules or inventing release info.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 பத்தி மார்ச் 2027 ரிலீஸ்னு ஒரு நியூஸ் வைரல் ஆகுதே... அது உண்மையா?",
-        "visual": "GTA 6 viral news phone screen",
-        "onscreen": "March 2027 Rumor?",
+        "narration": "டேய் மச்சான்ஸ்! GTA 6-க்கு மார்ச் 2027-ல என்னமோ பெரிய விஷயம் வரப்போகுதுன்னு ஒரு செய்தி அடிபடுதே, அது என்னன்னு தெரியுமா?",
+        "visual": "vice city neon lights night",
+        "onscreen": "March 2027 Shock?",
         "start": 0.0,
-        "end": 7.498
+        "end": 10.834
       },
       {
-        "narration": "பலபேர் இது கேம் டிலே இல்லனா PC வெர்ஷன் ரிலீஸ் டேட்னு தப்பா நினைச்சுக்கிட்டு இருக்காங்க.",
-        "visual": "Jason and Lucia looking confused",
-        "onscreen": "Is it a delay?",
-        "start": 7.498,
-        "end": 13.196
+        "narration": "பலபேர் இது PC version ரிலீஸ் டேட் அப்படின்னு தப்பா நினைச்சுக்கிட்டு இருக்காங்க. ஆனா உண்மை அது இல்ல பாஸ்.",
+        "visual": "pc gaming setup dark room",
+        "onscreen": "PC Version Rumour",
+        "start": 10.834,
+        "end": 17.972
       },
       {
-        "narration": "ஆனா உண்மை என்னன்னா, இது GTA 6 கேம்க்கான டேட் கிடையாது நண்பா!",
-        "visual": "Vice City neon lights night",
-        "onscreen": "Not the game!",
-        "start": 13.196,
-        "end": 18.486
+        "narration": "Rockstar Games அபிஷியலா அனவுன்ஸ் பண்ணது என்னன்னா, மார்ச் 2027-ல 'Vice City Dreamin' அப்படிங்கிற ஒரு மியூசிக் ஆல்பம் தான் வருது.",
+        "visual": "rockstar games logo animation",
+        "onscreen": "Music Album Only",
+        "start": 17.972,
+        "end": 28.086
       },
       {
-        "narration": "சோஷியல் மீடியாவில் அடிபடுற அந்த மார்ச் 2027 டேட், ஒரிஜினல்ல Vice City Soundtrack Album-க்கு தான்.",
-        "visual": "Soundtrack vinyl record spinning",
-        "onscreen": "Soundtrack Album only",
-        "start": 18.486,
-        "end": 25.624
+        "narration": "அதாவது இது கேம் ரிலீஸ் கிடையாது, வைஸ் சிட்டியோட வைப் பண்ற ஒரு செம சாங்ஸ் கலெக்ஷன்.",
+        "visual": "lucia and jason riding car",
+        "onscreen": "Vice City Dreamin",
+        "start": 28.086,
+        "end": 33.928
       },
       {
-        "narration": "உண்மையான GTA 6 கேம், Rockstar Games சொல்றபடி வரும் நவம்பர் 19, 2026-க்கு PS5 மற்றும் Xbox Series X|S-ல ரிலீஸ் ஆகுது.",
-        "visual": "PlayStation 5 and Xbox Series X",
-        "onscreen": "Nov 19, 2026 Release",
-        "start": 25.624,
-        "end": 36.962
+        "narration": "நம்ம ஒரிஜினல் கேம் நவம்பர் 19, 2026-லயே PS5 மற்றும் Xbox Series X|S-ல வந்துடுது.",
+        "visual": "playstation 5 console close up",
+        "onscreen": "Nov 19 2026",
+        "start": 33.928,
+        "end": 42.242
       },
       {
-        "narration": "இந்த கன்பியூஷனை இப்போவே உங்க ஃப்ரெண்ட்ஸ்க்கு ஷேர் பண்ணி கிளியர் பண்ணுங்க.",
-        "visual": "Share button animation glowing",
-        "onscreen": "Share to friends",
-        "start": 36.962,
-        "end": 41.652
+        "narration": "அப்போ இந்த மியூசிக் ஆல்பத்தை கேம்க்கு அப்புறம் கேட்க செம மாஸா இருக்கப் போகுது.",
+        "visual": "radio music playing car",
+        "onscreen": "Awesome Vibe",
+        "start": 42.242,
+        "end": 47.844
       },
       {
-        "narration": "இதை மறுபடியும் பாருங்க, Subscribe பண்ணுங்க.",
-        "visual": "Subscribe button click animation",
+        "narration": "இந்த நியூஸ் உங்களுக்கு இப்பதான் தெரியுமா? மறக்காம Subscribe பண்ணுங்க.",
+        "visual": "subscribe button animation youtube",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 41.652,
-        "end": 45.118
+        "start": 47.844,
+        "end": 53.254
       }
     ],
-    "thumbnail_text": "MARCH 2027 FAKE?",
-    "end_question": "இந்த நியூஸ் உங்களுக்கு முன்னாடியே தெரியுமா?",
-    "word_count": 79
+    "thumbnail_text": "MARCH 2027 TRUTH",
+    "end_question": "இந்த மியூசிக் ஆல்பத்துக்காக நீங்க வெயிட் பண்றீங்களா?",
+    "word_count": 92
   },
   "meta": {
-    "title": "GTA 6 மார்ச் 2027 ரிலீஸ் உண்மையா? | Tamil #Shorts",
-    "description": "சோஷியல் மீடியாவில் வைரலாகும் GTA 6 மார்ச் 2027 நியூஸ் உண்மையானதா இல்லையா? பலரும் நினைக்கும் தப்பு என்ன என்பதை இந்த வீடியோவில் பார்க்கலாம்.\n\nமார்ச் 2027 டேட் GTA 6 கேம்க்கானது அல்ல, அது Vice City Soundtrack Album-க்கானது. உண்மையான கேம் நவம்பர் 19, 2026-ல் PS5 மற்றும் Xbox-ல் வெளிவருகிறது.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த நியூஸ் உங்களுக்கு முன்னாடியே தெரியுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 மார்ச் 2027 உண்மை இதுதான்! 😱 Tamil #Shorts",
+    "description": "மச்சான்ஸ், GTA 6 பத்தி மார்ச் 2027ல வர்ற பெரிய விஷயம் என்னன்னு தெரியுமா? PC ரிலீஸ் டேட்னு தப்பா நினைச்சுட்டு இருக்காங்க, ஆனா உண்மை அது இல்ல. ராக்ஸ்டார் கேம்ஸ் அபிஷியலா அனவுன்ஸ் பண்ண உண்மையான நியூஸ் என்னனு இந்த ஷார்ட்ஸ்ல பார்க்கலாம்.\n\nGTA 6 மார்ச் 2027 அப்டேட் என்னனு தெரிஞ்சுக்க இந்த வீடியோவை பாருங்க. வைஸ் சிட்டி மியூசிக் ஆல்பம் பத்தின முழு உண்மையும் இதில் இருக்கு.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த மியூசிக் ஆல்பத்துக்காக நீங்க வெயிட் பண்றீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 release date tamil",
-      "gta 6 news tamil",
       "gta 6 march 2027",
-      "gta 6 fake news",
-      "gta 6 tamil gaming",
+      "gta 6 pc release date",
+      "gta 6 news tamil",
+      "gta 6 vice city album",
       "rockstar games tamil",
-      "ps5 gta 6 tamil",
+      "gta 6 leaks tamil",
       "gta 6 update tamil",
       "gta 6 facts tamil",
-      "gta 6 leaks tamil",
-      "tamil gaming shorts",
-      "gta 6 trailer tamil",
       "gta 6 gameplay tamil",
-      "gta 6 details tamil",
+      "gta 6 release date tamil",
+      "gta 6 tamil gaming",
+      "gta 6 shorts tamil",
+      "gta 6 music album",
+      "playstation 5 tamil",
+      "xbox series x tamil",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"
