@@ -923,6 +923,18 @@
       "duration": 50.8,
       "published_at": "2026-12-14T23:15:55.056782+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261215-101629-long",
+      "video_id": null,
+      "title": "GTA 6 Tamil - 3வது கதாபாத்திரம் உண்மையா? Spoiler Warning!",
+      "format": "long",
+      "pillar": "story",
+      "topic": "GTA 6 Third Protagonist Rumour and Jason-Lucia Story Lore",
+      "hook": "ஹாய் மக்களே, வீடியோ ஆரம்பிக்கிறதுக்கு முன்னாடி ஒரு முக்கியமான spoiler warning! GTA 6-ல Jason மற்றும் Lucia மட்டும் தானா,",
+      "duration": 472.4,
+      "published_at": "2026-12-15T10:35:34.301688+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1071,7 +1083,9 @@
     "8114716c9265",
     "b4e441beff51",
     "2505e08536e2",
-    "c5ad98d3992c"
+    "c5ad98d3992c",
+    "f7e79b0ef288",
+    "a8837818e408"
   ],
   "breaking_days": {
     "2026-11-18": 1,

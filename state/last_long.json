@@ -1,186 +1,174 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "Vice City Narcos Cards collectible guide",
-    "story_key": "e75160ccf7bf",
-    "angle": "A practical guide helping players track down the collectible Narcos Cards scattered throughout Vice City in Leonida.",
-    "working_title": "GTA 6 Vice City Narcos Card Locations! எங்கே கிடைக்கும்? Collectible Guide Tamil",
-    "hook_line": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ எப்படி ஈஸியா கண்டுபிடிக்கிறது? வாங்க பாக்கலாம்!",
+    "pillar": "story",
+    "topic": "GTA 6 Third Protagonist Rumour and Jason-Lucia Story Lore",
+    "story_key": "f7e79b0ef288",
+    "angle": "Speculation and theory breakdown addressing reports of a third playable protagonist, exploring how Jason and Lucia's confirmed storyline functions across Vice City and Leonida.",
+    "working_title": "GTA 6-ல 3rd Playable Character உண்மையா? Jason & Lucia Story Explained Tamil",
+    "hook_line": "GTA 6-ல Jason, Lucia தவிர 3வது கேரக்டர் இருக்கான்னு வர்ற தகவல்கள் உண்மையா? இதோட முழு பின்னணிய பாக்கலாம்!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Vice City exploration",
-      "Narcos Card collectible",
-      "Jason and Lucia free roam",
-      "Leonida map navigation"
+      "gta 6 jason lucia cutscene",
+      "vice city gameplay",
+      "leonida story missions",
+      "gta 6 character switch"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City, featuring protagonists Jason and Lucia.",
-      "GTA 6 features collectible Narcos Cards scattered across Vice City.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S with no PC version at launch."
+      "The two confirmed main characters in GTA 6 are Jason and Lucia.",
+      "The game is set in the state of Leonida, which includes Vice City.",
+      "GTA 6 released on 19 November 2026 for PlayStation 5 and Xbox Series X|S without a PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XNUNsQVBzajV5ZjRjaFJqX1o4NXBYcml5UTlHaXhlZ3kwbjZTRlpuaHJ0cWV2RjB5WlF4MVQ0MEw0MmQ4cnlwRkxhTmYwSU1JS0Q3RGh5eVk1WHloajZOQVJGdFhmbkF4dmlZdWZJbnNYanIwbVBEWEppYw?oc=5"
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRDJxZTF5OWdvdzQtTXcwYVJkS0ctZWczWWFaNXUyOW4yTGNpSnVCQ1ZSSmdzdXMzU2hhU2JYRDF5cnFsRGptbjJWRjJLMVFCeGVrbFk5X2N4UVNUZUlqYjd4MnR2bTFzQ0NxdHZLdldfZFFVcEROQ2VvQTNGSXV3eXdtY2hIMlhDTEpRVG5Hdm5OYmVDaHJaeVNURVFpSzFnampWUlFPMlowREJlXy1FaU9reTZkSG5fcFZZbTJ1TkhLNThlbVloNnFJS0VwcHPSAdQBQVVfeXFMTlRaVWlFSjZHUXp6c0p1aV9YZWFUVFNJX25rM0J3cEh1bXgzcXB6U1NlNlBLNW0xRHplYzZrY3A2YU84Z2Q1T1luT2hVdGVRMUlZZFItUnNqdGFsbVpwTVh0NmxQelVVRHZJdXVMZlZZN1BxMGNjeXY5Q0cyd2Iyc01TRE44MjhuQTRoeUlmenJmdGdPNmp0NFZObERIYy03dWVCWXo5R2pRUVdiOU9aLXlFUElkODEtN2FhSGV2Zl94akdZeHY1QVRWaWF0cFhnTWZhcko?oc=5"
     ],
-    "why": "Post-launch players actively seek completion guides, making a Vice City Narcos Cards location video an evergreen search-friendly tips topic.",
+    "why": "Uses the viral third protagonist rumor as an engaging hook for a deep-dive long-form Tamil story analysis of Jason and Lucia in Leonida.",
     "format": "long",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ எப்படி ஈஸியா கண்டுபிடிக்கிறது? வாங்க பாக்கலாம்! மொத்த Vice City மேப் முழுக்க இந்த கார்ட்ஸை Rockstar Games ஒளிச்சு வச்சிருக்காங்க. இதையெல்லாம் தேடி எடுக்கிறதுக்கு ஒரு சரியான ஸ்ட்ராட்டஜி இல்லன்னா கண்டிப்பா திணறிடுவோம், ஆனா இந்த வீடியோவை முழுசா பாத்தீங்கன்னா உங்க வேட்டை ரொம்பவே சுலபமாயிடும்.",
-        "visual": "vice city skyline night",
-        "onscreen": "NARCOS CARDS GUIDE",
+        "narration": "ஹாய் மக்களே, வீடியோ ஆரம்பிக்கிறதுக்கு முன்னாடி ஒரு முக்கியமான spoiler warning! GTA 6-ல Jason மற்றும் Lucia மட்டும் தானா, இல்ல கதைக்குள்ள திடீர்னு ஒரு 3rd playable character வர வாய்ப்பு இருக்கான்னு gaming community முழுக்க மிகப்பெரிய விவாதம் போயிட்டு இருக்கு. இது வெறும் ஒரு fan theory தானா, இல்ல இதுக்கு பின்னால ஏதாவது ஸ்ட்ராங்கான லாஜிக் இருக்கான்னு இந்த வீடியோவுல புட்டு புட்டு வைக்க போறோம். கடைசி வரைக்கும் ஸ்கிப் பண்ணாம பாருங்க, ஏன்னா கடைசில சொல்லப்போற விஷயம் உங்க மொத்த பார்வயையுமே மாத்திடும்!",
+        "visual": "jason lucia cinematic look",
+        "onscreen": "SPOILER WARNING",
         "start": 0.0,
-        "end": 23.05
+        "end": 35.026
       },
       {
-        "narration": "எல்லாருக்கும் வணக்கம் நண்பா, வெல்கம் பேக் டு GTA 6 Tamil! November 19, 2026 அன்னைக்கு நம்ம Rockstar Games GTA 6-ஐ PlayStation 5 மற்றும் Xbox Series X|S கன்சோல்கள்ல அதிரடியா ரிலீஸ் பண்ணிட்டாங்க. லான்ச் டைம்ல PC version இல்லனாலும் கூட, கன்சோல் பிளேயர்ஸ் இப்போ மொத்த Leonida ஸ்டேட்டையும் அலசி ஆராய்ஞ்சுட்டு இருக்கோம்.",
-        "visual": "gta 6 protagonists drive",
+        "narration": "எல்லாருக்கும் வணக்கம், வெல்கம் பேக் டு நம்ம GTA 6 Tamil சேனல்! போன மாசம், அதாவது November 19, 2026 அன்னைக்கு Rockstar Games நம்ம GTA 6-அ PlayStation 5 மற்றும் Xbox Series X|S consoles-க்கு release பண்ணிட்டாங்க. லான்ச் டைம்ல PC version வரலன்னாலும், கன்சோல் பிளேயர்ஸ் இப்போ Leonida state முழுக்க ரவுண்டு கட்டி வெறித்தனமா விளையாடிட்டு இருக்காங்க. இந்த நேரத்துலதான் கதை பத்தின இந்த 3rd character rumour பயங்கரமா ட்ரெண்ட் ஆகிட்டு இருக்கு.",
+        "visual": "vice city night traffic",
         "onscreen": "GTA 6 TAMIL",
-        "start": 23.05,
-        "end": 48.308
+        "start": 35.026,
+        "end": 67.508
       },
       {
-        "narration": "இந்த கேம்ல நம்ம Leonida ஸ்டேட்டுக்குள்ள இருக்குற பிரம்மாண்டமான Vice City நகரத்துல Jason மற்றும் Lucia ரெண்டு பேரும் கலக்கிட்டு இருக்காங்க. இந்த Vice City முழுக்க தேடி கண்டுபிடிக்க Narcos Cards அப்படிங்கிற ஒரு அட்டகாசமான collectible ஐட்டத்தை Rockstar வச்சிருக்காங்க. இந்த Narcos Cards சிட்டியோட மூலை முடுக்குகள்ல பயங்கர புத்திசாலித்தனமா மறைச்சு வைக்கப்பட்டிருக்கு.",
-        "visual": "vice city streets neon",
-        "onscreen": "LEONIDA VICE CITY",
-        "start": 48.308,
-        "end": 72.078
+        "narration": "நம்பர் 1, Rockstar Games நமக்கு அதிகாரப்பூர்வமா உறுதி செஞ்சது ரெண்டே ரெண்டு main characters மட்டும்தான், அவங்கதான் Jason மற்றும் Lucia. இந்த ரெண்டு பேருடைய dynamic ஒரு modern Bonnie and Clyde ஸ்டைல்ல அமைக்கப்பட்டிருக்கு. ஒருத்தரை ஒருத்தர் நம்பி, பெரிய பெரிய heists மற்றும் குற்றங்களை செஞ்சு Vice City-யோட அண்டர்கிரவுண்ட் உலகத்துல சர்வைவ் பண்ண போராடுற ஒரு எமோஷனலான லவ் அண்ட் கிரைம் கதைதான் இது.",
+        "visual": "jason and lucia car",
+        "onscreen": "JASON & LUCIA",
+        "start": 67.508,
+        "end": 94.206
       },
       {
-        "narration": "இந்த Narcos Cards-ஐ நம்ம எப்படி முறையா தேடி கண்டுபிடிக்கலாம், மேப்ல எந்தெந்த இடங்களுக்கு நாம முக்கியத்துவம் கொடுக்கணும்னு இந்த வீடியோல ஸ்டெப் பை ஸ்டெப்பா பாக்க போறோம். பல கேமர்ஸ் யூஸ் பண்ற சூப்பரான exploration tips-ஐ இங்க ஷேர் பண்றேன். முக்கியமா வீடியோவோட கடைசில சொல்லப்போற அந்த பைனல் டிப் தான் ரொம்பவே முக்கியமானது, அதனால கொஞ்சம் கூட ஸ்கிப் பண்ணாம கடைசி வரைக்கும் பாருங்க!",
-        "visual": "map overview exploration",
-        "onscreen": "TOP TIPS",
-        "start": 72.078,
-        "end": 97.288
+        "narration": "இந்த கதை நடக்குற களம் சும்மா சாதாரணமானது கெடயாது மக்களே. இந்த மொத்த கேமும் Leonida அப்படிங்கிற பிரம்மாண்டமான ஒரு state-ல செட் பண்ணப்பட்டிருக்கு. இதுக்குள்ள நம்ம எல்லாருக்கும் ரொம்ப பிடிச்ச Vice City-யோட neon lights நிறைந்த தெருக்களும் இருக்கு, அதே நேரத்துல சுத்தி இருக்கிற கிராமப்புறங்கள், சதுப்புநில காடுகள்னு மேப் வேற லெவல்ல விரிஞ்சிருக்கு. இவ்வளவு பெரிய மேப்ல ரெண்டு கேரக்டர்ஸ் மட்டும் வச்சு கதை நகருறது உண்மையிலேயே ரொம்ப சுவாரசியமான விஷயம்.",
+        "visual": "leonida map vice city",
+        "onscreen": "STATE OF LEONIDA",
+        "start": 94.206,
+        "end": 123.664
       },
       {
-        "narration": "நம்பர் ஒன், Vice City-யோட நீண்ட கடற்கரை பகுதிகள் மற்றும் oceanfront boardwalks. பொதுவா ஓபன் மணல் பரப்புல collectibles இருக்காதுன்னாலும், பீச் பக்கத்துல இருக்குற lifeguard huts, boardwalk தூண்கள் மற்றும் பெஞ்சுகளுக்கு அடியில கார்ட்ஸ் ஒளிச்சு வச்சிருக்க சான்ஸ் இருக்குன்னு பிளேயர்ஸ் மத்தியில் ஒரு பரவலான theory இருக்கு. அதனால பீச் சைடு போகும்போது கொஞ்சம் உன்னிப்பா கவனிக்கிறது நல்லது.",
-        "visual": "beach vice city sunset",
-        "onscreen": "TIP 1 BEACH",
-        "start": 97.288,
-        "end": 122.426
+        "narration": "GTA 5 விளையாடினவங்களுக்கு நல்லாவே தெரியும், அதுல Michael, Trevor, Franklin-னு மூணு பேருக்கு நடுவுல character switch பண்ணுவோம். ஆனா GTA 6-ல Jason மற்றும் Lucia-க்கு நடுவுல நடக்கிற character switch ரொம்பவே seamless-ஆ, கதையோட ஃப்ளோவுக்கு ஏத்த மாதிரி நேச்சுரலா நடக்குது. ரெண்டு கேரக்டருக்கும் தனித்தனி missions, தனித்தனி perspective இருந்தாலும், முக்கியமான moments-ல ரெண்டு பேரும் ஒண்ணா சேர்ந்து களத்துல இறங்குறாங்க.",
+        "visual": "character switch menu action",
+        "onscreen": "SEAMLESS SWITCH",
+        "start": 123.664,
+        "end": 151.442
       },
       {
-        "narration": "Jason அல்லது Lucia-வை வச்சு நீங்க பீச் பக்கத்துல உலாத்தும் போது, வெறுமனே மெயின் பாதையில மட்டும் போகாம அந்த ஓரத்துல இருக்குற மரப்பாலங்கள் மற்றும் சின்ன சின்ன கடையோட பின் பக்கங்களை நோட்டம் விடுங்க. ஏதாவது அமைதியான, ஆள் நடமாட்டம் கம்மியா இருக்குற கார்னர் தென்பட்டா, அங்க கண்டிப்பா வண்டிய நிறுத்திட்டு ஒருவாட்டி நடந்து போய் எட்டி பாருங்க. இந்த மாதிரி hidden corners-ல தான் கார்ட்ஸ் கிடக்க வாய்ப்பு அதிகம்.",
-        "visual": "lucia walking beach boardwalk",
-        "onscreen": "CHECK CORNERS",
-        "start": 122.426,
-        "end": 148.068
+        "narration": "அப்போ இந்த 3வது கேரக்டர் பத்தின rumour எங்கிருந்துதான் ஆரம்பிச்சதுன்னு கேட்டீங்கன்னா, அதுக்கு காரணம் community-யோட அதீத எதிர்பார்ப்புதான். GTA 5-ல மூணு main characters குடுத்து Rockstar ஹிட் அடிச்சதால, GTA 6-லயும் கண்டிப்பா மூணாவதா ஒரு சர்ப்ரைஸ் கேரக்டர் லேட்டரா unlock ஆகும்னு சில பிளேயர்ஸ் speculation கிளப்பி விட்டாங்க. Vice City-ல கதை நடக்குறதால, பழைய லெஜண்டரி கேரக்டரோட தொடர்பு இருக்குமோன்னு ஏகப்பட்ட கதைகள் உலவ ஆரம்பிச்சது.",
+        "visual": "gta community theory forum",
+        "onscreen": "3RD PROTAGONIST RUMOUR",
+        "start": 151.442,
+        "end": 182.22
       },
       {
-        "narration": "நம்பர் டூ, Vice City-யோட குறுகிய urban alleys மற்றும் பழைய motels. Leonida-ல இருக்குற Vice City ஒரு மாடர்ன் சிட்டியா இருந்தாலும், அதுக்குள்ள எக்கச்சக்கமான பழைய தெருக்களும், சந்து பொந்துகளும் நிறைஞ்சு இருக்கு. இந்த சந்துக்குள்ள இருக்குற dumpsters, பழைய தீயணைப்பு ஏணிகள் மற்றும் பில்டிங் இடுக்குகள் collectibles தேடுறதுக்கு ஏத்த முக்கியமான இடங்கள்.",
-        "visual": "dark alley urban street",
-        "onscreen": "TIP 2 ALLEYWAYS",
-        "start": 148.068,
-        "end": 170.446
+        "narration": "ஆனா இங்க நாம ரொம்ப தெளிவா புரிஞ்சுக்க வேண்டிய விஷயம் ஒன்னு இருக்கு மக்களே, இது முழுக்க முழுக்க ஒரு theory மற்றும் rumour மட்டும்தான்! Rockstar Games தரப்புல இருந்து எந்த ஒரு இடத்துலயும் மூணாவது கேரக்டர் பத்தி பேசவே இல்ல. கேம்ல இருக்கிற confirmed protagonists Jason மற்றும் Lucia மட்டும்தான். அதனால யாராவது 3rd character unlock ஆகுதுன்னு சொன்னா அதை இப்போதைக்கு நம்பாதீங்க, இது பிளேயர்ஸோட வைல்ட் இமேஜினேஷன் மட்டுமே.",
+        "visual": "rockstar games logo neon",
+        "onscreen": "JUST A THEORY",
+        "start": 182.22,
+        "end": 211.006
       },
       {
-        "narration": "Narcos Cards அப்படிங்கிற தீமே ஒரு அண்டர்கிரவுண்ட் க்ரைம் பின்னணியை குறிக்கிறதுனால, சிட்டியோட அமைதியான மற்றும் பழைய motels பக்கத்துல கார்ட்ஸ் இருக்க நிறைய சான்ஸ் இருக்குன்னு community-ல பேசிக்கிறாங்க. அதனால மெயின் ரோடு வழியா ஸ்பீடா பறக்காம, சிட்டிக்குள்ள இருக்குற சின்ன சின்ன சந்துக்குள்ள Jason அல்லது Lucia-வை கூட்டிட்டு போய் சர்ச் பண்ணுங்க. பொறுமையா தேடுனா தான் இந்த மறைவான கார்ட்ஸ் நம்ம கண்ணுல மாட்டும்.",
-        "visual": "motel parking vice city",
-        "onscreen": "SEARCH MOTELS",
-        "start": 170.446,
-        "end": 196.016
+        "narration": "இப்போ நம்ம Lucia-வோட கேரக்டர் ஆர்க்கை கொஞ்சம் ஆழமா பாப்போம். ட்ரைலர் மற்றும் ஸ்டோரி ஆரம்பத்துல Lucia ஜெயில்ல இருக்கிற மாதிரியும், அதுக்கப்புறம் வெளிய வந்து Jason கூட சேர்ற மாதிரியும் காட்டியிருப்பாங்க. GTA சீரிஸ் வரலாற்றிலேயே ஒரு ஃபீமேல் லீட் கேரக்டர் இவ்வளவு பவர்ஃபுல்லா, கதைக்கு சென்டரா அமைஞ்சிருக்கிறது இதுவே முதல் முறை. Lucia-வோட தனிப்பட்ட பிரச்சனைகளும், அவங்களோட முடிவுகளும்தான் Leonida-ல நடக்குற பல சம்பவங்களுக்கு முக்கிய தூண்டுகோலா அமையுது.",
+        "visual": "lucia prison jumpsuit dramatic",
+        "onscreen": "LUCIA STORY ARC",
+        "start": 211.006,
+        "end": 240.2
       },
       {
-        "narration": "நண்பா, நம்ம சேனல் GTA 6 Tamil-க்கு நீங்க இப்பதான் முதல் முறையா வரீங்கன்னா, உடனே மறக்காம அந்த லைக் பட்டனை தட்டிட்டு சப்ஸ்கிரைப் பண்ணிடுங்க! அப்படியே பக்கத்துல இருக்குற பெல் ஐகானையும் கிளிக் பண்ணி ஆல்-ல போட்டு வச்சுக்கோங்க. அப்போ தான் Rockstar Games-ஓட GTA 6 பத்தின நம்மளோட அடுத்தடுத்த சூப்பரான tips அண்ட் guides உங்களுக்கு நோட்டிபிகேஷன்ல டான்-னு வந்து சேரும்.",
-        "visual": "jason driving sports car",
-        "onscreen": "LIKE AND SUBSCRIBE",
-        "start": 196.016,
-        "end": 221.082
+        "narration": "அதே மாதிரி Jason-ஐ எடுத்துக்கிட்டீங்கன்னா, அவன் ஒரு tactical thinker மற்றும் திறமையான getaway driver. வெளியில பார்க்க அமைதியா தெரிஞ்சாலும், ஒரு ஆபத்தான சூழ்நிலையில எப்படி முடிவெடுக்கணும்னு தெரிஞ்ச ஒரு ஆள். Vice City-யோட ஸ்ட்ரீட் லைஃப்ல இவனுக்கு இருக்கிற தொடர்புகள் வழியாதான் இவங்களுக்கு ஆரம்பத்துல சின்ன சின்ன heists கிடைக்குது. Lucia-வோட அக்ரசிவ் முடிவுகளும், Jason-ோட கால்குலேட்டிவ் மூவ்ஸும் ஒண்ணா இணையும்போதுதான் அந்த மாஸான கெமிஸ்ட்ரி ஒர்க் ஆகுது.",
+        "visual": "jason driving vice city",
+        "onscreen": "JASON ROLE",
+        "start": 240.2,
+        "end": 269.538
       },
       {
-        "narration": "நம்பர் த்ரீ, Vice City துறைமுக பகுதிகள் மற்றும் industrial warehouse zones. Narcos கார்ட்ஸ் தேடுறவங்களுக்கு போர்ட் மற்றும் இண்டஸ்ட்ரியல் ஏரியா ஒரு மிக முக்கியமான ஹாட்ஸ்பாட். Leonida-வோட ஏற்றுமதி இறக்குமதி நடக்குற docks மற்றும் பெரிய பெரிய கிடங்குகள் அமைஞ்சிருக்கிற பகுதிகள்ல கண்டிப்பா பல ரகசியங்கள் புதைஞ்சு கிடக்கலாம்.",
-        "visual": "industrial shipping docks cranes",
-        "onscreen": "TIP 3 DOCKS",
-        "start": 221.082,
-        "end": 241.9
+        "narration": "மக்களே, கதைக்குள்ள இன்னும் டீப்பா போறதுக்கு முன்னாடி நம்ம GTA 6 Tamil சேனலுக்கு இன்னும் subscribe பண்ணலன்னா உடனே subscribe பண்ணிடுங்க! அப்படியே அந்த bell icon-ஐ தட்டி, இந்த வீடியோக்கு ஒரு லைக்கையும் போட்டு விடுங்க. உங்க பிரண்ட்ஸ் யாருக்கெல்லாம் GTA 6 ஸ்டோரி பத்தி தெரிஞ்சுக்க ஆர்வமா இருக்கோ, அவங்களுக்கு இந்த வீடியோவை உடனே ஷேர் பண்ணுங்க. உங்க சப்போர்ட்தான் நமக்கு அடுத்தடுத்து தரமான கண்டென்ட் போட பெரிய மோட்டிவேஷன்!",
+        "visual": "youtube subscribe button animation",
+        "onscreen": "SUBSCRIBE NOW",
+        "start": 269.538,
+        "end": 297.628
       },
       {
-        "narration": "இந்த போர்ட் பகுதிகள்ல அடுக்கி வைக்கப்பட்டிருக்கிற shipping containers-க்கு நடுவுல இருக்குற கேப் மற்றும் பழைய படகுகள் நிக்கிற docking ramps-ஐ கண்டிப்பா செக் பண்ணுங்க. நீங்க ஏதாவது மெயின் story mission பண்ணும் போது கூட இந்த இடங்களை ஒரு கண் வச்சு பாத்து வச்சுக்கோங்க. ஃப்ரீ டைம் கிடைக்கும் போது அங்க திரும்பி போய் அந்த மொத்த ஏரியாவையும் நல்லா ஒரு ரவுண்டு சுத்தி பாருங்க.",
-        "visual": "cargo containers port area",
-        "onscreen": "CHECK CONTAINERS",
-        "start": 241.9,
-        "end": 263.462
+        "narration": "நம்பர் 3, எதுக்காக Rockstar Games மூணு கேரக்டருக்கு போகாம ரெண்டு கேரக்டர்லயே ஸ்ட்ராங்கா நின்னாங்கன்னு யோசிச்சு பாத்தீங்களா? GTA 5-ல மூணு கேரக்டர்ஸ் இருந்தப்போ கதை மூணு திசையில பிரிஞ்சு போச்சு, சில இடங்கள்ல எமோஷனல் கனெக்ட் கம்மியா இருந்துச்சுன்னு ஒரு விமர்சனம் இருந்துச்சு. ஆனா Jason மற்றும் Lucia அப்படிங்கிற இந்த dual protagonist மாடல்ல, கதையோட எமோஷனல் கோர் ரொம்ப ஸ்ட்ராங்கா இருக்கு.",
+        "visual": "couple cinematic dramatic tension",
+        "onscreen": "DUAL PROTAGONIST FOCUS",
+        "start": 297.628,
+        "end": 325.91
       },
       {
-        "narration": "நம்பர் ஃபோர், Vice City-யோட கலர்ஃபுல்லான neon nightclubs மற்றும் entertainment strips. Jason மற்றும் Lucia ரெண்டு பேரும் சிட்டியோட நைட்லைஃப் பகுதிகள்ல என்ஜாய் பண்ணும் போது, கிளப்புகளுக்கு வெளியில இருக்குற fire escape படிக்கட்டுகள் அல்லது VIP பார்க்கிங் ஏரியாக்களை மறக்காம செக் பண்ணுங்க. ஏன்னா இதுபோன்ற கிளப் கார்னர்கள் வழக்கமாவே கேம் டெவலப்பர்ஸ்க்கு ரொம்ப பிடிச்ச இடங்கள்.",
-        "visual": "nightclub neon vice city",
-        "onscreen": "TIP 4 CLUBS",
-        "start": 263.462,
-        "end": 287.088
+        "narration": "Leonida-வோட அண்டர்வோர்ல்ட்ல பல எதிரிகள், போலீஸ் துரத்தல்கள், பண நெருக்கடிகள்னு வரும்போது இவங்க ரெண்டு பேருக்குள்ள இருக்கிற 'Trust' தான் மிகப்பெரிய டெஸ்ட்டா நிக்குது. இவங்க ஒருத்தரை ஒருத்தர் கைவிடாம கடைசி வரைக்கும் போராடுவாங்களா, இல்ல கதை போகப்போக துரோகம் மற்றும் பிரிவுக்கு வழிவகுக்குமாங்கிற டென்ஷன்தான் இந்த கேமோட உயிர்நாடி. இதுல மூணாவதா ஒருத்தரை playable character-ஆ கொண்டு வந்தா இந்த அழகான பந்தத்தோட அடர்த்தி குறைஞ்சு போயிடும்.",
+        "visual": "police car chase night",
+        "onscreen": "TRUST MATTERS",
+        "start": 325.91,
+        "end": 354.12
       },
       {
-        "narration": "Rockstar Games எப்போதுமே பப்ளிக் கூட்டம் அதிகமா நடமாடுற மெயின் என்ட்ரன்ஸ்ல collectibles வைக்க மாட்டாங்க. மாறாக, அந்த கிளப்புகளோட சர்வீஸ் டோர், குப்பை கொட்டுற பின் பக்க வழிகள் அல்லது இருட்டான பேசேஜ் பகுதிகள்ல தான் பொருட்களை மறைப்பாங்க. அதனால நியான் லைட்ஸ் மினுமினுக்குற ஏரியாவுல சுத்தும் போது, அந்த பில்டிங்குகளோட பின் பக்க வழிகளை ஒரு ரவுண்டு அடிக்கிறது நல்ல ஐடியா.",
-        "visual": "back alley club entrance",
-        "onscreen": "HIDDEN ENTRANCES",
-        "start": 287.088,
-        "end": 311.314
+        "narration": "ஆனா அதே நேரத்துல, 3வது playable protagonist இல்லையே தவிர, கதை முழுக்க மறக்க முடியாத அளவுக்கு பல வெயிட்டான supporting characters கண்டிப்பா இருப்பாங்க. GTA வரலாற்றை பாத்தீங்கன்னா எப்போதுமே துணை கேரக்டர்ஸ்தான் கதையை அடுத்த கட்டத்துக்கு நகர்த்துவாங்க. Leonida-ல இருக்கிற கார்டெல் தலைவர்கள், ஊழல் அதிகாரின்னு பல சுவாரசியமான நபர்கள் வழியா கதை விரிவடையுமே தவிர, அவங்களை நாம கன்ட்ரோல் பண்ற மாதிரி Rockstar வைக்கல.",
+        "visual": "story npc conversation meeting",
+        "onscreen": "SUPPORTING NPCS",
+        "start": 354.12,
+        "end": 382.186
       },
       {
-        "narration": "நம்பர் ஃபைவ், Vice City எல்லைக்கு வெளியில Leonida-வுல அமைஞ்சிருக்கிற swamplands மற்றும் சதுப்பு நில பகுதிகள். சிட்டியை தாண்டி வெளியில போனா அங்கே ஆள் நடமாட்டமே இல்லாத அடர்ந்த காடுகளும், ஏரிகளும், பழைய பாழடைந்த குடிசைகளும் நிறைய இருக்கு. இந்த சதுப்பு நில பகுதிகள் Narcos Cards தேடுறதுக்கு ஏதுவான ஒரு த்ரில்லான ஏரியாவா அமைய சான்ஸ் இருக்கு.",
-        "visual": "swamp airboat leonida nature",
-        "onscreen": "TIP 5 SWAMPLANDS",
-        "start": 311.314,
-        "end": 334.724
+        "narration": "நம்ம PlayStation 5 மற்றும் Xbox Series X|S consoles-ல இந்த கதையை அனுபவிக்கும்போது, Leonida-வோட கிராபிக்ஸ் மற்றும் அனிமேஷன்ஸ் இந்த கேரக்டர்ஸோட உணர்ச்சிகளை அப்பட்டமா திரையில காட்டுது. Vice City-யோட சூரிய அஸ்தமனத்துல Jason-Lucia கார்ல போற சீன்களா இருக்கட்டும், பயங்கரமான கன்ஃபைட்களா இருக்கட்டும், ரெண்டு பேரோட பார்ட்னர்ஷிப் கேம்ப்ளேல ரொம்ப அழகா பிரதிபலிக்குது. launch-ல PC-க்கு வராதது கொஞ்சம் ஏமாற்றம்னாலும், கன்சோல்ல அனுபவம் நெக்ஸ்ட் லெவல்ல இருக்கு.",
+        "visual": "ps5 xbox controller gameplay",
+        "onscreen": "NEXT GEN POWER",
+        "start": 382.186,
+        "end": 412.004
       },
       {
-        "narration": "இந்த ஸ்வாம்ப் பகுதிகள்ல பாதியளவு மூழ்கியிருக்கிற பழைய போட்ஸ், மரப்பாலங்கள் மற்றும் மரங்களுக்கு நடுவுல இருக்குற பாழடைந்த ஷெட்களை தீவிரமா தேடுங்க. இந்த மாதிரி விசித்திரமான இடங்கள்ல கண்டிப்பா ஏதாவது சஸ்பிஷியஸான ஸ்பாட் மாட்டும். அங்க Jason அல்லது Lucia-வை மெதுவா நடக்க வச்சு கவனிச்சு பாருங்க, சிட்டியை விட இந்த அவுட்டர் ஏரியாக்கள்ல தேடுறது செம அட்வென்ச்சரா இருக்கும்.",
-        "visual": "abandoned shack swamp area",
-        "onscreen": "OUTER LEONIDA",
-        "start": 334.724,
-        "end": 358.95
+        "narration": "கடைசியா சொல்லப்போனா மக்களே, GTA 6-ல 3rd playable character இருக்குதுன்னு பரவுற செய்திகள் எல்லாமே வெறும் வதந்தியும் ஃபேன்ஸ் உருவாக்குன தியரியும்தான். அதிகாரப்பூர்வமான தகவல் மற்றும் கேம் ரியாலிட்டி படி, Jason மற்றும் Lucia தான் இந்த Leonida சாம்ராஜ்யத்தோட நாயகர்கள். Rockstar Games இவங்க ரெண்டு பேரோட கதையை மட்டும் மையமா வச்சு செதுக்கியிருக்கிற இந்த எக்ஸ்பீரியன்ஸ் எந்த ஒரு 3வது கேரக்டரும் இல்லாமலேயே முழுமையா, மாஸா அமைஞ்சிருக்கு.",
+        "visual": "jason lucia walking together",
+        "onscreen": "THE REAL DUO",
+        "start": 412.004,
+        "end": 442.638
       },
       {
-        "narration": "இப்போ நாம வீடியோவோட ஆரம்பத்துல சொன்ன மிக முக்கியமான கடைசி டிப், systematic grid search முறை. மொத்த Vice City மேப்பையும் ஒரே நேரத்துல சுத்தி குழப்பிக்காம, மேப்பை சின்ன சின்ன பகுதிகளா அல்லது neighborhoods-ஆ உங்க மனசுல பிரிச்சுக்கோங்க. ஒரு குறிப்பிட்ட ஏரியாவை Jason மற்றும் Lucia-வை வச்சு முழுசா அலசி முடிச்ச பிறகு தான் அடுத்த ஏரியாவுக்குள்ள கால் எடுத்து வைக்கணும்.",
-        "visual": "gta 6 map grid",
-        "onscreen": "TIP 6 GRID SEARCH",
-        "start": 358.95,
-        "end": 382.36
-      },
-      {
-        "narration": "இந்த மாதிரி ஒரு ஏரியாவை க்ரிட் பண்ணி தேடும் போது எந்த ஒரு Narcos கார்டும் உங்க கண்ணுல இருந்து தப்பிக்க வாய்ப்பே இல்ல. கார்ல மெதுவா டிரைவ் பண்ணி முக்கிய லொகேஷன்ஸை மார்க் பண்ணிக்கிட்டு, அப்புறமா கால்நடையா போய் தேடுறது தான் உண்மையான ப்ரோ கேமர்ஸோட ஸ்டைல். இந்த ஸ்ட்ராட்டஜிய ஃபாலோ பண்ணா Vice City-ல இருக்குற கார்ட்ஸை நீங்க அசால்ட்டா கலெக்ட் பண்ணிடலாம்.",
-        "visual": "player walking exploration city",
-        "onscreen": "PRO SEARCH METHOD",
-        "start": 382.36,
-        "end": 404.762
-      },
-      {
-        "narration": "Rockstar Games Vice City-ல கொடுத்திருக்கிற இந்த Narcos Cards-ல நீங்க இதுவரைக்கும் எத்தனை கார்ட்ஸை கண்டுபிடிச்சு வச்சிருக்கீங்கன்னு கீழ கமெண்ட் பாக்ஸ்ல சொல்லுங்க! அடுத்த வீடியோல Leonida-வோட இன்னொரு சூப்பரான exploration tips-ஓட உங்களை சந்திக்கிறேன். இந்த வீடியோ பிடிச்சிருந்தா உங்க பிரெண்ட்ஸ்க்கும் ஷேர் பண்ணுங்க, தொடர்ந்து நம்ம GTA 6 Tamil சேனலோட இணைஞ்சிருங்க, பாய் நண்பா!",
-        "visual": "vice city sunset skyline",
-        "onscreen": "GTA 6 TAMIL",
-        "start": 404.762,
-        "end": 428.028
+        "narration": "சரி மக்களே, உங்களுக்கு இந்த ரெண்டு கேரக்டர்ஸ்ல யாரை வச்சு Vice City-ல சுத்துறது ரொம்ப பிடிச்சிருக்கு? Jason-ஆ இல்ல Lucia-வான்னு மறக்காம கமெண்ட்ல சொல்லுங்க! அடுத்த வீடியோவுல Vice City மற்றும் Leonida மேப்ல ஒளிஞ்சிருக்க பல ரகசியங்களை டீகோட் பண்ண போறோம், அதை மிஸ் பண்ணாம பாக்க ஸ்டே டியூன்ட். இந்த வீடியோ புடிச்சிருந்தா லைக் பண்ணுங்க, நம்ம GTA 6 Tamil சேனலுக்கு சப்ஸ்கிரைப் பண்ணுங்க. அடுத்த தரமான வீடியோவுல சந்திக்கலாம், பாய் மக்களே!",
+        "visual": "vice city sunset ocean",
+        "onscreen": "SEE YOU SOON",
+        "start": 442.638,
+        "end": 472.408
       }
     ],
-    "thumbnail_text": "NARCOS CARDS GUIDE",
-    "end_question": "Vice City-ல நீங்க இதுவரைக்கும் எத்தனை Narcos Cards கண்டுபிடிச்சிருக்கீங்க?",
-    "word_count": 808
+    "thumbnail_text": "3RD CHARACTER REAL?",
+    "end_question": "உங்களுக்கு Jason கேரக்டர் பிடிச்சிருக்கா இல்ல Lucia கேரக்டர் பிடிச்சிருக்கா மக்களே?",
+    "word_count": 840
   },
   "meta": {
-    "title": "GTA 6 Narcos Cards எப்படி தேடுவது? | GTA 6 Tamil Tips",
-    "description": "GTA 6 Vice City-ல மறைஞ்சிருக்கிற Narcos Cards-ஐ கண்டுபிடிக்க ஈஸியான வழிகள் மற்றும் exploration tips! GTA 6 Tamil Narcos Cards collectible guide in Tamil.\n\nநம்ம GTA 6 Vice City மேப் முழுக்க Rockstar Games ஒளிச்சு வச்சிருக்கிற Narcos Cards-ஐ எப்படி தேடி எடுக்கிறதுன்னு இந்த வீடியோவில் தெளிவா பாக்கலாம். Oceanfront boardwalks, beach huts மற்றும் பழைய நகர்ப்புற சந்து பொந்துகளில் இந்த collectibles-ஐ தேட வேண்டிய முக்கியமான வழிமுறைகள் இதில் கொடுக்கப்பட்டுள்ளன. Jason மற்றும் Lucia கூட Vice City-யை அலசி ஆராய இந்த டிப்ஸை முழுசா பாருங்க!\n\n⏱️ Chapters\n0:00 NARCOS CARDS GUIDE\n0:48 LEONIDA VICE CITY\n1:37 TIP 1 BEACH\n2:28 TIP 2 ALLEYWAYS\n3:16 LIKE AND SUBSCRIBE\n4:01 CHECK CONTAINERS\n4:47 HIDDEN ENTRANCES\n5:34 OUTER LEONIDA\n6:22 PRO SEARCH METHOD\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Vice City-ல நீங்க இதுவரைக்கும் எத்தனை Narcos Cards கண்டுபிடிச்சிருக்கீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil - 3வது கதாபாத்திரம் உண்மையா? Spoiler Warning!",
+    "description": "GTA 6 Tamil இல் 3வது ப்ளேயர் கதாபாத்திரம் பற்றிய உண்மையான விவரம்!\nSpoiler warning: கதையை முழுவதும் பார்க்கவும்!\nஜேசன் மற்றும் லூசியா மட்டுமே முக்கிய கதாபாத்திரங்களா? சமூகத்தில் பரவிய 3வது கதாபாத்திரம் பற்றிய ஊகத்தைப் பற்றி நாங்கள் விவரிக்கிறோம்.\nRockstar அதிகாரப்பூர்வமாக இரண்டு மெயின் கதாபாத்திரங்களையே உறுதி செய்துள்ளது, ஆனால் ரசிகர்கள் GTA 5‑ன் மூன்று கதாபாத்திரம் மாதிரி எதிர்பார்க்கிறார்கள்.\nவீடியோவில் இந்த ருமோர் எங்கிருந்து தொடங்கியது, அதன் பின்னுள்ள லாஜிக், மற்றும் இறுதியில் உங்களுக்கு ஆச்சரியமாக இருக்கும் முடிவு என்ன என்பதையும் பாருங்கள்.\n\n⏱️ Chapters\n0:00 SPOILER WARNING\n0:35 GTA 6 TAMIL\n1:07 JASON & LUCIA\n2:03 SEAMLESS SWITCH\n3:02 JUST A THEORY\n4:00 JASON ROLE\n4:57 DUAL PROTAGONIST FOCUS\n5:54 SUPPORTING NPCS\n6:52 THE REAL DUO\n7:22 SEE YOU SOON\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு Jason கேரக்டர் பிடிச்சிருக்கா இல்ல Lucia கேரக்டர் பிடிச்சிருக்கா மக்களே?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "GTA 6",
+      "GTA6 Tamil",
+      "GTA6 Tamil spoilers",
+      "GTA 6 Tamil rumors",
+      "3rd character GTA 6",
+      "Jason and Lucia",
+      "GTA 6 story",
+      "Tamil gaming",
+      "Tamil gamers",
+      "GTA6 news",
+      "GTA6 leaks",
+      "GTA 6 Tamil discussion",
+      "GTA 6 Tamil theory",
+      "GTA 6 Tamil update",
+      "GTA 6 Tamil community",
+      "GTA 6 Tamil gameplay",
+      "GTA 6 Tamil fans",
+      "GTA 6 Tamil secrets",
+      "GTA 6 Tamil speculation",
+      "GTA 6 Tamil characters",
       "GTA 6 Tamil",
-      "GTA 6 Narcos cards Tamil",
-      "GTA 6 tips Tamil",
-      "GTA 6 collectibles Tamil",
-      "GTA 6 Vice City Tamil",
-      "GTA 6 cards location Tamil",
-      "GTA 6 gameplay Tamil",
-      "GTA 6 Narcos cards",
-      "Narcos cards GTA 6",
-      "GTA 6 Tamil guide",
-      "Vice City Narcos cards",
-      "GTA 6 secrets Tamil",
-      "GTA VI Tamil",
-      "GTA 6 Leonida Tamil",
-      "GTA 6 Tamil gaming",
-      "GTA 6 tips and tricks Tamil",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }
