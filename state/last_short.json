@@ -1,106 +1,106 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 Chapter 3 Missable Rare Car",
-    "story_key": "2505e08536e2",
-    "angle": "Highlighting the missable free rare car in Chapter 3 of GTA 6 so Tamil players don't skip past it during the story.",
-    "working_title": "GTA 6 Chapter 3-ல Free Rare Car! மிஸ் பண்ணிடாதீங்க | Tips Tamil #Shorts",
-    "hook_line": "GTA 6 Chapter 3 விளையாடும்போது இந்த Rare காரை பல பேர் மிஸ் பண்ணிட்டாங்க! இங்கதான் Secret-ஆ நிக்குது!",
+    "pillar": "news",
+    "topic": "GTA 6 March 2027 release rumor debunked",
+    "story_key": "17ac1083a79b",
+    "angle": "Clarify that the March 2027 date circulating is actually for a Vice City Soundtrack Album, not the PC version or a game delay.",
+    "working_title": "GTA 6 March 2027 ரிலீசா? உண்மை என்ன? 🛑 Tamil #Shorts",
+    "hook_line": "GTA 6 பத்தி மார்ச் 2027 ரிலீஸ்னு ஒரு நியூஸ் வைரல் ஆகுதே... அது உண்மையா?",
     "footage_tags": [
-      "gta 6 gameplay",
-      "vice city driving",
-      "rare car location",
-      "jason chapter 3"
+      "gta 6 vice city",
+      "jason and lucia",
+      "soundtrack vinyl",
+      "rockstar games logo"
     ],
     "facts": [
-      "GTA 6 hides a rare, free car that players can completely miss in Chapter 3.",
-      "GTA 6 features main characters Jason and Lucia and is set in Leonida."
+      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "Reports indicate that a March 2027 date associated with GTA 6 is actually for a Vice City Soundtrack Album, not the PC version."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5"
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJqQ1JxckNZVGpZWVJ0Ykg0NjdHdU1VOElhelRtS2xjZW9FMGtKWEhyQ1p4SGg5Nm5NVnFiRXJBZWcxWjFXOU9uRHNwakFzNDhhOURKMlZFYkgwcFBDaF9zbHp3RkI5MVZnLXBWaHFJZWZkeVp0MXFwV2lsVkVLSzIzQlFncTBpaGpmOHludWdzeDlfTVR0c2lMNVMtMW40WXZSWEVoOFpxOE43ckxZVG9jZC1qdGpzdzFQYw?oc=5"
     ],
-    "why": "Matches the requested 'tips' pillar perfectly and provides actionable post-launch advice to players progressing through Chapter 3.",
+    "why": "Addresses a fresh trending rumor directly, preventing misinformation while capturing high search intent with a clear debunking angle in Tamil shorts format.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "Spoiler alert மக்களே! GTA 6 Chapter 3 விளையாடும்போது இந்த secret rare காரை பல பேர் கவனிக்காம மிஸ் பண்ணிட்டாங்க!",
-        "visual": "gameplay spoiler alert",
-        "onscreen": "SPOILER ALERT!",
+        "narration": "GTA 6 பத்தி மார்ச் 2027 ரிலீஸ்னு ஒரு நியூஸ் வைரல் ஆகுதே... அது உண்மையா?",
+        "visual": "GTA 6 viral news phone screen",
+        "onscreen": "March 2027 Rumor?",
         "start": 0.0,
-        "end": 9.394
+        "end": 7.498
       },
       {
-        "narration": "நம்ம Leonida map-ல எத்தனையோ super cars இருந்தாலும், இந்த car ரொம்பவே special-ஆன free rare vehicle!",
-        "visual": "leonida map vice city",
-        "onscreen": "FREE RARE CAR",
-        "start": 9.394,
-        "end": 15.74
+        "narration": "பலபேர் இது கேம் டிலே இல்லனா PC வெர்ஷன் ரிலீஸ் டேட்னு தப்பா நினைச்சுக்கிட்டு இருக்காங்க.",
+        "visual": "Jason and Lucia looking confused",
+        "onscreen": "Is it a delay?",
+        "start": 7.498,
+        "end": 13.196
       },
       {
-        "narration": "Chapter 3 story mission-ல Jason இல்லனா Lucia-வா நீங்க விளையாடும்போது, ஒரு specific garage பக்கத்துலதான் இது நிக்கும்.",
-        "visual": "jason lucia mission",
-        "onscreen": "CHAPTER 3 SECRET",
-        "start": 15.74,
-        "end": 22.998
+        "narration": "ஆனா உண்மை என்னன்னா, இது GTA 6 கேம்க்கான டேட் கிடையாது நண்பா!",
+        "visual": "Vice City neon lights night",
+        "onscreen": "Not the game!",
+        "start": 13.196,
+        "end": 18.486
       },
       {
-        "narration": "அந்த mission மட்டும் முடிச்சிட்டீங்கன்னா, இந்த car permanently despawn ஆகிடும், அதுக்கப்புறம் கேம் முழுக்க தேடினாலும் கிடைக்காது!",
-        "visual": "rare car garage",
-        "onscreen": "MISSABLE FOREVER",
-        "start": 22.998,
-        "end": 31.216
+        "narration": "சோஷியல் மீடியாவில் அடிபடுற அந்த மார்ச் 2027 டேட், ஒரிஜினல்ல Vice City Soundtrack Album-க்கு தான்.",
+        "visual": "Soundtrack vinyl record spinning",
+        "onscreen": "Soundtrack Album only",
+        "start": 18.486,
+        "end": 25.624
       },
       {
-        "narration": "அதனால mission போற வழியிலேயே அந்த காரை உடனே எடுத்து உங்க safe house garage-க்கு கொண்டு போய் save பண்ணிடுங்க.",
-        "visual": "driving rare car",
-        "onscreen": "SAVE IT FAST",
-        "start": 31.216,
-        "end": 38.018
+        "narration": "உண்மையான GTA 6 கேம், Rockstar Games சொல்றபடி வரும் நவம்பர் 19, 2026-க்கு PS5 மற்றும் Xbox Series X|S-ல ரிலீஸ் ஆகுது.",
+        "visual": "PlayStation 5 and Xbox Series X",
+        "onscreen": "Nov 19, 2026 Release",
+        "start": 25.624,
+        "end": 36.962
       },
       {
-        "narration": "Missable car-னு தெரியாம போயிட்டா அப்புறம் வருத்தப்படுவீங்க, இப்போவே உங்க கேம்ல போய் செக் பண்ணி பாருங்க!",
-        "visual": "car safehouse garage",
-        "onscreen": "CHECK NOW",
-        "start": 38.018,
-        "end": 44.7
+        "narration": "இந்த கன்பியூஷனை இப்போவே உங்க ஃப்ரெண்ட்ஸ்க்கு ஷேர் பண்ணி கிளியர் பண்ணுங்க.",
+        "visual": "Share button animation glowing",
+        "onscreen": "Share to friends",
+        "start": 36.962,
+        "end": 41.652
       },
       {
-        "narration": "நீங்க இந்த rare காரை எடுத்துட்டீங்களா இல்ல மிஸ் பண்ணீங்களா? Subscribe பண்ணுங்க!",
-        "visual": "rare car showcase",
-        "onscreen": "SUBSCRIBE",
-        "start": 44.7,
-        "end": 50.758
+        "narration": "இதை மறுபடியும் பாருங்க, Subscribe பண்ணுங்க.",
+        "visual": "Subscribe button click animation",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 41.652,
+        "end": 45.118
       }
     ],
-    "thumbnail_text": "CHAPTER 3 RARE CAR!",
-    "end_question": "நீங்க Chapter 3-ல இந்த rare காரை எடுத்துட்டீங்களா இல்ல மிஸ் பண்ணிட்டீங்களா?",
-    "word_count": 99
+    "thumbnail_text": "MARCH 2027 FAKE?",
+    "end_question": "இந்த நியூஸ் உங்களுக்கு முன்னாடியே தெரியுமா?",
+    "word_count": 79
   },
   "meta": {
-    "title": "GTA 6 Chapter 3 Secret Rare Car Miss பண்ணாதீங்க! #Shorts",
-    "description": "GTA 6 Chapter 3 secret rare car miss பண்ணிட்டீங்களா?\nLeonida map-ல கிடைக்கிற இந்த free rare vehicle-ஐ எப்படி miss பண்ணாம எடுக்கணும்னு இந்த வீடியோல பாருங்க!\n\nChapter 3 story mission-ல Jason அல்லது Lucia-வா விளையாடும்போது specific garage பக்கத்துல இந்த rare car இருக்கும்.\nஇந்த mission முடிச்சிட்டீங்கன்னா car permanently despawn ஆகிடும், அப்புறம் கேம்ல கிடைக்காது.\nMission முடியுறதுக்கு முன்னாடியே காரை எடுத்து உங்க safe house garage-ல save பண்ணிடுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க Chapter 3-ல இந்த rare காரை எடுத்துட்டீங்களா இல்ல மிஸ் பண்ணிட்டீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 மார்ச் 2027 ரிலீஸ் உண்மையா? | Tamil #Shorts",
+    "description": "சோஷியல் மீடியாவில் வைரலாகும் GTA 6 மார்ச் 2027 நியூஸ் உண்மையானதா இல்லையா? பலரும் நினைக்கும் தப்பு என்ன என்பதை இந்த வீடியோவில் பார்க்கலாம்.\n\nமார்ச் 2027 டேட் GTA 6 கேம்க்கானது அல்ல, அது Vice City Soundtrack Album-க்கானது. உண்மையான கேம் நவம்பர் 19, 2026-ல் PS5 மற்றும் Xbox-ல் வெளிவருகிறது.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த நியூஸ் உங்களுக்கு முன்னாடியே தெரியுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6",
-      "gta 6 tips tamil",
-      "gta 6 rare car tamil",
-      "gta 6 secrets in tamil",
-      "gta 6 chapter 3 secret car",
-      "gta 6 missable car",
-      "gta 6 tamil gameplay",
-      "gta vi tamil",
-      "gta 6 secret car location",
-      "gta 6 jason lucia",
-      "gta 6 leonida",
-      "tamil gaming",
+      "gta 6 release date tamil",
+      "gta 6 news tamil",
+      "gta 6 march 2027",
+      "gta 6 fake news",
+      "gta 6 tamil gaming",
+      "rockstar games tamil",
+      "ps5 gta 6 tamil",
+      "gta 6 update tamil",
+      "gta 6 facts tamil",
+      "gta 6 leaks tamil",
       "tamil gaming shorts",
-      "gta tamil",
-      "gta 6 car location tamil",
-      "gta 6 vehicle secret",
-      "GTA VI"
+      "gta 6 trailer tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 details tamil",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
