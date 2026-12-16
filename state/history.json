@@ -971,6 +971,18 @@
       "duration": 46.9,
       "published_at": "2026-12-16T01:33:04.088443+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261216-161539-short",
+      "video_id": null,
+      "title": "GTA 6 Map & DLC Secrets in Tamil | அடுத்த செம Update #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 map built for long term DLC hint",
+      "hook": "GTA 6 map-ஐ Rockstar சும்மா வடிவமைக்கலையாம்! அடுத்த செம Update என்ன தெரியுமா?",
+      "duration": 39.8,
+      "published_at": "2026-12-16T16:17:30.136756+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1127,7 +1139,9 @@
     "642bc892de72",
     "8a36d2b44502",
     "6fd23786634a",
-    "51af08190d5e"
+    "51af08190d5e",
+    "d8e2c1ec4ecd",
+    "f83cca5ce6ed"
   ],
   "breaking_days": {
     "2026-11-18": 1,
