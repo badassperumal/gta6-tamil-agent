@@ -226,3 +226,5 @@
 {"ts": "2026-12-15T12:08:51.588703+00:00", "run": "20261215-120705-short", "event": "done", "video_id": null, "title": "GTA 6 மார்ச் 2027 உண்மை இதுதான்! 😱 Tamil #Shorts"}
 {"ts": "2026-12-16T01:28:29.556849+00:00", "run": "20261216-012829-short", "event": "start", "format": "short", "breaking": false}
 {"ts": "2026-12-16T01:33:04.090046+00:00", "run": "20261216-012829-short", "event": "done", "video_id": null, "title": "GTA 6 DLC Rumor Tamil - உண்மையா? #Shorts"}
+{"ts": "2026-12-16T06:04:51.096378+00:00", "run": "20261216-060451-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-12-16T06:08:16.943130+00:00", "run": "20261216-060451-long", "event": "rejected", "feedback": "Too short: 272 words, need at least 900."}
