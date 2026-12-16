@@ -983,6 +983,18 @@
       "duration": 39.8,
       "published_at": "2026-12-16T16:17:30.136756+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261216-224233-short",
+      "video_id": null,
+      "title": "Cuban Hermes கார் GTA 6-ல எப்படி இருக்கு? #Shorts",
+      "format": "short",
+      "pillar": "comparison",
+      "topic": "Vice City Cuban Hermes in GTA 6",
+      "hook": "நம்ம Vice City-யோட மாஸ் கார் Cuban Hermes இப்போ GTA 6-ல எப்படி இருக்கு தெரியுமா?",
+      "duration": 42.7,
+      "published_at": "2026-12-16T22:47:48.280032+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1141,7 +1153,9 @@
     "6fd23786634a",
     "51af08190d5e",
     "d8e2c1ec4ecd",
-    "f83cca5ce6ed"
+    "f83cca5ce6ed",
+    "8af6656333e0",
+    "1740fc37007f"
   ],
   "breaking_days": {
     "2026-11-18": 1,
