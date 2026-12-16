@@ -1,107 +1,110 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 Vice City soundtrack album March 2027",
-    "story_key": "642bc892de72",
-    "angle": "Clarify that the March 2027 date circulating in news is for the Vice City Dreamin music album, not a game release or PC port.",
-    "working_title": "GTA 6 மார்ச் 2027 ரிலீஸ்? உண்மை என்ன? | GTA 6 Tamil #Shorts",
-    "hook_line": "GTA 6-க்கு மார்ச் 2027-ல என்ன வரப்போகுது தெரியுமா? செம அதிர்ச்சி தகவல்!",
+    "topic": "GTA 6 Story DLC and New Chapters News",
+    "story_key": "6fd23786634a",
+    "angle": "Covering latest industry reports on whether GTA 6 will receive additional story chapters, clarifying that Rockstar developers have left the door open but have not officially announced story DLC.",
+    "working_title": "GTA 6-ல New Story Chapters வருதா? Rockstar சொன்ன உண்மை! #Shorts",
+    "hook_line": "GTA 6-க்கு புது Story Chapters வரப்போகுதா? Rockstar தரப்புல என்ன சொல்லிருக்காங்க தெரியுமா?",
     "footage_tags": [
-      "gta 6 vice city",
-      "rockstar games logo",
-      "jason and lucia",
-      "soundtrack music"
+      "GTA 6 Lucia Jason cutscenes",
+      "Leonida gameplay footage",
+      "Vice City night drive",
+      "GTA 6 mission gameplay"
     ],
     "facts": [
-      "Rockstar Games announced a 'Vice City Dreamin' music album scheduled for March 2027.",
-      "This is a music album, not the game's PC version release."
+      "Rockstar Games has not officially announced any story DLC or new chapters for GTA 6.",
+      "Developers and media reports indicate the door has been left open for future expansions, but nothing has been confirmed.",
+      "GTA 6 is set in the state of Leonida with protagonists Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSWNKdzM5bWdoS2Z6bS1uU1JudWJQcTI0dU13SWNjQWp5ajBwb09hT3VYb241c2Nodm1mNjlyMFlPdE1zTFVzdU43cXRVUURHQ3ZxR0NlRzVJaWZzbUNfNkJfdnBfenZJNWtwRThpYkhFM0R5ZFZDMjhQSzZzVktfdTRRNW5La29LMG1oNFlOWWNnc05qbkRqZC1jN0hGRE9RX05EeGNLSFM3bWMyb0lORUNUWkRQNktoR3JLYXMzVFJEUWlrdDAyanBmUDhKbjR0WHpEM1l3Y3V2RkEwNThhSElpVWRBTGY2aVF0ZzExRU1JU3R0Y3c1MW04UlF2dWF5dXJfSGU5ZkNKSzlMVWtrUjVjTm5PenpQYjQ00gGgAkFVX3lxTE1jcGVMRnpmd09leHpYbXhQME9zQ3JzLV8zRDczTkM3eURMcHprLWtfb3ZsTzNHV0dXUk5tc08zRmg3M2dKRURQXzhLN0JYMl9lQVBPQVJ0cG1JYWEzMzdhaWVKVURDSkg3aDVhWVdITXhqRVd4Q0VmYzF4bmRkbzV6dVVsbDJEa2FHdTdvdzBkVzV4Wkg0cnpQTnV1SEJKd1pjU3FsUjd0MjNmSG5VRzkxaS1lTTlKRG9pQ1dScTl4eDA3WWE5bDBBQW1LYnhWLVROWVk2SGdmMEtwUEt5OEFRbHpLRGtnNXFDd1JUaEdjR2hRamNxTHRjQUxzYURDYXhxR2ZuY3hGanp6bTJzaDQ3NTZEZkdOb1BvaTllT1p2dg"
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxObzZ5YTBRNmV5WXIzMmNyQWU4V3RPYURoRGVYc1pfajB2UnRjeEZHc3p5dWxzYWU0RzlYZ1ZISGt1MFVERzVyR2JPblNJV2lMZDU2QTZNQUxLUEtxUGJaVWNEOXVKTlJrZWh2MjhoaU1ZV1I0VTNLZE9Yd3NrMG10Vk9R?oc=5",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWM1bzJWZDJZVEZUWG9US09fZTI2U0U4QUszU2hkd2VWcWdjOWQtdW9OTjQ2SU02SGM2cmxTa1ZMb2JhTHlWb2RabWY4c19wS2hBbVR5b0VOZ0NlOThqY3BubWl2bHppQ0dXMF80QlZhZUhwUG9TRWthdlBqaHZuYWFra3psem1GVm5jZUFDc2FyTFZ4dFhUVTVXZ3hVWHExXzlNeGlmVWJpWm8?oc=5"
     ],
-    "why": "Addresses the trending confusion around March 2027 headlines cleanly using factual data without breaking rules or inventing release info.",
+    "why": "Capitalizes on massive post-launch curiosity among Tamil players finishing the story mode, clarifying current Rockstar reporting without repeating past debunk angles.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "டேய் மச்சான்ஸ்! GTA 6-க்கு மார்ச் 2027-ல என்னமோ பெரிய விஷயம் வரப்போகுதுன்னு ஒரு செய்தி அடிபடுதே, அது என்னன்னு தெரியுமா?",
-        "visual": "vice city neon lights night",
-        "onscreen": "March 2027 Shock?",
+        "narration": "ஹலோ மக்களே! GTA 6-ல Jason மற்றும் Lucia வோட game-க்கு அப்புறம் புது Story Chapters அல்லது DLC வருமான்னு ஒரு rumor செமயா போயிட்டு இருக்கு.",
+        "visual": "jason lucia vice city",
+        "onscreen": "Story DLC coming?",
         "start": 0.0,
-        "end": 10.834
+        "end": 10.858
       },
       {
-        "narration": "பலபேர் இது PC version ரிலீஸ் டேட் அப்படின்னு தப்பா நினைச்சுக்கிட்டு இருக்காங்க. ஆனா உண்மை அது இல்ல பாஸ்.",
-        "visual": "pc gaming setup dark room",
-        "onscreen": "PC Version Rumour",
-        "start": 10.834,
-        "end": 17.972
+        "narration": "இந்த Short-ல இது பத்தின முழு உண்மையை பாக்கலாம், கவனமா கேளுங்க.",
+        "visual": "leonida map overview",
+        "onscreen": "The Truth!",
+        "start": 10.858,
+        "end": 15.428
       },
       {
-        "narration": "Rockstar Games அபிஷியலா அனவுன்ஸ் பண்ணது என்னன்னா, மார்ச் 2027-ல 'Vice City Dreamin' அப்படிங்கிற ஒரு மியூசிக் ஆல்பம் தான் வருது.",
-        "visual": "rockstar games logo animation",
-        "onscreen": "Music Album Only",
-        "start": 17.972,
-        "end": 28.086
+        "narration": "Rockstar Games தரப்புல இப்போதைக்கு எந்தவொரு official story DLC-யும் announce பண்ணவே இல்ல.",
+        "visual": "rockstar games logo office",
+        "onscreen": "No Official DLC",
+        "start": 15.428,
+        "end": 21.174
       },
       {
-        "narration": "அதாவது இது கேம் ரிலீஸ் கிடையாது, வைஸ் சிட்டியோட வைப் பண்ற ஒரு செம சாங்ஸ் கலெக்ஷன்.",
-        "visual": "lucia and jason riding car",
-        "onscreen": "Vice City Dreamin",
-        "start": 28.086,
-        "end": 33.928
+        "narration": "ஆனா developers மற்றும் industry reports என்ன சொல்றாங்கன்னா, future-ல expansions வரதுக்கான வாய்ப்பு இருக்குனு door-வ open-ஆ வச்சிருக்காங்க.",
+        "visual": "gta 6 characters action",
+        "onscreen": "Door Left Open",
+        "start": 21.174,
+        "end": 29.08
       },
       {
-        "narration": "நம்ம ஒரிஜினல் கேம் நவம்பர் 19, 2026-லயே PS5 மற்றும் Xbox Series X|S-ல வந்துடுது.",
-        "visual": "playstation 5 console close up",
-        "onscreen": "Nov 19 2026",
-        "start": 33.928,
-        "end": 42.242
+        "narration": "இது ஒரு theory மற்றும் report மட்டும்தான், official-ஆ எதும் confirm ஆகல.",
+        "visual": "vice city neon lights",
+        "onscreen": "Just A Rumour",
+        "start": 29.08,
+        "end": 33.698
       },
       {
-        "narration": "அப்போ இந்த மியூசிக் ஆல்பத்தை கேம்க்கு அப்புறம் கேட்க செம மாஸா இருக்கப் போகுது.",
-        "visual": "radio music playing car",
-        "onscreen": "Awesome Vibe",
-        "start": 42.242,
-        "end": 47.844
+        "narration": "Leonida state-ல Jason வச்சு நம்ம பண்ணப்போற mission-களே வேற லெவல்ல இருக்க போகுது!",
+        "visual": "car chase night leonida",
+        "onscreen": "Massive Missions",
+        "start": 33.698,
+        "end": 38.796
       },
       {
-        "narration": "இந்த நியூஸ் உங்களுக்கு இப்பதான் தெரியுமா? மறக்காம Subscribe பண்ணுங்க.",
-        "visual": "subscribe button animation youtube",
+        "narration": "உங்களுக்கு Story DLC வந்தா பிடிக்குமா இல்ல base game-டே போதும்னு நினைக்கிறீங்களா? Comment-ல சொல்லுங்க, Subscribe பண்ணுங்க.",
+        "visual": "lucia close up face",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 47.844,
-        "end": 53.254
+        "start": 38.796,
+        "end": 46.87
       }
     ],
-    "thumbnail_text": "MARCH 2027 TRUTH",
-    "end_question": "இந்த மியூசிக் ஆல்பத்துக்காக நீங்க வெயிட் பண்றீங்களா?",
-    "word_count": 92
+    "thumbnail_text": "GTA 6 DLC NEWS",
+    "end_question": "GTA 6-ல Story DLC வரணுமா வேணாமா?",
+    "word_count": 91
   },
   "meta": {
-    "title": "GTA 6 மார்ச் 2027 உண்மை இதுதான்! 😱 Tamil #Shorts",
-    "description": "மச்சான்ஸ், GTA 6 பத்தி மார்ச் 2027ல வர்ற பெரிய விஷயம் என்னன்னு தெரியுமா? PC ரிலீஸ் டேட்னு தப்பா நினைச்சுட்டு இருக்காங்க, ஆனா உண்மை அது இல்ல. ராக்ஸ்டார் கேம்ஸ் அபிஷியலா அனவுன்ஸ் பண்ண உண்மையான நியூஸ் என்னனு இந்த ஷார்ட்ஸ்ல பார்க்கலாம்.\n\nGTA 6 மார்ச் 2027 அப்டேட் என்னனு தெரிஞ்சுக்க இந்த வீடியோவை பாருங்க. வைஸ் சிட்டி மியூசிக் ஆல்பம் பத்தின முழு உண்மையும் இதில் இருக்கு.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த மியூசிக் ஆல்பத்துக்காக நீங்க வெயிட் பண்றீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 DLC Rumor Tamil - உண்மையா? #Shorts",
+    "description": "GTA 6 DLC rumors in Tamil – official news or just theory?\nRockstar hasn't announced any story DLC yet, but reports suggest possibilities.\nஇந்த Short-ல் GTA 6-ல் புதிய Story DLC பற்றி உள்ள rumor-ன் உண்மையை பார்க்கலாம்.\nRockstar இன் அதிகாரப்பூர்வ அறிவிப்பு எதுவும் இல்லை, ஆனால் industry reports எதிர்கால விரிவாக்க வாய்ப்பை குறிப்பிடுகின்றன.\nநீங்கள் Story DLC வந்தால் மகிழ்வீர்களா? கருத்தில் சொல்லுங்கள், Like & Subscribe செய்யுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல Story DLC வரணுமா வேணாமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 march 2027",
-      "gta 6 pc release date",
-      "gta 6 news tamil",
-      "gta 6 vice city album",
-      "rockstar games tamil",
-      "gta 6 leaks tamil",
-      "gta 6 update tamil",
-      "gta 6 facts tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 release date tamil",
-      "gta 6 tamil gaming",
-      "gta 6 shorts tamil",
-      "gta 6 music album",
-      "playstation 5 tamil",
-      "xbox series x tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA6 Tamil",
+      "GTA 6 DLC",
+      "GTA6 news",
+      "Tamil gaming",
+      "Tamil gamers",
+      "Rockstar Games",
+      "GTA 6 rumors",
+      "GTA 6 story DLC",
+      "GTA 6 update",
+      "GTA 6 Tamil shorts",
+      "GTA 6 Tamil news",
+      "GTA 6 Tamil rumors",
+      "GTA 6 Tamil gameplay",
+      "GTA 6 Tamil community",
+      "GTA 6 Tamil YouTube",
+      "GTA 6 Tamil review",
+      "GTA 6 Tamil guide",
+      "GTA 6 Tamil",
+      "GTA VI"
     ]
   }
 }

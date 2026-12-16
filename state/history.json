@@ -959,6 +959,18 @@
       "duration": 53.3,
       "published_at": "2026-12-15T12:08:51.587219+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261216-012829-short",
+      "video_id": null,
+      "title": "GTA 6 DLC Rumor Tamil - உண்மையா? #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 Story DLC and New Chapters News",
+      "hook": "ஹலோ மக்களே! GTA 6-ல Jason மற்றும் Lucia வோட game-க்கு அப்புறம் புது Story Chapters அல்லது DLC வருமான்னு ஒரு rumor செமயா ",
+      "duration": 46.9,
+      "published_at": "2026-12-16T01:33:04.088443+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1113,7 +1125,9 @@
     "17ac1083a79b",
     "1d3942b7773a",
     "642bc892de72",
-    "8a36d2b44502"
+    "8a36d2b44502",
+    "6fd23786634a",
+    "51af08190d5e"
   ],
   "breaking_days": {
     "2026-11-18": 1,
