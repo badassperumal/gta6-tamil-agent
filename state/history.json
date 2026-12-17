@@ -995,6 +995,18 @@
       "duration": 42.7,
       "published_at": "2026-12-16T22:47:48.280032+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261217-194433-short",
+      "video_id": null,
+      "title": "GTA 6 Secret Garage: $51,000 Easy Money Trick Tamil #Shorts",
+      "format": "short",
+      "pillar": "secrets",
+      "topic": "GTA 6 hidden garage money tip",
+      "hook": "ஹலோ மக்களே! GTA 6-ல ஒரு குண்டு வெடிக்காமல் $51,000 ஈஸியா சம்பாதிக்க ஒரு செம ரகசியமான garage இருக்கு.",
+      "duration": 42.8,
+      "published_at": "2026-12-17T19:47:19.508828+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1155,7 +1167,9 @@
     "d8e2c1ec4ecd",
     "f83cca5ce6ed",
     "8af6656333e0",
-    "1740fc37007f"
+    "1740fc37007f",
+    "710e42cdb4df",
+    "6d08b6d5122f"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1180,6 +1194,7 @@
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-17": 1
   }
 }
