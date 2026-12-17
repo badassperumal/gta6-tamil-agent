@@ -1,97 +1,106 @@
 {
   "plan": {
-    "pillar": "secrets",
-    "topic": "GTA 6 hidden garage money tip",
-    "story_key": "710e42cdb4df",
-    "angle": "Showcase the newly discussed hidden garage in the Leonida map where players can get over $51,000 without firing a single shot",
-    "working_title": "GTA 6 Hidden Garage-ல $51,000 ஈஸியா? 😱 Tamil #Shorts",
-    "hook_line": "துப்பாக்கியே எடுக்காமல் GTA 6-ல $51,000 சம்பாதிக்க இந்த ரகசிய இடம் தெரிஞ்சாகணும்!",
+    "pillar": "tips",
+    "topic": "GTA 6 Phone Map Glitch Fix",
+    "story_key": "7c0672b0b688",
+    "angle": "Quick guide on how to fix the common bug where players fall through the map when opening their in-game phone.",
+    "working_title": "GTA 6-ல Phone எடுத்தா Map-குள்ள விழுகுறீங்களா? Fix இதுதான்! #Shorts",
+    "hook_line": "GTA 6-ல Phone எடுக்கிறப்போ திடீர்னு Map-க்கு அடியில விழுகுறீங்களா? இத பண்ணுங்க உடனே சரியாகும்!",
     "footage_tags": [
-      "gta 6 gameplay",
-      "hidden garage",
-      "vice city map",
-      "leonida exploration"
+      "gta 6 phone animation",
+      "falling through map glitch",
+      "vice city gameplay",
+      "rockstar update patch"
     ],
     "facts": [
-      "A hidden garage in GTA 6 can potentially reward players with over $51,000 without firing a single shot.",
-      "GTA 6 is set in the state of Leonida, including Vice City, and is available on PlayStation 5 and Xbox Series X|S."
+      "Players in GTA 6 reported a glitch causing their character to fall through the map when using their phone.",
+      "An update fix addresses this issue in GTA 6."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTM4SkRqTUpHRWlzLWJ0OHB5SFh0cTljOGVuQnMzdkc5aGtPZEpSWDF6c1NpVVJrNFlfUXUtYm80UHZ4Y0lZd00xcmFXcE9TWl9GdU5oZ1V2Vm1OTU1UT1hRc0dDOE9tSUFaNGk3emlMeENmUjFDYnB2cVdjN3JaVV9vdEZUbExDWFU3eExVYWNzMndQdU9LS3VIN3I2bjA?oc=5"
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFdWZkJBdi1Xa1plcUhRRHZ3Y0pVRGxiR2pRQnQ0cU16eExsdjZ6RHpUTHFSLTJRWEhCMTNKVWFfSFEybmd5UUJCTjNkNFJNVzBkemdvWHl3OW05R0JLaVRYYk9rVHdRSDNpLWhtYmNOQllfS3VUT0ZMQ2lBNHN5UmdETQ?oc=5"
     ],
-    "why": "Capitalizes on trending search interest around high-value hidden locations in Leonida while matching high-converting Short-form secrets content.",
+    "why": "Addresses an annoying post-launch gameplay glitch with a quick troubleshooting tip that grabs immediate attention in Shorts.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மக்களே! GTA 6-ல ஒரு குண்டு வெடிக்காமல் $51,000 ஈஸியா சம்பாதிக்க ஒரு செம ரகசியமான garage இருக்கு.",
-        "visual": "hidden garage map location",
-        "onscreen": "Hidden Garage $51k!",
+        "narration": "GTA 6-ல phone எடுக்கிறப்போ திடீர்னு map-க்கு அடியில விழுந்து சாகுறீங்களா? நில்லுங்க bro, இத பண்ணுங்க உடனே சரியாகும்!",
+        "visual": "character falling map",
+        "onscreen": "PHONE GLITCH FIX!",
         "start": 0.0,
-        "end": 9.922
+        "end": 9.49
       },
       {
-        "narration": "இந்த secret லொகேஷன் Leonida map-ல ரொம்ப ரகசியமா இருக்கு, Vice City சுத்துறப்ப இத மிஸ் பண்ணிடாதீங்க.",
-        "visual": "leonida map overview",
-        "onscreen": "Leonida Secret",
-        "start": 9.922,
-        "end": 16.94
+        "narration": "Leonida map-ல ஜாலியா சுத்திட்டு இருக்கும்போது, இப்போ நிறைய gamers இந்த crazy glitch-அ face பண்ணிட்டு இருக்காங்க.",
+        "visual": "vice city drive",
+        "onscreen": "BUG ALERT",
+        "start": 9.49,
+        "end": 16.34
       },
       {
-        "narration": "Rockstar இந்த தடவை map சைஸும் சரி, இந்த மாதிரி details-ம் சரி வேற லெவல்ல பண்ணிருக்காங்க.",
-        "visual": "vice city streets",
-        "onscreen": "Rockstar details",
-        "start": 16.94,
-        "end": 23.094
+        "narration": "Jason இல்லனா Lucia வச்சு phone-அ open பண்ண அடுத்த செகண்டே, ground disappear ஆகி மொத்தமா map-குள்ள விழுந்துடுறாங்க!",
+        "visual": "character phone gameplay",
+        "onscreen": "FALLING BUG",
+        "start": 16.34,
+        "end": 24.15
       },
       {
-        "narration": "இந்த trick-க்கு எந்த gun fight-ம் தேவையில்லை, just உள்ள போய் அந்த cash-ஐ எடுக்கணும் அவ்வளவுதான்.",
-        "visual": "stealth looting garage",
-        "onscreen": "No Gunfight",
-        "start": 23.094,
-        "end": 28.696
+        "narration": "முக்கியமா முக்கியமான mission பண்ணிட்டு இருக்கும்போது இப்படி நடந்தா, யாருக்கு தான் கடுப்பாகாது சொல்லுங்க?",
+        "visual": "jason lucia mission",
+        "onscreen": "MISSION RUINED",
+        "start": 24.15,
+        "end": 30.688
       },
       {
-        "narration": "PS5 மற்றும் Xbox Series X|S வச்சிருக்கவங்க 19 November 2026 release ஆன உடனே இதை ட்ரை பண்ணி பாருங்க.",
-        "visual": "ps5 xbox controller",
-        "onscreen": "Nov 19 2026",
-        "start": 28.696,
-        "end": 38.21
+        "narration": "ஆனா Rockstar Games இப்போ இந்த map falling issue-க்கு ஒரு official update fix விட்டுருக்காங்க.",
+        "visual": "rockstar update screen",
+        "onscreen": "OFFICIAL UPDATE",
+        "start": 30.688,
+        "end": 36.29
       },
       {
-        "narration": "இந்த garage எங்க இருக்குன்னு ஃபுல் வீடியோ பாக்கணும்னா Subscribe பண்ணுங்க.",
-        "visual": "jason lucia walking",
-        "onscreen": "Subscribe pannunga",
-        "start": 38.21,
-        "end": 42.804
+        "narration": "அதனால உங்க console-ல GTA 6-க்கு வந்திருக்க latest update-அ உடனே download பண்ணி install பண்ணிக்கோங்க!",
+        "visual": "console update downloading",
+        "onscreen": "UPDATE NOW",
+        "start": 36.29,
+        "end": 43.236
+      },
+      {
+        "narration": "அப்டேட் போட்டதும் இந்த glitch கம்ப்ளீட்டா fix ஆயிடும், ஜாலியா விளையாடலாம். மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "vice city sunset",
+        "onscreen": "FIXED!",
+        "start": 43.236,
+        "end": 50.83
       }
     ],
-    "thumbnail_text": "SECRET $51K GARAGE",
-    "end_question": "\nஇந்த hidden garage பத்தி முன்னாடியே தெரியுமா? Comment பண்ணுங்க!",
-    "word_count": 80
+    "thumbnail_text": "MAP GLITCH FIX!",
+    "end_question": "இந்த phone glitch உங்களுக்கும் வந்துச்சா bro?",
+    "word_count": 93
   },
   "meta": {
-    "title": "GTA 6 Secret Garage: $51,000 Easy Money Trick Tamil #Shorts",
-    "description": "GTA 6 game-ல சண்டை இல்லாம ஈஸியா $51,000 சம்பாதிக்க ஒரு செம secret garage இருக்கு! Vice City map-ல இந்த ரகசிய லொகேஷன் எங்க இருக்குன்னு பாக்கலாம்.\n\nRockstar செஞ்ச இந்த ஓவர் பவர் ஆன trick-ஐ வச்சு நீங்க PS5 மற்றும் Xbox Series X|S-ல 19 November 2026 release ஆன உடனே ஈஸியா cash எடுக்கலாம். இந்த சீக்ரெட் மிஸ் பண்ணிடாதீங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 \nஇந்த hidden garage பத்தி முன்னாடியே தெரியுமா? Comment பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Map Glitch Fix in Tamil! இத பண்ணுங்க! #Shorts",
+    "description": "GTA 6 map falling glitch fix in Tamil! Facing under map issue while opening phone in GTA 6?\n\nLeonida map-ல phone open பண்ணும்போது ground disappear ஆகி map-க்கு அடியில விழுற glitch-க்கு Rockstar Games இப்போ official fix update விட்டுருக்காங்க. உங்க console-ல GTA 6 latest update-அ உடனே install பண்ணி இந்த problem-அ solve பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த phone glitch உங்களுக்கும் வந்துச்சா bro?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 money tamil",
-      "gta 6 secrets tamil",
-      "gta 6 garage secret",
-      "gta 6 map tamil",
-      "gta 6 game tamil",
-      "gta 6 tips tamil",
-      "gta 6 leaks tamil",
-      "gta 6 vice city",
-      "gta 6 gameplay tamil",
-      "gta 6 ps5 tamil",
-      "gta 6 xbox tamil",
-      "gta 6 release date",
-      "tamil gaming",
-      "gta tamil",
       "GTA 6",
+      "GTA 6 Tamil",
+      "GTA 6 glitch fix Tamil",
+      "GTA 6 map glitch",
+      "GTA 6 phone glitch",
+      "GTA 6 updates Tamil",
+      "GTA 6 tips Tamil",
+      "GTA 6 gameplay Tamil",
+      "Rockstar Games Tamil",
+      "GTA VI Tamil",
+      "GTA 6 map falling fix",
+      "Tamil gaming shorts",
+      "Tamil gaming",
+      "GTA 6 Leonida",
+      "GTA 6 Lucia",
+      "GTA 6 Jason",
+      "GTA Tamil",
+      "GTA 6 new update",
       "GTA VI"
     ]
   }

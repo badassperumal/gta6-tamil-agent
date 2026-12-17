@@ -1007,6 +1007,18 @@
       "duration": 42.8,
       "published_at": "2026-12-17T19:47:19.508828+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261217-195056-short",
+      "video_id": null,
+      "title": "GTA 6 Map Glitch Fix in Tamil! இத பண்ணுங்க! #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "GTA 6 Phone Map Glitch Fix",
+      "hook": "GTA 6-ல phone எடுக்கிறப்போ திடீர்னு map-க்கு அடியில விழுந்து சாகுறீங்களா? நில்லுங்க bro, இத பண்ணுங்க உடனே சரியாகும்!",
+      "duration": 50.8,
+      "published_at": "2026-12-17T19:55:22.873162+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1169,7 +1181,9 @@
     "8af6656333e0",
     "1740fc37007f",
     "710e42cdb4df",
-    "6d08b6d5122f"
+    "6d08b6d5122f",
+    "7c0672b0b688",
+    "df52206cf267"
   ],
   "breaking_days": {
     "2026-11-18": 1,
