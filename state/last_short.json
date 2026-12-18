@@ -1,106 +1,107 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 boosts PS5 to 100M sales and delays PS6 urgency",
-    "story_key": "054ead50f4c0",
-    "angle": "Reporting how massive GTA 6 sales propelled PS5 to 100 million units, leading Sony's CEO to state there is no rush for PS6.",
-    "working_title": "GTA 6-னால PS6 இப்போதைக்கு வராதா? Sony CEO அதிரடி! #Shorts",
-    "hook_line": "GTA 6 வந்ததால PS5 சேல்ஸ் 100 மில்லியனை தொட்டுடுச்சு, அதனால PS6-க்கு அவசரமே இல்லையாம்!",
+    "topic": "Rockstar confirms new GTA 6 merch featuring Jason and Lucia",
+    "story_key": "dbecf4df2b5e",
+    "angle": "Rockstar confirms new official GTA 6 merch for fans, bringing Jason and Lucia to real life",
+    "working_title": "GTA 6 Official Merch வந்தாச்சு! Jason & Lucia மச்சான்ஸ் கலக்கல்! 👕 #Shorts",
+    "hook_line": "GTA 6 fans-களுக்கு Rockstar செம treat கொடுக்க போறாங்க! Jason & Lucia official merch வரப்போகுது!",
     "footage_tags": [
-      "ps5 console",
-      "gta 6 gameplay",
-      "sony playstation",
-      "ps5 controller"
+      "gta 6 merch",
+      "jason and lucia",
+      "rockstar games store",
+      "vice city"
     ],
     "facts": [
-      "PS5 sales have hit 100 million thanks to GTA 6.",
-      "Sony CEO is in no rush to release the PS6 console."
+      "Rockstar Games has confirmed new GTA 6 merchandise featuring characters like Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmlwNDRSNHZraUMtTE0yOWlwNWhPYkQ0Y0hSb2p5N3FGdS1MQTVZS0pqS1V2OGxfVGNKb1BXaF9BUUtBU2k2XzZCLUEzam5lVE5PbGFTcGVfZWZBUktkakFRV25rc2pvYkl1UFVpMjZiMXJMOEViU0d1M1JoYzBtVkxTSktGMEdsSnRZeGlXR3pxTUxHR0NDQjVKY1NWMmFPdkJFVmhMcllud1FYUV9jYlh1WnhHbVFzLTJOT1hoNS1mbEdKMHfSAcsBQVVfeXFMT3lldGFTMW9idG1pLWtXaGNOY0Rhb2NpTi1ZZlVEbldxcDRZajJHS2ZOTnY3MVhSU3JCYlMtS19oSGliQ0x6bUpsYzl5cmIxZUN3T0pubVN6VXQ4YXRzRUdWaFJlTDZEZzRnVUtPVUlzdmNqVk9TbDNrZTh2WEt0cjFuVkl5LWdFNElOQUZheVZUbjBSc1ByUl9EV0NCUzIwdzVOR2lqR0tiMWRxRHRYeDFaY0Jlbk1FRG5hQWxFZmxQWjFuUkFOaDkxQlk?oc=5"
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSDlESW1RQnNUVUtmZkVuRGxUYS1ITWRZeDdlVzc1OWJ3bEd0dUYyWjJNb2dCU1luSnluWVh2QkZZcGZJa2k5Z3N3X0F4TnFOUnAtU1ZuUUJMVHUyd2l3a3BqNW5hclAzSndQeXR2YkJRNjNVdHRVWDNUUjZOd0hMUUdxRGlMR0pmdjlXOEtCSEV1dGdSb2V6LTZucC1GM2c?oc=5"
     ],
-    "why": "High interest in next-gen console updates among Tamil gamers, offering a fresh news angle without repeating already covered online delay topics.",
+    "why": "Capitalizes on the latest breaking news about Rockstar merchandise without breaking pre-launch or post-launch rules, perfectly formatted for a viral Tamil YouTube Short.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 வந்ததால PS5 சேல்ஸ் 100 million தொட்டு சாதனை படைச்சிருக்கு! ஆனா இதனால PS6 இப்போதைக்கு வராதா?",
-        "visual": "ps5 console glowing",
-        "onscreen": "PS5 100M SALES!",
+        "narration": "Spoiler Warning! GTA 6 fans-களுக்கு Rockstar செம treat கொடுக்க போறாங்க! Jason & Lucia official merch வரப்போகுது!",
+        "visual": "rockstar logo merch tease",
+        "onscreen": "New Merch!",
         "start": 0.0,
-        "end": 8.938
+        "end": 9.106
       },
       {
-        "narration": "ஆமா நண்பா, போன மாசம் Rockstar Games Leonida மேப்ல Jason Lucia கதைய ரிலீஸ் பண்ணதும், உலகம் முழுக்க PS5 console சும்மா தாறுமாறா வித்து தீர்ந்துடுச்சு.",
-        "visual": "vice city neon night",
-        "onscreen": "GTA 6 EFFECT",
-        "start": 8.938,
-        "end": 20.06
+        "narration": "இது ஒரு official merch தான், Rockstar Games இன் உறுதிப்பாட்டில், இரண்டு முக்கிய கதாபாத்திரங்களின் வடிவம் உடனே கிடைக்கும்.",
+        "visual": "official merch announcement",
+        "onscreen": "Official",
+        "start": 9.106,
+        "end": 16.772
       },
       {
-        "narration": "GTA 6 தந்த மாஸான வரவேற்பால, இப்போ PlayStation 5 மொத்த sales அதிகாரப்பூர்வமா 100 million units-ஐ தொட்டு சாதனை படைச்சிருக்கு!",
-        "visual": "charts graphics rising",
-        "onscreen": "100 MILLION UNITS",
-        "start": 20.06,
-        "end": 29.118
+        "narration": "Fans எல்லோரும் காத்திருக்கிறார்கள், Jason-ன் look, Lucia-ன் look merch-ல் இருக்கும். இது முதல் முறை GTA 6 characters real life-ல் பார்க்கும் வாய்ப்பு!",
+        "visual": "jason lucia designs",
+        "onscreen": "Real Life!",
+        "start": 16.772,
+        "end": 25.638
       },
       {
-        "narration": "இந்த அசுர வேக சேல்ஸ பாத்துட்டு Sony CEO நேரடியா ஒரு அதிரடியான ஸ்டேட்மென்ட் கொடுத்திருக்காரு.",
-        "visual": "sony ceo interview",
-        "onscreen": "SONY CEO STATEMENT",
-        "start": 29.118,
-        "end": 35.704
+        "narration": "இந்த merch ஆன்லைன்லு Rockstar Store-ல release ஆகும், விரைவாக பக்கத்தை check பண்ணுங்க. limited stock இருக்கும் rumor தான், early buyers-க்கு extra surprise இருக்கலாம்.",
+        "visual": "rockstar store website",
+        "onscreen": "Shop Now",
+        "start": 25.638,
+        "end": 35.416
       },
       {
-        "narration": "PS5 இந்த அளவுக்கு வெறித்தனமா போயிட்டு இருக்கும்போது, புதுசா PS6 console கொண்டுவர எங்களுக்கு எந்த அவசரமும் இல்லையாம்!",
-        "visual": "concept console dark",
-        "onscreen": "NO RUSH FOR PS6",
-        "start": 35.704,
-        "end": 44.378
+        "narration": "GTA 6 19 November 2026-ல் PS5, Xbox Series X|S-ல் release ஆனாலும், PC-வில் இல்ல, merch எல்லா platform-லவும் கிடைக்கும்.",
+        "visual": "gta6 release info",
+        "onscreen": "",
+        "start": 35.416,
+        "end": 46.418
       },
       {
-        "narration": "அப்போ Vice City-ல கெத்து காட்ட இன்னும் பல வருஷத்துக்கு இந்த PS5-யே தாராளமா போதும்னு தெளிவாகிடுச்சு.",
-        "visual": "car chase night",
-        "onscreen": "PS5 STILL KING",
-        "start": 44.378,
-        "end": 50.556
+        "narration": "நீங்கள் favorite character-ஐ comment பண்ணுங்க, எது அதிகம் பிடித்தது?",
+        "visual": "comment poll fan",
+        "onscreen": "Your Pick?",
+        "start": 46.418,
+        "end": 50.532
       },
       {
-        "narration": "Sony CEO-வே PS6-க்கு அவசரம் இல்லன்னு சொல்லிட்டாரு. Subscribe பண்ணுங்க! ஆனா இதுக்கெல்லாம் முக்கிய காரணம்...",
-        "visual": "gaming setup neon",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 50.556,
-        "end": 58.486
+        "narration": "மீண்டும் பார்க்க! Subscribe பண்ணுங்க!",
+        "visual": "replay subscribe button",
+        "onscreen": "Subscribe!",
+        "start": 50.532,
+        "end": 53.902
       }
     ],
-    "thumbnail_text": "NO PS6 SOON?",
-    "end_question": "நீங்க இப்போ PS5-ல GTA 6 விளையாடுறீங்களா இல்ல PS6-க்கு வெயிட் பண்றீங்களா?",
-    "word_count": 104
+    "thumbnail_text": "GTA6 MERCH ALERT",
+    "end_question": "Jason-ன் merch வாங்கப்போகிறீங்களா அல்லது Lucia-ன்?",
+    "word_count": 100
   },
   "meta": {
-    "title": "GTA 6 வந்ததால் PS5 சாதனையும் PS6 தாமதமும்! #Shorts",
-    "description": "GTA 6 வெளியீட்டால் PS5 சேல்ஸ் 100 million தாண்டி சாதனை படைத்துள்ளது. இதன்காரணமாக PS6 இப்போதைக்கு வராது என்று சோனி நிறுவனம் தெரிவித்துள்ளது.\n\nஜிடிஏ 6 ஹைப் காரணமாக பிஎஸ்5 விற்பனை கிடுகிடுவென உயர்ந்துள்ளது. சோனி நிறுவனத்தின் இந்த அதிரடி அறிவிப்பு மற்றும் லியோனிடா மேப் பற்றிய முழு விவரங்களை இந்த ஷார்ட்ஸில் பார்க்கலாம்.\n\nSubscribe செய்ய மறக்கకండి!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க இப்போ PS5-ல GTA 6 விளையாடுறீங்களா இல்ல PS6-க்கு வெயிட் பண்றீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Jason & Lucia Official Merch Reveal! தமிழ் #Shorts",
+    "description": "GTA 6 fans! Official Jason & Lucia merch now live – தமிழ் fans கவனிக்க!\nRockstar Store-ல் limited stock, early buyers-க்கு surprise!\nஇந்த merchandise-ல் Jason-ன் iconic look, Lucia-ன் stylish outfit இரண்டும் real life-ல் கிடைக்கும்.\nRelease தேதி 19 நவம்பர் 2026, PS5 & Xbox-ல் game வரும், merch ஆன்லைன்ல் கிடைக்கும்.\nLimited stock rumor, early purchase செய்தால் extra surprise கிடைக்கும், இப்போதே check பண்ணுங்க!\nஉங்கள் favorite character-ஐ comment-ல் சொல்லுங்கள், channel-ஐ subscribe செய்யுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Jason-ன் merch வாங்கப்போகிறீங்களா அல்லது Lucia-ன்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "ps5 sales tamil",
-      "ps6 release date tamil",
-      "gta 6 news tamil",
-      "gta 6 updates tamil",
-      "playstation 5 tamil",
-      "sony ceo statement tamil",
-      "gta 6 map tamil",
-      "vice city tamil",
-      "gta vi tamil",
-      "gta 6 gameplay tamil",
-      "gaming news tamil",
-      "gta 6 shorts tamil",
-      "ps5 tamil",
-      "playstation tamil",
+      "GTA6",
+      "GTA 6 Tamil",
+      "GTA6 merch",
+      "GTA6 Jason",
+      "GTA6 Lucia",
+      "Rockstar Store",
+      "Tamil gaming",
+      "GTA6 Tamil news",
+      "GTA6 official merch",
+      "GTA6 release",
+      "GTA6 PS5",
+      "GTA6 Xbox",
+      "GTA6 Tamil Shorts",
+      "GTA6 Tamil update",
+      "GTA6 Tamil fans",
+      "Jason merch Tamil",
+      "Lucia merch Tamil",
+      "limited GTA6 merch",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }

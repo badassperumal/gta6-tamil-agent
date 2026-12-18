@@ -1031,6 +1031,18 @@
       "duration": 58.5,
       "published_at": "2026-12-18T11:37:07.066984+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261218-174249-short",
+      "video_id": null,
+      "title": "GTA 6 Jason & Lucia Official Merch Reveal! தமிழ் #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Rockstar confirms new GTA 6 merch featuring Jason and Lucia",
+      "hook": "Spoiler Warning! GTA 6 fans-களுக்கு Rockstar செம treat கொடுக்க போறாங்க! Jason & Lucia official merch வரப்போகுது!",
+      "duration": 53.9,
+      "published_at": "2026-12-18T17:47:43.697408+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1197,7 +1209,9 @@
     "7c0672b0b688",
     "df52206cf267",
     "054ead50f4c0",
-    "e9a6db7de7c0"
+    "e9a6db7de7c0",
+    "dbecf4df2b5e",
+    "e9ac799d0688"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1223,6 +1237,7 @@
     "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-18": 1
   }
 }
