@@ -248,3 +248,5 @@
 {"ts": "2026-12-18T11:37:07.068525+00:00", "run": "20261218-113327-short", "event": "done", "video_id": null, "title": "GTA 6 வந்ததால் PS5 சாதனையும் PS6 தாமதமும்! #Shorts"}
 {"ts": "2026-12-18T17:42:49.064099+00:00", "run": "20261218-174249-short", "event": "start", "format": "short", "breaking": true}
 {"ts": "2026-12-18T17:47:43.698710+00:00", "run": "20261218-174249-short", "event": "done", "video_id": null, "title": "GTA 6 Jason & Lucia Official Merch Reveal! தமிழ் #Shorts"}
+{"ts": "2026-12-18T17:49:24.627822+00:00", "run": "20261218-174924-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-12-18T17:56:47.825280+00:00", "run": "20261218-174924-long", "event": "rejected", "feedback": "Too short: 695 words, need at least 900."}
