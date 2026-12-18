@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:51:26.792402+00:00",
+  "updated": "2026-12-18T06:08:19.810660+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,26 +9,22 @@
     "reaction": 1
   },
   "notes": [
-    "Shorts format heavily drives discoverability via glitches, Easter eggs, and shock-value titles.",
-    "Tamil localized storytelling ('latha', 'puli kalaviya') in titles yields high CTR.",
-    "Myth-busting and interactive experiments outperform straight gameplay for short-form retention.",
-    "Live streams and long playthrough parts dominate long-form content for story progression."
+    "High CTR on Tamil YouTube driven by clickbait physics, weird glitches, and myth-busting content.",
+    "Shorts dominating visibility; titles using bold questions like '100 Beer அடிச்சா Survive பண்ண முடியுமா?' perform exceptionally well.",
+    "AI comedy and localized memes (e.g., Sheru Bhai, cow dung) driving strong engagement.",
+    "Comparison videos (GTA 5 vs GTA 6 physics) yielding high retention."
   ],
   "title_patterns": [
-    "GTA 6 [Myth/Glitch Name] + Tamil Hook + #shorts",
-    "GTA 6 [Funny/Weird Incident] + Tamil Slang + Emojis",
-    "GTA 6 Story Gameplay + [Chapter/Mission Name] + Tamil"
+    "GTA 6-ல [Weird Action] பண்ணா Survive ஆக முடியுமா? 💀",
+    "GTA 6 [Glitch/Feature Name] Tamil",
+    "WHO is the richest GTA hero ?🥵🔥",
+    "GTA 5 vs GTA 6: [Physics/Action] 🗑️🦶💥"
   ],
   "competitors": [
     {
-      "title": "GTA 6: Don’t Aim at This immortal NPC – Instant One-Punch Death #gta6 #shorts #trending #tamil #ps5",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "l8wg-YP4bgs"
-    },
-    {
-      "title": "GTA 6 EV Scooter Glitch Launches You Into the Sky #gta6 #shorts #trending #tamil #gaming #gta #ps5",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "KgD8tO9flg0"
+      "title": "13 years of Unforgettable Era..❤️‍🩹 | Gta 6 edit | #shorts #gta5 #gta #gta6",
+      "channel": "Ryzo Edit",
+      "id": "XlnDoeQqL3E"
     },
     {
       "title": "GTA 6 Random Event: Help Alan Find His Missing Wife #gta6 #shorts #trending #tamil #gaming #gta #ps5",
@@ -36,9 +32,24 @@
       "id": "ojnhI0GGCIE"
     },
     {
+      "title": "GTA 6 EV Scooter Glitch Launches You Into the Sky #gta6 #shorts #trending #tamil #gaming #gta #ps5",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "KgD8tO9flg0"
+    },
+    {
       "title": "Gta 6 ❌ Payback 3 ✅ #gta6gameplay #payback3 #payback3gameplay #payback3download #jSpotkundrathur",
       "channel": "Javid Tamil",
       "id": "Qbo4-fRaMHQ"
+    },
+    {
+      "title": "GTA 6 UFO Abduction Secret Encounter! PART 1 👽😱 #gta6 #gtavi #tamilgaming #shorts #ps5",
+      "channel": "AR6 GAMING TAMIL",
+      "id": "t3vV9nfkBKM"
+    },
+    {
+      "title": "GTA 6 Funny Detail: The Polite Armed Robber #gta6 #shorts #trending #tamil #gta #ps5 #xbox #gaming",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "Sfm-WGhh5uA"
     },
     {
       "title": "🔴GTA VI [2K 60FPS] ENDING Tamil LIVE!!",
@@ -46,9 +57,14 @@
       "id": "IWu2CpU5Xmg"
     },
     {
-      "title": "GTA 6 crazy features tamil - 2   gta 6 facts tamil  #gta6 #gta6shorts",
-      "channel": "original npc gaming",
-      "id": "9OEonagLXcY"
+      "title": "WHO is the richest GTA hero ?🥵🔥#tamilgaming #gta #gta6 #gta6tamil #gta5tamil #tamil #shorts",
+      "channel": "original npc tamil",
+      "id": "s-r4ncfRhbo"
+    },
+    {
+      "title": "GTA 6-ல 100 Beer அடிச்சா Survive பண்ண முடியுமா? 🍺 💀| GTA 6 Myth Tamil",
+      "channel": "Srimverse",
+      "id": "DUEoSk7IoH8"
     },
     {
       "title": "I robbed stores with cow dung in GTA 6! Grand theft auto 6 Tamil gameplay| Mr IG",
@@ -56,9 +72,9 @@
       "id": "Rz5TRMcQSiQ"
     },
     {
-      "title": "🔴GTA VI [2K 60FPS] #16 VCIA Heist Preparation Tamil LIVE!!",
-      "channel": "Games Media Tamil",
-      "id": "PAaJdbQIznk"
+      "title": "Tourist Bus-ah Boat-aa Maatha Pona... 😱🚌 GTA 6 Tamil",
+      "channel": "Krish Plays Tamil",
+      "id": "a6LgIey0WbM"
     },
     {
       "title": "💥😱GTA 6 ல நம்மல சரியான Prank பண்ணிட்டாங்க 💥😱 #gtavi #gta6 #gta5 #gta6funny #tamil  #viral #shorts",
@@ -66,9 +82,14 @@
       "id": "WEFfhimjls0"
     },
     {
-      "title": "😱 I Found Stranger Things Location | GTA 6 Secrets | #gta6 #tamil #ps5pro #live",
-      "channel": "Namma Story Gaming",
-      "id": "tCngA82NC9Q"
+      "title": "Sheru Bhai Trapped Inside GTA 6 😂🔥 | GTA 6 Tamil AI Comedy #shorts",
+      "channel": "sherubhai",
+      "id": "AxMA3J_89Dg"
+    },
+    {
+      "title": "GTA 5 vs GTA 6: Kicking a Trash Can Physics! 🗑️🦶💥 #shorts",
+      "channel": "Zoro Playz Tamil",
+      "id": "MNbHOMdaVzo"
     },
     {
       "title": "LUCIA TURNS INTO A BODYBUILDER! 💪 | GTA 6 Tamil Gameplay – Part 26",
@@ -76,19 +97,14 @@
       "id": "inGc4JIJpC4"
     },
     {
-      "title": "Gta6 la puli kalaviya konjuthu😂😲#tamil #gta #gta6",
-      "channel": "suren gamer tamil",
-      "id": "THTF6JKektE"
+      "title": "I Busted MYTHS in GTA 6 (PART 2)",
+      "channel": "Black FOX Tamil Gaming",
+      "id": "Zt1woNrKqO4"
     },
     {
       "title": "GTA 6-ல தண்ணில குதிச்சா Survive ஆக முடியுமா? 💀🌊 | GTA 6 Myth Tamil",
       "channel": "Srimverse",
       "id": "WQh84wG8DmU"
-    },
-    {
-      "title": "I Busted MYTHS in GTA 6 (PART 2)",
-      "channel": "Black FOX Tamil Gaming",
-      "id": "Zt1woNrKqO4"
     },
     {
       "title": "A DANGEROUS RESCUE MISSION 😱 | GTA 6 Tamil Gameplay – Part 27",
@@ -101,24 +117,9 @@
       "id": "vNcVIbmVCRw"
     },
     {
-      "title": "Lucia Join Nate Gang 👍 | GTA 6 Story Gameplay in Tamil  Chapter 4  Part 4 | Earth Gamer",
-      "channel": "Gaming With Earth",
-      "id": "v1Wx5x4pjWI"
-    },
-    {
-      "title": "I Found a SECRET Military Tank Inside an Abandoned Bunker in GTA 6! 😱",
-      "channel": "Aboywithheadset",
-      "id": "Ob6CSzMETc0"
-    },
-    {
-      "title": "Airport Mission 🔥 | GTA 6 Story Gameplay in Tamil | Chapter 4 | Ending | Earth Gamer",
-      "channel": "Gaming With Earth",
-      "id": "csk-bcoS4k8"
-    },
-    {
-      "title": "😱💥GTA 6 ல  Airoplane கிட்ட Truck வச்சி சண்டைக்கு போறோம்💥😱#gtavi #gta6 #gta5 #rdr2 #gta6funny #shorts",
-      "channel": "Chocolate Gamer",
-      "id": "HOLCeRTcrR8"
+      "title": "DO OR DIE! CRAZIEST GTA 6 SUMO BATTLE EVER! 💀🔥",
+      "channel": "Rocky Plays",
+      "id": "S328LxnmBs8"
     }
   ]
 }
