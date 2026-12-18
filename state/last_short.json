@@ -1,107 +1,110 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Rockstar confirms new GTA 6 merch featuring Jason and Lucia",
-    "story_key": "dbecf4df2b5e",
-    "angle": "Rockstar confirms new official GTA 6 merch for fans, bringing Jason and Lucia to real life",
-    "working_title": "GTA 6 Official Merch வந்தாச்சு! Jason & Lucia மச்சான்ஸ் கலக்கல்! 👕 #Shorts",
-    "hook_line": "GTA 6 fans-களுக்கு Rockstar செம treat கொடுக்க போறாங்க! Jason & Lucia official merch வரப்போகுது!",
+    "topic": "GTA 6 breaks all-time US video game launch record",
+    "story_key": "3a9f7d1bf5d7",
+    "angle": "Revealing how GTA 6 officially became the biggest video game launch in US history, completely dominating the November 2026 sales chart and shattering all previous records.",
+    "working_title": "US வரலாற்றையே புரட்டிப்போட்ட GTA 6! All-Time Record! 😱 #Shorts",
+    "hook_line": "அமெரிக்க கேமிங் வரலாற்றிலேயே இதுவரைக்கும் எந்த கேமும் பண்ணாத மாஸ் சாதனையை GTA 6 இப்போ செஞ்சிருக்கு!",
     "footage_tags": [
-      "gta 6 merch",
-      "jason and lucia",
-      "rockstar games store",
-      "vice city"
+      "GTA 6 gameplay",
+      "Vice City freeroam",
+      "sales record chart",
+      "PS5 console gaming",
+      "Lucia Jason action"
     ],
     "facts": [
-      "Rockstar Games has confirmed new GTA 6 merchandise featuring characters like Jason and Lucia."
+      "GTA 6 officially set the record for the biggest video game launch in US history, beating all-time records.",
+      "GTA 6 topped the official November 2026 video game sales chart.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSDlESW1RQnNUVUtmZkVuRGxUYS1ITWRZeDdlVzc1OWJ3bEd0dUYyWjJNb2dCU1luSnluWVh2QkZZcGZJa2k5Z3N3X0F4TnFOUnAtU1ZuUUJMVHUyd2l3a3BqNW5hclAzSndQeXR2YkJRNjNVdHRVWDNUUjZOd0hMUUdxRGlMR0pmdjlXOEtCSEV1dGdSb2V6LTZucC1GM2c?oc=5"
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3Q2bE5RV1VROU1MN1BiUjdNOUVNbGI2NzdLTDhHb05pMEN0THZIWUo0SDJHY3BHR0ZmdU5CZXB4elAxSGZlZXhtQkdHcjUzMzBFUXFYY0M2VjRfS2lzcjdudGsyMXV0TzVrLW1sRmU0dmRfZlNoSDJoNVhhM0k3cVVHUDM1WC1SdkxPQkluQWdvMVF2c1J6Y3NR?oc=5",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWlrQnRqbTF2RXY3UjZfUmhFWVQ5VFBmMDE2emlkRHljNmxIQTVQMkprTDRuYmtrX2JEZTBEc1IxUVNsLTFjRGxodDhPNTlta2VJT3VWSzVJd3M5czFqMTA0VkY2Q3M3QUFrWHd2eTdoTUhzTkNLb3BJRHF4VWIwekFKbkJ4aGI5RWlXQWZ4REtlSm81WjV4N0dIclpIMnNEUmhqYzZlblp6SkhTTkVaTjNVWjBQQVdNOTFwSzRRZw?oc=5"
     ],
-    "why": "Capitalizes on the latest breaking news about Rockstar merchandise without breaking pre-launch or post-launch rules, perfectly formatted for a viral Tamil YouTube Short.",
+    "why": "High trending score story confirming GTA 6 officially broke the US all-time launch record, delivering hype-filled news that hooks Tamil gamers without repeating recent titles.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "Spoiler Warning! GTA 6 fans-களுக்கு Rockstar செம treat கொடுக்க போறாங்க! Jason & Lucia official merch வரப்போகுது!",
-        "visual": "rockstar logo merch tease",
-        "onscreen": "New Merch!",
+        "narration": "அமெரிக்க கேமிங் வரலாற்றிலேயே இதுவரைக்கும் எந்த கேமும் பண்ணாத ஒரு அசுர சாதனையை இப்போ நம்ம GTA 6 செஞ்சிருக்கு நண்பா!",
+        "visual": "vice city neon night",
+        "onscreen": "HISTORIC RECORD!",
         "start": 0.0,
-        "end": 9.106
+        "end": 8.386
       },
       {
-        "narration": "இது ஒரு official merch தான், Rockstar Games இன் உறுதிப்பாட்டில், இரண்டு முக்கிய கதாபாத்திரங்களின் வடிவம் உடனே கிடைக்கும்.",
-        "visual": "official merch announcement",
-        "onscreen": "Official",
-        "start": 9.106,
-        "end": 16.772
+        "narration": "போன மாசம் நவம்பர் 19 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S consoles-ல இந்த கேம் ரிலீஸ் ஆச்சு.",
+        "visual": "jason lucia artwork",
+        "onscreen": "PS5 XBOX LAUNCH",
+        "start": 8.386,
+        "end": 16.196
       },
       {
-        "narration": "Fans எல்லோரும் காத்திருக்கிறார்கள், Jason-ன் look, Lucia-ன் look merch-ல் இருக்கும். இது முதல் முறை GTA 6 characters real life-ல் பார்க்கும் வாய்ப்பு!",
-        "visual": "jason lucia designs",
-        "onscreen": "Real Life!",
-        "start": 16.772,
-        "end": 25.638
+        "narration": "இப்போ வந்திருக்கிற நவம்பர் 2026-க்கான official video game sales chart-ல, GTA 6 முதல் இடத்தை பிடிச்சு பட்டைய கிளப்பிருக்கு!",
+        "visual": "sales chart graphics",
+        "onscreen": "TOP SALES CHART",
+        "start": 16.196,
+        "end": 25.182
       },
       {
-        "narration": "இந்த merch ஆன்லைன்லு Rockstar Store-ல release ஆகும், விரைவாக பக்கத்தை check பண்ணுங்க. limited stock இருக்கும் rumor தான், early buyers-க்கு extra surprise இருக்கலாம்.",
-        "visual": "rockstar store website",
-        "onscreen": "Shop Now",
-        "start": 25.638,
-        "end": 35.416
+        "narration": "இது சும்மா சாதனை இல்ல, அமெரிக்க வரலாற்றிலேயே all-time biggest video game launch-ன்ற இமாலய ரெக்கார்டை இப்போ சுக்குநூறா உடைச்சிருக்கு.",
+        "visual": "vice city police chase",
+        "onscreen": "BIGGEST LAUNCH RECORD",
+        "start": 25.182,
+        "end": 33.832
       },
       {
-        "narration": "GTA 6 19 November 2026-ல் PS5, Xbox Series X|S-ல் release ஆனாலும், PC-வில் இல்ல, merch எல்லா platform-லவும் கிடைக்கும்.",
-        "visual": "gta6 release info",
-        "onscreen": "",
-        "start": 35.416,
-        "end": 46.418
+        "narration": "முன்னாடி இருந்த எல்லா old records-ஐயும் மொத்தமா அடிச்சு காலி பண்ணி, US sales chart-ஐயே தலைகீழா புரட்டி போட்டுருக்கு!",
+        "visual": "gta 6 gameplay action",
+        "onscreen": "RECORD BREAKER",
+        "start": 33.832,
+        "end": 41.066
       },
       {
-        "narration": "நீங்கள் favorite character-ஐ comment பண்ணுங்க, எது அதிகம் பிடித்தது?",
-        "visual": "comment poll fan",
-        "onscreen": "Your Pick?",
-        "start": 46.418,
-        "end": 50.532
+        "narration": "Rockstar Games நினைச்ச மாதிரியே, Leonida மற்றும் Vice City உலகம் கேமர்ஸை மொத்தமா கட்டிப் போட்டுருக்கு நண்பா!",
+        "visual": "leonida map overview",
+        "onscreen": "ROCKSTAR SUPREMACY",
+        "start": 41.066,
+        "end": 48.3
       },
       {
-        "narration": "மீண்டும் பார்க்க! Subscribe பண்ணுங்க!",
-        "visual": "replay subscribe button",
-        "onscreen": "Subscribe!",
-        "start": 50.532,
-        "end": 53.902
+        "narration": "இந்த அசுர சாதனையை வேற எந்த கேமாவது தொட முடியுமா? Subscribe பண்ணுங்க!",
+        "visual": "vice city sunset skyline",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 48.3,
+        "end": 54.382
       }
     ],
-    "thumbnail_text": "GTA6 MERCH ALERT",
-    "end_question": "Jason-ன் merch வாங்கப்போகிறீங்களா அல்லது Lucia-ன்?",
-    "word_count": 100
+    "thumbnail_text": "ALL-TIME RECORD BROKEN!",
+    "end_question": "GTA 6 படைச்ச இந்த பிரம்மாண்ட சாதனையை வேற எந்த கேமாவது முறியடிக்க முடியுமா?",
+    "word_count": 103
   },
   "meta": {
-    "title": "GTA 6 Jason & Lucia Official Merch Reveal! தமிழ் #Shorts",
-    "description": "GTA 6 fans! Official Jason & Lucia merch now live – தமிழ் fans கவனிக்க!\nRockstar Store-ல் limited stock, early buyers-க்கு surprise!\nஇந்த merchandise-ல் Jason-ன் iconic look, Lucia-ன் stylish outfit இரண்டும் real life-ல் கிடைக்கும்.\nRelease தேதி 19 நவம்பர் 2026, PS5 & Xbox-ல் game வரும், merch ஆன்லைன்ல் கிடைக்கும்.\nLimited stock rumor, early purchase செய்தால் extra surprise கிடைக்கும், இப்போதே check பண்ணுங்க!\nஉங்கள் favorite character-ஐ comment-ல் சொல்லுங்கள், channel-ஐ subscribe செய்யுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Jason-ன் merch வாங்கப்போகிறீங்களா அல்லது Lucia-ன்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 செய்த இமாலய சாதனை! US Sales Chart உடைந்தது #Shorts",
+    "description": "அமெரிக்க கேமிங் வரலாற்றிலேயே எந்த கேமும் செய்யாத சாதனையை GTA 6 செய்துள்ளது. நவம்பர் 19-ல் PS5 மற்றும் Xbox-ல் வெளியான இக்கேம், நவம்பர் 2026 சேல்ஸ் சார்ட்டில் முதல் இடம் பிடித்துள்ளது. அமெரிக்க வரலாற்றின் மிகப்பெரிய லான்ச் ரெக்கார்டை இது உடைத்து நொறுக்கியுள்ளது.\n\nRockstar Games-ன் வைஸ் சிட்டி மற்றும் லியோனிடா உலகம் கேமர்களை ஈர்த்துள்ளது. இந்த வரலாற்று சாதனை குறித்த முழு விவரங்களை இந்த ஷார்ட்ஸில் பார்க்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 படைச்ச இந்த பிரம்மாண்ட சாதனையை வேற எந்த கேமாவது முறியடிக்க முடியுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA6",
-      "GTA 6 Tamil",
-      "GTA6 merch",
-      "GTA6 Jason",
-      "GTA6 Lucia",
-      "Rockstar Store",
-      "Tamil gaming",
-      "GTA6 Tamil news",
-      "GTA6 official merch",
-      "GTA6 release",
-      "GTA6 PS5",
-      "GTA6 Xbox",
-      "GTA6 Tamil Shorts",
-      "GTA6 Tamil update",
-      "GTA6 Tamil fans",
-      "Jason merch Tamil",
-      "Lucia merch Tamil",
-      "limited GTA6 merch",
+      "gta 6 tamil",
+      "gta 6 sales record",
+      "gta 6 news tamil",
+      "gta 6 usa sales",
+      "gta vi tamil",
+      "rockstar games tamil",
+      "playstation 5 tamil",
+      "xbox series x tamil",
+      "vice city tamil",
+      "leonida gta 6",
+      "gta 6 update tamil",
+      "gta 6 facts tamil",
+      "gta 6 records",
+      "tamil gaming shorts",
+      "gta 6 gameplay tamil",
+      "gta 6 launch tamil",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
