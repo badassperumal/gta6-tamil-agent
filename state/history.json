@@ -1019,6 +1019,18 @@
       "duration": 50.8,
       "published_at": "2026-12-17T19:55:22.873162+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261218-113327-short",
+      "video_id": null,
+      "title": "GTA 6 வந்ததால் PS5 சாதனையும் PS6 தாமதமும்! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 boosts PS5 to 100M sales and delays PS6 urgency",
+      "hook": "GTA 6 வந்ததால PS5 சேல்ஸ் 100 million தொட்டு சாதனை படைச்சிருக்கு! ஆனா இதனால PS6 இப்போதைக்கு வராதா?",
+      "duration": 58.5,
+      "published_at": "2026-12-18T11:37:07.066984+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1183,7 +1195,9 @@
     "710e42cdb4df",
     "6d08b6d5122f",
     "7c0672b0b688",
-    "df52206cf267"
+    "df52206cf267",
+    "054ead50f4c0",
+    "e9a6db7de7c0"
   ],
   "breaking_days": {
     "2026-11-18": 1,

@@ -1,107 +1,106 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 Phone Map Glitch Fix",
-    "story_key": "7c0672b0b688",
-    "angle": "Quick guide on how to fix the common bug where players fall through the map when opening their in-game phone.",
-    "working_title": "GTA 6-ல Phone எடுத்தா Map-குள்ள விழுகுறீங்களா? Fix இதுதான்! #Shorts",
-    "hook_line": "GTA 6-ல Phone எடுக்கிறப்போ திடீர்னு Map-க்கு அடியில விழுகுறீங்களா? இத பண்ணுங்க உடனே சரியாகும்!",
+    "pillar": "news",
+    "topic": "GTA 6 boosts PS5 to 100M sales and delays PS6 urgency",
+    "story_key": "054ead50f4c0",
+    "angle": "Reporting how massive GTA 6 sales propelled PS5 to 100 million units, leading Sony's CEO to state there is no rush for PS6.",
+    "working_title": "GTA 6-னால PS6 இப்போதைக்கு வராதா? Sony CEO அதிரடி! #Shorts",
+    "hook_line": "GTA 6 வந்ததால PS5 சேல்ஸ் 100 மில்லியனை தொட்டுடுச்சு, அதனால PS6-க்கு அவசரமே இல்லையாம்!",
     "footage_tags": [
-      "gta 6 phone animation",
-      "falling through map glitch",
-      "vice city gameplay",
-      "rockstar update patch"
+      "ps5 console",
+      "gta 6 gameplay",
+      "sony playstation",
+      "ps5 controller"
     ],
     "facts": [
-      "Players in GTA 6 reported a glitch causing their character to fall through the map when using their phone.",
-      "An update fix addresses this issue in GTA 6."
+      "PS5 sales have hit 100 million thanks to GTA 6.",
+      "Sony CEO is in no rush to release the PS6 console."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFdWZkJBdi1Xa1plcUhRRHZ3Y0pVRGxiR2pRQnQ0cU16eExsdjZ6RHpUTHFSLTJRWEhCMTNKVWFfSFEybmd5UUJCTjNkNFJNVzBkemdvWHl3OW05R0JLaVRYYk9rVHdRSDNpLWhtYmNOQllfS3VUT0ZMQ2lBNHN5UmdETQ?oc=5"
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmlwNDRSNHZraUMtTE0yOWlwNWhPYkQ0Y0hSb2p5N3FGdS1MQTVZS0pqS1V2OGxfVGNKb1BXaF9BUUtBU2k2XzZCLUEzam5lVE5PbGFTcGVfZWZBUktkakFRV25rc2pvYkl1UFVpMjZiMXJMOEViU0d1M1JoYzBtVkxTSktGMEdsSnRZeGlXR3pxTUxHR0NDQjVKY1NWMmFPdkJFVmhMcllud1FYUV9jYlh1WnhHbVFzLTJOT1hoNS1mbEdKMHfSAcsBQVVfeXFMT3lldGFTMW9idG1pLWtXaGNOY0Rhb2NpTi1ZZlVEbldxcDRZajJHS2ZOTnY3MVhSU3JCYlMtS19oSGliQ0x6bUpsYzl5cmIxZUN3T0pubVN6VXQ4YXRzRUdWaFJlTDZEZzRnVUtPVUlzdmNqVk9TbDNrZTh2WEt0cjFuVkl5LWdFNElOQUZheVZUbjBSc1ByUl9EV0NCUzIwdzVOR2lqR0tiMWRxRHRYeDFaY0Jlbk1FRG5hQWxFZmxQWjFuUkFOaDkxQlk?oc=5"
     ],
-    "why": "Addresses an annoying post-launch gameplay glitch with a quick troubleshooting tip that grabs immediate attention in Shorts.",
+    "why": "High interest in next-gen console updates among Tamil gamers, offering a fresh news angle without repeating already covered online delay topics.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல phone எடுக்கிறப்போ திடீர்னு map-க்கு அடியில விழுந்து சாகுறீங்களா? நில்லுங்க bro, இத பண்ணுங்க உடனே சரியாகும்!",
-        "visual": "character falling map",
-        "onscreen": "PHONE GLITCH FIX!",
+        "narration": "GTA 6 வந்ததால PS5 சேல்ஸ் 100 million தொட்டு சாதனை படைச்சிருக்கு! ஆனா இதனால PS6 இப்போதைக்கு வராதா?",
+        "visual": "ps5 console glowing",
+        "onscreen": "PS5 100M SALES!",
         "start": 0.0,
-        "end": 9.49
+        "end": 8.938
       },
       {
-        "narration": "Leonida map-ல ஜாலியா சுத்திட்டு இருக்கும்போது, இப்போ நிறைய gamers இந்த crazy glitch-அ face பண்ணிட்டு இருக்காங்க.",
-        "visual": "vice city drive",
-        "onscreen": "BUG ALERT",
-        "start": 9.49,
-        "end": 16.34
+        "narration": "ஆமா நண்பா, போன மாசம் Rockstar Games Leonida மேப்ல Jason Lucia கதைய ரிலீஸ் பண்ணதும், உலகம் முழுக்க PS5 console சும்மா தாறுமாறா வித்து தீர்ந்துடுச்சு.",
+        "visual": "vice city neon night",
+        "onscreen": "GTA 6 EFFECT",
+        "start": 8.938,
+        "end": 20.06
       },
       {
-        "narration": "Jason இல்லனா Lucia வச்சு phone-அ open பண்ண அடுத்த செகண்டே, ground disappear ஆகி மொத்தமா map-குள்ள விழுந்துடுறாங்க!",
-        "visual": "character phone gameplay",
-        "onscreen": "FALLING BUG",
-        "start": 16.34,
-        "end": 24.15
+        "narration": "GTA 6 தந்த மாஸான வரவேற்பால, இப்போ PlayStation 5 மொத்த sales அதிகாரப்பூர்வமா 100 million units-ஐ தொட்டு சாதனை படைச்சிருக்கு!",
+        "visual": "charts graphics rising",
+        "onscreen": "100 MILLION UNITS",
+        "start": 20.06,
+        "end": 29.118
       },
       {
-        "narration": "முக்கியமா முக்கியமான mission பண்ணிட்டு இருக்கும்போது இப்படி நடந்தா, யாருக்கு தான் கடுப்பாகாது சொல்லுங்க?",
-        "visual": "jason lucia mission",
-        "onscreen": "MISSION RUINED",
-        "start": 24.15,
-        "end": 30.688
+        "narration": "இந்த அசுர வேக சேல்ஸ பாத்துட்டு Sony CEO நேரடியா ஒரு அதிரடியான ஸ்டேட்மென்ட் கொடுத்திருக்காரு.",
+        "visual": "sony ceo interview",
+        "onscreen": "SONY CEO STATEMENT",
+        "start": 29.118,
+        "end": 35.704
       },
       {
-        "narration": "ஆனா Rockstar Games இப்போ இந்த map falling issue-க்கு ஒரு official update fix விட்டுருக்காங்க.",
-        "visual": "rockstar update screen",
-        "onscreen": "OFFICIAL UPDATE",
-        "start": 30.688,
-        "end": 36.29
+        "narration": "PS5 இந்த அளவுக்கு வெறித்தனமா போயிட்டு இருக்கும்போது, புதுசா PS6 console கொண்டுவர எங்களுக்கு எந்த அவசரமும் இல்லையாம்!",
+        "visual": "concept console dark",
+        "onscreen": "NO RUSH FOR PS6",
+        "start": 35.704,
+        "end": 44.378
       },
       {
-        "narration": "அதனால உங்க console-ல GTA 6-க்கு வந்திருக்க latest update-அ உடனே download பண்ணி install பண்ணிக்கோங்க!",
-        "visual": "console update downloading",
-        "onscreen": "UPDATE NOW",
-        "start": 36.29,
-        "end": 43.236
+        "narration": "அப்போ Vice City-ல கெத்து காட்ட இன்னும் பல வருஷத்துக்கு இந்த PS5-யே தாராளமா போதும்னு தெளிவாகிடுச்சு.",
+        "visual": "car chase night",
+        "onscreen": "PS5 STILL KING",
+        "start": 44.378,
+        "end": 50.556
       },
       {
-        "narration": "அப்டேட் போட்டதும் இந்த glitch கம்ப்ளீட்டா fix ஆயிடும், ஜாலியா விளையாடலாம். மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "vice city sunset",
-        "onscreen": "FIXED!",
-        "start": 43.236,
-        "end": 50.83
+        "narration": "Sony CEO-வே PS6-க்கு அவசரம் இல்லன்னு சொல்லிட்டாரு. Subscribe பண்ணுங்க! ஆனா இதுக்கெல்லாம் முக்கிய காரணம்...",
+        "visual": "gaming setup neon",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 50.556,
+        "end": 58.486
       }
     ],
-    "thumbnail_text": "MAP GLITCH FIX!",
-    "end_question": "இந்த phone glitch உங்களுக்கும் வந்துச்சா bro?",
-    "word_count": 93
+    "thumbnail_text": "NO PS6 SOON?",
+    "end_question": "நீங்க இப்போ PS5-ல GTA 6 விளையாடுறீங்களா இல்ல PS6-க்கு வெயிட் பண்றீங்களா?",
+    "word_count": 104
   },
   "meta": {
-    "title": "GTA 6 Map Glitch Fix in Tamil! இத பண்ணுங்க! #Shorts",
-    "description": "GTA 6 map falling glitch fix in Tamil! Facing under map issue while opening phone in GTA 6?\n\nLeonida map-ல phone open பண்ணும்போது ground disappear ஆகி map-க்கு அடியில விழுற glitch-க்கு Rockstar Games இப்போ official fix update விட்டுருக்காங்க. உங்க console-ல GTA 6 latest update-அ உடனே install பண்ணி இந்த problem-அ solve பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த phone glitch உங்களுக்கும் வந்துச்சா bro?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 வந்ததால் PS5 சாதனையும் PS6 தாமதமும்! #Shorts",
+    "description": "GTA 6 வெளியீட்டால் PS5 சேல்ஸ் 100 million தாண்டி சாதனை படைத்துள்ளது. இதன்காரணமாக PS6 இப்போதைக்கு வராது என்று சோனி நிறுவனம் தெரிவித்துள்ளது.\n\nஜிடிஏ 6 ஹைப் காரணமாக பிஎஸ்5 விற்பனை கிடுகிடுவென உயர்ந்துள்ளது. சோனி நிறுவனத்தின் இந்த அதிரடி அறிவிப்பு மற்றும் லியோனிடா மேப் பற்றிய முழு விவரங்களை இந்த ஷார்ட்ஸில் பார்க்கலாம்.\n\nSubscribe செய்ய மறக்கకండి!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க இப்போ PS5-ல GTA 6 விளையாடுறீங்களா இல்ல PS6-க்கு வெயிட் பண்றீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
+      "gta 6 tamil",
+      "ps5 sales tamil",
+      "ps6 release date tamil",
+      "gta 6 news tamil",
+      "gta 6 updates tamil",
+      "playstation 5 tamil",
+      "sony ceo statement tamil",
+      "gta 6 map tamil",
+      "vice city tamil",
+      "gta vi tamil",
+      "gta 6 gameplay tamil",
+      "gaming news tamil",
+      "gta 6 shorts tamil",
+      "ps5 tamil",
+      "playstation tamil",
       "GTA 6",
-      "GTA 6 Tamil",
-      "GTA 6 glitch fix Tamil",
-      "GTA 6 map glitch",
-      "GTA 6 phone glitch",
-      "GTA 6 updates Tamil",
-      "GTA 6 tips Tamil",
-      "GTA 6 gameplay Tamil",
-      "Rockstar Games Tamil",
-      "GTA VI Tamil",
-      "GTA 6 map falling fix",
-      "Tamil gaming shorts",
-      "Tamil gaming",
-      "GTA 6 Leonida",
-      "GTA 6 Lucia",
-      "GTA 6 Jason",
-      "GTA Tamil",
-      "GTA 6 new update",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
