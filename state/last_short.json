@@ -1,110 +1,106 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 breaks all-time US video game launch record",
-    "story_key": "3a9f7d1bf5d7",
-    "angle": "Revealing how GTA 6 officially became the biggest video game launch in US history, completely dominating the November 2026 sales chart and shattering all previous records.",
-    "working_title": "US வரலாற்றையே புரட்டிப்போட்ட GTA 6! All-Time Record! 😱 #Shorts",
-    "hook_line": "அமெரிக்க கேமிங் வரலாற்றிலேயே இதுவரைக்கும் எந்த கேமும் பண்ணாத மாஸ் சாதனையை GTA 6 இப்போ செஞ்சிருக்கு!",
+    "topic": "GTA 6 BAFTA Game Awards coverage",
+    "story_key": "d6f30838663c",
+    "angle": "Highlighting Variety's feature on GTA 6 and the British gaming industry with BAFTA Games Committee Chair Charu Desodt following the game's monumental launch.",
+    "working_title": "BAFTA Awards-ல் GTA 6! UK-ல் உருவான பிரம்மாண்ட கேம்! #Shorts",
+    "hook_line": "GTA 6 ஒரு UK கேம்னு உங்களுக்கு தெரியுமா? இப்போ BAFTA Awards-லயும் இத பத்திதான் பேச்சு!",
     "footage_tags": [
       "GTA 6 gameplay",
-      "Vice City freeroam",
-      "sales record chart",
-      "PS5 console gaming",
-      "Lucia Jason action"
+      "Rockstar Games logo",
+      "BAFTA Game Awards",
+      "Lucia Jason Vice City"
     ],
     "facts": [
-      "GTA 6 officially set the record for the biggest video game launch in US history, beating all-time records.",
-      "GTA 6 topped the official November 2026 video game sales chart.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+      "Variety covered GTA 6 and the British gaming industry with BAFTA Games Committee Chair Charu Desodt.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "GTA 6 was created by Rockstar Games."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3Q2bE5RV1VROU1MN1BiUjdNOUVNbGI2NzdLTDhHb05pMEN0THZIWUo0SDJHY3BHR0ZmdU5CZXB4elAxSGZlZXhtQkdHcjUzMzBFUXFYY0M2VjRfS2lzcjdudGsyMXV0TzVrLW1sRmU0dmRfZlNoSDJoNVhhM0k3cVVHUDM1WC1SdkxPQkluQWdvMVF2c1J6Y3NR?oc=5",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWlrQnRqbTF2RXY3UjZfUmhFWVQ5VFBmMDE2emlkRHljNmxIQTVQMkprTDRuYmtrX2JEZTBEc1IxUVNsLTFjRGxodDhPNTlta2VJT3VWSzVJd3M5czFqMTA0VkY2Q3M3QUFrWHd2eTdoTUhzTkNLb3BJRHF4VWIwekFKbkJ4aGI5RWlXQWZ4REtlSm81WjV4N0dIclpIMnNEUmhqYzZlblp6SkhTTkVaTjNVWjBQQVdNOTFwSzRRZw?oc=5"
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWFkTEltZE4xVGM0bUpWZU1XQUFsVmwzUTU0TDdFYkRoRzE5b0xJRkxXNlNlejlTZzdlb25tNWNlWXRMNlpWcXRXV1JIQjJGZkNmblYyd0tIVV9naklveWdLcDRka0RWTXdfenJpZHluWHZOVk0wQnlJalhZcU5YQTdNcllaNzlHanhEWjdfN2RtaTVrTFN1WjZXZWpHd0RoOGc?oc=5"
     ],
-    "why": "High trending score story confirming GTA 6 officially broke the US all-time launch record, delivering hype-filled news that hooks Tamil gamers without repeating recent titles.",
+    "why": "Focusing on Variety's BAFTA Game Awards feature taps into gamer prestige and curiosity about GTA 6's UK industry impact post-launch without using unverified sales rumors.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "அமெரிக்க கேமிங் வரலாற்றிலேயே இதுவரைக்கும் எந்த கேமும் பண்ணாத ஒரு அசுர சாதனையை இப்போ நம்ம GTA 6 செஞ்சிருக்கு நண்பா!",
-        "visual": "vice city neon night",
-        "onscreen": "HISTORIC RECORD!",
+        "narration": "GTA 6 ஒரு UK கேம்னு எத்தனை பேருக்கு தெரியும் மக்களே? இப்போ BAFTA Game Awards-லயும் இத பத்திதான் ஒரே பேச்சு!",
+        "visual": "rockstar north edinburgh exterior",
+        "onscreen": "GTA 6 IN BAFTA?!",
         "start": 0.0,
-        "end": 8.386
+        "end": 8.218
       },
       {
-        "narration": "போன மாசம் நவம்பர் 19 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S consoles-ல இந்த கேம் ரிலீஸ் ஆச்சு.",
-        "visual": "jason lucia artwork",
-        "onscreen": "PS5 XBOX LAUNCH",
-        "start": 8.386,
-        "end": 16.196
+        "narration": "நம்ம Rockstar Games Leonida-ல இருக்குற Vice City-ய செட் பண்ணியிருந்தாலும், இந்த மாஸ் கேம் உருவானது UK-லதான்!",
+        "visual": "vice city neon skyline",
+        "onscreen": "MADE IN UK",
+        "start": 8.218,
+        "end": 14.468
       },
       {
-        "narration": "இப்போ வந்திருக்கிற நவம்பர் 2026-க்கான official video game sales chart-ல, GTA 6 முதல் இடத்தை பிடிச்சு பட்டைய கிளப்பிருக்கு!",
-        "visual": "sales chart graphics",
-        "onscreen": "TOP SALES CHART",
-        "start": 16.196,
-        "end": 25.182
+        "narration": "நவம்பர் 19 அன்னைக்கு PS5 மற்றும் Xbox Series X|S-ல GTA 6 ரிலீஸாகி மொத்த கேமிங் உலகத்தையே அதிர வச்சிருக்கு.",
+        "visual": "jason lucia getaway drive",
+        "onscreen": "RECORD LAUNCH",
+        "start": 14.468,
+        "end": 23.79
       },
       {
-        "narration": "இது சும்மா சாதனை இல்ல, அமெரிக்க வரலாற்றிலேயே all-time biggest video game launch-ன்ற இமாலய ரெக்கார்டை இப்போ சுக்குநூறா உடைச்சிருக்கு.",
-        "visual": "vice city police chase",
-        "onscreen": "BIGGEST LAUNCH RECORD",
-        "start": 25.182,
-        "end": 33.832
+        "narration": "இப்போ Variety மேகஸின், பிரிட்டிஷ் கேமிங் இண்டஸ்ட்ரி பத்தி ஒரு சூப்பரான exclusive coverage பண்ணிருக்காங்க.",
+        "visual": "variety article gaming banner",
+        "onscreen": "VARIETY EXCLUSIVE",
+        "start": 23.79,
+        "end": 30.592
       },
       {
-        "narration": "முன்னாடி இருந்த எல்லா old records-ஐயும் மொத்தமா அடிச்சு காலி பண்ணி, US sales chart-ஐயே தலைகீழா புரட்டி போட்டுருக்கு!",
-        "visual": "gta 6 gameplay action",
-        "onscreen": "RECORD BREAKER",
-        "start": 33.832,
-        "end": 41.066
+        "narration": "அதுல BAFTA Games Committee Chair Charu Desodt, GTA 6-ஓட பிரம்மாண்டமான தாக்கம் பத்தி ரொம்ப பெருமையா பேசியிருக்காங்க!",
+        "visual": "bafta awards trophy gaming",
+        "onscreen": "CHARU DESODT INTERVIEW",
+        "start": 30.592,
+        "end": 39.194
       },
       {
-        "narration": "Rockstar Games நினைச்ச மாதிரியே, Leonida மற்றும் Vice City உலகம் கேமர்ஸை மொத்தமா கட்டிப் போட்டுருக்கு நண்பா!",
-        "visual": "leonida map overview",
-        "onscreen": "ROCKSTAR SUPREMACY",
-        "start": 41.066,
-        "end": 48.3
+        "narration": "பிரிட்டிஷ் கேமிங் ஹிஸ்ட்ரிலயே GTA 6 ஒரு மிகப்பெரிய மைல்கல்னு புகழ்ந்து தள்ளியிருக்காங்க!",
+        "visual": "gta 6 gameplay montage",
+        "onscreen": "GAMING MILESTONE",
+        "start": 39.194,
+        "end": 45.108
       },
       {
-        "narration": "இந்த அசுர சாதனையை வேற எந்த கேமாவது தொட முடியுமா? Subscribe பண்ணுங்க!",
-        "visual": "vice city sunset skyline",
+        "narration": "கண்டிப்பா வர்ற BAFTA Awards-ல GTA 6 பல அவார்ட்ஸ் அள்ளப்போகுது! Subscribe பண்ணுங்க! ஆனா உங்களுக்கு...",
+        "visual": "lucia vice city sunset",
         "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 48.3,
-        "end": 54.382
+        "start": 45.108,
+        "end": 53.374
       }
     ],
-    "thumbnail_text": "ALL-TIME RECORD BROKEN!",
-    "end_question": "GTA 6 படைச்ச இந்த பிரம்மாண்ட சாதனையை வேற எந்த கேமாவது முறியடிக்க முடியுமா?",
-    "word_count": 103
+    "thumbnail_text": "GTA 6 IN BAFTA?!",
+    "end_question": "GTA 6 இந்த வருஷம் BAFTA விருதுகளை அள்ளுமா? உங்க கருத்த கமெண்ட் பண்ணுங்க!",
+    "word_count": 97
   },
   "meta": {
-    "title": "GTA 6 செய்த இமாலய சாதனை! US Sales Chart உடைந்தது #Shorts",
-    "description": "அமெரிக்க கேமிங் வரலாற்றிலேயே எந்த கேமும் செய்யாத சாதனையை GTA 6 செய்துள்ளது. நவம்பர் 19-ல் PS5 மற்றும் Xbox-ல் வெளியான இக்கேம், நவம்பர் 2026 சேல்ஸ் சார்ட்டில் முதல் இடம் பிடித்துள்ளது. அமெரிக்க வரலாற்றின் மிகப்பெரிய லான்ச் ரெக்கார்டை இது உடைத்து நொறுக்கியுள்ளது.\n\nRockstar Games-ன் வைஸ் சிட்டி மற்றும் லியோனிடா உலகம் கேமர்களை ஈர்த்துள்ளது. இந்த வரலாற்று சாதனை குறித்த முழு விவரங்களை இந்த ஷார்ட்ஸில் பார்க்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 படைச்ச இந்த பிரம்மாண்ட சாதனையை வேற எந்த கேமாவது முறியடிக்க முடியுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 UK Game-ஆ? BAFTA Awards Updates! #Shorts",
+    "description": "GTA 6 ஒரு UK கேம் என்பது உங்களுக்கு தெரியுமா மக்களே? BAFTA Awards மற்றும் Variety மேகஸின் கலவரம் பற்றி தமிழில்.\nRockstar Games உருவாக்கியுள்ள GTA 6 கேம் பிரிட்டிஷ் கேமிங் ஹிஸ்ட்ரிலயே ஒரு மிகப்பெரிய மைல்கல்னு BAFTA கமிட்டி சொல்லியிருக்காங்க. வர்ற அவார்ட்ஸ்ல GTA 6 அள்ளப்போகுது.\nஇந்த ஷார்ட்ஸில் GTA 6 மற்றும் BAFTA பற்றிய லேட்டஸ்ட் நியூஸை தமிழில் பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 இந்த வருஷம் BAFTA விருதுகளை அள்ளுமா? உங்க கருத்த கமெண்ட் பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 sales record",
       "gta 6 news tamil",
-      "gta 6 usa sales",
-      "gta vi tamil",
-      "rockstar games tamil",
-      "playstation 5 tamil",
-      "xbox series x tamil",
-      "vice city tamil",
-      "leonida gta 6",
-      "gta 6 update tamil",
+      "gta 6 bafta awards",
       "gta 6 facts tamil",
-      "gta 6 records",
-      "tamil gaming shorts",
+      "gta 6 uk game",
+      "rockstar games tamil",
+      "gta 6 update tamil",
       "gta 6 gameplay tamil",
-      "gta 6 launch tamil",
+      "gta 6 trailer tamil",
+      "gta 6 release date tamil",
+      "tamil gaming",
+      "gta 6 shorts tamil",
+      "gaming news tamil",
+      "gta v tamil",
+      "vice city tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }

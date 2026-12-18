@@ -1055,6 +1055,18 @@
       "duration": 54.4,
       "published_at": "2026-12-18T20:02:51.526278+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261218-215657-short",
+      "video_id": null,
+      "title": "GTA 6 UK Game-ஆ? BAFTA Awards Updates! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 BAFTA Game Awards coverage",
+      "hook": "GTA 6 ஒரு UK கேம்னு எத்தனை பேருக்கு தெரியும் மக்களே? இப்போ BAFTA Game Awards-லயும் இத பத்திதான் ஒரே பேச்சு!",
+      "duration": 53.4,
+      "published_at": "2026-12-18T22:03:13.155644+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1225,7 +1237,9 @@
     "dbecf4df2b5e",
     "e9ac799d0688",
     "3a9f7d1bf5d7",
-    "6bd2cf099f51"
+    "6bd2cf099f51",
+    "d6f30838663c",
+    "aec7617ad52f"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1252,6 +1266,6 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-17": 1,
-    "2026-12-18": 1
+    "2026-12-18": 2
   }
 }
