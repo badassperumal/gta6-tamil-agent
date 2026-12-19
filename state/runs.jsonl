@@ -254,3 +254,5 @@
 {"ts": "2026-12-18T20:02:51.527413+00:00", "run": "20261218-195414-short", "event": "done", "video_id": null, "title": "GTA 6 செய்த இமாலய சாதனை! US Sales Chart உடைந்தது #Shorts"}
 {"ts": "2026-12-18T21:56:57.771630+00:00", "run": "20261218-215657-short", "event": "start", "format": "short", "breaking": true}
 {"ts": "2026-12-18T22:03:13.160776+00:00", "run": "20261218-215657-short", "event": "done", "video_id": null, "title": "GTA 6 UK Game-ஆ? BAFTA Awards Updates! #Shorts"}
+{"ts": "2026-12-19T10:57:37.825369+00:00", "run": "20261219-105737-short", "event": "start", "format": "short", "breaking": false}
+{"ts": "2026-12-19T10:58:25.099041+00:00", "run": "20261219-105737-short", "event": "rejected", "feedback": "Too short: 64 words, need at least 95."}
