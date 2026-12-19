@@ -1,106 +1,106 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 BAFTA Game Awards coverage",
-    "story_key": "d6f30838663c",
-    "angle": "Highlighting Variety's feature on GTA 6 and the British gaming industry with BAFTA Games Committee Chair Charu Desodt following the game's monumental launch.",
-    "working_title": "BAFTA Awards-ல் GTA 6! UK-ல் உருவான பிரம்மாண்ட கேம்! #Shorts",
-    "hook_line": "GTA 6 ஒரு UK கேம்னு உங்களுக்கு தெரியுமா? இப்போ BAFTA Awards-லயும் இத பத்திதான் பேச்சு!",
+    "topic": "Michael actor prefers Jason and Lucia story",
+    "story_key": "8180392ec96f",
+    "angle": "GTA 5 Michael actor's reaction to Jason and Lucia's story in GTA 6",
+    "working_title": "GTA 5 Michael-கே இந்த ஸ்டோரி தான் பிடிக்குமா? 😱 #Shorts",
+    "hook_line": "GTA 5-ல மைக்கேலா நடிச்சவர் GTA 6 ஸ்டோரி பத்தி என்ன சொல்லி இருக்காரு தெரியுமா?",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Rockstar Games logo",
-      "BAFTA Game Awards",
-      "Lucia Jason Vice City"
+      "GTA 6 Jason and Lucia",
+      "GTA 5 Michael",
+      "Vice City Leonida",
+      "Rockstar Games"
     ],
     "facts": [
-      "Variety covered GTA 6 and the British gaming industry with BAFTA Games Committee Chair Charu Desodt.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "GTA 6 was created by Rockstar Games."
+      "GTA 5’s Michael actor prefers GTA 6's Jason & Lucia's story",
+      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWFkTEltZE4xVGM0bUpWZU1XQUFsVmwzUTU0TDdFYkRoRzE5b0xJRkxXNlNlejlTZzdlb25tNWNlWXRMNlpWcXRXV1JIQjJGZkNmblYyd0tIVV9naklveWdLcDRka0RWTXdfenJpZHluWHZOVk0wQnlJalhZcU5YQTdNcllaNzlHanhEWjdfN2RtaTVrTFN1WjZXZWpHd0RoOGc?oc=5"
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OeVh5WXVwaVRwZW0yWjhock5ITFFFTzlpY2NnOU1qa2ZPcDUwUGlsc2hrVTdZZkVKNEt5X0txNlJpejN3YnlNZXdXTU1PQXdMWXNDajR2Zmt2emVVR2s5cDdONVZXNGZnTHNGTm9EWjNuTlVQUGVReVVLc2U?oc=5"
     ],
-    "why": "Focusing on Variety's BAFTA Game Awards feature taps into gamer prestige and curiosity about GTA 6's UK industry impact post-launch without using unverified sales rumors.",
+    "why": "Leverages trending news about a major GTA 5 cast member's opinion on GTA 6's main characters Jason and Lucia, perfect for a high-retention Tamil YouTube Short.",
     "format": "short",
     "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 ஒரு UK கேம்னு எத்தனை பேருக்கு தெரியும் மக்களே? இப்போ BAFTA Game Awards-லயும் இத பத்திதான் ஒரே பேச்சு!",
-        "visual": "rockstar north edinburgh exterior",
-        "onscreen": "GTA 6 IN BAFTA?!",
+        "narration": "GTA 5-ல மைக்கேலா நடிச்ச Ned Luke, GTA 6 ஸ்டோரி பத்தி செம இன்ட்ரஸ்டிங்கான விஷயம் ஒன்னு சொல்லி இருக்காரு! மச்சான் கன்ஃபார்ம் இது வேற லெவல்ல இருக்க போகுது.",
+        "visual": "ned luke interview gaming",
+        "onscreen": "Michael Actor Reaction!",
         "start": 0.0,
-        "end": 8.218
+        "end": 12.274
       },
       {
-        "narration": "நம்ம Rockstar Games Leonida-ல இருக்குற Vice City-ய செட் பண்ணியிருந்தாலும், இந்த மாஸ் கேம் உருவானது UK-லதான்!",
-        "visual": "vice city neon skyline",
-        "onscreen": "MADE IN UK",
-        "start": 8.218,
-        "end": 14.468
+        "narration": "Rockstar Games போடுற இந்த அவுட்ஸ்டாண்டிங் ப்ராஜெக்ட்ல, Jason மற்றும் Lucia கேரக்டர்ஸ் தான் மெயின். இந்த டூயல் protagonists ஸ்டோரி லைன தான் அவர் ரொம்ப பிடிச்சிருக்குன்னு சொல்லி இருக்காரு.",
+        "visual": "jason and lucia trailer",
+        "onscreen": "Jason & Lucia",
+        "start": 12.274,
+        "end": 23.9
       },
       {
-        "narration": "நவம்பர் 19 அன்னைக்கு PS5 மற்றும் Xbox Series X|S-ல GTA 6 ரிலீஸாகி மொத்த கேமிங் உலகத்தையே அதிர வச்சிருக்கு.",
-        "visual": "jason lucia getaway drive",
-        "onscreen": "RECORD LAUNCH",
-        "start": 14.468,
-        "end": 23.79
+        "narration": "இந்த ஃபுல் கேமும் Leonida ஸ்டேட்ல நடக்குது. அதுல நம்ம ஆல் டைம் பேவரிட் Vice City-யும் கன்ஃபார்ம் இருக்கு. இந்த லொகேஷன் டீட்டெயில்ஸ் எல்லாமே வேற லெவல் வைப்.",
+        "visual": "vice city neon lights",
+        "onscreen": "Welcome to Leonida",
+        "start": 23.9,
+        "end": 34.95
       },
       {
-        "narration": "இப்போ Variety மேகஸின், பிரிட்டிஷ் கேமிங் இண்டஸ்ட்ரி பத்தி ஒரு சூப்பரான exclusive coverage பண்ணிருக்காங்க.",
-        "visual": "variety article gaming banner",
-        "onscreen": "VARIETY EXCLUSIVE",
-        "start": 23.79,
-        "end": 30.592
+        "narration": "ஆனா ஒரு சின்ன வருத்தம் என்னன்னா, இந்த கேம் வருத்தப்படக்கூடிய விஷயம் என்னன்னா PS5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான் வருது.",
+        "visual": "ps5 and xbox console",
+        "onscreen": "Console Launch Only",
+        "start": 34.95,
+        "end": 44.2
       },
       {
-        "narration": "அதுல BAFTA Games Committee Chair Charu Desodt, GTA 6-ஓட பிரம்மாண்டமான தாக்கம் பத்தி ரொம்ப பெருமையா பேசியிருக்காங்க!",
-        "visual": "bafta awards trophy gaming",
-        "onscreen": "CHARU DESODT INTERVIEW",
-        "start": 30.592,
-        "end": 39.194
+        "narration": "பிசி பிளேயர்ஸ்க்கு லான்ச் டைம்ல PC வெர்ஷன் கிடையாதுன்னு Rockstar அபிஷியலா சொல்லிட்டாங்க. சோ பிசி கேமர்ஸ் இன்னும் கொஞ்சம் வெயிட் பண்ணனும்.",
+        "visual": "pc gaming sad",
+        "onscreen": "No PC at Launch",
+        "start": 44.2,
+        "end": 53.258
       },
       {
-        "narration": "பிரிட்டிஷ் கேமிங் ஹிஸ்ட்ரிலயே GTA 6 ஒரு மிகப்பெரிய மைல்கல்னு புகழ்ந்து தள்ளியிருக்காங்க!",
-        "visual": "gta 6 gameplay montage",
-        "onscreen": "GAMING MILESTONE",
-        "start": 39.194,
-        "end": 45.108
+        "narration": "இப்படி இவ்வளவு ஹைப்போட வர்ற இந்த கேம் ரிலீஸ் டேட் நவம்பர் 19, 2026 கன்ஃபார்ம் ஆயிடுச்சு. ரிலீஸ்க்கு அப்புறம் மிஷன்ஸ் எல்லாம் எப்படி இருக்க போகுதுன்னு வெயிட் பண்ணி பார்ப்போம்.",
+        "visual": "gta 6 release date hype",
+        "onscreen": "Nov 19, 2026",
+        "start": 53.258,
+        "end": 66.468
       },
       {
-        "narration": "கண்டிப்பா வர்ற BAFTA Awards-ல GTA 6 பல அவார்ட்ஸ் அள்ளப்போகுது! Subscribe பண்ணுங்க! ஆனா உங்களுக்கு...",
-        "visual": "lucia vice city sunset",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 45.108,
-        "end": 53.374
+        "narration": "மைக்கேல் சொன்ன மாதிரி உனக்கு Jason-ஆ இல்ல Lucia-வா எந்த கேரக்டரை ரொம்ப புடிச்சிருக்கு? மறக்காம கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க!",
+        "visual": "jason lucia together",
+        "onscreen": "Subscribe Now",
+        "start": 66.468,
+        "end": 76.126
       }
     ],
-    "thumbnail_text": "GTA 6 IN BAFTA?!",
-    "end_question": "GTA 6 இந்த வருஷம் BAFTA விருதுகளை அள்ளுமா? உங்க கருத்த கமெண்ட் பண்ணுங்க!",
-    "word_count": 97
+    "thumbnail_text": "MICHAEL LOVES GTA 6",
+    "end_question": "உங்களுக்கு Jason-ஆ இல்ல Lucia-வா யாரை ரொம்ப புடிச்சிருக்கு?",
+    "word_count": 143
   },
   "meta": {
-    "title": "GTA 6 UK Game-ஆ? BAFTA Awards Updates! #Shorts",
-    "description": "GTA 6 ஒரு UK கேம் என்பது உங்களுக்கு தெரியுமா மக்களே? BAFTA Awards மற்றும் Variety மேகஸின் கலவரம் பற்றி தமிழில்.\nRockstar Games உருவாக்கியுள்ள GTA 6 கேம் பிரிட்டிஷ் கேமிங் ஹிஸ்ட்ரிலயே ஒரு மிகப்பெரிய மைல்கல்னு BAFTA கமிட்டி சொல்லியிருக்காங்க. வர்ற அவார்ட்ஸ்ல GTA 6 அள்ளப்போகுது.\nஇந்த ஷார்ட்ஸில் GTA 6 மற்றும் BAFTA பற்றிய லேட்டஸ்ட் நியூஸை தமிழில் பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 இந்த வருஷம் BAFTA விருதுகளை அள்ளுமா? உங்க கருத்த கமெண்ட் பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Story Secrets Tamil | மைக்கேல் சொன்ன சீக்ரெட் #Shorts",
+    "description": "GTA 5 மைக்கேல் நடிகர் Ned Luke GTA 6 ஸ்டோரி பத்தி செம இன்ட்ரஸ்டிங்கான விஷயம் சொல்லி இருக்காரு! Jason மற்றும் Lucia ஜோடி, Leonida ஸ்டேட், Vice City லொகேஷன் பத்தி இந்த வீடியோல பார்க்கலாம். பிசி பிளேயர்ஸுக்கு லான்ச் டைம்ல கேம் கிடையாதுன்னும் ரிலீஸ் டேட் நவம்பர் 19, 2026 கன்ஃபார்ம் ஆகியிருக்குனு இந்த ஷார்ட்ஸ்ல தெரிஞ்சுக்கோங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு Jason-ஆ இல்ல Lucia-வா யாரை ரொம்ப புடிச்சிருக்கு?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 news tamil",
-      "gta 6 bafta awards",
-      "gta 6 facts tamil",
-      "gta 6 uk game",
-      "rockstar games tamil",
-      "gta 6 update tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 trailer tamil",
+      "gta 6 story tamil",
+      "gta 6 ned luke",
       "gta 6 release date tamil",
-      "tamil gaming",
-      "gta 6 shorts tamil",
-      "gaming news tamil",
-      "gta v tamil",
-      "vice city tamil",
+      "gta 6 vice city",
+      "gta 6 jason lucia",
+      "gta 6 pc version",
+      "gta 6 leaks tamil",
+      "gta 6 news tamil",
+      "gta 6 updates tamil",
+      "gta 6 tamil gaming",
+      "rockstar games tamil",
+      "gta 5 michael",
+      "gta 6 ps5 xbox",
+      "gta 6 gameplay tamil",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

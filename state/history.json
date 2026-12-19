@@ -1067,6 +1067,18 @@
       "duration": 53.4,
       "published_at": "2026-12-18T22:03:13.155644+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261219-115940-short",
+      "video_id": null,
+      "title": "GTA 6 Story Secrets Tamil | மைக்கேல் சொன்ன சீக்ரெட் #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Michael actor prefers Jason and Lucia story",
+      "hook": "GTA 5-ல மைக்கேலா நடிச்ச Ned Luke, GTA 6 ஸ்டோரி பத்தி செம இன்ட்ரஸ்டிங்கான விஷயம் ஒன்னு சொல்லி இருக்காரு! மச்சான் கன்ஃபார்",
+      "duration": 76.1,
+      "published_at": "2026-12-19T12:02:58.033631+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1239,7 +1251,9 @@
     "3a9f7d1bf5d7",
     "6bd2cf099f51",
     "d6f30838663c",
-    "aec7617ad52f"
+    "aec7617ad52f",
+    "8180392ec96f",
+    "a743e29eaec5"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1266,6 +1280,7 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-17": 1,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   }
 }
