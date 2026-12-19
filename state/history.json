@@ -1091,6 +1091,18 @@
       "duration": 54.6,
       "published_at": "2026-12-19T17:07:46.020543+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261219-191146-short",
+      "video_id": null,
+      "title": "GTA 6 Story முடியலையா? Rockstar Plan என்ன? #Shorts",
+      "format": "short",
+      "pillar": "story",
+      "topic": "GTA 6 single player DLC expansions discussion",
+      "hook": "Spoiler alert! Jason and Lucia வோட GTA 6 கதை இதோட முடியலையா? Rockstar வேற என்ன plan பண்ணிருக்காங்கன்னு பாருங்க!",
+      "duration": 43.1,
+      "published_at": "2026-12-19T19:13:04.153017+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1267,7 +1279,9 @@
     "8180392ec96f",
     "a743e29eaec5",
     "1d4f39b9e806",
-    "fafb44e61dbc"
+    "fafb44e61dbc",
+    "5d1fea8d12c2",
+    "5e9765762372"
   ],
   "breaking_days": {
     "2026-11-18": 1,

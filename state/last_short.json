@@ -1,104 +1,96 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "Take-Two legal action against GTA 6 PC port developers",
-    "story_key": "1d4f39b9e806",
-    "angle": "Take-Two sends a cease-and-desist legal notice to developers attempting an unofficial GTA 6 PC port, reminding fans that no official PC version exists yet.",
-    "working_title": "GTA 6 PC Port-க்கு ஆப்பு! 🛑 Take-Two அதிரடி Action! #Shorts",
-    "hook_line": "GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two அதிரடியா Cease-and-Desist நோட்டீஸ் அனுப்பியிருக்காங்க!",
+    "pillar": "story",
+    "topic": "GTA 6 single player DLC expansions discussion",
+    "story_key": "5d1fea8d12c2",
+    "angle": "Discussing reports on whether Rockstar could add single-player story expansions for Jason and Lucia in Leonida",
+    "working_title": "GTA 6-ல Single-Player DLC வருமா? 😱 Story பத்தி Rockstar சொல்லியிருக்கு! #Shorts",
+    "hook_line": "Jason and Lucia கதை இதோட முடியலையா? Rockstar வேற என்ன plan பண்ணிருக்காங்கன்னு பாருங்க!",
     "footage_tags": [
-      "GTA 6 PC warning",
-      "Rockstar Games logo",
-      "Take Two legal notice",
-      "GTA 6 console gameplay"
+      "jason and lucia cutscene",
+      "vice city street",
+      "leonida map",
+      "rockstar games logo"
     ],
     "facts": [
-      "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands.",
-      "GTA 6 by Rockstar Games released on 19 November 2026 for PlayStation 5 and Xbox Series X|S.",
-      "There is no PC version at launch."
+      "GTA 6 is set in the state of Leonida, featuring Vice City and protagonists Jason and Lucia.",
+      "Reports and discussions have emerged regarding whether Rockstar Games could add single-player expansions to GTA 6."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjNZMFFLRVJmTjN3NmhkMlNzNEpuSmViRHRZbG11RnY3NGJGbVJ1LWlpS2Z6YmhyRHc4RFZWdEc3MmVTMmZhSFBzWHBITWp4YzdIWDFFTFV5NEVoUFVBTHRQcDlJZmNlVnAxY2RNVWdaZUhkOENud1RyUnV1VEhEaGQ5MVVraHhUc3dfVExhYjdvZ0VHSEE2WjFfSEZuMmZ4UVJfbzFJTjI2T19SZk1TSGRSX01ORE5rN25OaVN0SnFMQQ?oc=5"
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wyWXRMY0JGZnR3X25ScDdhZHI0VWdRWC1DbTN4RlFIRjAxQlJLMkhib2gxUjAxWXJWRmU0R2c4b2F1NEE2RTl3TFRzRXNRYzk4N2p5TVhzVFVsMXhLanFyMFo3ZURpamJidGt4V2V3SHkxTEoyNFVod21Ma01oRmttcw?oc=5"
     ],
-    "why": "High breaking news interest among Tamil PC gamers asking about PC availability, warning against unofficial ports while delivering verified legal news.",
+    "why": "Builds on the story pillar by exploring future single-player content possibilities for Jason and Lucia using recent media coverage while avoiding unconfirmed release dates.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two இப்போ அதிரடியா Cease-and-Desist நோட்டீஸ் அனுப்பிட்டாங்க!",
-        "visual": "legal document glowing",
-        "onscreen": "LEGAL NOTICE!",
+        "narration": "Spoiler alert! Jason and Lucia வோட GTA 6 கதை இதோட முடியலையா? Rockstar வேற என்ன plan பண்ணிருக்காங்கன்னு பாருங்க!",
+        "visual": "Jason Lucia romance Vice City",
+        "onscreen": "Story DLC coming?",
         "start": 0.0,
-        "end": 7.042
+        "end": 10.042
       },
       {
-        "narration": "ஆமா bro, unofficial-ஆ GTA 6 PC port ரெடி பண்ண முயற்சி பண்ண developers மேல Take-Two இப்போ செம legal action எடுத்திருக்காங்க.",
-        "visual": "pc coding monitor",
-        "onscreen": "UNOFFICIAL PC PORT",
-        "start": 7.042,
-        "end": 15.596
+        "narration": "Leonida map-ல Vice City-யை சுத்தி பார்க்கும்போது, இந்த single-player expansions பத்தி இப்போ செம talks போயிட்டு இருக்கு.",
+        "visual": "Leonida map overview",
+        "onscreen": "Leonida map",
+        "start": 10.042,
+        "end": 17.06
       },
       {
-        "narration": "அவங்களோட legal demand-ஐ escalate பண்ணி, அந்த unofficial project-ஐ உடனே மொத்தமா நிறுத்த சொல்லி strict order போட்டாச்சு!",
-        "visual": "stop sign warning",
-        "onscreen": "CEASE & DESIST",
-        "start": 15.596,
-        "end": 22.878
+        "narration": "Rockstar Gamesல இருந்து இன்னும் official confirmation வரலனாலும், இது ஒரு solid theory-ஆ இருக்கு.",
+        "visual": "Rockstar logo cinematic",
+        "onscreen": "Theory only",
+        "start": 17.06,
+        "end": 22.902
       },
       {
-        "narration": "Rockstar Games-ஓட GTA 6 போன மாசம் November 19, 2026 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S consoles-க்கு மட்டும் தான் release ஆச்சு.",
-        "visual": "ps5 xbox gameplay",
-        "onscreen": "CONSOLE ONLY",
-        "start": 22.878,
-        "end": 34.168
+        "narration": "GTA 5 மாதிரி இல்லாம, GTA 6-ல Jason மற்றும் Lucia character-களுக்கு future-ல extra story missions வரலாம்னு reports சொல்லுது.",
+        "visual": "Jason and Lucia gameplay",
+        "onscreen": "Extra missions",
+        "start": 22.902,
+        "end": 31.792
       },
       {
-        "narration": "Launch டைம்ல official PC version இல்லவே இல்ல-ன்னு அவங்க முன்னாடியே ரொம்ப தெளிவா சொல்லிட்டாங்க.",
-        "visual": "rockstar games logo",
-        "onscreen": "NO PC VERSION",
-        "start": 34.168,
-        "end": 40.49
+        "narration": "Vice City-க்கு அப்புறம் இருக்கிற other cities கூட future update-ல வர வாய்ப்பு இருக்குனு gamers நம்புறாங்க.",
+        "visual": "Vice City neon lights",
+        "onscreen": "Future updates",
+        "start": 31.792,
+        "end": 37.778
       },
       {
-        "narration": "அதனால எந்த unofficial ports-ஐயும் யாரும் நம்பி ஏமாறாதீங்க, எப்பவுமே safe-ஆ இருங்க gamers!",
-        "visual": "vice city neon",
-        "onscreen": "STAY SAFE",
-        "start": 40.49,
-        "end": 46.884
-      },
-      {
-        "narration": "Subscribe பண்ணுங்க நண்பா! இதனாலதான் GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two அதிரடியா...",
-        "visual": "jason lucia action",
-        "onscreen": "TAKE-TWO ACTION",
-        "start": 46.884,
-        "end": 54.55
+        "narration": "உங்களுக்கு என்ன தோணுது? Subscribe பண்ணுங்க, கமெண்ட்ல சொல்லுங்க!",
+        "visual": "GTA 6 characters looking at city",
+        "onscreen": "Subscribe",
+        "start": 37.778,
+        "end": 43.068
       }
     ],
-    "thumbnail_text": "PC PORT BLOCKED!",
-    "end_question": "நீங்க GTA 6 official PC version-க்காக wait பண்றீங்களா bro?",
-    "word_count": 104
+    "thumbnail_text": "DLC COMING?",
+    "end_question": "GTA 6-ல story DLC வரணுமா?",
+    "word_count": 82
   },
   "meta": {
-    "title": "GTA 6 PC Port அதிரடியா Block செய்த Take-Two! #Shorts",
-    "description": "GTA 6 unofficial PC port உருவாக்கப்பட்டதை Take-Two அதிரடியா தடுத்துள்ளது.\nவெளியான நோட்டீஸ் மற்றும் முழு விவரம் தமிழ்ல.\nRockstar Games-ஓட GTA 6 கடந்த நவம்பர் 19, 2026-ல் PS5 மற்றும் Xbox Series X|S-க்கு மட்டுமே வெளிவந்த நிலையில், unofficial PC ports-ஐ நம்பி ஏமாற வேண்டாம் என எச்சரிக்கப்படுகிறார்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6 official PC version-க்காக wait பண்றீங்களா bro?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Story முடியலையா? Rockstar Plan என்ன? #Shorts",
+    "description": "GTA 6 கதை முடிஞ்சதும் என்ன நடக்கும்னு தெரியுமா? Jason மற்றும் Lucia-வோட future story missions பத்தி இந்த வீடியோல பாக்கலாம்.\n\nRockstar Gamesல இருந்து இன்னும் official confirmation வரலனாலும், GTA 6-ல single-player expansions வர வாய்ப்பு இருக்குனு reports சொல்லுது. Vice City-க்கு அப்புறம் other cities வருமான்னு gamers பேசிக்கிறாங்க. முழு விவரங்களை உடனே பாருங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல story DLC வரணுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 pc port tamil",
-      "gta 6 news tamil",
-      "gta 6 update tamil",
-      "take two cease and desist",
-      "rockstar games tamil",
+      "gta 6 story tamil",
+      "gta 6 dlc tamil",
+      "gta 6 jason lucia",
+      "gta 6 vice city",
       "gta 6 leaks tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 release date pc",
+      "gta 6 updates tamil",
+      "rockstar games tamil",
+      "gta 6 news tamil",
       "tamil gaming",
-      "gta 6 shorts tamil",
-      "gta 6 facts tamil",
-      "gta v tamil",
-      "gaming news tamil",
-      "gta 6 pc version",
+      "gta 6 gameplay tamil",
+      "gta vi tamil",
+      "gta 6 secrets tamil",
+      "gta 6 theories tamil",
+      "gta 6 short tamil",
       "GTA 6",
       "GTA VI"
     ]
