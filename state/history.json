@@ -1079,6 +1079,18 @@
       "duration": 76.1,
       "published_at": "2026-12-19T12:02:58.033631+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261219-170059-short",
+      "video_id": null,
+      "title": "GTA 6 PC Port அதிரடியா Block செய்த Take-Two! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Take-Two legal action against GTA 6 PC port developers",
+      "hook": "GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two இப்போ அதிரடியா Cease-and-Desist நோட்டீஸ் அனுப்பிட்டாங்க!",
+      "duration": 54.6,
+      "published_at": "2026-12-19T17:07:46.020543+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1253,7 +1265,9 @@
     "d6f30838663c",
     "aec7617ad52f",
     "8180392ec96f",
-    "a743e29eaec5"
+    "a743e29eaec5",
+    "1d4f39b9e806",
+    "fafb44e61dbc"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1281,6 +1295,6 @@
     "2026-12-15": 1,
     "2026-12-17": 1,
     "2026-12-18": 2,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }

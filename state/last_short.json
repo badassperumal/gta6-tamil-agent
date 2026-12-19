@@ -1,106 +1,106 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Michael actor prefers Jason and Lucia story",
-    "story_key": "8180392ec96f",
-    "angle": "GTA 5 Michael actor's reaction to Jason and Lucia's story in GTA 6",
-    "working_title": "GTA 5 Michael-கே இந்த ஸ்டோரி தான் பிடிக்குமா? 😱 #Shorts",
-    "hook_line": "GTA 5-ல மைக்கேலா நடிச்சவர் GTA 6 ஸ்டோரி பத்தி என்ன சொல்லி இருக்காரு தெரியுமா?",
+    "topic": "Take-Two legal action against GTA 6 PC port developers",
+    "story_key": "1d4f39b9e806",
+    "angle": "Take-Two sends a cease-and-desist legal notice to developers attempting an unofficial GTA 6 PC port, reminding fans that no official PC version exists yet.",
+    "working_title": "GTA 6 PC Port-க்கு ஆப்பு! 🛑 Take-Two அதிரடி Action! #Shorts",
+    "hook_line": "GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two அதிரடியா Cease-and-Desist நோட்டீஸ் அனுப்பியிருக்காங்க!",
     "footage_tags": [
-      "GTA 6 Jason and Lucia",
-      "GTA 5 Michael",
-      "Vice City Leonida",
-      "Rockstar Games"
+      "GTA 6 PC warning",
+      "Rockstar Games logo",
+      "Take Two legal notice",
+      "GTA 6 console gameplay"
     ],
     "facts": [
-      "GTA 5’s Michael actor prefers GTA 6's Jason & Lucia's story",
-      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia."
+      "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands.",
+      "GTA 6 by Rockstar Games released on 19 November 2026 for PlayStation 5 and Xbox Series X|S.",
+      "There is no PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OeVh5WXVwaVRwZW0yWjhock5ITFFFTzlpY2NnOU1qa2ZPcDUwUGlsc2hrVTdZZkVKNEt5X0txNlJpejN3YnlNZXdXTU1PQXdMWXNDajR2Zmt2emVVR2s5cDdONVZXNGZnTHNGTm9EWjNuTlVQUGVReVVLc2U?oc=5"
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjNZMFFLRVJmTjN3NmhkMlNzNEpuSmViRHRZbG11RnY3NGJGbVJ1LWlpS2Z6YmhyRHc4RFZWdEc3MmVTMmZhSFBzWHBITWp4YzdIWDFFTFV5NEVoUFVBTHRQcDlJZmNlVnAxY2RNVWdaZUhkOENud1RyUnV1VEhEaGQ5MVVraHhUc3dfVExhYjdvZ0VHSEE2WjFfSEZuMmZ4UVJfbzFJTjI2T19SZk1TSGRSX01ORE5rN25OaVN0SnFMQQ?oc=5"
     ],
-    "why": "Leverages trending news about a major GTA 5 cast member's opinion on GTA 6's main characters Jason and Lucia, perfect for a high-retention Tamil YouTube Short.",
+    "why": "High breaking news interest among Tamil PC gamers asking about PC availability, warning against unofficial ports while delivering verified legal news.",
     "format": "short",
     "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 5-ல மைக்கேலா நடிச்ச Ned Luke, GTA 6 ஸ்டோரி பத்தி செம இன்ட்ரஸ்டிங்கான விஷயம் ஒன்னு சொல்லி இருக்காரு! மச்சான் கன்ஃபார்ம் இது வேற லெவல்ல இருக்க போகுது.",
-        "visual": "ned luke interview gaming",
-        "onscreen": "Michael Actor Reaction!",
+        "narration": "GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two இப்போ அதிரடியா Cease-and-Desist நோட்டீஸ் அனுப்பிட்டாங்க!",
+        "visual": "legal document glowing",
+        "onscreen": "LEGAL NOTICE!",
         "start": 0.0,
-        "end": 12.274
+        "end": 7.042
       },
       {
-        "narration": "Rockstar Games போடுற இந்த அவுட்ஸ்டாண்டிங் ப்ராஜெக்ட்ல, Jason மற்றும் Lucia கேரக்டர்ஸ் தான் மெயின். இந்த டூயல் protagonists ஸ்டோரி லைன தான் அவர் ரொம்ப பிடிச்சிருக்குன்னு சொல்லி இருக்காரு.",
-        "visual": "jason and lucia trailer",
-        "onscreen": "Jason & Lucia",
-        "start": 12.274,
-        "end": 23.9
+        "narration": "ஆமா bro, unofficial-ஆ GTA 6 PC port ரெடி பண்ண முயற்சி பண்ண developers மேல Take-Two இப்போ செம legal action எடுத்திருக்காங்க.",
+        "visual": "pc coding monitor",
+        "onscreen": "UNOFFICIAL PC PORT",
+        "start": 7.042,
+        "end": 15.596
       },
       {
-        "narration": "இந்த ஃபுல் கேமும் Leonida ஸ்டேட்ல நடக்குது. அதுல நம்ம ஆல் டைம் பேவரிட் Vice City-யும் கன்ஃபார்ம் இருக்கு. இந்த லொகேஷன் டீட்டெயில்ஸ் எல்லாமே வேற லெவல் வைப்.",
-        "visual": "vice city neon lights",
-        "onscreen": "Welcome to Leonida",
-        "start": 23.9,
-        "end": 34.95
+        "narration": "அவங்களோட legal demand-ஐ escalate பண்ணி, அந்த unofficial project-ஐ உடனே மொத்தமா நிறுத்த சொல்லி strict order போட்டாச்சு!",
+        "visual": "stop sign warning",
+        "onscreen": "CEASE & DESIST",
+        "start": 15.596,
+        "end": 22.878
       },
       {
-        "narration": "ஆனா ஒரு சின்ன வருத்தம் என்னன்னா, இந்த கேம் வருத்தப்படக்கூடிய விஷயம் என்னன்னா PS5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான் வருது.",
-        "visual": "ps5 and xbox console",
-        "onscreen": "Console Launch Only",
-        "start": 34.95,
-        "end": 44.2
+        "narration": "Rockstar Games-ஓட GTA 6 போன மாசம் November 19, 2026 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S consoles-க்கு மட்டும் தான் release ஆச்சு.",
+        "visual": "ps5 xbox gameplay",
+        "onscreen": "CONSOLE ONLY",
+        "start": 22.878,
+        "end": 34.168
       },
       {
-        "narration": "பிசி பிளேயர்ஸ்க்கு லான்ச் டைம்ல PC வெர்ஷன் கிடையாதுன்னு Rockstar அபிஷியலா சொல்லிட்டாங்க. சோ பிசி கேமர்ஸ் இன்னும் கொஞ்சம் வெயிட் பண்ணனும்.",
-        "visual": "pc gaming sad",
-        "onscreen": "No PC at Launch",
-        "start": 44.2,
-        "end": 53.258
+        "narration": "Launch டைம்ல official PC version இல்லவே இல்ல-ன்னு அவங்க முன்னாடியே ரொம்ப தெளிவா சொல்லிட்டாங்க.",
+        "visual": "rockstar games logo",
+        "onscreen": "NO PC VERSION",
+        "start": 34.168,
+        "end": 40.49
       },
       {
-        "narration": "இப்படி இவ்வளவு ஹைப்போட வர்ற இந்த கேம் ரிலீஸ் டேட் நவம்பர் 19, 2026 கன்ஃபார்ம் ஆயிடுச்சு. ரிலீஸ்க்கு அப்புறம் மிஷன்ஸ் எல்லாம் எப்படி இருக்க போகுதுன்னு வெயிட் பண்ணி பார்ப்போம்.",
-        "visual": "gta 6 release date hype",
-        "onscreen": "Nov 19, 2026",
-        "start": 53.258,
-        "end": 66.468
+        "narration": "அதனால எந்த unofficial ports-ஐயும் யாரும் நம்பி ஏமாறாதீங்க, எப்பவுமே safe-ஆ இருங்க gamers!",
+        "visual": "vice city neon",
+        "onscreen": "STAY SAFE",
+        "start": 40.49,
+        "end": 46.884
       },
       {
-        "narration": "மைக்கேல் சொன்ன மாதிரி உனக்கு Jason-ஆ இல்ல Lucia-வா எந்த கேரக்டரை ரொம்ப புடிச்சிருக்கு? மறக்காம கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க!",
-        "visual": "jason lucia together",
-        "onscreen": "Subscribe Now",
-        "start": 66.468,
-        "end": 76.126
+        "narration": "Subscribe பண்ணுங்க நண்பா! இதனாலதான் GTA 6-ஐ PC-ல கொண்டு வர பார்த்த devs-க்கு Take-Two அதிரடியா...",
+        "visual": "jason lucia action",
+        "onscreen": "TAKE-TWO ACTION",
+        "start": 46.884,
+        "end": 54.55
       }
     ],
-    "thumbnail_text": "MICHAEL LOVES GTA 6",
-    "end_question": "உங்களுக்கு Jason-ஆ இல்ல Lucia-வா யாரை ரொம்ப புடிச்சிருக்கு?",
-    "word_count": 143
+    "thumbnail_text": "PC PORT BLOCKED!",
+    "end_question": "நீங்க GTA 6 official PC version-க்காக wait பண்றீங்களா bro?",
+    "word_count": 104
   },
   "meta": {
-    "title": "GTA 6 Story Secrets Tamil | மைக்கேல் சொன்ன சீக்ரெட் #Shorts",
-    "description": "GTA 5 மைக்கேல் நடிகர் Ned Luke GTA 6 ஸ்டோரி பத்தி செம இன்ட்ரஸ்டிங்கான விஷயம் சொல்லி இருக்காரு! Jason மற்றும் Lucia ஜோடி, Leonida ஸ்டேட், Vice City லொகேஷன் பத்தி இந்த வீடியோல பார்க்கலாம். பிசி பிளேயர்ஸுக்கு லான்ச் டைம்ல கேம் கிடையாதுன்னும் ரிலீஸ் டேட் நவம்பர் 19, 2026 கன்ஃபார்ம் ஆகியிருக்குனு இந்த ஷார்ட்ஸ்ல தெரிஞ்சுக்கோங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்களுக்கு Jason-ஆ இல்ல Lucia-வா யாரை ரொம்ப புடிச்சிருக்கு?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 PC Port அதிரடியா Block செய்த Take-Two! #Shorts",
+    "description": "GTA 6 unofficial PC port உருவாக்கப்பட்டதை Take-Two அதிரடியா தடுத்துள்ளது.\nவெளியான நோட்டீஸ் மற்றும் முழு விவரம் தமிழ்ல.\nRockstar Games-ஓட GTA 6 கடந்த நவம்பர் 19, 2026-ல் PS5 மற்றும் Xbox Series X|S-க்கு மட்டுமே வெளிவந்த நிலையில், unofficial PC ports-ஐ நம்பி ஏமாற வேண்டாம் என எச்சரிக்கப்படுகிறார்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6 official PC version-க்காக wait பண்றீங்களா bro?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 story tamil",
-      "gta 6 ned luke",
-      "gta 6 release date tamil",
-      "gta 6 vice city",
-      "gta 6 jason lucia",
-      "gta 6 pc version",
-      "gta 6 leaks tamil",
+      "gta 6 pc port tamil",
       "gta 6 news tamil",
-      "gta 6 updates tamil",
-      "gta 6 tamil gaming",
+      "gta 6 update tamil",
+      "take two cease and desist",
       "rockstar games tamil",
-      "gta 5 michael",
-      "gta 6 ps5 xbox",
+      "gta 6 leaks tamil",
       "gta 6 gameplay tamil",
+      "gta 6 release date pc",
+      "tamil gaming",
+      "gta 6 shorts tamil",
+      "gta 6 facts tamil",
+      "gta v tamil",
+      "gaming news tamil",
+      "gta 6 pc version",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }
