@@ -260,3 +260,5 @@
 {"ts": "2026-12-19T12:02:58.220318+00:00", "run": "20261219-115940-short", "event": "done", "video_id": null, "title": "GTA 6 Story Secrets Tamil | மைக்கேல் சொன்ன சீக்ரெட் #Shorts"}
 {"ts": "2026-12-19T17:00:59.634376+00:00", "run": "20261219-170059-short", "event": "start", "format": "short", "breaking": true}
 {"ts": "2026-12-19T17:07:46.021745+00:00", "run": "20261219-170059-short", "event": "done", "video_id": null, "title": "GTA 6 PC Port அதிரடியா Block செய்த Take-Two! #Shorts"}
+{"ts": "2026-12-19T17:15:17.173022+00:00", "run": "20261219-171517-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-12-19T17:17:26.144523+00:00", "run": "20261219-171517-long", "event": "rejected", "feedback": "Too short: 306 words, need at least 900."}
