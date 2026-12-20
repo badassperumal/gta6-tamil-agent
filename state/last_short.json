@@ -1,105 +1,107 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Gamer beats GTA 6 in under 24 hours setting world record",
-    "story_key": "6cfe8bd40457",
-    "angle": "Highlighting gamer Ben setting the official speedrun world record by completing GTA 6 story in under 24 hours",
-    "working_title": "GTA 6-ஐ 24 மணி நேரத்துக்குள் முடித்த Gamer! 😱 World Record #Shorts",
-    "hook_line": "GTA 6 முழு கதையையும் வெறும் 24 மணி நேரத்துக்குள்ள முடிச்சு உலக சாதனை படைச்சிருக்காரு ஒரு கேமர்!",
+    "topic": "GTA 5 actor claims GTA 6 story is much better",
+    "story_key": "29077f222d52",
+    "angle": "Reporting the GTA 5 actor's statement that GTA 6's storyline is much better, discussing what makes Jason and Lucia's narrative stand out.",
+    "working_title": "GTA 5 விட GTA 6 Story 'Much Better'? Actor சொன்ன வார்த்தை! 😱 #Shorts",
+    "hook_line": "GTA 5 விட GTA 6 Story ரொம்பவே சிறப்பா இருக்குன்னு யார் சொல்லியிருக்கா தெரியுமா?",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "speedrun timer",
-      "GTA 6 missions",
-      "Jason and Lucia gameplay",
-      "world record celebration"
+      "GTA 6 Lucia and Jason story cutscene",
+      "GTA 5 cutscenes",
+      "Leonida Vice City gameplay",
+      "actor statement reaction"
     ],
     "facts": [
-      "A gamer named Ben officially beat GTA 6 in under 24 hours, setting a speedrun world record.",
-      "GTA 6 was released on November 19, 2026 on PlayStation 5 and Xbox Series X|S."
+      "A GTA 5 actor stated that GTA 6's story is 'much better'.",
+      "GTA 6 is set in the state of Leonida, which includes Vice City, with main characters Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMipgJBVV95cUxPNVVqS1dVRnB6QU1IMEdmYzRhVTVqTXF2ekdMZUM4SVN3bVZEVlZoZEhlOGJBRHZMcjNKNVNQNUtadXFqd2lpeVp1NjlsQWtrRW5KcVdJalZCTnFOS0szYW0zTTA3b0lHeXByWEoyQm5sN1ZyR3BmX1VJREFkcFViU0VHN191MU5hVG5SbE0zLUQ3aUg1MVg5cF9vSVpncFhYdTRuZl8zX01nR2NHQUVtWU1QWEU5bVpxNTh2eFlDelYxYU4xY2pEX3A0SnFHUHFBa3lJY1NnQTBENndMdkg0VVVNZEJ4b0lTMENJUEtqYnNSeXJLanRsbGd2aHJ2eWdybTBLNUk1V3dQdVZabjdpVWlsdGJHUlJxYllUZmdpbTlzRUVXNVHSAasCQVVfeXFMUHQ5QlZiakpvLXlzbmtBT1ZrVkJ0SG9HdVlYYlV3Z0dPbXRvVmtlSjFuTUpRN1ZGTngzMVJ1Y0Qxc2UtdDQ4MmotT09Kdkg5OWJLZndYSTZIaEZSUVBzRnhkbU51c3VGZ0R6NmJuLTU4VTVKdnpXNHFvUVN6S0xsaDF2NHJrSzJfOUYzVDVxR29nYW1lVXlkWjgzaEw5bUVWZXZSQXJTRmNLaDFLWk04RVRfeDJNMkNZaXVibXNJVE1EYmFyNVlFYWhUSzAxVTQxNUFmS3I5NEZ6V1czTmtyMFlES0ZoRF80aTRUaEt3WXQ3X3V2UEswVzdfanJWRXgyMm5EaVFldE1zdW5LVkdSQnlqVUlDWDQxendwd1dLc0hlVDVKSGtJSjZJZUE?oc=5"
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWF2QThteXZ0NHQtMjNIemxyMEx0TzMtLVJPWTZhaG1JRGRuN3pWRnJDS1NycXFIWjRSaFBjYW9helYxa0Y5dGZzM0NuZkJuNjhxS095MG14WkRMMkxKaklyeFdoQlNrTDlHNDJEQWJjbEhyZnhhTnhHMXJzdFlXSmRHOE1YT2dFLWg4d25hOA?oc=5"
     ],
-    "why": "Speedrunning a massive newly released game creates instant shock value and high completion rates on YouTube Shorts for Tamil gamers.",
+    "why": "Capitalises on trending post-launch discourse where an original GTA 5 cast member praises GTA 6's narrative quality.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 முழு story-யையும் வெறும் 24 மணி நேரத்துக்குள்ள முடிச்சு உலக சாதனை படைச்சிருக்காரு ஒரு gamer!",
-        "visual": "gamer speedrun timer",
-        "onscreen": "WORLD RECORD!",
+        "narration": "GTA 5-ஐ விட GTA 6 story ரொம்பவே 'Much Better'-ஆ இருக்குன்னு யார் சொல்லியிருக்கா தெரியுமா நண்பா?",
+        "visual": "gta 6 lucia cinematic",
+        "onscreen": "MUCH BETTER STORY?",
         "start": 0.0,
-        "end": 7.186
+        "end": 7.45
       },
       {
-        "narration": "Rockstar Games போன மாசம் November 19 அன்னைக்கு GTA 6-ஐ PlayStation 5 மற்றும் Xbox Series X|S-ல ரிலீஸ் பண்ணாங்க.",
-        "visual": "gta 6 official trailer",
-        "onscreen": "NOV 19 RELEASE",
-        "start": 7.186,
-        "end": 16.628
+        "narration": "எஸ், சாட்சாத் ஒரு GTA 5 actor-ரே இத openly சொல்லி இப்போ gaming world-ல பெரிய புயலையே கிளப்பியிருக்காரு!",
+        "visual": "gta 5 michael franklin",
+        "onscreen": "GTA 5 ACTOR CLAIMS",
+        "start": 7.45,
+        "end": 14.348
       },
       {
-        "narration": "பெருசா விரிஞ்சிருக்க Leonida மற்றும் Vice City-ல Jason, Lucia கூட விளையாடி missions முடிக்கவே நமக்கு மாசக்கணக்கு ஆகும்.",
-        "visual": "vice city neon night",
-        "onscreen": "LEONIDA MAP",
-        "start": 16.628,
-        "end": 24.462
+        "narration": "Rockstar Games உருவாக்கியிருக்க Leonida state மற்றும் Vice City background-லதான் இந்த முழு storyline-ம் நடக்க போகுது.",
+        "visual": "vice city neon highway",
+        "onscreen": "LEONIDA VICE CITY",
+        "start": 14.348,
+        "end": 20.526
       },
       {
-        "narration": "ஆனா Ben அப்படிங்கிற gamer, கொஞ்சமும் அசராம non-stop-ஆ கண் விழிச்சு இந்த மொத்த game-ஐயும் முடிச்சிருக்காரு!",
-        "visual": "controller hands gamer focus",
-        "onscreen": "GAMER BEN",
-        "start": 24.462,
-        "end": 31.072
+        "narration": "இதுல வரக்கூடிய main characters Jason மற்றும் Lucia-வோட bond, GTA 5 characters-ஐ விட ரொம்பவே deep-ஆ எழுதப்பட்டிருக்காம்.",
+        "visual": "jason lucia diner",
+        "onscreen": "JASON & LUCIA",
+        "start": 20.526,
+        "end": 27.904
       },
       {
-        "narration": "கரெக்டா 24 மணி நேரத்துக்குள்ள GTA 6-ஐ beat பண்ணி, இப்போ official speedrun world record-ஐ தன் கைல வச்சிருக்காரு.",
-        "visual": "game completion credits screen",
-        "onscreen": "UNDER 24 HOURS",
-        "start": 31.072,
-        "end": 39.65
+        "narration": "Crime மற்றும் survival-ல இவங்க ரெண்டு பேரோட journey, mission-க்கு mission அடுத்த கட்ட gaming experience கொடுக்குமாம்!",
+        "visual": "police chase getaway car",
+        "onscreen": "NEXT LEVEL DRAMA",
+        "start": 27.904,
+        "end": 34.25
       },
       {
-        "narration": "இந்த மாஸ் record-ஐ பாத்துட்டு Rockstar fans மற்றும் மொத்த gaming community-யே இப்போ பயங்கரமா மிரண்டு போய் நிக்குது நண்பா!",
-        "visual": "jason lucia getaway car",
-        "onscreen": "INSANE RECORD!",
-        "start": 39.65,
-        "end": 46.308
+        "narration": "அந்த actor சொன்ன மாதிரி GTA 5 story-ஐ GTA 6 அடிச்சு தூக்குமா?",
+        "visual": "gta 6 trailer shootout",
+        "onscreen": "BETTER THAN GTA 5?",
+        "start": 34.25,
+        "end": 39.3
       },
       {
-        "narration": "நீங்க GTA 6 story-ஐ முடிக்க எத்தனை நாள் எடுப்பீங்கன்னு கமெண்ட் பண்ணுங்க. Subscribe பண்ணுங்க! எப்படினா...",
-        "visual": "gta 6 logo cinematic",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 46.308,
-        "end": 54.43
+        "narration": "உங்களுக்கு Jason Lucia story மேல நம்பிக்கை இருக்கான்னு சொல்லிட்டு, மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "gta 6 sunset beach",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 39.3,
+        "end": 45.55
       }
     ],
-    "thumbnail_text": "24 HOURS RECORD!",
-    "end_question": "நீங்க GTA 6 story-ஐ முடிக்க எத்தனை நாள் எடுப்பீங்க நண்பா?",
-    "word_count": 104
+    "thumbnail_text": "STORY MUCH BETTER?",
+    "end_question": "GTA 5 விட Jason Lucia story நல்லா இருக்கும்னு நினைக்கிறீங்களா?",
+    "word_count": 94
   },
   "meta": {
-    "title": "GTA 6 உலக சாதனை! 24 மணி நேரத்தில் முடித்த Gamer! #Shorts",
-    "description": "வெறும் 24 மணி நேரத்திற்குள் GTA 6 முழு story-யையும் முடித்து உலக சாதனை படைத்துள்ளார் ஒரு கேமர்.\n\nRockstar Games வெளியிட்ட இந்த பிரம்மாண்டமான GTA 6 கேமை, Ben என்ற கேமர் நான்-ஸ்டாப்பாக விளையாடி முடித்து ஆச்சரியப்படுத்தியுள்ளார். வைஸ் சிட்டி மற்றும் லியோனிடா மிஷன்களை இவ்வளவு வேகமாக முடித்த இந்த மாஸ் சாதனை பற்றிய முழு விவரங்களை இந்த ஷார்ட்ஸில் பார்க்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க GTA 6 story-ஐ முடிக்க எத்தனை நாள் எடுப்பீங்க நண்பா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Story GTA 5-ஐ விட செம Better-ஆ? | GTA 6 Tamil #Shorts",
+    "description": "GTA 5 actor சொல்லிய உண்மையை பத்தி இந்த வீடியோவுல பாக்க போறோம் நண்பா. GTA 6 story ரொம்பவே much better-ஆ இருக்குன்னு அவரே ஓப்பனா சொல்லியிருக்காரு.\n\nஇந்த ஷார்ட்ஸ்ல GTA 6 Leonida state, Vice City background பத்தியும், Jason மற்றும் Lucia bond எவ்ளோ deep-ஆ இருக்கும்னு தமிழ்ல சொல்லியிருக்கேன். வீடியோ புடிச்சிருந்தா சப்ஸ்கிரைப் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 5 விட Jason Lucia story நல்லா இருக்கும்னு நினைக்கிறீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6",
       "GTA 6 Tamil",
-      "GTA 6 News Tamil",
-      "GTA 6 Gameplay Tamil",
-      "GTA 6 World Record",
-      "GTA 6 Speedrun",
-      "GTA 6 Story Tamil",
-      "Tamil Gaming",
-      "GTA 6 Tamil Gaming",
-      "Gaming News Tamil",
-      "GTA 6 PS5 Tamil",
-      "Rockstar Games Tamil",
-      "GTA 6 Updates Tamil",
-      "GTA 6 Shorts Tamil",
-      "GTA 6 Tamil Channel",
-      "GTA VI"
+      "GTA 6 story tamil",
+      "GTA 6 news tamil",
+      "GTA 6 gameplay tamil",
+      "GTA 6 leaks tamil",
+      "GTA 6 updates tamil",
+      "GTA 6 tamil gaming",
+      "GTA 6 Jason Lucia",
+      "GTA 5 vs GTA 6 tamil",
+      "Vice City tamil",
+      "Rockstar Games tamil",
+      "GTA 6 shorts tamil",
+      "GTA 6 facts tamil",
+      "GTA 6 details tamil",
+      "Tamil gamer",
+      "GTA 6 trailer tamil",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
