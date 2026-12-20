@@ -1,98 +1,113 @@
 {
   "plan": {
-    "pillar": "story",
-    "topic": "GTA 6 single player DLC expansions discussion",
-    "story_key": "5d1fea8d12c2",
-    "angle": "Discussing reports on whether Rockstar could add single-player story expansions for Jason and Lucia in Leonida",
-    "working_title": "GTA 6-ல Single-Player DLC வருமா? 😱 Story பத்தி Rockstar சொல்லியிருக்கு! #Shorts",
-    "hook_line": "Jason and Lucia கதை இதோட முடியலையா? Rockstar வேற என்ன plan பண்ணிருக்காங்கன்னு பாருங்க!",
+    "pillar": "tips",
+    "topic": "leonida map future expansion design",
+    "story_key": "2dd43019ee86",
+    "angle": "Highlighting Rockstar's design of the Leonida map with future expansions in mind for GTA 6.",
+    "working_title": "GTA 6 Map-ல செம Secret! Future Expansion-க்கு என்ன Plan? 🗺️ Tamil #Shorts",
+    "hook_line": "GTA 6-ல் Leonida மேப் பின்னாடி இவ்வளவு பெரிய Secret இருக்கா? 😱",
     "footage_tags": [
-      "jason and lucia cutscene",
-      "vice city street",
-      "leonida map",
-      "rockstar games logo"
+      "gta 6 leonida map",
+      "vice city view",
+      "jason and lucia",
+      "open world gameplay"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, featuring Vice City and protagonists Jason and Lucia.",
-      "Reports and discussions have emerged regarding whether Rockstar Games could add single-player expansions to GTA 6."
+      "Rockstar Games designed the Leonida map in GTA 6 with future expansions in mind.",
+      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wyWXRMY0JGZnR3X25ScDdhZHI0VWdRWC1DbTN4RlFIRjAxQlJLMkhib2gxUjAxWXJWRmU0R2c4b2F1NEE2RTl3TFRzRXNRYzk4N2p5TVhzVFVsMXhLanFyMFo3ZURpamJidGt4V2V3SHkxTEoyNFVod21Ma01oRmttcw?oc=5"
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUF4V3hhamVkSV9TdTl3MXhnVVU4emM1a3lkcjhrQWlra01jMjVoTlRXNEp4cDM2ZXBpYjBWZ3ExOG1pakZ4RFN6ODJpTm9fTk15U0ZTREl6dkd6bG5aaGNQYmp0WWx0MVZ6WjQ3N0gtblhrOGZEeHk1NlI5ODJXMkVNNU5QeFY4UFFfd0o1UXJzd3VEQkZlMTBpVjVXQ1lSU050aTA0OWc3emE2OFBOVHczeDBvdzAtVnh5SUlTMXo?oc=5"
     ],
-    "why": "Builds on the story pillar by exploring future single-player content possibilities for Jason and Lucia using recent media coverage while avoiding unconfirmed release dates.",
+    "why": "Focuses on map design and future expansions which generates high curiosity and aligns with current trending news while fitting the 'tips/exploration' content pillar.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "Spoiler alert! Jason and Lucia வோட GTA 6 கதை இதோட முடியலையா? Rockstar வேற என்ன plan பண்ணிருக்காங்கன்னு பாருங்க!",
-        "visual": "Jason Lucia romance Vice City",
-        "onscreen": "Story DLC coming?",
+        "narration": "GTA 6-ல் Leonida மேப் பின்னாடி இவ்வளவு பெரிய Secret இருக்கா? 😱",
+        "visual": "map overview vice city",
+        "onscreen": "Leonida Map Secret",
         "start": 0.0,
-        "end": 10.042
+        "end": 5.842
       },
       {
-        "narration": "Leonida map-ல Vice City-யை சுத்தி பார்க்கும்போது, இந்த single-player expansions பத்தி இப்போ செம talks போயிட்டு இருக்கு.",
-        "visual": "Leonida map overview",
-        "onscreen": "Leonida map",
-        "start": 10.042,
-        "end": 17.06
+        "narration": "Rockstar Games இந்த தடவை நம்ம map-ஐ செம massive-ஆ design பண்ணிருக்காங்க.",
+        "visual": "leonida aerial view",
+        "onscreen": "Massive Design",
+        "start": 5.842,
+        "end": 10.604
       },
       {
-        "narration": "Rockstar Gamesல இருந்து இன்னும் official confirmation வரலனாலும், இது ஒரு solid theory-ஆ இருக்கு.",
-        "visual": "Rockstar logo cinematic",
-        "onscreen": "Theory only",
-        "start": 17.06,
-        "end": 22.902
+        "narration": "Vice City மட்டும் இல்லாம, மொத்த Leonida state-மே செம detail-ஆ இருக்கு.",
+        "visual": "vice city neon lights",
+        "onscreen": "Vice City",
+        "start": 10.604,
+        "end": 15.246
       },
       {
-        "narration": "GTA 5 மாதிரி இல்லாம, GTA 6-ல Jason மற்றும் Lucia character-களுக்கு future-ல extra story missions வரலாம்னு reports சொல்லுது.",
-        "visual": "Jason and Lucia gameplay",
-        "onscreen": "Extra missions",
-        "start": 22.902,
-        "end": 31.792
+        "narration": "ஆனா இதை விட செம mass-மான update என்னன்னா, இதுல future expansions-க்கும் சேர்த்துதான் plan பண்ணிருக்காங்களாம்!",
+        "visual": "jason and lucia car",
+        "onscreen": "Future Expansions",
+        "start": 15.246,
+        "end": 21.64
       },
       {
-        "narration": "Vice City-க்கு அப்புறம் இருக்கிற other cities கூட future update-ல வர வாய்ப்பு இருக்குனு gamers நம்புறாங்க.",
-        "visual": "Vice City neon lights",
-        "onscreen": "Future updates",
-        "start": 31.792,
-        "end": 37.778
+        "narration": "அதாவது launch-க்கு அப்புறமும் map இன்னும் பல இடங்களுக்கு expand ஆக வாய்ப்பு இருக்குனு rumor வருது.",
+        "visual": "map zoom out new areas",
+        "onscreen": "Bigger Map",
+        "start": 21.64,
+        "end": 27.866
       },
       {
-        "narration": "உங்களுக்கு என்ன தோணுது? Subscribe பண்ணுங்க, கமெண்ட்ல சொல்லுங்க!",
-        "visual": "GTA 6 characters looking at city",
-        "onscreen": "Subscribe",
-        "start": 37.778,
-        "end": 43.068
+        "narration": "Jason மற்றும் Lucia வச்சு நம்ம explore பண்ற இந்த map வேற லெவல்ல இருக்க போகுது.",
+        "visual": "lucia walking sunset",
+        "onscreen": "Jason & Lucia",
+        "start": 27.866,
+        "end": 33.66
+      },
+      {
+        "narration": "இந்த map-ல நீங்க எந்த ಊر-க்கு போm puringa? Comment பண்ணுங்க.",
+        "visual": "beach vice city day",
+        "onscreen": "Comment Now",
+        "start": 33.66,
+        "end": 38.23
+      },
+      {
+        "narration": "இன்னும் பல update-களுக்கு Subscribe பண்ணுங்க.",
+        "visual": "gta 6 logo motion",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 38.23,
+        "end": 41.096
       }
     ],
-    "thumbnail_text": "DLC COMING?",
-    "end_question": "GTA 6-ல story DLC வரணுமா?",
-    "word_count": 82
+    "thumbnail_text": "LEONIDA MAP SECRET",
+    "end_question": "Leonida map-ல எந்த ஊருக்கு First போவீங்க?",
+    "word_count": 83
   },
   "meta": {
-    "title": "GTA 6 Story முடியலையா? Rockstar Plan என்ன? #Shorts",
-    "description": "GTA 6 கதை முடிஞ்சதும் என்ன நடக்கும்னு தெரியுமா? Jason மற்றும் Lucia-வோட future story missions பத்தி இந்த வீடியோல பாக்கலாம்.\n\nRockstar Gamesல இருந்து இன்னும் official confirmation வரலனாலும், GTA 6-ல single-player expansions வர வாய்ப்பு இருக்குனு reports சொல்லுது. Vice City-க்கு அப்புறம் other cities வருமான்னு gamers பேசிக்கிறாங்க. முழு விவரங்களை உடனே பாருங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல story DLC வரணுமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Leonida Map Secret Tamil #Shorts",
+    "description": "GTA 6 Leonida map பின்னாடி இருக்க செம secret என்னனு பாருங்க. Rockstar Games இந்த தடவை map-ஐ ரொம்ப massive-ஆ design பண்ணிருக்காங்க. Vice City மட்டுமில்லாம future expansions-க்கும் plan பண்ணிருக்காங்களாம். Jason மற்றும் Lucia கூட இந்த map-ஐ explore பண்ண தயாராகுங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Leonida map-ல எந்த ஊருக்கு First போவீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 story tamil",
-      "gta 6 dlc tamil",
-      "gta 6 jason lucia",
-      "gta 6 vice city",
-      "gta 6 leaks tamil",
+      "gta 6 map secret tamil",
+      "gta 6 leonida map",
+      "gta 6 tamil gaming",
+      "gta 6 vice city tamil",
+      "gta 6 gameplay tamil",
       "gta 6 updates tamil",
       "rockstar games tamil",
-      "gta 6 news tamil",
-      "tamil gaming",
-      "gta 6 gameplay tamil",
-      "gta vi tamil",
-      "gta 6 secrets tamil",
-      "gta 6 theories tamil",
-      "gta 6 short tamil",
+      "gta 6 shorts tamil",
+      "tamil gaming shorts",
+      "gta 6 jason lucia",
+      "gta 6 map expansion",
+      "gta 6 details tamil",
+      "gta 6 leaks tamil",
+      "gta 6 trailer tamil",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

@@ -1103,6 +1103,18 @@
       "duration": 43.1,
       "published_at": "2026-12-19T19:13:04.153017+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261220-110322-short",
+      "video_id": null,
+      "title": "GTA 6 Leonida Map Secret Tamil #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "leonida map future expansion design",
+      "hook": "GTA 6-ல் Leonida மேப் பின்னாடி இவ்வளவு பெரிய Secret இருக்கா? 😱",
+      "duration": 41.1,
+      "published_at": "2026-12-20T11:06:29.071975+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1281,7 +1293,9 @@
     "1d4f39b9e806",
     "fafb44e61dbc",
     "5d1fea8d12c2",
-    "5e9765762372"
+    "5e9765762372",
+    "2dd43019ee86",
+    "95f026b12b9a"
   ],
   "breaking_days": {
     "2026-11-18": 1,
