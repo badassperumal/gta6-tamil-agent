@@ -1127,6 +1127,18 @@
       "duration": 51.1,
       "published_at": "2026-12-20T12:12:33.734556+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261220-192610-short",
+      "video_id": null,
+      "title": "GTA 6 உலக சாதனை! 24 மணி நேரத்தில் முடித்த Gamer! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Gamer beats GTA 6 in under 24 hours setting world record",
+      "hook": "GTA 6 முழு story-யையும் வெறும் 24 மணி நேரத்துக்குள்ள முடிச்சு உலக சாதனை படைச்சிருக்காரு ஒரு gamer!",
+      "duration": 54.4,
+      "published_at": "2026-12-20T19:31:18.251143+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1309,7 +1321,9 @@
     "2dd43019ee86",
     "95f026b12b9a",
     "9d90bbc6bcd2",
-    "ddabf8ad2f91"
+    "ddabf8ad2f91",
+    "6cfe8bd40457",
+    "6481fa6622b0"
   ],
   "breaking_days": {
     "2026-11-18": 1,
