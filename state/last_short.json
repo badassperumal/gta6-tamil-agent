@@ -1,113 +1,107 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "leonida map future expansion design",
-    "story_key": "2dd43019ee86",
-    "angle": "Highlighting Rockstar's design of the Leonida map with future expansions in mind for GTA 6.",
-    "working_title": "GTA 6 Map-ல செம Secret! Future Expansion-க்கு என்ன Plan? 🗺️ Tamil #Shorts",
-    "hook_line": "GTA 6-ல் Leonida மேப் பின்னாடி இவ்வளவு பெரிய Secret இருக்கா? 😱",
+    "pillar": "news",
+    "topic": "GTA 6 banned in Iran",
+    "story_key": "9d90bbc6bcd2",
+    "angle": "Breaking news coverage on the shocking report that Rockstar Games' blockbuster release GTA 6 has been banned in Iran.",
+    "working_title": "GTA 6 கேமை Ban செய்த நாடு! 😱 அதிர்ச்சி காரணம்? | GTA 6 Banned Tamil #Shorts",
+    "hook_line": "GTA 6 ரிலீஸ் ஆகி ஒரே மாசத்துல இந்த நாட்டுல ஒட்டுமொத்தமா Ban பண்ணிட்டாங்களா? 😱",
     "footage_tags": [
-      "gta 6 leonida map",
-      "vice city view",
-      "jason and lucia",
-      "open world gameplay"
+      "GTA 6 gameplay",
+      "Rockstar Games logo",
+      "Vice City map",
+      "Lucia and Jason cinematic",
+      "News headline overlay"
     ],
     "facts": [
-      "Rockstar Games designed the Leonida map in GTA 6 with future expansions in mind.",
-      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia."
+      "Rockstar Games' blockbuster GTA 6 has been banned in Iran.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUF4V3hhamVkSV9TdTl3MXhnVVU4emM1a3lkcjhrQWlra01jMjVoTlRXNEp4cDM2ZXBpYjBWZ3ExOG1pakZ4RFN6ODJpTm9fTk15U0ZTREl6dkd6bG5aaGNQYmp0WWx0MVZ6WjQ3N0gtblhrOGZEeHk1NlI5ODJXMkVNNU5QeFY4UFFfd0o1UXJzd3VEQkZlMTBpVjVXQ1lSU050aTA0OWc3emE2OFBOVHczeDBvdzAtVnh5SUlTMXo?oc=5"
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcXR6dzBSZkZjX3duYmlJemFYa05TYzY4alAwT0FsT0NzazExbEo5UWRuZFpOODJuTTE0b2NFUWI3S0F6QTdhdTAzaEEzU085N2dpNDFNWi1tOEhjeEc4bElabWJNQVphb0NLMTB2WklmR3Y4TXZXcU8wQ3h6QXE2LWE1bUhmV0trV3VvbGpvLWhUQUI1RENNLWNWME5qWFJBYUFQSXZCS1JTYkRoN3ZCdmVrLTBXRmtCYTh3eWlnc2NXVWplOFozVXVlMGRBWTRiLXlWTdIB2gFBVV95cUxPNGo4RVd5SDNseV92Nkx3OUF5dy05UVFLNFdBM0xwbUxVVEVMOUpzRF96NS0yZEpjQUR0eG9veGVkbU1nWm5lMzdKSF8zQW53dFFNSUhWenZYaVVpQ1ZUQzhraWV1U1VSdGZUSVZPWklpVkJwcW5EaS1hM044MHhjbHc1UExpOHdycEcwZGgzTnZ6bDF2WExTT1Z3VW9VZzRFMWxZdE9XdWNESkQyVGd3SkIyTklyeVV2Vk9jNkxDeEpMWFZIVVQxY19SUHZVa1lvY1VWXzZ2V3BzQQ?oc=5"
     ],
-    "why": "Focuses on map design and future expansions which generates high curiosity and aligns with current trending news while fitting the 'tips/exploration' content pillar.",
+    "why": "High-shock international ban news creates instant viral click-through and curiosity spikes on YouTube Shorts for Tamil gamers.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல் Leonida மேப் பின்னாடி இவ்வளவு பெரிய Secret இருக்கா? 😱",
-        "visual": "map overview vice city",
-        "onscreen": "Leonida Map Secret",
+        "narration": "GTA 6 ரிலீஸ் ஆகி சரியா ஒரே மாசத்துல ஒரு நாட்டுல ஒட்டுமொத்தமா Ban பண்ணிட்டாங்களா?",
+        "visual": "breaking news alert",
+        "onscreen": "GTA 6 BANNED!",
         "start": 0.0,
-        "end": 5.842
+        "end": 6.706
       },
       {
-        "narration": "Rockstar Games இந்த தடவை நம்ம map-ஐ செம massive-ஆ design பண்ணிருக்காங்க.",
-        "visual": "leonida aerial view",
-        "onscreen": "Massive Design",
-        "start": 5.842,
-        "end": 10.604
+        "narration": "ஆமா நண்பா, Rockstar Games-ஓட blockbuster கேமான GTA 6-க்கு இப்போ Iran நாட்டுல முழுசா Ban போட்டுட்டாங்க!",
+        "visual": "iran flag gaming",
+        "onscreen": "BAN IN IRAN",
+        "start": 6.706,
+        "end": 14.876
       },
       {
-        "narration": "Vice City மட்டும் இல்லாம, மொத்த Leonida state-மே செம detail-ஆ இருக்கு.",
-        "visual": "vice city neon lights",
-        "onscreen": "Vice City",
-        "start": 10.604,
-        "end": 15.246
+        "narration": "போன மாசம் November 19 அன்னைக்கு தான் PS5 மற்றும் Xbox Series X|S console-ல இந்த கேம் உலகம் முழுக்க ரிலீஸ் ஆச்சு.",
+        "visual": "ps5 xbox gameplay",
+        "onscreen": "NOV 19 RELEASE",
+        "start": 14.876,
+        "end": 23.598
       },
       {
-        "narration": "ஆனா இதை விட செம mass-மான update என்னன்னா, இதுல future expansions-க்கும் சேர்த்துதான் plan பண்ணிருக்காங்களாம்!",
-        "visual": "jason and lucia car",
-        "onscreen": "Future Expansions",
-        "start": 15.246,
-        "end": 21.64
+        "narration": "Vice City மற்றும் Leonida map-ல Jason, Lucia-வோட missions-அ மொத்த gaming உலகமும் வெறித்தனமா கொண்டாடிட்டு இருக்கு.",
+        "visual": "vice city neon",
+        "onscreen": "JASON & LUCIA",
+        "start": 23.598,
+        "end": 30.256
       },
       {
-        "narration": "அதாவது launch-க்கு அப்புறமும் map இன்னும் பல இடங்களுக்கு expand ஆக வாய்ப்பு இருக்குனு rumor வருது.",
-        "visual": "map zoom out new areas",
-        "onscreen": "Bigger Map",
-        "start": 21.64,
-        "end": 27.866
+        "narration": "அந்த நேரத்துல Iran அரசு எடுத்திருக்க இந்த அதிரடி முடிவு அங்க இருக்கற gamers-அ செம அதிர்ச்சியில ஆழ்த்திருக்கு நண்பா!",
+        "visual": "gamer shock reaction",
+        "onscreen": "GAMERS SHOCKED",
+        "start": 30.256,
+        "end": 37.61
       },
       {
-        "narration": "Jason மற்றும் Lucia வச்சு நம்ம explore பண்ற இந்த map வேற லெவல்ல இருக்க போகுது.",
-        "visual": "lucia walking sunset",
-        "onscreen": "Jason & Lucia",
-        "start": 27.866,
-        "end": 33.66
+        "narration": "ஒரு பெரிய blockbuster கேமுக்கு இப்படி ஒரு நிலைமையான்னு பல பேர் social media-ல இப்போ புலம்பிட்டு இருக்காங்க.",
+        "visual": "social media buzz",
+        "onscreen": "WHY BAN?",
+        "start": 37.61,
+        "end": 44.292
       },
       {
-        "narration": "இந்த map-ல நீங்க எந்த ಊر-க்கு போm puringa? Comment பண்ணுங்க.",
-        "visual": "beach vice city day",
-        "onscreen": "Comment Now",
-        "start": 33.66,
-        "end": 38.23
-      },
-      {
-        "narration": "இன்னும் பல update-களுக்கு Subscribe பண்ணுங்க.",
-        "visual": "gta 6 logo motion",
-        "onscreen": "Subscribe பண்ணுங்க",
-        "start": 38.23,
-        "end": 41.096
+        "narration": "நம்ம ஊர்ல மட்டும் இந்த மாதிரி எதுவும் நடக்காம இருந்தா சரிதான்! மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "vice city sunset",
+        "onscreen": "SUBSCRIBE",
+        "start": 44.292,
+        "end": 51.118
       }
     ],
-    "thumbnail_text": "LEONIDA MAP SECRET",
-    "end_question": "Leonida map-ல எந்த ஊருக்கு First போவீங்க?",
-    "word_count": 83
+    "thumbnail_text": "GTA 6 BANNED!",
+    "end_question": "Iran பண்ண இந்த Ban முடிவு சரியா தப்பா? உங்க கருத்த கமெண்ட்ல சொல்லுங்க!",
+    "word_count": 99
   },
   "meta": {
-    "title": "GTA 6 Leonida Map Secret Tamil #Shorts",
-    "description": "GTA 6 Leonida map பின்னாடி இருக்க செம secret என்னனு பாருங்க. Rockstar Games இந்த தடவை map-ஐ ரொம்ப massive-ஆ design பண்ணிருக்காங்க. Vice City மட்டுமில்லாம future expansions-க்கும் plan பண்ணிருக்காங்களாம். Jason மற்றும் Lucia கூட இந்த map-ஐ explore பண்ண தயாராகுங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Leonida map-ல எந்த ஊருக்கு First போவீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 இந்த நாட்டுல Ban-ஆ? 😱 Shocking Tamil News! #Shorts",
+    "description": "GTA 6 ரிலீஸ் ஆன ஒரே மாசத்துல ஒரு நாட்டுல ஒட்டுமொத்தமா Ban பண்ணிட்டாங்களா? Rockstar Games-ன் GTA 6 பற்றி வெளியான அதிரடி செய்தி!\n\nRockstar Games-ன் பிரம்மாண்டமான GTA 6 கேமிற்கு ஈரான் (Iran) நாட்டுல இப்போ முழுசா Ban போட்டுட்டாங்க. PS5 மற்றும் Xbox-ல் Vice City-யை உலகமே கொண்டாடிட்டு இருக்க இந்த நேரத்துல, ஈரான் அரசு எடுத்த அதிரடி முடிவு அங்க இருக்க gamers-அ பெரிய அதிர்ச்சியில ஆழ்த்திருக்கு!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Iran பண்ண இந்த Ban முடிவு சரியா தப்பா? உங்க கருத்த கமெண்ட்ல சொல்லுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 map secret tamil",
-      "gta 6 leonida map",
-      "gta 6 tamil gaming",
-      "gta 6 vice city tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 updates tamil",
+      "gta 6 banned",
+      "gta 6 news tamil",
+      "gta 6 iran ban",
+      "gta 6 tamil news",
+      "tamil gaming",
+      "gta 6 update tamil",
+      "gta 6 release tamil",
       "rockstar games tamil",
-      "gta 6 shorts tamil",
+      "gta 6 gameplay tamil",
+      "gta tamil",
       "tamil gaming shorts",
-      "gta 6 jason lucia",
-      "gta 6 map expansion",
-      "gta 6 details tamil",
-      "gta 6 leaks tamil",
-      "gta 6 trailer tamil",
+      "gta 6 shorts tamil",
+      "gaming news tamil",
+      "gta 6 ban tamil",
+      "gta 6 latest news tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }

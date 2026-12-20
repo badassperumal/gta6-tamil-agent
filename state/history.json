@@ -1115,6 +1115,18 @@
       "duration": 41.1,
       "published_at": "2026-12-20T11:06:29.071975+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261220-120929-short",
+      "video_id": null,
+      "title": "GTA 6 இந்த நாட்டுல Ban-ஆ? 😱 Shocking Tamil News! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 banned in Iran",
+      "hook": "GTA 6 ரிலீஸ் ஆகி சரியா ஒரே மாசத்துல ஒரு நாட்டுல ஒட்டுமொத்தமா Ban பண்ணிட்டாங்களா?",
+      "duration": 51.1,
+      "published_at": "2026-12-20T12:12:33.734556+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1295,7 +1307,9 @@
     "5d1fea8d12c2",
     "5e9765762372",
     "2dd43019ee86",
-    "95f026b12b9a"
+    "95f026b12b9a",
+    "9d90bbc6bcd2",
+    "ddabf8ad2f91"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1323,6 +1337,7 @@
     "2026-12-15": 1,
     "2026-12-17": 1,
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
   }
 }
