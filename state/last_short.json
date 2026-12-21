@@ -1,107 +1,110 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 5 actor claims GTA 6 story is much better",
-    "story_key": "29077f222d52",
-    "angle": "Reporting the GTA 5 actor's statement that GTA 6's storyline is much better, discussing what makes Jason and Lucia's narrative stand out.",
-    "working_title": "GTA 5 விட GTA 6 Story 'Much Better'? Actor சொன்ன வார்த்தை! 😱 #Shorts",
-    "hook_line": "GTA 5 விட GTA 6 Story ரொம்பவே சிறப்பா இருக்குன்னு யார் சொல்லியிருக்கா தெரியுமா?",
+    "pillar": "tips",
+    "topic": "GTA 6 Online Cross-play Leak",
+    "story_key": "25051ef724b6",
+    "angle": "Discussing the online leak suggesting PlayStation and Xbox players could finally play together in GTA 6",
+    "working_title": "GTA 6 Online-ல PS5 & Xbox Cross-play வருது! 😱 Tamil #Shorts",
+    "hook_line": "ப்ளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் நண்பர்கள் இனி ஒண்ணாதான் GTA 6 ஆடப் போறாங்க!",
     "footage_tags": [
-      "GTA 6 Lucia and Jason story cutscene",
-      "GTA 5 cutscenes",
-      "Leonida Vice City gameplay",
-      "actor statement reaction"
+      "GTA 6 Online",
+      "PS5",
+      "Xbox",
+      "Leonida",
+      "Multiplayer"
     ],
     "facts": [
-      "A GTA 5 actor stated that GTA 6's story is 'much better'.",
-      "GTA 6 is set in the state of Leonida, which includes Vice City, with main characters Jason and Lucia."
+      "A GTA 6 Online leak suggests PlayStation and Xbox players could finally play together."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWF2QThteXZ0NHQtMjNIemxyMEx0TzMtLVJPWTZhaG1JRGRuN3pWRnJDS1NycXFIWjRSaFBjYW9helYxa0Y5dGZzM0NuZkJuNjhxS095MG14WkRMMkxKaklyeFdoQlNrTDlHNDJEQWJjbEhyZnhhTnhHMXJzdFlXSmRHOE1YT2dFLWg4d25hOA?oc=5"
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVE1blFHQWZzUjFjNTNNaDlWWk93VVQ1VE9YWUZqaVowUmYyV1JVMFMydENTbTc3UnBxbExHV1dmdkVic0ZhZ2dFYW1DNFNUSXFRdDdmUzQyZ1ZnajBSYTQ4RkJvbHJWNGQ1OXdhREJ2SlFNLThLcjhnV1Bubk9NMEp2NHdOSlJkdUlabzZlTXhhOWdCS3l0Mw?oc=5"
     ],
-    "why": "Capitalises on trending post-launch discourse where an original GTA 5 cast member praises GTA 6's narrative quality.",
+    "why": "Capitalizes on trending online cross-play leaks matching the tips/features pillar, highly engaging for multiplayer gamers in Tamil.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 5-ஐ விட GTA 6 story ரொம்பவே 'Much Better'-ஆ இருக்குன்னு யார் சொல்லியிருக்கா தெரியுமா நண்பா?",
-        "visual": "gta 6 lucia cinematic",
-        "onscreen": "MUCH BETTER STORY?",
+        "narration": "Spoiler Alert! GTA 6 Online-ல் PS5 மற்றும் Xbox Series X|S cross‑play வரும் ரீல் லீக் சொல்றது.",
+        "visual": "leak screenshot online",
+        "onscreen": "Spoiler!",
         "start": 0.0,
-        "end": 7.45
+        "end": 9.274
       },
       {
-        "narration": "எஸ், சாட்சாத் ஒரு GTA 5 actor-ரே இத openly சொல்லி இப்போ gaming world-ல பெரிய புயலையே கிளப்பியிருக்காரு!",
-        "visual": "gta 5 michael franklin",
-        "onscreen": "GTA 5 ACTOR CLAIMS",
-        "start": 7.45,
-        "end": 14.348
+        "narration": "ப்ளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் நண்பர்கள் இனி ஒண்ணாதான் GTA 6 ஆடப் போறாங்க! இது ஒரு theory தான், ஆனா லீக் நம்பத்தக்கது.",
+        "visual": "cross-play hype",
+        "onscreen": "Cross‑Play",
+        "start": 9.274,
+        "end": 18.452
       },
       {
-        "narration": "Rockstar Games உருவாக்கியிருக்க Leonida state மற்றும் Vice City background-லதான் இந்த முழு storyline-ம் நடக்க போகுது.",
-        "visual": "vice city neon highway",
-        "onscreen": "LEONIDA VICE CITY",
-        "start": 14.348,
-        "end": 20.526
+        "narration": "நாம் 19 நவம்பர் 2026-ல் Rockstar வெளியிட்ட GTA 6‑ன் புதிய நிலம் Leonida-யை பார்க்கலாம், இங்க Vice City-யும் சேர்ந்து.",
+        "visual": "Leonida map",
+        "onscreen": "Leonida",
+        "start": 18.452,
+        "end": 27.534
       },
       {
-        "narration": "இதுல வரக்கூடிய main characters Jason மற்றும் Lucia-வோட bond, GTA 5 characters-ஐ விட ரொம்பவே deep-ஆ எழுதப்பட்டிருக்காம்.",
-        "visual": "jason lucia diner",
-        "onscreen": "JASON & LUCIA",
-        "start": 20.526,
-        "end": 27.904
+        "narration": "முக்கிய கதாபாத்திரங்கள் Jason மற்றும் Lucia, இருவரும் தனித்தனியாக missions‑ல் உங்களை கவர்வாங்க.",
+        "visual": "Jason Lucia characters",
+        "onscreen": "Jason & Lucia",
+        "start": 27.534,
+        "end": 33.688
       },
       {
-        "narration": "Crime மற்றும் survival-ல இவங்க ரெண்டு பேரோட journey, mission-க்கு mission அடுத்த கட்ட gaming experience கொடுக்குமாம்!",
-        "visual": "police chase getaway car",
-        "onscreen": "NEXT LEVEL DRAMA",
-        "start": 27.904,
-        "end": 34.25
+        "narration": "PC-யில் இப்போ release ஆக மாட்டாது, அதனால் online‑ல் PS5 vs Xbox போட்டி மட்டுமே.",
+        "visual": "no PC version",
+        "onscreen": "No PC",
+        "start": 33.688,
+        "end": 39.554
       },
       {
-        "narration": "அந்த actor சொன்ன மாதிரி GTA 5 story-ஐ GTA 6 அடிச்சு தூக்குமா?",
-        "visual": "gta 6 trailer shootout",
-        "onscreen": "BETTER THAN GTA 5?",
-        "start": 34.25,
-        "end": 39.3
+        "narration": "Cross‑play வந்தால், உலகம் முழுதும் ஒரே map‑ல் race, heist, car chase-களை செய்யலாம், lag‑கும் low ping-க்கும் சலுகை.",
+        "visual": "online race map",
+        "onscreen": "Race Time",
+        "start": 39.554,
+        "end": 47.58
       },
       {
-        "narration": "உங்களுக்கு Jason Lucia story மேல நம்பிக்கை இருக்கான்னு சொல்லிட்டு, மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "gta 6 sunset beach",
-        "onscreen": "Subscribe பண்ணுங்க",
-        "start": 39.3,
-        "end": 45.55
+        "narration": "நீங்கள் என்ன நினைக்கிறீர்கள்? இந்த leak-ஐ நம்புவீங்களா? கருத்தில் சொல்லுங்க, மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "comment prompt",
+        "onscreen": "",
+        "start": 47.58,
+        "end": 55.678
       }
     ],
-    "thumbnail_text": "STORY MUCH BETTER?",
-    "end_question": "GTA 5 விட Jason Lucia story நல்லா இருக்கும்னு நினைக்கிறீங்களா?",
-    "word_count": 94
+    "thumbnail_text": "CROSS‑PLAY ALERT!",
+    "end_question": "இந்த cross‑play leak-ஐ நம்புகிறீர்களா?",
+    "word_count": 96
   },
   "meta": {
-    "title": "GTA 6 Story GTA 5-ஐ விட செம Better-ஆ? | GTA 6 Tamil #Shorts",
-    "description": "GTA 5 actor சொல்லிய உண்மையை பத்தி இந்த வீடியோவுல பாக்க போறோம் நண்பா. GTA 6 story ரொம்பவே much better-ஆ இருக்குன்னு அவரே ஓப்பனா சொல்லியிருக்காரு.\n\nஇந்த ஷார்ட்ஸ்ல GTA 6 Leonida state, Vice City background பத்தியும், Jason மற்றும் Lucia bond எவ்ளோ deep-ஆ இருக்கும்னு தமிழ்ல சொல்லியிருக்கேன். வீடியோ புடிச்சிருந்தா சப்ஸ்கிரைப் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 5 விட Jason Lucia story நல்லா இருக்கும்னு நினைக்கிறீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil Cross‑Play Leak? PS5 & Xbox ஒருங்கிணைப்பு! #Shorts",
+    "description": "GTA 6 Tamil cross‑play லீக் வெளியீடு! PS5 & Xbox ஒருங்கிணைப்பு?\nRockstar இன் புதிய நிலம் Leonida, Vice City, Jason & Lucia உடன்!\nஇந்த லீக் படி GTA 6 Online-ல் PS5 மற்றும் Xbox Series X|S இடையே cross‑play வரும்.\n19 நவம்பர் 2026-ல் Rockstar வெளியிட்ட Leonida‑யில் Vice City சேர்ந்து இருக்கும்.\nமுக்கிய கதாபாத்திரங்கள் Jason மற்றும் Lucia தனித்தனியாக missions‑ல் உங்களை கவர்வார்கள்.\nPC‑ல் இன்னும் release ஆகாது, ஆனால் cross‑play வந்தால் உலகம் முழுவதும் ஒரே map‑ல் race, heist, car chase‑களை low ping‑இல் அனுபவிக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த cross‑play leak-ஐ நம்புகிறீர்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6 Tamil",
-      "GTA 6 story tamil",
-      "GTA 6 news tamil",
-      "GTA 6 gameplay tamil",
-      "GTA 6 leaks tamil",
-      "GTA 6 updates tamil",
-      "GTA 6 tamil gaming",
-      "GTA 6 Jason Lucia",
-      "GTA 5 vs GTA 6 tamil",
-      "Vice City tamil",
-      "Rockstar Games tamil",
-      "GTA 6 shorts tamil",
-      "GTA 6 facts tamil",
-      "GTA 6 details tamil",
-      "Tamil gamer",
-      "GTA 6 trailer tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA6 Tamil",
+      "GTA6 Tamil leak",
+      "GTA 6 cross play",
+      "PS5 Xbox crossplay",
+      "Rockstar leak",
+      "Leonida map",
+      "Vice City",
+      "Jason Lucia",
+      "GTA 6 online",
+      "Tamil gaming",
+      "Tamil gamers",
+      "GTA6 tips",
+      "GTA6 news",
+      "GTA6 Tamil Shorts",
+      "GTA6 Tamil gameplay",
+      "crossplay Tamil",
+      "GTA6 rumors",
+      "GTA6 Tamil update",
+      "GTA6 Tamil community",
+      "GTA 6 Tamil",
+      "GTA VI"
     ]
   }
 }
