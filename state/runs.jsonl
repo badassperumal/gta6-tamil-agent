@@ -280,3 +280,5 @@
 {"ts": "2026-12-21T15:12:51.743143+00:00", "run": "20261221-150957-short", "event": "done", "video_id": null, "title": "GTA 6 Tamil: PC Version Rumor? #Shorts"}
 {"ts": "2026-12-21T21:15:30.928654+00:00", "run": "20261221-211530-long", "event": "start", "format": "long", "breaking": false}
 {"ts": "2026-12-21T21:30:12.622147+00:00", "run": "20261221-211530-long", "event": "done", "video_id": null, "title": "GTA 6 Jason & Lucia Story Theory Tamil! Leonida கதை Breakdown"}
+{"ts": "2026-12-21T22:37:51.278166+00:00", "run": "20261221-223751-short", "event": "start", "format": "short", "breaking": true}
+{"ts": "2026-12-21T22:41:46.144395+00:00", "run": "20261221-223751-short", "event": "rejected", "feedback": "Too short: 64 words, need at least 95. Mentions 'GTA 6 Ultimate Edition', which is not in the confirmed facts or plan facts (invented edition/product). Mentions specific missions and clothing features not backed by confirmed facts. Remove mention of 'Ultimate Edition' and any specific unverified in-game items/missions, keeping strictly to the Mashable report details provided in the plan facts."}
