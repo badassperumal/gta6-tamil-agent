@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:34:46.544226+00:00",
+  "updated": "2026-12-21T05:33:52.633155+00:00",
   "stories": [
     {
       "key": "797b12c0a453",
@@ -20,17 +20,9 @@
           "summary": " GTA 6 PC Release Gets Official Update In Legal Action Against Unofficial Ports &nbsp;&nbsp; ScreenRant ",
           "published": "2026-12-20T11:21:12+00:00",
           "pop": 1
-        },
-        {
-          "title": "GTA 6 PC Release Gets Official Update In Legal Action Against Unofficial Ports - ScreenRant",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QR2F4R2Y0QXJSOFF5cFozaXFmRWZFWnZHX3J1M3p2bGxBbXB3RWo2MTZDWnhwSWxiWUV1dHpJNmpzSHNiRjNsT0JxVlNhUERIcjFyUVlLQXJ1VWU1LUN3Y3NDSENoNmtVV0tES0o2M2o?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 PC Release Gets Official Update In Legal Action Against Unofficial Ports &nbsp;&nbsp; ScreenRant ",
-          "published": "2026-12-20T11:21:12+00:00",
-          "pop": 1
         }
       ],
-      "score": 18.9,
+      "score": 12.6,
       "covered": false
     },
     {
@@ -66,6 +58,46 @@
       "covered": false
     },
     {
+      "key": "90036a5c5977",
+      "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
+      "items": [
+        {
+          "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine &nbsp;&nbsp; VICE ",
+          "published": "2026-12-20T15:10:16+00:00",
+          "pop": 1
+        },
+        {
+          "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine &nbsp;&nbsp; VICE ",
+          "published": "2026-12-20T15:10:16+00:00",
+          "pop": 1
+        },
+        {
+          "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine &nbsp;&nbsp; VICE ",
+          "published": "2026-12-20T15:10:16+00:00",
+          "pop": 1
+        },
+        {
+          "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine &nbsp;&nbsp; VICE ",
+          "published": "2026-12-20T15:10:16+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 8.4,
+      "covered": false
+    },
+    {
       "key": "12a4239c5736",
       "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch - The Indian Express",
       "items": [
@@ -86,7 +118,7 @@
           "pop": 1
         }
       ],
-      "score": 10.0,
+      "score": 7.0,
       "covered": false
     },
     {
@@ -110,7 +142,7 @@
           "pop": 1
         }
       ],
-      "score": 10.0,
+      "score": 7.0,
       "covered": false
     },
     {
@@ -136,6 +168,30 @@
       ],
       "score": 7.0,
       "covered": true
+    },
+    {
+      "key": "23885b227e32",
+      "title": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization - Digital Trends",
+      "items": [
+        {
+          "title": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization - Digital Trends",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFERkVWbFM0cGo1SDhya2hfNktkMVRnQ3ZwSzh1eTVQMzQ2OHdSNmhyR25uRmEtQmxzQTIyV2FyeUdycVBoamFrSWxISW5BX01CdmFTMEVJV2FaUU1xay1Ma2xKblQwUkNtN2FRZTI5d2l4WDhIeDVMdnVIOUZtazU0Y2t3Z09pbS1XRWJwZHE?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization &nbsp;&nbsp; Digital Trends ",
+          "published": "2026-12-20T20:16:45+00:00",
+          "pop": 1
+        },
+        {
+          "title": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization - Digital Trends",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFERkVWbFM0cGo1SDhya2hfNktkMVRnQ3ZwSzh1eTVQMzQ2OHdSNmhyR25uRmEtQmxzQTIyV2FyeUdycVBoamFrSWxISW5BX01CdmFTMEVJV2FaUU1xay1Ma2xKblQwUkNtN2FRZTI5d2l4WDhIeDVMdnVIOUZtazU0Y2t3Z09pbS1XRWJwZHE?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization &nbsp;&nbsp; Digital Trends ",
+          "published": "2026-12-20T20:16:45+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 7.0,
+      "covered": false
     },
     {
       "key": "bd36c711d411",
@@ -186,27 +242,27 @@
       "covered": false
     },
     {
-      "key": "b2b579307b34",
-      "title": "GTA 6 Online release date: summer 2027 or later? - Xboxygen",
+      "key": "5710aa031e3e",
+      "title": "GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine - TechPowerUp",
       "items": [
         {
-          "title": "GTA 6 Online release date: summer 2027 or later? - Xboxygen",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S3Y0NzFtMTY5TDVXSHBEcWxUaTllVGJhcWNKZUhxcm5HcGJqU09XWFBxOFBQTTVwUm0tV0hGQjIwRkV1MEpDVWlmX3dWQXVsVkRiUmFiY1lMVXVDZkl4cU9UWXIzVlJRTjRVaWd3WTVoRjZfc2hr?oc=5",
+          "title": "GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine - TechPowerUp",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZHRyQ2t5MFFxT1BHY09ZS3ZZUy0xeFNYWFZZbEZrSU9yb0U0b2U1SUJTTlRRVE9zLWpCWDNDY1p0TWZ6Rnlib3Q3aVNYbkVYNXo4bHctRUlnOTZkNVkxVlpMZ1R4dlRYWlk4T3hDTGJyTmUwR2RiNG4zY1NWYV9NdFJfOHZpeW1zSjZua3lJaUF2QklZdHNCX2NmSkRua0hrcFVQMHA5dXdBLXB1ZHBN0gG0AUFVX3lxTE5mRVhTV2M3OE1lRDRtU3JORG9ZdlBOWk5rcUNmQVNQa1lpOXQwR19nNlBOQV9yQzJVbDhQWEwwdmRkenQyaGdneDlOQjM1elJEME9RRXg2dEpoX1pLM2FGNlAxbFFtVHNCblM2Mnp0S2ttWkpTTXBhTkRqc1VoMGYydE0td04yQi1hT09TbGpQbmp6SW1GSjNQMWlVYm1iZjZZRnAzSDl5R20zYXN6cDl6MmF5Uw?oc=5",
           "source": "google_news",
-          "summary": " GTA 6 Online release date: summer 2027 or later? &nbsp;&nbsp; Xboxygen ",
-          "published": "2026-12-20T04:58:15+00:00",
+          "summary": " GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine &nbsp;&nbsp; TechPowerUp ",
+          "published": "2026-12-20T23:04:19+00:00",
           "pop": 1
         },
         {
-          "title": "GTA 6 Online release date: summer 2027 or later? - Xboxygen",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S3Y0NzFtMTY5TDVXSHBEcWxUaTllVGJhcWNKZUhxcm5HcGJqU09XWFBxOFBQTTVwUm0tV0hGQjIwRkV1MEpDVWlmX3dWQXVsVkRiUmFiY1lMVXVDZkl4cU9UWXIzVlJRTjRVaWd3WTVoRjZfc2hr?oc=5",
+          "title": "GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine - TechPowerUp",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZHRyQ2t5MFFxT1BHY09ZS3ZZUy0xeFNYWFZZbEZrSU9yb0U0b2U1SUJTTlRRVE9zLWpCWDNDY1p0TWZ6Rnlib3Q3aVNYbkVYNXo4bHctRUlnOTZkNVkxVlpMZ1R4dlRYWlk4T3hDTGJyTmUwR2RiNG4zY1NWYV9NdFJfOHZpeW1zSjZua3lJaUF2QklZdHNCX2NmSkRua0hrcFVQMHA5dXdBLXB1ZHBN0gG0AUFVX3lxTE5mRVhTV2M3OE1lRDRtU3JORG9ZdlBOWk5rcUNmQVNQa1lpOXQwR19nNlBOQV9yQzJVbDhQWEwwdmRkenQyaGdneDlOQjM1elJEME9RRXg2dEpoX1pLM2FGNlAxbFFtVHNCblM2Mnp0S2ttWkpTTXBhTkRqc1VoMGYydE0td04yQi1hT09TbGpQbmp6SW1GSjNQMWlVYm1iZjZZRnAzSDl5R20zYXN6cDl6MmF5Uw?oc=5",
           "source": "google_news",
-          "summary": " GTA 6 Online release date: summer 2027 or later? &nbsp;&nbsp; Xboxygen ",
-          "published": "2026-12-20T04:58:15+00:00",
+          "summary": " GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine &nbsp;&nbsp; TechPowerUp ",
+          "published": "2026-12-20T23:04:19+00:00",
           "pop": 1
         }
       ],
-      "score": 7.0,
+      "score": 4.2,
       "covered": false
     },
     {
@@ -230,7 +286,87 @@
           "pop": 1
         }
       ],
-      "score": 6.0,
+      "score": 4.2,
+      "covered": false
+    },
+    {
+      "key": "94572d213e49",
+      "title": "GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket - Top Gear",
+      "items": [
+        {
+          "title": "GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket - Top Gear",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNam9kNFJiQ1I2azBoNk1jNlJBc0kwNG5IejdDWFU5MGRQb0lwYTVxNWpjNGlMQVZhM01JOGM1THhTWDhUSTRSRWt1MW1tdjNtVGdpVmhXanFpODJJTGo2NWhrT2xFNjZIZThDaWlCVGw3ZXZYa2N6Y291bEVsN2o3OVh5WXRNTzV6QmsxVVloc3ZJYlNrZzRscWdZQS1lNVl4QnNTNFprV0hOV3NVekE?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket &nbsp;&nbsp; Top Gear ",
+          "published": "2026-12-21T05:04:41+00:00",
+          "pop": 1
+        },
+        {
+          "title": "GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket - Top Gear",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNam9kNFJiQ1I2azBoNk1jNlJBc0kwNG5IejdDWFU5MGRQb0lwYTVxNWpjNGlMQVZhM01JOGM1THhTWDhUSTRSRWt1MW1tdjNtVGdpVmhXanFpODJJTGo2NWhrT2xFNjZIZThDaWlCVGw3ZXZYa2N6Y291bEVsN2o3OVh5WXRNTzV6QmsxVVloc3ZJYlNrZzRscWdZQS1lNVl4QnNTNFprV0hOV3NVekE?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket &nbsp;&nbsp; Top Gear ",
+          "published": "2026-12-21T05:04:41+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 4.0,
+      "covered": false
+    },
+    {
+      "key": "b2b579307b34",
+      "title": "GTA 6 Online release date: summer 2027 or later? - Xboxygen",
+      "items": [
+        {
+          "title": "GTA 6 Online release date: summer 2027 or later? - Xboxygen",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S3Y0NzFtMTY5TDVXSHBEcWxUaTllVGJhcWNKZUhxcm5HcGJqU09XWFBxOFBQTTVwUm0tV0hGQjIwRkV1MEpDVWlmX3dWQXVsVkRiUmFiY1lMVXVDZkl4cU9UWXIzVlJRTjRVaWd3WTVoRjZfc2hr?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online release date: summer 2027 or later? &nbsp;&nbsp; Xboxygen ",
+          "published": "2026-12-20T04:58:15+00:00",
+          "pop": 1
+        },
+        {
+          "title": "GTA 6 Online release date: summer 2027 or later? - Xboxygen",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S3Y0NzFtMTY5TDVXSHBEcWxUaTllVGJhcWNKZUhxcm5HcGJqU09XWFBxOFBQTTVwUm0tV0hGQjIwRkV1MEpDVWlmX3dWQXVsVkRiUmFiY1lMVXVDZkl4cU9UWXIzVlJRTjRVaWd3WTVoRjZfc2hr?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Online release date: summer 2027 or later? &nbsp;&nbsp; Xboxygen ",
+          "published": "2026-12-20T04:58:15+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 4.0,
+      "covered": false
+    },
+    {
+      "key": "13ed035bd2e6",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+      "items": [
+        {
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
+          "source": "google_news",
+          "summary": " How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI &nbsp;&nbsp; CNBC ",
+          "published": "2026-12-19T09:46:52+00:00",
+          "pop": 1
+        },
+        {
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
+          "source": "google_news",
+          "summary": " How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI &nbsp;&nbsp; CNBC ",
+          "published": "2026-12-19T09:46:52+00:00",
+          "pop": 1
+        },
+        {
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
+          "source": "google_news",
+          "summary": " How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI &nbsp;&nbsp; CNBC ",
+          "published": "2026-12-19T09:46:52+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 3.5999999999999996,
       "covered": false
     },
     {
@@ -246,7 +382,7 @@
           "pop": 1
         }
       ],
-      "score": 5.0,
+      "score": 3.5,
       "covered": false
     },
     {
@@ -262,59 +398,19 @@
           "pop": 1
         }
       ],
-      "score": 5.0,
+      "score": 3.5,
       "covered": false
     },
     {
-      "key": "23885b227e32",
-      "title": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization - Digital Trends",
+      "key": "e92e0f3917d6",
+      "title": "GTA 6 Preorders Near 15 Million Copies, Sales Value Hits NT$48 Billion as Take-Two Stock Rallies Ahead of Launch - BigGo Finance",
       "items": [
         {
-          "title": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization - Digital Trends",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFERkVWbFM0cGo1SDhya2hfNktkMVRnQ3ZwSzh1eTVQMzQ2OHdSNmhyR25uRmEtQmxzQTIyV2FyeUdycVBoamFrSWxISW5BX01CdmFTMEVJV2FaUU1xay1Ma2xKblQwUkNtN2FRZTI5d2l4WDhIeDVMdnVIOUZtazU0Y2t3Z09pbS1XRWJwZHE?oc=5",
+          "title": "GTA 6 Preorders Near 15 Million Copies, Sales Value Hits NT$48 Billion as Take-Two Stock Rallies Ahead of Launch - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RSTJEdFV5MUZwdTJnMTdVcmFpNzVIZEpJSUxvbjF4YWlzUm84dDgzdWVETnFjNzZUa2hVelFyTzlwXzE2Ulc5bEM4RnlNSGk2cTlvcHREQ3ZBaVZNLWMwM3VmLVpqRDg2UFVQcDNZTnhfemp1T1E?oc=5",
           "source": "google_news",
-          "summary": " GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization &nbsp;&nbsp; Digital Trends ",
-          "published": "2026-12-20T20:16:45+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 5.0,
-      "covered": false
-    },
-    {
-      "key": "90036a5c5977",
-      "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
-      "items": [
-        {
-          "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine &nbsp;&nbsp; VICE ",
-          "published": "2026-12-20T15:10:16+00:00",
-          "pop": 1
-        },
-        {
-          "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine - VICE",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine &nbsp;&nbsp; VICE ",
-          "published": "2026-12-20T15:10:16+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 4.2,
-      "covered": false
-    },
-    {
-      "key": "000199087269",
-      "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC - ScreenRant",
-      "items": [
-        {
-          "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC - ScreenRant",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zRFBnbGl1cm5Xc2dkQk5zQVZHb1pudjkxd1dWeE02T1ZfWm91dGdGZmpVU2N2WXBUbkRVSFJjVThCa1c5UVJxWGhvekw0WVpjeDg1ZDlVeWs?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 Fans Convinced Rockstar Just Teased Story DLC &nbsp;&nbsp; ScreenRant ",
-          "published": "2026-12-20T03:00:00+00:00",
+          "summary": " GTA 6 Preorders Near 15 Million Copies, Sales Value Hits NT$48 Billion as Take-Two Stock Rallies Ahead of Launch &nbsp;&nbsp; BigGo Finance ",
+          "published": "2026-12-20T14:26:01+00:00",
           "pop": 1
         }
       ],
@@ -322,63 +418,79 @@
       "covered": false
     },
     {
-      "key": "d04d1d4e0490",
-      "title": "GTA 6 Becomes Best-Selling Game Ever On PS5 And Xbox Series In US As Circana Confirms Record-Breaking Launch - International Business Times Australia",
+      "key": "05e89dc53d95",
+      "title": "GTA 6 Alternative Officially Coming Out in January 2027 - Polygon.com",
       "items": [
         {
-          "title": "GTA 6 Becomes Best-Selling Game Ever On PS5 And Xbox Series In US As Circana Confirms Record-Breaking Launch - International Business Times Australia",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBka1RJSnBEYTdWdkdlWmdROFFYN2hoeGdvZkw1T1poTEdObU1oUlhZTURsbUlkTmdUYWpRZ2FtN19VeVdDSjk0ZDhmYldyckN6c1k5NXFHMkt1MGYyUklMOTM4YklNOGE0OFVTenBVS2paWDJhTEhxN1hwcjc?oc=5",
+          "title": "GTA 6 Alternative Officially Coming Out in January 2027 - Polygon.com",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pMmpuT21rT3hwU1ZmajVYQ2toRy1pakZLelg0UE80R25zNUUzUlRXbXhnYUMtYUxKZ0h6ZEZ0dDFXNjY2SnhMcEdob1FhVHNoUVlxSk0zUXNsOXpmb19iVVVSUk02YXJJVmlxbzF3NTg0YVJ1Mk5ya3VZTQ?oc=5",
           "source": "google_news",
-          "summary": " GTA 6 Becomes Best-Selling Game Ever On PS5 And Xbox Series In US As Circana Confirms Record-Breaking Launch &nbsp;&nbsp; International Business Times Australia ",
-          "published": "2026-12-20T04:50:07+00:00",
+          "summary": " GTA 6 Alternative Officially Coming Out in January 2027 &nbsp;&nbsp; Polygon.com ",
+          "published": "2026-12-21T03:30:00+00:00",
           "pop": 1
         }
       ],
-      "score": 3.5,
+      "score": 3.0,
       "covered": false
     },
     {
-      "key": "55ba581faec4",
-      "title": "Iranian Committee Bans GTA 6 Sales and Online Distribution: 9 outlets compared - NewsCord",
+      "key": "852b736dfe98",
+      "title": "Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency - Beebom",
       "items": [
         {
-          "title": "Iranian Committee Bans GTA 6 Sales and Online Distribution: 9 outlets compared - NewsCord",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2pVekEybE1GVWM3NXpydXJLZXZpcmNiVk1KdmRaOFdxQzJZNXVaY0Y1c1lJejdHbzRya29Eekt2Zjh6bjZkTUVmcF9QaGFqZE03Nnd2M2c3ME84ZzBsTjktYk8tcWpvNE03TEtDZDJFTVBrSE5wZHlYUG40NXJ2bk5tYTBVQVdzQjV4TFN6RnNhajJkM3JDeGtGaGlCaGFFREd4QmNkakgtNUZqTF96aHdnSmVfRXNXeHpDWmY5Z25VTVh2aVAyamxPcEU?oc=5",
+          "title": "Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency - Beebom",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96YUVKNG9OdE9vYWdxdzFhTFM4Ri13MFo3c1NrVVZmUTJRYkVpdWYtbDZGYXczZl90ZWFGR1NERmNid3ZHVTlOejdkR1c1UXNpamVxQzZHOXhoRTd3VEZ2LWNFQTI2Z9IBa0FVX3lxTFBlMWRxU2JOTkszWWdkOG5IQ1VZV1ZKTFN3M25YczlmVmc4ZmtDS28zUnY2M1lpLXAzSG9Db2hmakVVSHVkM3d4LUM2QkdrSkgxdlJqMmoxYy1EakF0c2ViX0VaTFRpd1o1WU9V?oc=5",
           "source": "google_news",
-          "summary": " Iranian Committee Bans GTA 6 Sales and Online Distribution: 9 outlets compared &nbsp;&nbsp; NewsCord ",
-          "published": "2026-12-20T10:22:42+00:00",
+          "summary": " Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency &nbsp;&nbsp; Beebom ",
+          "published": "2026-12-21T04:21:28+00:00",
           "pop": 1
         }
       ],
-      "score": 3.5,
+      "score": 3.0,
       "covered": false
     },
     {
-      "key": "29077f222d52",
-      "title": "GTA 5 actor says GTA 6's story is 'much better' - GAMINGbible",
+      "key": "08608eaf8517",
+      "title": "GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years - ScreenRant",
       "items": [
         {
-          "title": "GTA 5 actor says GTA 6's story is 'much better' - GAMINGbible",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWF2QThteXZ0NHQtMjNIemxyMEx0TzMtLVJPWTZhaG1JRGRuN3pWRnJDS1NycXFIWjRSaFBjYW9helYxa0Y5dGZzM0NuZkJuNjhxS095MG14WkRMMkxKaklyeFdoQlNrTDlHNDJEQWJjbEhyZnhhTnhHMXJzdFlXSmRHOE1YT2dFLWg4d25hOA?oc=5",
+          "title": "GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years - ScreenRant",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSjAwc29RNDdJV1RWZllLWWRJTzFuVXNpSXl2TVJ5LXNNcFRQQWpZUzdvam8xXzJia21EWEtsUXBsRkJ6NF9FcVp6Sjk1YkJXY1hHMU0zMVBJUnBieHloNUc2Z3pmRWlWMzlkNF93?oc=5",
           "source": "google_news",
-          "summary": " GTA 5 actor says GTA 6's story is 'much better' &nbsp;&nbsp; GAMINGbible ",
-          "published": "2026-12-20T20:00:00+00:00",
+          "summary": " GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years &nbsp;&nbsp; ScreenRant ",
+          "published": "2026-12-21T01:57:00+00:00",
           "pop": 1
-        },
+        }
+      ],
+      "score": 3.0,
+      "covered": false
+    },
+    {
+      "key": "c87659555971",
+      "title": "New Datamine Points To Cross-Play And Various Modes For GTA 6 Online - Tech4Gamers",
+      "items": [
         {
-          "title": "GTA 5 actor says GTA 6's story is 'much better' - GAMINGbible",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWF2QThteXZ0NHQtMjNIemxyMEx0TzMtLVJPWTZhaG1JRGRuN3pWRnJDS1NycXFIWjRSaFBjYW9helYxa0Y5dGZzM0NuZkJuNjhxS095MG14WkRMMkxKaklyeFdoQlNrTDlHNDJEQWJjbEhyZnhhTnhHMXJzdFlXSmRHOE1YT2dFLWg4d25hOA?oc=5",
+          "title": "New Datamine Points To Cross-Play And Various Modes For GTA 6 Online - Tech4Gamers",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YYlBfNk5pLWRwYjRzeUM2dUR6VFNIdktyUnpsRzVXb3pnalVvWExhOHlBNkNBckNJa05UaU1XRWNQQWIyOHhxa1l2V3p5cGE5TVNhY21yZFZySDMzamRUamlzWVBzS0swb1czWkhkSGlhWlBMVl9SY3dadw?oc=5",
           "source": "google_news",
-          "summary": " GTA 5 actor says GTA 6's story is 'much better' &nbsp;&nbsp; GAMINGbible ",
-          "published": "2026-12-20T20:00:00+00:00",
+          "summary": " New Datamine Points To Cross-Play And Various Modes For GTA 6 Online &nbsp;&nbsp; Tech4Gamers ",
+          "published": "2026-12-21T00:09:58+00:00",
           "pop": 1
-        },
+        }
+      ],
+      "score": 3.0,
+      "covered": false
+    },
+    {
+      "key": "71e79d91ed12",
+      "title": "GTA 6 Xbox Datamine Hints at a Series First With Online Crossplay - GTA BOOM",
+      "items": [
         {
-          "title": "GTA 5 actor says GTA 6's story is 'much better' - GAMINGbible",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWF2QThteXZ0NHQtMjNIemxyMEx0TzMtLVJPWTZhaG1JRGRuN3pWRnJDS1NycXFIWjRSaFBjYW9helYxa0Y5dGZzM0NuZkJuNjhxS095MG14WkRMMkxKaklyeFdoQlNrTDlHNDJEQWJjbEhyZnhhTnhHMXJzdFlXSmRHOE1YT2dFLWg4d25hOA?oc=5",
+          "title": "GTA 6 Xbox Datamine Hints at a Series First With Online Crossplay - GTA BOOM",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd2lieHU5MHVhRU5XbGF6NFg3WmRoNHp5bTBjVGs4Z2hKUlBXY0VxYkNBNXV5MFBHcy1zU05meHp6UTloeHlveUVGS0l4a1hhYlJ4MEFfbFlLZ1ZRdXNaelptLVFmRlZGVlBtaEU0ckVFbnBEdXBsOGh0ZHZIb0xSajdFRXRDSnR4SVMwLWxGS29DR0x2QTJUWE9XdmVpRVNPdElUUlcwaGpTV0hXOWc?oc=5",
           "source": "google_news",
-          "summary": " GTA 5 actor says GTA 6's story is 'much better' &nbsp;&nbsp; GAMINGbible ",
-          "published": "2026-12-20T20:00:00+00:00",
+          "summary": " GTA 6 Xbox Datamine Hints at a Series First With Online Crossplay &nbsp;&nbsp; GTA BOOM ",
+          "published": "2026-12-21T03:10:35+00:00",
           "pop": 1
         }
       ],
@@ -412,41 +524,17 @@
           "summary": " Is It Snowing in GTA 6? Snow Weather Effect Explained &nbsp;&nbsp; VICE ",
           "published": "2026-12-20T16:55:42+00:00",
           "pop": 1
-        }
-      ],
-      "score": 3.0,
-      "covered": false
-    },
-    {
-      "key": "7bdc30f9b457",
-      "title": "New GTA 6 Online Details Leaked - OpenCritic",
-      "items": [
+        },
         {
-          "title": "New GTA 6 Online Details Leaked - OpenCritic",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10cHV4a2Q2UmZlNnl2SzJwX3E4aE9mOGRvX3NXS2p2eUZxWUdCNVdXS291dEhvMXlzOTdwUTZIM2J5ck4tcEVLVnJ6eUJGbVVwYXJQamV6VTBSNkZIRHlQQ2xFRnRaQVZtWEszSmppendoamc?oc=5",
+          "title": "Is It Snowing in GTA 6? Snow Weather Effect Explained - VICE",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnd1c4aUc2VXEwYldoYnI5NjBtTERaNWlzVnYxSUxYNGVvaUU1cFVhLWltSVFZbDZ0TWhvQTN2MXcxZVZ4eXRfWnVyR2EtdlFvWWFlUm9MWFpHSGtzY3B0YktfYVJxdw?oc=5",
           "source": "google_news",
-          "summary": " New GTA 6 Online Details Leaked &nbsp;&nbsp; OpenCritic ",
-          "published": "2026-12-20T15:39:24+00:00",
+          "summary": " Is It Snowing in GTA 6? Snow Weather Effect Explained &nbsp;&nbsp; VICE ",
+          "published": "2026-12-20T16:55:42+00:00",
           "pop": 1
         }
       ],
-      "score": 3.0,
-      "covered": false
-    },
-    {
-      "key": "2d9c06e58ca0",
-      "title": "12 co-op missions for online mode found in GTA 6 files - GameGPU",
-      "items": [
-        {
-          "title": "12 co-op missions for online mode found in GTA 6 files - GameGPU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0V4TmNVZHhOdXp4cmZ3TFpkb0lBUHVwWmF5QWQ0cjRfLXp6RlJjRDZSb0UwRzZ0NXFmQXdpc1g2eWZNR0NtR04yQ0VkZ2JTZEcwMkh4akVQME9KaXdNby1qcDJkcHhvbFA4RkJWRUZwdUUzdk00Rm5Ea2ZudmJTZ2RCNmVKRng3aF9qNzlXQURWSEpWQmpuak9qSFZBTVZId1E?oc=5",
-          "source": "google_news",
-          "summary": " 12 co-op missions for online mode found in GTA 6 files &nbsp;&nbsp; GameGPU ",
-          "published": "2026-12-20T18:18:10+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 3.0,
+      "score": 2.8,
       "covered": false
     },
     {
@@ -474,78 +562,6 @@
       "covered": false
     },
     {
-      "key": "97de47ff5663",
-      "title": "GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome - Motor1.com",
-      "items": [
-        {
-          "title": "GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome - Motor1.com",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uQldTX3N3ZkxGN3J0cTBxbkZkc2cxT3dXY2gxdWhqRGdZeVBSZlZpb2tLZlpOTVMwYnFIQTJvOXZaV1pXdC1lNTA3YU9TeExJMGw0SllqR0l5M3RURnNCQmN6bFhnNjFRVDZlNERndEhuRk5Va3Nn?oc=5",
-          "source": "google_news",
-          "summary": " GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome &nbsp;&nbsp; Motor1.com ",
-          "published": "2026-12-20T10:29:36+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.8,
-      "covered": false
-    },
-    {
-      "key": "75c6bbfd98ef",
-      "title": "GTA 6 Online may not arrive until summer 2027. Don’t idle the getaway car. - Digg",
-      "items": [
-        {
-          "title": "GTA 6 Online may not arrive until summer 2027. Don’t idle the getaway car. - Digg",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zSU5VUG5sWnFxTE1SRTZET0ppQ0VTN2R6Z1A1Q3poem9jQi1kbUd1SFcxOVpqVVJBbTNNLU1XTXYwRzljMzdB?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 Online may not arrive until summer 2027. Don’t idle the getaway car. &nbsp;&nbsp; Digg ",
-          "published": "2026-12-20T12:08:35+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.8,
-      "covered": false
-    },
-    {
-      "key": "0680aa978ce5",
-      "title": "GTA Online Christmas 2026: Snow, Free Car and Gifts - Everything Edinburgh",
-      "items": [
-        {
-          "title": "GTA Online Christmas 2026: Snow, Free Car and Gifts - Everything Edinburgh",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zNFFJZndjU1B1NjhLOTR4R2IxZHBkVlJtUkZ0aFRaNlJ2cXdOUXUzUThteUFSaVZoMzNMa0xqM3ZxdFIyeGQ2Sy1Rd1VreEZpNnZtemZ1VERCWXhZU2VySWEycDNtZGZfYVBVV09fRGF1QUNUdTB0TzVjaw?oc=5",
-          "source": "google_news",
-          "summary": " GTA Online Christmas 2026: Snow, Free Car and Gifts &nbsp;&nbsp; Everything Edinburgh ",
-          "published": "2026-12-20T12:05:12+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.8,
-      "covered": false
-    },
-    {
-      "key": "13ed035bd2e6",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
-      "items": [
-        {
-          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
-          "source": "google_news",
-          "summary": " How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI &nbsp;&nbsp; CNBC ",
-          "published": "2026-12-19T09:46:52+00:00",
-          "pop": 1
-        },
-        {
-          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
-          "source": "google_news",
-          "summary": " How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI &nbsp;&nbsp; CNBC ",
-          "published": "2026-12-19T09:46:52+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.4,
-      "covered": false
-    },
-    {
       "key": "2dd43019ee86",
       "title": "Rockstar Games designed the Leonida map in GTA 6 with future expansions in mind. - GameGPU",
       "items": [
@@ -560,22 +576,6 @@
       ],
       "score": 2.4,
       "covered": true
-    },
-    {
-      "key": "cc394d98a868",
-      "title": "I played the unofficial GTA 6 port across multiple VRAM configurations; here's what you need to run it - MakeUseOf",
-      "items": [
-        {
-          "title": "I played the unofficial GTA 6 port across multiple VRAM configurations; here's what you need to run it - MakeUseOf",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0lmOFZSZHRVQWo1S1g5VHpraWlhbVdGWXNxM1FwRVo2NDllNnQwZGRDYzJ3UTRiOFBvUFBnMjVXSG52bEFGY1BHZTNBTHFEOHF4TlNRWERFTnByeENhWkhrUndkeS04aVhKSklLaXdWTE92bmtaZEs5LVk1bFhOQVZxbW9fVVZ1bHV2cUlacWhhbTlyLWZMb19kc3VFMnZWS2hIVU9ZQlV5SThZWE9HVVJFajk4UVc2MGlOQWNGaWhpQjJEQ2c?oc=5",
-          "source": "google_news",
-          "summary": " I played the unofficial GTA 6 port across multiple VRAM configurations; here's what you need to run it &nbsp;&nbsp; MakeUseOf ",
-          "published": "2026-12-19T22:05:15+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.1,
-      "covered": false
     },
     {
       "key": "d5babb54634c",
@@ -610,6 +610,22 @@
       "covered": true
     },
     {
+      "key": "a724ba4890da",
+      "title": "GTA 6 Arrives Capped at 30 fps on Consoles as PC Capture Hits 280 fps With DLSS 5 - BigGo Finance",
+      "items": [
+        {
+          "title": "GTA 6 Arrives Capped at 30 fps on Consoles as PC Capture Hits 280 fps With DLSS 5 - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rQ3AxdG92RzRGZk9jQVYxQ1l5NVhmdnZsNXVEdm5OX3dWUlBhNjQtOGZ6Wl8wTE85dHU3RUlLVzE2bEdKa2JKbHpERU45dGRWZmViU0V2NWx2eHRxdWl2X3RYZzVScU5MM245VGlpTEZjdFRJS3c?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Arrives Capped at 30 fps on Consoles as PC Capture Hits 280 fps With DLSS 5 &nbsp;&nbsp; BigGo Finance ",
+          "published": "2026-12-20T14:46:30+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.1,
+      "covered": false
+    },
+    {
       "key": "955a88a79ac3",
       "title": "Grand Theft Auto VI Review: Rockstar Earns Its Long Wait - destroy all fanboys!",
       "items": [
@@ -626,15 +642,31 @@
       "covered": false
     },
     {
-      "key": "a7ee3e6d1576",
-      "title": "Iran bans video game GTA 6: Cites violence, nudity and sexual content; still available on online gaming sto... - Bhaskar English",
+      "key": "d663480d5f96",
+      "title": "Rockstar Games faces Glasgow tribunal battle over sacking of 31 GTA VI workers - ScottishNews.com",
       "items": [
         {
-          "title": "Iran bans video game GTA 6: Cites violence, nudity and sexual content; still available on online gaming sto... - Bhaskar English",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0tXYTNneXNxVXVWNndKUDhsMW84RUxUaVhxYnh3VFM5T3ZiVjdXdi1vVFc1eVBtV2R1em5zY3NvUFljUEd5MFRVcGVHc25zR1N5VkoxeVZMNXRMZmVJX2c2VFdtd1lwSEFRdkpYdFpaSG03X1RQVmFyU1R5RlhQUnpyTnVfbGJmNDlYalNPU2NwcE9DcFlnQ3RhZkl2eWJ2eFUzSFlMNkNZRjl3RE1mdWhKd0d5SkRILXfSAb8BQVVfeXFMUDdRVmhNamlBeWJTS2dKMzhYVWZvdTFfYlpkYUV5RmVnQjNjU0piMzhCdWh5NDJKX2JVUXFoYVRFWHlrZ0ZzNzBJeEc2Zi1XRHl0c1Jab2tycERBWGptbl9TVlU0NS1SV2JPS0VzbFg0NDVDZWZtSWdTcTBXd0twemVfa2pwTzlDNWdVa19ZSXRNRVA0Wk1EMU1sQ3ZWMmdHY09YMTRHN1lfX2I1S1BPcmJ5bW1Gc1BKYTI2MER3bnc?oc=5",
+          "title": "Rockstar Games faces Glasgow tribunal battle over sacking of 31 GTA VI workers - ScottishNews.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWnVwWUtpbDkxcU9pQXMxX3ZjRVFtS3VBVmpydlBrSVQ0UzdlWlRDMFFPZ0hCbmVtYnhxdUUwQVI2dXFOR2t1SHRGeHZfcVVBaXowNmY0b19qcGs0Qi1XMEZCX3MxRm8xU3lyOE8wLXR4OTZTVE9KOW1NNjQwOF9kRlN2SFlOMVNnZllkeFF5WjYyV1h0MkN6Y0pOV2lBMFZiMjQxUVFKcGFhWFliVWpmV216elhrams?oc=5",
           "source": "google_news",
-          "summary": " Iran bans video game GTA 6: Cites violence, nudity and sexual content; still available on online gaming sto... &nbsp;&nbsp; Bhaskar English ",
-          "published": "2026-12-20T08:16:01+00:00",
+          "summary": " Rockstar Games faces Glasgow tribunal battle over sacking of 31 GTA VI workers &nbsp;&nbsp; ScottishNews.com ",
+          "published": "2026-12-20T22:20:05+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.1,
+      "covered": false
+    },
+    {
+      "key": "2d9c06e58ca0",
+      "title": "12 co-op missions for online mode found in GTA 6 files - GameGPU",
+      "items": [
+        {
+          "title": "12 co-op missions for online mode found in GTA 6 files - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0V4TmNVZHhOdXp4cmZ3TFpkb0lBUHVwWmF5QWQ0cjRfLXp6RlJjRDZSb0UwRzZ0NXFmQXdpc1g2eWZNR0NtR04yQ0VkZ2JTZEcwMkh4akVQME9KaXdNby1qcDJkcHhvbFA4RkJWRUZwdUUzdk00Rm5Ea2ZudmJTZ2RCNmVKRng3aF9qNzlXQURWSEpWQmpuak9qSFZBTVZId1E?oc=5",
+          "source": "google_news",
+          "summary": " 12 co-op missions for online mode found in GTA 6 files &nbsp;&nbsp; GameGPU ",
+          "published": "2026-12-20T18:18:10+00:00",
           "pop": 1
         }
       ],
@@ -658,15 +690,15 @@
       "covered": false
     },
     {
-      "key": "388a3238451d",
-      "title": "GTA 6 Online: Neuer Leak enthüllt angeblich Crossplay, Goldbarren und 12 Koop-Missionen - DailyGame.at",
+      "key": "4a546228bf63",
+      "title": "GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed - ScreenRant",
       "items": [
         {
-          "title": "GTA 6 Online: Neuer Leak enthüllt angeblich Crossplay, Goldbarren und 12 Koop-Missionen - DailyGame.at",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfNktOSEY5c0NGbnB5T29raU9kY2QyXzlhZWMxanc2RUhVSGZydlZxQ0ZfdXhzOFR4VFE3Z3Nrekx4VUo5TjBTcmpxNmZ2aDhGV0oxVkFWMDdRbnVHVTgzYmQ1MXJUZjAySFlqdmNwLU51aDg?oc=5",
+          "title": "GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed - ScreenRant",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVRTUjNra2xSVUhLLVZlVFBqR3BzRkZ6Z3EtSUl2YmJjdy14Y3JMU21sRnEwSUNPdkM2T0tYdUp3LXc4b3pkeGpIelFJUnFzRGMwX05NS09wZm0zT1FmTnJYaU94UkFxSFdsdUlzSno1bFkzdHRmcUJ2YlFGWHNrRA?oc=5",
           "source": "google_news",
-          "summary": " GTA 6 Online: Neuer Leak enthüllt angeblich Crossplay, Goldbarren und 12 Koop-Missionen &nbsp;&nbsp; DailyGame.at ",
-          "published": "2026-12-20T14:59:44+00:00",
+          "summary": " GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed &nbsp;&nbsp; ScreenRant ",
+          "published": "2026-12-20T19:00:18+00:00",
           "pop": 1
         }
       ],
@@ -674,151 +706,21 @@
       "covered": false
     },
     {
-      "key": "9a17b34d3fe0",
-      "title": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot - Mashable",
+      "key": "a7ee3e6d1576",
+      "title": "Iran bans video game GTA 6: Cites violence, nudity and sexual content; still available on online gaming sto... - Bhaskar English",
       "items": [
         {
-          "title": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot - Mashable",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5",
+          "title": "Iran bans video game GTA 6: Cites violence, nudity and sexual content; still available on online gaming sto... - Bhaskar English",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0tXYTNneXNxVXVWNndKUDhsMW84RUxUaVhxYnh3VFM5T3ZiVjdXdi1vVFc1eVBtV2R1em5zY3NvUFljUEd5MFRVcGVHc25zR1N5VkoxeVZMNXRMZmVJX2c2VFdtd1lwSEFRdkpYdFpaSG03X1RQVmFyU1R5RlhQUnpyTnVfbGJmNDlYalNPU2NwcE9DcFlnQ3RhZkl2eWJ2eFUzSFlMNkNZRjl3RE1mdWhKd0d5SkRILXfSAb8BQVVfeXFMUDdRVmhNamlBeWJTS2dKMzhYVWZvdTFfYlpkYUV5RmVnQjNjU0piMzhCdWh5NDJKX2JVUXFoYVRFWHlrZ0ZzNzBJeEc2Zi1XRHl0c1Jab2tycERBWGptbl9TVlU0NS1SV2JPS0VzbFg0NDVDZWZtSWdTcTBXd0twemVfa2pwTzlDNWdVa19ZSXRNRVA0Wk1EMU1sQ3ZWMmdHY09YMTRHN1lfX2I1S1BPcmJ5bW1Gc1BKYTI2MER3bnc?oc=5",
           "source": "google_news",
-          "summary": " 'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot &nbsp;&nbsp; Mashable ",
-          "published": "2026-12-20T15:48:13+00:00",
+          "summary": " Iran bans video game GTA 6: Cites violence, nudity and sexual content; still available on online gaming sto... &nbsp;&nbsp; Bhaskar English ",
+          "published": "2026-12-20T08:16:01+00:00",
           "pop": 1
         }
       ],
-      "score": 2.0,
+      "score": 2.1,
       "covered": false
     },
-    {
-      "key": "f45938efa023",
-      "title": "Iran bans sale, distribution of GTA 6 over violent, sexual content - Anadolu Ajansı",
-      "items": [
-        {
-          "title": "Iran bans sale, distribution of GTA 6 over violent, sexual content - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOEpsYWZxZ01kUDlpdEJJY1FPTl81a2FyTG5IZUY0azhBS01tWnF1VXdOTnFwTXlyMlFNN3BhVV9qQklBRXBLR1VRQktqUnJTb3RWdTdjVWFJbmVjR0FPVm9tM1ZEcGVfc1JRQzhROWN3RDhmSW1kSURPWTU1cDB5WGdIVmpsbTUtT2VyX1Z4YTJhMWItNFNjU3hRRXhUejBWdUQ0YXlyM2pGYWc?oc=5",
-          "source": "google_news",
-          "summary": " Iran bans sale, distribution of GTA 6 over violent, sexual content &nbsp;&nbsp; Anadolu Ajansı ",
-          "published": "2026-12-20T17:09:23+00:00",
-          "pop": 1
-        },
-        {
-          "title": "Iran bans sale, distribution of GTA 6 over violent, sexual content - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjUzZURiclBfM3VwUGhVTHdRampUbGJxSExFcTJpOW11TWE4dHlpOXg0NVFyTzZhRW1kQkxxUVNiMzJHRE9jUG4yMjZtald0SW9lRHd2Q2RfTGVIYzlfZEZRWkhIYXd4ZmwwaHh6aEEwc1M2b0VRRkhwN2hmYTNGVVB3ZEsyMF9NZVRhVTZlU1FTWUpwR3lPZThKQS0xbko3aHZRWGdtT0o?oc=5",
-          "source": "google_news",
-          "summary": " Iran bans sale, distribution of GTA 6 over violent, sexual content &nbsp;&nbsp; Anadolu Ajansı ",
-          "published": "2026-12-20T16:51:21+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.0,
-      "covered": false
-    },
-    {
-      "key": "5d1fea8d12c2",
-      "title": "GTA 6 DLC: could Rockstar add single-player expansions? - Xboxygen",
-      "items": [
-        {
-          "title": "GTA 6 DLC: could Rockstar add single-player expansions? - Xboxygen",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wyWXRMY0JGZnR3X25ScDdhZHI0VWdRWC1DbTN4RlFIRjAxQlJLMkhib2gxUjAxWXJWRmU0R2c4b2F1NEE2RTl3TFRzRXNRYzk4N2p5TVhzVFVsMXhLanFyMFo3ZURpamJidGt4V2V3SHkxTEoyNFVod21Ma01oRmttcw?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 DLC: could Rockstar add single-player expansions? &nbsp;&nbsp; Xboxygen ",
-          "published": "2026-12-19T15:17:11+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.0,
-      "covered": true
-    },
-    {
-      "key": "073176145e33",
-      "title": "GTA 6 Updates Slow Down After Three Patches - destroy all fanboys!",
-      "items": [
-        {
-          "title": "GTA 6 Updates Slow Down After Three Patches - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlZ0enBucUlpNkNueDRKWEZCRjVXTUNnWkprMjM0bUVOXzVHNTNlblFQVFVfWk1WSk9OMU4zb0hpbDd3eGV0X01sX2IwU1F6ZnJkMjlNc3VYRzhTQjNqOWczLUNadk9FNElZU0I0dlVxTzRzQjMxN0ViOGtGb2Zkc0c5MlVyR1dRNnRIWkFMYXVUeWZLb3c?oc=5",
-          "source": "google_news",
-          "summary": " GTA 6 Updates Slow Down After Three Patches &nbsp;&nbsp; destroy all fanboys! ",
-          "published": "2026-12-19T00:35:12+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 2.0,
-      "covered": false
-    },
-    {
-      "key": "a8fb196b7952",
-      "title": "Iran bans sale of GTA 6 over violence and nudity - BBC",
-      "items": [
-        {
-          "title": "Iran bans sale of GTA 6 over violence and nudity - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGZvRjZyYjA3T0k4Sk14VE41T2RzNVdhdENmckk5YmJoUF9zWjZ6bHVtakNSZklRV1Q1STRkQVZYbng4RHU4MzJDaHFUX2NRRnZSOFQxODlqREk?oc=5",
-          "source": "google_news",
-          "summary": " Iran bans sale of GTA 6 over violence and nudity &nbsp;&nbsp; BBC ",
-          "published": "2026-12-20T09:37:08+00:00",
-          "pop": 1
-        },
-        {
-          "title": "Iran bans sale of GTA 6 over violence and nudity - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGZvRjZyYjA3T0k4Sk14VE41T2RzNVdhdENmckk5YmJoUF9zWjZ6bHVtakNSZklRV1Q1STRkQVZYbng4RHU4MzJDaHFUX2NRRnZSOFQxODlqREk?oc=5",
-          "source": "google_news",
-          "summary": " Iran bans sale of GTA 6 over violence and nudity &nbsp;&nbsp; BBC ",
-          "published": "2026-12-20T09:37:08+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 1.4,
-      "covered": false
-    },
-    {
-      "key": "bb16ca5b0a84",
-      "title": "EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? - Open Magazine",
-      "items": [
-        {
-          "title": "EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? - Open Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWpFZzJxallTX0ZvTU8xVndKSzdIb2gzajh2STJNSTNTcTgtVDRGdmdSQ0l2Z3RLZjNrYXc4ZGZVYy1hODJaMlFpSS1PQ0hnTTExSTRkVENfUUFUeGxmMk9uSndZbElsVGFtMHJNUUhzX2lfOHBoZXF6endEaDZOM21DQ1ZHdDN3YWZRbGFPSTd2dzdvdGcwQkFQVE9PZ2dfYlBldjdhaHdRX28?oc=5",
-          "source": "google_news",
-          "summary": " EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? &nbsp;&nbsp; Open Magazine ",
-          "published": "2026-12-20T12:30:31+00:00",
-          "pop": 1
-        },
-        {
-          "title": "EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? - Open Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWpFZzJxallTX0ZvTU8xVndKSzdIb2gzajh2STJNSTNTcTgtVDRGdmdSQ0l2Z3RLZjNrYXc4ZGZVYy1hODJaMlFpSS1PQ0hnTTExSTRkVENfUUFUeGxmMk9uSndZbElsVGFtMHJNUUhzX2lfOHBoZXF6endEaDZOM21DQ1ZHdDN3YWZRbGFPSTd2dzdvdGcwQkFQVE9PZ2dfYlBldjdhaHdRX28?oc=5",
-          "source": "google_news",
-          "summary": " EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? &nbsp;&nbsp; Open Magazine ",
-          "published": "2026-12-20T12:30:31+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 1.4,
-      "covered": false
-    },
-    {
-      "key": "be9481e0f3e4",
-      "title": "Iran bans GTA 6 over violence and nudity, joins Iraq in nationwide crackdown - India Today",
-      "items": [
-        {
-          "title": "Iran bans GTA 6 over violence and nudity, joins Iraq in nationwide crackdown - India Today",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUttb2liT0hrcWZIb2NFeWdnczRScXV0S2ZYbU1SSTBsd2x6bUQ0MHVRRnl2eGZmWk1vX2V3TWlYci1SUlVMeXNRYmNZNlFYQzg2Skxpc1dDbU80SDIxWFQ2UEZTZXQ2RjJGdjVJeXhkbXB4ZkJJaHdrWGF6MDQ0MFk1NV9LdmdZUkJEeHNVWGUzNkRYbEtWcld4YWJFNFBVSmRCcHFoaXF3WlRLYTFHeS1BLWxMNC0welEzdm9yYTM0M045am1aaHhWaXdZYkFoRE1tMXhrS0xwQdIB3wFBVV95cUxNMUFfbjFQbHEycTFydHFoWUJ6MXh4aDhqTUlSaERudzNzeWZIeFNIUDRhTHlpZ2t0N3lfVVpGQnJNS2RfSFdmZ3htd1lYb2JoTVdjRmgtNTI5LVh3bjQxNjljOGtVaUU4a3FlbWZBWHJBY0ZaSV9ObkM0cEE3N3RZQUVaWER0MGxjOFNQRktIanhzSWMzR2pBN1lKejhka0hBQlFiOEZmbEtPTGF0XzhYZnBLUEN6MGllTTdyZ1RGNVFFbndTQ1RfWjkteWdyTFRzd002NE5CaC1HOERTMDRN?oc=5",
-          "source": "google_news",
-          "summary": " Iran bans GTA 6 over violence and nudity, joins Iraq in nationwide crackdown &nbsp;&nbsp; India Today ",
-          "published": "2026-12-20T11:38:47+00:00",
-          "pop": 1
-        },
-        {
-          "title": "Iran bans GTA 6 over violence and nudity, joins Iraq in nationwide crackdown - India Today",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUttb2liT0hrcWZIb2NFeWdnczRScXV0S2ZYbU1SSTBsd2x6bUQ0MHVRRnl2eGZmWk1vX2V3TWlYci1SUlVMeXNRYmNZNlFYQzg2Skxpc1dDbU80SDIxWFQ2UEZTZXQ2RjJGdjVJeXhkbXB4ZkJJaHdrWGF6MDQ0MFk1NV9LdmdZUkJEeHNVWGUzNkRYbEtWcld4YWJFNFBVSmRCcHFoaXF3WlRLYTFHeS1BLWxMNC0welEzdm9yYTM0M045am1aaHhWaXdZYkFoRE1tMXhrS0xwQdIB3wFBVV95cUxNMUFfbjFQbHEycTFydHFoWUJ6MXh4aDhqTUlSaERudzNzeWZIeFNIUDRhTHlpZ2t0N3lfVVpGQnJNS2RfSFdmZ3htd1lYb2JoTVdjRmgtNTI5LVh3bjQxNjljOGtVaUU4a3FlbWZBWHJBY0ZaSV9ObkM0cEE3N3RZQUVaWER0MGxjOFNQRktIanhzSWMzR2pBN1lKejhka0hBQlFiOEZmbEtPTGF0XzhYZnBLUEN6MGllTTdyZ1RGNVFFbndTQ1RfWjkteWdyTFRzd002NE5CaC1HOERTMDRN?oc=5",
-          "source": "google_news",
-          "summary": " Iran bans GTA 6 over violence and nudity, joins Iraq in nationwide crackdown &nbsp;&nbsp; India Today ",
-          "published": "2026-12-20T11:38:47+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 1.4,
-      "covered": false
-    }
-  ],
-  "breaking": [
     {
       "key": "29077f222d52",
       "title": "GTA 5 actor says GTA 6's story is 'much better' - GAMINGbible",
@@ -848,8 +750,105 @@
           "pop": 1
         }
       ],
-      "score": 3.0,
+      "score": 2.0999999999999996,
+      "covered": true
+    },
+    {
+      "key": "ec7f51f57bee",
+      "title": "Which countries have banned GTA 6? Iran is the latest, after Iraq - Nacionale",
+      "items": [
+        {
+          "title": "Which countries have banned GTA 6? Iran is the latest, after Iraq - Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0xYOVdoNTN1RmNmZWI0bjJLU0ZxMEVEUEt3cDJLRmF4WVlnM2tSU1pzSEFsX3ZCU2JkZmNRRGFHZGMxVmNCLXRFMXFpRjJna3BjZVNaY2ZEX21JWEM2a0J0OTNPbElkZ3J1bmVUUXM2NlVaYmZxTGVHTnpEck5zdVBGY1hXTXVYNWp4YVhHUEJ1XzB0RVhuNHNxMFBURlBScnVsdw?oc=5",
+          "source": "google_news",
+          "summary": " Which countries have banned GTA 6? Iran is the latest, after Iraq &nbsp;&nbsp; Nacionale ",
+          "published": "2026-12-20T23:35:02+00:00",
+          "pop": 1
+        },
+        {
+          "title": "Which countries have banned GTA 6? Iran is the latest, after Iraq - Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0xYOVdoNTN1RmNmZWI0bjJLU0ZxMEVEUEt3cDJLRmF4WVlnM2tSU1pzSEFsX3ZCU2JkZmNRRGFHZGMxVmNCLXRFMXFpRjJna3BjZVNaY2ZEX21JWEM2a0J0OTNPbElkZ3J1bmVUUXM2NlVaYmZxTGVHTnpEck5zdVBGY1hXTXVYNWp4YVhHUEJ1XzB0RVhuNHNxMFBURlBScnVsdw?oc=5",
+          "source": "google_news",
+          "summary": " Which countries have banned GTA 6? Iran is the latest, after Iraq &nbsp;&nbsp; Nacionale ",
+          "published": "2026-12-20T23:35:02+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.0,
+      "covered": false
+    },
+    {
+      "key": "a92733502901",
+      "title": "Where to Find the Christmas House in GTA 6 - GTA BOOM",
+      "items": [
+        {
+          "title": "Where to Find the Christmas House in GTA 6 - GTA BOOM",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblFZSDhlSGlHSHl6M1h0c0ZDTFpCRmpjQUFqMHpjZ3RhZ0F0VjE1OV9ncUhia0dxM24zYUpMVWJUY1Rua1k2RXBPNFRKTWVYTmFla1hGMEIxMFFlQ0twYUllWTk1UE5PQ3NGUy13VXNNWTdFcUpQaXVBdkloZ2Y3aGotVnF4ZnNVX1g1b1pmblJyWFd0WlJfZ19YRQ?oc=5",
+          "source": "google_news",
+          "summary": " Where to Find the Christmas House in GTA 6 &nbsp;&nbsp; GTA BOOM ",
+          "published": "2026-12-21T04:31:09+00:00",
+          "pop": 1
+        },
+        {
+          "title": "Where to Find the Christmas House in GTA 6 - GTA BOOM",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblFZSDhlSGlHSHl6M1h0c0ZDTFpCRmpjQUFqMHpjZ3RhZ0F0VjE1OV9ncUhia0dxM24zYUpMVWJUY1Rua1k2RXBPNFRKTWVYTmFla1hGMEIxMFFlQ0twYUllWTk1UE5PQ3NGUy13VXNNWTdFcUpQaXVBdkloZ2Y3aGotVnF4ZnNVX1g1b1pmblJyWFd0WlJfZ19YRQ?oc=5",
+          "source": "google_news",
+          "summary": " Where to Find the Christmas House in GTA 6 &nbsp;&nbsp; GTA BOOM ",
+          "published": "2026-12-21T04:31:09+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.0,
+      "covered": false
+    },
+    {
+      "key": "000199087269",
+      "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC - ScreenRant",
+      "items": [
+        {
+          "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC - ScreenRant",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zRFBnbGl1cm5Xc2dkQk5zQVZHb1pudjkxd1dWeE02T1ZfWm91dGdGZmpVU2N2WXBUbkRVSFJjVThCa1c5UVJxWGhvekw0WVpjeDg1ZDlVeWs?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 Fans Convinced Rockstar Just Teased Story DLC &nbsp;&nbsp; ScreenRant ",
+          "published": "2026-12-20T03:00:00+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.0,
+      "covered": false
+    },
+    {
+      "key": "5d1fea8d12c2",
+      "title": "GTA 6 DLC: could Rockstar add single-player expansions? - Xboxygen",
+      "items": [
+        {
+          "title": "GTA 6 DLC: could Rockstar add single-player expansions? - Xboxygen",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wyWXRMY0JGZnR3X25ScDdhZHI0VWdRWC1DbTN4RlFIRjAxQlJLMkhib2gxUjAxWXJWRmU0R2c4b2F1NEE2RTl3TFRzRXNRYzk4N2p5TVhzVFVsMXhLanFyMFo3ZURpamJidGt4V2V3SHkxTEoyNFVod21Ma01oRmttcw?oc=5",
+          "source": "google_news",
+          "summary": " GTA 6 DLC: could Rockstar add single-player expansions? &nbsp;&nbsp; Xboxygen ",
+          "published": "2026-12-19T15:17:11+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.0,
+      "covered": true
+    },
+    {
+      "key": "786a51c991e9",
+      "title": "Peggy’s Actress Steals Her Own Pink Scooter as Jason in GTA 6 - GTA BOOM",
+      "items": [
+        {
+          "title": "Peggy’s Actress Steals Her Own Pink Scooter as Jason in GTA 6 - GTA BOOM",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnRFOVRRV3FGUUV1RHMzV21LSVpCcW9fZENuSVl2RlN1MHBfNUtUbGhULS1FS2pGZ3NETWlFZlhtaU9ob1FxdE9lSjVIbWN2MDctNHVMdVpGLUlMcVRxbjNnX2F5ZU9qX1hFdGM2QnZrSlV4S0dqTWdZQ3lzM1hoeExzcHpmNzNSRUVGN0o2Z2lIakZTdzRxTlBzc0VwOHdad2lZWVF1VFNNeURzREdJWmlMcXI3Sy01VTU0Ng?oc=5",
+          "source": "google_news",
+          "summary": " Peggy’s Actress Steals Her Own Pink Scooter as Jason in GTA 6 &nbsp;&nbsp; GTA BOOM ",
+          "published": "2026-12-21T02:45:35+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.0,
       "covered": false
     }
-  ]
+  ],
+  "breaking": []
 }
