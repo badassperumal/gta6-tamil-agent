@@ -1,109 +1,114 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 Online Cross-play Leak",
-    "story_key": "25051ef724b6",
-    "angle": "Discussing the online leak suggesting PlayStation and Xbox players could finally play together in GTA 6",
-    "working_title": "GTA 6 Online-ல PS5 & Xbox Cross-play வருது! 😱 Tamil #Shorts",
-    "hook_line": "ப்ளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் நண்பர்கள் இனி ஒண்ணாதான் GTA 6 ஆடப் போறாங்க!",
+    "pillar": "news",
+    "topic": "GTA 6 PC port rumor",
+    "story_key": "34499f551a5f",
+    "angle": "Speculation: Project Eagle claims a free PC version of GTA 6 – what’s real and what’s not?",
+    "working_title": "GTA 6 PC Port ரம்மியமா? Project Eagle உண்மை Tamil #Shorts",
+    "hook_line": "GTA 6 fans, PC version க்கு காத்திருக்கிறீர்களா? Project Eagle பற்றி என்ன தெரியுது!",
     "footage_tags": [
-      "GTA 6 Online",
-      "PS5",
-      "Xbox",
-      "Leonida",
-      "Multiplayer"
+      "GTA 6 PC port",
+      "Project Eagle",
+      "rumor",
+      "Tamil",
+      "news"
     ],
     "facts": [
-      "A GTA 6 Online leak suggests PlayStation and Xbox players could finally play together."
+      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "There is no PC version at launch.",
+      "The game is set in the state of Leonida, which includes Vice City.",
+      "The two main characters are Jason and Lucia."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVE1blFHQWZzUjFjNTNNaDlWWk93VVQ1VE9YWUZqaVowUmYyV1JVMFMydENTbTc3UnBxbExHV1dmdkVic0ZhZ2dFYW1DNFNUSXFRdDdmUzQyZ1ZnajBSYTQ4RkJvbHJWNGQ1OXdhREJ2SlFNLThLcjhnV1Bubk9NMEp2NHdOSlJkdUlabzZlTXhhOWdCS3l0Mw?oc=5"
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVRmS3lGb0VORFJ2dENsQ2htb2ZNSXZDLTJUOHBmN2UyRjk1RkFRTWJMR3Eycld2SGZwWTF3VzE2M0lLSXRSTVh1alYzN3IwY25rb3NEZXdONnBOb2l4RzBtV0RTVkRlckppSlIwVUFWSU5MU04xclNHZHlURGlkQkhUU2c3UHVEbHluWi1rY0ROZ3ZuVWV1Z2prRDNLdUxT?oc=5"
     ],
-    "why": "Capitalizes on trending online cross-play leaks matching the tips/features pillar, highly engaging for multiplayer gamers in Tamil.",
+    "why": "PC port rumors drive massive curiosity; a short news hook captures high CTR among Tamil gamers eager for a PC version.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "Spoiler Alert! GTA 6 Online-ல் PS5 மற்றும் Xbox Series X|S cross‑play வரும் ரீல் லீக் சொல்றது.",
-        "visual": "leak screenshot online",
-        "onscreen": "Spoiler!",
+        "narration": "Spoiler Warning: GTA 6 content ahead! GTA 6 fans, PC version க்கு காத்திருக்கிறீர்களா? Project Eagle பற்றி என்ன தெரியுது!",
+        "visual": "pc rumor news",
+        "onscreen": "PC Port?",
         "start": 0.0,
-        "end": 9.274
+        "end": 10.354
       },
       {
-        "narration": "ப்ளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் நண்பர்கள் இனி ஒண்ணாதான் GTA 6 ஆடப் போறாங்க! இது ஒரு theory தான், ஆனா லீக் நம்பத்தக்கது.",
-        "visual": "cross-play hype",
-        "onscreen": "Cross‑Play",
-        "start": 9.274,
-        "end": 18.452
+        "narration": "GTA 6 19 November 2026-ல் PlayStation 5, Xbox Series X|S-ல் வெளியாகிறது, இது Rockstar-ன் புதிய blockbuster. புதிய map Leonida-வில், நகரம், கடல்புறம் எல்லாமும் அதிகமாக இருக்கும்.",
+        "visual": "ps5 xbox launch map",
+        "onscreen": "19 Nov 2026",
+        "start": 10.354,
+        "end": 25.82
       },
       {
-        "narration": "நாம் 19 நவம்பர் 2026-ல் Rockstar வெளியிட்ட GTA 6‑ன் புதிய நிலம் Leonida-யை பார்க்கலாம், இங்க Vice City-யும் சேர்ந்து.",
-        "visual": "Leonida map",
+        "narration": "ஆனால் launch‑இல் PC version இல்லாமல், Rockstar இதை இன்னும் உறுதிப்படுத்த hasn't. PC-யில் விளையாடும் fans-க்கு இதை நீங்கலாமா என்கிறீர்கள், ஆனால் official statement இதுவரை இல்ல.",
+        "visual": "no pc icon",
+        "onscreen": "PC இல்லை",
+        "start": 25.82,
+        "end": 37.566
+      },
+      {
+        "narration": "Project Eagle ஒரு சுருக்கம் மட்டுமே – இது ஒரு theory தான், அதிகாரப்பூர்வம் ஏதுமில்லை. சில leak-கள் Project Eagle-இன் logo-வை காட்டினாலும், அது எந்த platform-இலும் உறுதி செய்யப்படவில்லை.",
+        "visual": "project eagle leak",
+        "onscreen": "rumor",
+        "start": 37.566,
+        "end": 48.664
+      },
+      {
+        "narration": "கதை Leonida மாநிலத்தில், Vice City-யும் அடங்கும், முக்கியக் கதாபாத்திரங்கள் Jason, Lucia.",
+        "visual": "vice city map",
         "onscreen": "Leonida",
-        "start": 18.452,
-        "end": 27.534
+        "start": 48.664,
+        "end": 54.794
       },
       {
-        "narration": "முக்கிய கதாபாத்திரங்கள் Jason மற்றும் Lucia, இருவரும் தனித்தனியாக missions‑ல் உங்களை கவர்வாங்க.",
-        "visual": "Jason Lucia characters",
-        "onscreen": "Jason & Lucia",
-        "start": 27.534,
-        "end": 33.688
+        "narration": "எதிர்காலத்தில் PC-க்கு port வரும் வாய்ப்பு இருக்கலாம், ஆனா Rockstar இப்போதே எந்த update-யும் கொடுக்கவில்லை.",
+        "visual": "future pc update",
+        "onscreen": "later?",
+        "start": 54.794,
+        "end": 60.828
       },
       {
-        "narration": "PC-யில் இப்போ release ஆக மாட்டாது, அதனால் online‑ல் PS5 vs Xbox போட்டி மட்டுமே.",
-        "visual": "no PC version",
-        "onscreen": "No PC",
-        "start": 33.688,
-        "end": 39.554
-      },
-      {
-        "narration": "Cross‑play வந்தால், உலகம் முழுதும் ஒரே map‑ல் race, heist, car chase-களை செய்யலாம், lag‑கும் low ping-க்கும் சலுகை.",
-        "visual": "online race map",
-        "onscreen": "Race Time",
-        "start": 39.554,
-        "end": 47.58
-      },
-      {
-        "narration": "நீங்கள் என்ன நினைக்கிறீர்கள்? இந்த leak-ஐ நம்புவீங்களா? கருத்தில் சொல்லுங்க, மறக்காம Subscribe பண்ணுங்க!",
-        "visual": "comment prompt",
-        "onscreen": "",
-        "start": 47.58,
-        "end": 55.678
+        "narration": "உங்களுக்கு உண்மை தெரிந்தா? கருத்தில் சொல்லுங்க, Subscribe பண்ணுங்க!",
+        "visual": "comment subscribe",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 60.828,
+        "end": 66.094
       }
     ],
-    "thumbnail_text": "CROSS‑PLAY ALERT!",
-    "end_question": "இந்த cross‑play leak-ஐ நம்புகிறீர்களா?",
-    "word_count": 96
+    "thumbnail_text": "PC PORT RUMOR?",
+    "end_question": "Project Eagle உண்மையா?",
+    "word_count": 114
   },
   "meta": {
-    "title": "GTA 6 Tamil Cross‑Play Leak? PS5 & Xbox ஒருங்கிணைப்பு! #Shorts",
-    "description": "GTA 6 Tamil cross‑play லீக் வெளியீடு! PS5 & Xbox ஒருங்கிணைப்பு?\nRockstar இன் புதிய நிலம் Leonida, Vice City, Jason & Lucia உடன்!\nஇந்த லீக் படி GTA 6 Online-ல் PS5 மற்றும் Xbox Series X|S இடையே cross‑play வரும்.\n19 நவம்பர் 2026-ல் Rockstar வெளியிட்ட Leonida‑யில் Vice City சேர்ந்து இருக்கும்.\nமுக்கிய கதாபாத்திரங்கள் Jason மற்றும் Lucia தனித்தனியாக missions‑ல் உங்களை கவர்வார்கள்.\nPC‑ல் இன்னும் release ஆகாது, ஆனால் cross‑play வந்தால் உலகம் முழுவதும் ஒரே map‑ல் race, heist, car chase‑களை low ping‑இல் அனுபவிக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த cross‑play leak-ஐ நம்புகிறீர்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil: PC Version Rumor? #Shorts",
+    "description": "GTA 6 Tamil: PC version rumor? Find out the truth!\nPC version not confirmed, but release dates are set for 19 Nov 2026.\nProject Eagle பற்றி ஏதேனும் தகவல்? அதிகாரப்பூர்வம் இல்லை, இது ஒரு theory மட்டுமே.\nLeonida map, Vice City, Jason மற்றும் Lucia முக்கிய கதாபாத்திரங்கள்.\nPC port வாய்ப்பு இருக்கலாம், ஆனால் Rockstar இதுவரை update கொடுக்கவில்லை.\nகருத்தில் சொல்லுங்கள், Subscribe பண்ணுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Project Eagle உண்மையா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "GTA 6",
-      "GTA6 Tamil",
-      "GTA6 Tamil leak",
-      "GTA 6 cross play",
-      "PS5 Xbox crossplay",
-      "Rockstar leak",
-      "Leonida map",
-      "Vice City",
-      "Jason Lucia",
-      "GTA 6 online",
-      "Tamil gaming",
-      "Tamil gamers",
-      "GTA6 tips",
-      "GTA6 news",
-      "GTA6 Tamil Shorts",
-      "GTA6 Tamil gameplay",
-      "crossplay Tamil",
-      "GTA6 rumors",
-      "GTA6 Tamil update",
-      "GTA6 Tamil community",
       "GTA 6 Tamil",
+      "PC port",
+      "Project Eagle",
+      "Leonida",
+      "Vice City",
+      "Jason",
+      "Lucia",
+      "GTA 6 rumors",
+      "Tamil gaming",
+      "Tamil viewers",
+      "Tanglish",
+      "GTA 6 PC",
+      "GTA 6 release",
+      "GTA 6 2026",
+      "GTA 6 19 Nov",
+      "GTA 6 update",
+      "GTA 6 news",
+      "GTA 6 Tamil Shorts",
+      "GTA 6 Tamil gaming",
+      "GTA 6 Tamil channel",
+      "GTA 6 Tamil tips",
+      "GTA 6 Tamil rumors",
       "GTA VI"
     ]
   }
