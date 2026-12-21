@@ -1,115 +1,96 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 PC port rumor",
-    "story_key": "34499f551a5f",
-    "angle": "Speculation: Project Eagle claims a free PC version of GTA 6 – what’s real and what’s not?",
-    "working_title": "GTA 6 PC Port ரம்மியமா? Project Eagle உண்மை Tamil #Shorts",
-    "hook_line": "GTA 6 fans, PC version க்கு காத்திருக்கிறீர்களா? Project Eagle பற்றி என்ன தெரியுது!",
+    "pillar": "story",
+    "topic": "Can Lucia save Jason story theory",
+    "story_key": null,
+    "angle": "Exploring the community theory on Jason and Lucia's fate in Leonida and Vice City",
+    "working_title": "Lucia-ஆல Jason-ஐ காப்பாற்ற முடியுமா? 😱 GTA 6 Story Theory Tamil #Shorts",
+    "hook_line": "GTA 6-ல Jason-க்கும் Lucia-வுக்கும் என்னதான் ஆகப்போகுது? செம Twist இருக்கு!",
     "footage_tags": [
-      "GTA 6 PC port",
-      "Project Eagle",
-      "rumor",
-      "Tamil",
-      "news"
+      "Lucia",
+      "Jason",
+      "Vice City",
+      "Leonida sunset"
     ],
     "facts": [
-      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "There is no PC version at launch.",
-      "The game is set in the state of Leonida, which includes Vice City.",
-      "The two main characters are Jason and Lucia."
+      "GTA 6 features two main characters, Jason and Lucia, set in the state of Leonida including Vice City."
     ],
-    "sources": [
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVRmS3lGb0VORFJ2dENsQ2htb2ZNSXZDLTJUOHBmN2UyRjk1RkFRTWJMR3Eycld2SGZwWTF3VzE2M0lLSXRSTVh1alYzN3IwY25rb3NEZXdONnBOb2l4RzBtV0RTVkRlckppSlIwVUFWSU5MU04xclNHZHlURGlkQkhUU2c3UHVEbHluWi1rY0ROZ3ZuVWV1Z2prRDNLdUxT?oc=5"
-    ],
-    "why": "PC port rumors drive massive curiosity; a short news hook captures high CTR among Tamil gamers eager for a PC version.",
+    "sources": [],
+    "why": "Directly matches viewer comment request for the Jason and Lucia story theory in Tamil, fitting the short format with high emotional engagement.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "Spoiler Warning: GTA 6 content ahead! GTA 6 fans, PC version க்கு காத்திருக்கிறீர்களா? Project Eagle பற்றி என்ன தெரியுது!",
-        "visual": "pc rumor news",
-        "onscreen": "PC Port?",
+        "narration": "ஹலோ மக்களே! GTA 6 ஸ்டோரி பத்தி ஒரு செம பிச்சிகிற theory பத்திதான் இன்னைக்கு பார்க்க போறோம், spoiler warning மக்களே!",
+        "visual": "jason lucia cinematic trailer",
+        "onscreen": "Spoiler Warning!",
         "start": 0.0,
-        "end": 10.354
+        "end": 9.01
       },
       {
-        "narration": "GTA 6 19 November 2026-ல் PlayStation 5, Xbox Series X|S-ல் வெளியாகிறது, இது Rockstar-ன் புதிய blockbuster. புதிய map Leonida-வில், நகரம், கடல்புறம் எல்லாமும் அதிகமாக இருக்கும்.",
-        "visual": "ps5 xbox launch map",
-        "onscreen": "19 Nov 2026",
-        "start": 10.354,
-        "end": 25.82
+        "narration": "Rockstar Games நம்மளுக்கு கொடுத்த Leonida மேப்ல, Vice City-ல இறங்குற Jason மற்றும் Lucia ஜோடி பத்தி யோசிச்சிருக்கீங்களா?",
+        "visual": "vice city neon night",
+        "onscreen": "Leonida & Vice City",
+        "start": 9.01,
+        "end": 16.868
       },
       {
-        "narration": "ஆனால் launch‑இல் PC version இல்லாமல், Rockstar இதை இன்னும் உறுதிப்படுத்த hasn't. PC-யில் விளையாடும் fans-க்கு இதை நீங்கலாமா என்கிறீர்கள், ஆனால் official statement இதுவரை இல்ல.",
-        "visual": "no pc icon",
-        "onscreen": "PC இல்லை",
-        "start": 25.82,
-        "end": 37.566
+        "narration": "இந்த கிரிமினல் உலகத்துல மாட்டிக்கிட்டு முழிக்கும்போது, போலீஸ் சுத்தி வளைச்சா Lucia-வால Jason-ஐ காப்பாற்ற முடியுமா?",
+        "visual": "police chase night car",
+        "onscreen": "Can Lucia Save Him?",
+        "start": 16.868,
+        "end": 23.646
       },
       {
-        "narration": "Project Eagle ஒரு சுருக்கம் மட்டுமே – இது ஒரு theory தான், அதிகாரப்பூர்வம் ஏதுமில்லை. சில leak-கள் Project Eagle-இன் logo-வை காட்டினாலும், அது எந்த platform-இலும் உறுதி செய்யப்படவில்லை.",
-        "visual": "project eagle leak",
-        "onscreen": "rumor",
-        "start": 37.566,
-        "end": 48.664
+        "narration": "கடைசில தப்பிக்கிறப்ப யாரு betrayal பண்ணுவாங்க? இது ஒரு fan theory தான், ஆனா கதை செம மசாலாட்டியா இருக்கப் போகுது.",
+        "visual": "jason looking stressed",
+        "onscreen": "Massive Twist!",
+        "start": 23.646,
+        "end": 32.248
       },
       {
-        "narration": "கதை Leonida மாநிலத்தில், Vice City-யும் அடங்கும், முக்கியக் கதாபாத்திரங்கள் Jason, Lucia.",
-        "visual": "vice city map",
-        "onscreen": "Leonida",
-        "start": 48.664,
-        "end": 54.794
+        "narration": "நவம்பர் 19, 2026-க்கு PS5 மற்றும் Xbox Series X|S-ல game வரும்போதுதான் உண்மை தெரியும்.",
+        "visual": "ps5 xbox controller glow",
+        "onscreen": "Nov 19, 2026",
+        "start": 32.248,
+        "end": 40.61
       },
       {
-        "narration": "எதிர்காலத்தில் PC-க்கு port வரும் வாய்ப்பு இருக்கலாம், ஆனா Rockstar இப்போதே எந்த update-யும் கொடுக்கவில்லை.",
-        "visual": "future pc update",
-        "onscreen": "later?",
-        "start": 54.794,
-        "end": 60.828
-      },
-      {
-        "narration": "உங்களுக்கு உண்மை தெரிந்தா? கருத்தில் சொல்லுங்க, Subscribe பண்ணுங்க!",
-        "visual": "comment subscribe",
+        "narration": "உங்களுக்கு என்ன தோணுது? ஒரிஜினல் கேம்ப்ளே வரப்போகுது, சீக்கிரம் சப்ஸ்கிரைப் பண்ணுங்க!",
+        "visual": "lucia driving fast car",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 60.828,
-        "end": 66.094
+        "start": 40.61,
+        "end": 47.052
       }
     ],
-    "thumbnail_text": "PC PORT RUMOR?",
-    "end_question": "Project Eagle உண்மையா?",
-    "word_count": 114
+    "thumbnail_text": "LUCIA VS POLICE",
+    "end_question": "Jason-ஐ Lucia காப்பாத்துவாரா இல்ல மாட்டிப்பாங்களா?",
+    "word_count": 81
   },
   "meta": {
-    "title": "GTA 6 Tamil: PC Version Rumor? #Shorts",
-    "description": "GTA 6 Tamil: PC version rumor? Find out the truth!\nPC version not confirmed, but release dates are set for 19 Nov 2026.\nProject Eagle பற்றி ஏதேனும் தகவல்? அதிகாரப்பூர்வம் இல்லை, இது ஒரு theory மட்டுமே.\nLeonida map, Vice City, Jason மற்றும் Lucia முக்கிய கதாபாத்திரங்கள்.\nPC port வாய்ப்பு இருக்கலாம், ஆனால் Rockstar இதுவரை update கொடுக்கவில்லை.\nகருத்தில் சொல்லுங்கள், Subscribe பண்ணுங்கள்!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Project Eagle உண்மையா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Story Twist Tamil | யார் Betray பண்ணுவாங்க? #Shorts",
+    "description": "GTA 6 story-ல Jason மற்றும் Lucia ஜோடியை சுத்தி செம பிச்சிகிற theory பத்தி பாக்க போறோம். போலீஸ் மாட்டிக்கிட்டா என்ன நடக்கும்? கிரிமினல் உலகத்துல யார் betrayal பண்ணுவாங்கனு இந்த வீடியோல பார்க்கலாம். நவம்பர் 19, 2026-ல PS5 மற்றும் Xbox Series X|S-ல கேம் வருது, சப்ஸ்கிரைப் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Jason-ஐ Lucia காப்பாத்துவாரா இல்ல மாட்டிப்பாங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6",
       "GTA 6 Tamil",
-      "PC port",
-      "Project Eagle",
-      "Leonida",
-      "Vice City",
-      "Jason",
-      "Lucia",
-      "GTA 6 rumors",
-      "Tamil gaming",
-      "Tamil viewers",
-      "Tanglish",
-      "GTA 6 PC",
-      "GTA 6 release",
-      "GTA 6 2026",
-      "GTA 6 19 Nov",
-      "GTA 6 update",
-      "GTA 6 news",
-      "GTA 6 Tamil Shorts",
-      "GTA 6 Tamil gaming",
-      "GTA 6 Tamil channel",
-      "GTA 6 Tamil tips",
-      "GTA 6 Tamil rumors",
-      "GTA VI"
+      "GTA 6 story Tamil",
+      "GTA 6 Jason Lucia",
+      "GTA 6 theory Tamil",
+      "GTA 6 Tamil gameplay",
+      "GTA 6 Tamil leaks",
+      "GTA 6 release date Tamil",
+      "GTA 6 Vice City Tamil",
+      "Rockstar Games Tamil",
+      "PS5 Tamil gaming",
+      "GTA 6 Tamil shorts",
+      "GTA 6 secrets Tamil",
+      "Tamil gaming channel",
+      "GTA 6 update Tamil",
+      "GTA 6 story leak",
+      "GTA 6",
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
