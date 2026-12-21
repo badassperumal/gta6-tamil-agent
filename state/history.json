@@ -1175,6 +1175,18 @@
       "duration": 66.1,
       "published_at": "2026-12-21T15:12:51.741162+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261221-211530-long",
+      "video_id": null,
+      "title": "GTA 6 Jason & Lucia Story Theory Tamil! Leonida கதை Breakdown",
+      "format": "long",
+      "pillar": "story",
+      "topic": "Jason and Lucia Story Dynamic and Lore Theory",
+      "hook": "GTA 6-ல Jason மற்றும் Lucia ஜோடி ஒண்ணா தப்பிச்சு ஜெயிப்பாங்களா இல்ல ஒருத்தரை ஒருத்தர் போட்டு தள்ளிட்டு பிரியப்போறாங்களா?",
+      "duration": 420.0,
+      "published_at": "2026-12-21T21:30:12.620500+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1365,7 +1377,8 @@
     "25051ef724b6",
     "692658ca0777",
     "34499f551a5f",
-    "86370a54cc12"
+    "86370a54cc12",
+    "2733f7f58da5"
   ],
   "breaking_days": {
     "2026-11-18": 1,
