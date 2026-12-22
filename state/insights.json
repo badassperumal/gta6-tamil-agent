@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:43:17.490528+00:00",
+  "updated": "2026-12-22T07:15:00.057268+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,39 +9,19 @@
     "reaction": 1
   },
   "notes": [
-    "High CTR is driven by emotional nostalgia connecting Vice City to GTA 6 in YouTube Shorts.",
-    "Clickbait mixed with absurd physics or mods (e.g., Red Hulk, Shinchan) spikes Tamil audience retention.",
-    "Relatable cultural humor (girlfriend jokes, childhood memories) outperforms pure gameplay walkthroughs.",
-    "Shorts format utilizing #shorts dominate competitor visibility over long-form content.",
-    "Specific localization (Tamil text/audio references) is mandatory for top-of-funnel views."
+    "Focus heavily on YouTube Shorts for rapid subscriber acquisition, as competitors like SRK Gaming Tamil and 5 RubaGamer use short-form to drive high-engagement visual hooks.",
+    "Leverage pop-culture mashups (Shinchan, Doremon in Tamil) as seen on KUTTY A2D PAYALONGA to drastically widen the casual audience funnel.",
+    "Highlight absurd, hidden, or creepy details (Mutated birds, toxic water, polar bears) in titles for high click-through rates.",
+    "Frame standard gameplay around specific challenges like 'Steal Every Car' or 'PRO ROBBER' rather than generic series parts.",
+    "Use high-curiosity, emotive Tamil hooks in titles (e.g., 'வெச்சி Bank Robbery-ஆ?', emojis, 99-style shock value)."
   ],
   "title_patterns": [
-    "GTA 6 வந்தா காதலியையே மறந்துருவாங்க! 😂🎮 | Tamil Reaction #shorts",
-    "GTA 6 Has a RED HULK ? 😱 I Found RED HULK in GTA 6 ! 🔥",
-    "GTA 6-ல Beer Bottle வெச்சி Bank Robbery-ஆ? 🍺🏦 | GTA6 Tamil",
-    "She Grew Up With GTA 😭 From Vice City To GTA 6 #shorts"
+    "GTA 6-ல [Weird Action] வெச்சி [In-game Event]-ஆ? 🍺🏦 | GTA6 Tamil",
+    "GTA 6 Creepy Detail: [Shocking Subject] #gta6 #shorts #tamil",
+    "I Tried to [Extreme Challenge] in GTA 6!",
+    "I was playing GTA 6 with [Cartoon Character] in tamil version"
   ],
   "competitors": [
-    {
-      "title": "GTA 6 வந்தா காதலியையே மறந்துருவாங்க! 😂🎮 | Tamil Reaction #shorts",
-      "channel": "Dilax World",
-      "id": "JG-RavEKUvo"
-    },
-    {
-      "title": "THE BEST DAYS OF OUR LIVES 🔥☠️ | GTA 6 Edit #gta6 #gta #gta5 #sad #memories",
-      "channel": "Rynex Aditz",
-      "id": "32rjY7Fuc9M"
-    },
-    {
-      "title": "❤️ The Unbelievable Ending Of Gta 6 😢 | #gta #shorts #gta5 #gta6",
-      "channel": "Amaan EditZ",
-      "id": "zmxTks0Ovss"
-    },
-    {
-      "title": "GTA 6: Guy Filling Bathtub with Gasoline at Gas Station #gta6 #shorts #trending #tamil #gta #ps5",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "1tlRgK3pOuE"
-    },
     {
       "title": "I Tried to Steal Every Car I Saw in GTA 6!",
       "channel": "Sharp Tamil Gaming",
@@ -53,49 +33,9 @@
       "id": "6rqBYt1P14k"
     },
     {
-      "title": "GTA 6 | Tsunami in GTA 6 | GTA 6 game play tamil | GTA 6 funny short | GTA 6 Comedy",
-      "channel": "Thamizh Trendz",
-      "id": "ppSbNvxSkg8"
-    },
-    {
       "title": "GTA 6 Has a RED HULK ? 😱 I Found RED HULK in GTA 6 ! 🔥#gta6 #shorts #avengers #redhulk",
       "channel": "SRK GAMING TAMIL",
       "id": "y5mW6bQi4ck"
-    },
-    {
-      "title": "the golden era with childhood memories , Goodbye Gta 5 💔🥀#shorts #gta5  #gta #gta6",
-      "channel": "제노 에딛",
-      "id": "-n1jC5A4894"
-    },
-    {
-      "title": "GTA 6 Secret: Backyard Wrestling Match Against The Gentrifier #gta6 #shorts #trending #tamil #gta",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "zyNOxYMQr70"
-    },
-    {
-      "title": "GTA 6 SAW Manhunt Mission Secrets #GTA6 #GTAVI #GTA6Secrets",
-      "channel": "Varun Plays",
-      "id": "LAuOoYZk4Ow"
-    },
-    {
-      "title": "Can you fill a swimming pool in gta 6? 🥵#tamilgaming #gta #gta6 #gta6tamil #gta5tamil #tamil #shorts",
-      "channel": "original npc tamil",
-      "id": "VXZ_UpOQDdo"
-    },
-    {
-      "title": "GTA 6 VS GTA 5 -  which is best ?   gta 6 shorts tamil  #gta6 #gta6shorts  #gta6  #tamil",
-      "channel": "original npc gaming",
-      "id": "SbDOpwjxWKU"
-    },
-    {
-      "title": "GTA 6 vs Last of us 2 comparison   #tamilgaming #gta #gta6 #gta6tamil #gta5tamil #tamil #shorts",
-      "channel": "original npc tamil",
-      "id": "I1WP32LNLqg"
-    },
-    {
-      "title": "How to bath with 3 Girls  in GTA 6 #tamil #gaming #gta6",
-      "channel": "Nisan",
-      "id": "C93DXHOU5JA"
     },
     {
       "title": "GTA 6: Free the Polar Bear… It Attacks Everyone #gta6 #shorts #trending #tamil #gta #gaming #ps5 #ps",
@@ -103,14 +43,29 @@
       "id": "8J_scRMcSPU"
     },
     {
-      "title": "A DANGEROUS CONNECTION 😱 | GTA 6 Tamil Gameplay – Part 29",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "XKbHDCWpiPI"
+      "title": "GTA 6&#39;s First Person Flight Looks INSANE with DLSS 5! 🔥",
+      "channel": "Immersive Realistic Gameplay",
+      "id": "KAuDgQWQJH0"
     },
     {
-      "title": "An Alligator Walked Into a Store in GTA 6 #gta6 #shorts #tamilgaming",
-      "channel": "Tamil Pov Gaming",
-      "id": "d4TDsTMoLEw"
+      "title": "GTA 6 Creepy Detail: Mutated Birds &amp; Crocodiles in Toxic Water #gta6 #shorts #trending #tamil #gta",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "lASTPOc42ts"
+    },
+    {
+      "title": "GTA 6 Secret: Backyard Wrestling Match Against The Gentrifier #gta6 #shorts #trending #tamil #gta",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "zyNOxYMQr70"
+    },
+    {
+      "title": "Can you fill a swimming pool in gta 6? 🥵#tamilgaming #gta #gta6 #gta6tamil #gta5tamil #tamil #shorts",
+      "channel": "original npc tamil",
+      "id": "VXZ_UpOQDdo"
+    },
+    {
+      "title": "GTA 6 SAW Manhunt Mission Secrets #GTA6 #GTAVI #GTA6Secrets",
+      "channel": "Varun Plays",
+      "id": "LAuOoYZk4Ow"
     },
     {
       "title": "I was playing GTA 6 with shinchan in tamil version",
@@ -118,9 +73,54 @@
       "id": "TdN4UPrpJkM"
     },
     {
+      "title": "An Alligator Walked Into a Store in GTA 6 #gta6 #shorts #tamilgaming",
+      "channel": "Tamil Pov Gaming",
+      "id": "d4TDsTMoLEw"
+    },
+    {
+      "title": "doremon playing GTA 6 in Tamil version",
+      "channel": "KUTTY A2D PAYALONGA",
+      "id": "7-fxW6PMucc"
+    },
+    {
       "title": "GTA 6-ல Beer Bottle வெச்சி Bank Robbery-ஆ? 🍺🏦 | GTA6 Tamil",
       "channel": "Srimverse",
       "id": "9xYykvYP0n8"
+    },
+    {
+      "title": "I Became a PRO ROBBER in GTA 6! 💰",
+      "channel": "Black FOX Tamil Gaming",
+      "id": "CRV6kZVzLiE"
+    },
+    {
+      "title": "GTA 6 தட்டி விடு❌ Payback உடன் அட்டி விடு ✅",
+      "channel": "DeiThambi ",
+      "id": "tpvF1lEyWvo"
+    },
+    {
+      "title": "LUCIA ENTERS THE CAGE FIGHT 🔥| GTA 6 Tamil Gameplay – Part 30",
+      "channel": "Tamil Ultimate Gaming",
+      "id": "BGiNfCIS6QI"
+    },
+    {
+      "title": "GTA 6 promoting Steroid for  Body bulding #gta6 #gaming #tamil",
+      "channel": "Nisan",
+      "id": "RMBw3E98zdA"
+    },
+    {
+      "title": "Grand theft auto 6 bank heist preparation! Grand theft auto 6 tamil gameplay | Mr IG #11",
+      "channel": "Mr IG",
+      "id": "eQMVVhQ6R_w"
+    },
+    {
+      "title": "THE AIRPORT HEIST! 🔥| GTA 6 Tamil Gameplay – Part 31",
+      "channel": "Tamil Ultimate Gaming",
+      "id": "-UnLSHl2wgk"
+    },
+    {
+      "title": "The Pigeon That Holds GTA 6 Together",
+      "channel": "Side Quest GG",
+      "id": "ia47v6ula3c"
     }
   ]
 }
