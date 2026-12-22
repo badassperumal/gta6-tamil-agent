@@ -1,103 +1,113 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 snow feature details",
-    "story_key": "b48933a7624a",
-    "angle": "Discussing the twist regarding snow in GTA 6 within Leonida/Vice City based on recent reports",
-    "working_title": "GTA 6-ல பனிப்பொழிவு (Snow) இருக்கா? 😱 உண்மை இதுதான்! #Shorts",
-    "hook_line": "மச்சி, GTA 6 ல ஸ்னோ வருமா? ஆனா அதுல ஒரு ட்விஸ்ட் இருக்கு! என்னன்னு தெரியுமா?",
+    "pillar": "secrets",
+    "topic": "GTA 6 secret Vice City shipping container throwback",
+    "story_key": "8789ae5a17ef",
+    "angle": "Highlighting the secret Vice City throwback hidden behind a shipping container in GTA 6 that players need to move",
+    "working_title": "GTA 6-ல Vice City செம Secret! 😱 Shipping Container-க்கு பின்னாடி என்ன இருக்கு? Tamil #Shorts",
+    "hook_line": "GTA 6-ல Shipping Container-க்கு பின்னாடி ஒரு செம Vice City சீக்ரெட் ஒளிய வெச்சிருக்காங்க! அது என்னன்னு பாருங்க!",
     "footage_tags": [
-      "gta 6 vice city snow",
-      "leonida map weather",
-      "jason and lucia gameplay",
-      "rockstar games ps5"
+      "GTA 6 gameplay",
+      "shipping container",
+      "Vice City throwback",
+      "Leonida map",
+      "secret location"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "Rockstar Games releases GTA 6 on PlayStation 5 and Xbox Series X|S."
+      "GTA 6 features a secret Vice City throwback hidden behind a shipping container that you have to move."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFBFWEN1OGh2cVR4TFVSZzFRU25ZSWxwWEU4V3FGOGZ6bGxjVGRJbHRFcm1SUDhZdC1GbXM0SmtKWVVMWmdtTDRpUnJmaVZ6d1VNc1o5YUd1SlVISnFPWDIwWlhhTkhNSXlQNnUwZFQ5UTN5dV8tNV8xX21qa0x1T0p1VVBNRWJK?oc=5"
     ],
-    "why": "Addresses a fresh breaking news headline about GTA 6 snow mechanics while leveraging short-form Tamil engagement and strict adherence to confirmed facts.",
+    "why": "Capitalizes on trending fresh gameplay discovery news about a hidden classic Easter egg, perfect for a high-retention Tamil YouTube Short.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "மச்சி, GTA 6 ல ஸ்னோ வருமா? ஆனா அதுல ஒரு ட்விஸ்ட் இருக்கு! என்னன்னு தெரியுமா?",
-        "visual": "vice city beach sunny",
-        "onscreen": "GTA 6 Snow Twist?!",
+        "narration": "⚠️ SPOILER ALERT! GTA 6-ல் Shipping Container-க்கு பின்னாடி ஒரு செம Vice City சீக்ரெட் ஒளிய வெச்சிருக்காங்க! அது என்னன்னு பாருங்க!",
+        "visual": "shipping container reveal",
+        "onscreen": "SPOILER",
         "start": 0.0,
-        "end": 7.642
+        "end": 10.09
       },
       {
-        "narration": "Rockstar Games பண்ற இந்த game-ல முழுக்க முழுக்க Leonida ஸ்டேட் தான் நம்மள சுற்றிலும் இருக்கு.",
-        "visual": "leonida map overview",
-        "onscreen": "Leonida State",
-        "start": 7.642,
-        "end": 13.172
+        "narration": "GTA 6 19 நவம்பர் 2026-ல் PlayStation 5, Xbox Series X|S-ல் ரிலீஸ் ஆனது, இப்போ தான் இந்த சீக்ரெட் கண்டுபிடிக்கலாம்.",
+        "visual": "gta 6 release",
+        "onscreen": "",
+        "start": 10.09,
+        "end": 21.188
       },
       {
-        "narration": "அதுல நம்ம Vice City ஏரியாவும் வருது, இது நமக்கு நல்லாவே தெரியும்.",
-        "visual": "vice city neon lights",
-        "onscreen": "Vice City",
-        "start": 13.172,
-        "end": 18.318
+        "narration": "Shipping Container-க்கு பின்னாடி மறைந்த Vice City-வின் ஒரு சிறிய பகுதி, அதை நகர்த்தும் போது திறக்கும்.",
+        "visual": "container push",
+        "onscreen": "Move It!",
+        "start": 21.188,
+        "end": 27.294
       },
       {
-        "narration": "ஆனா Florida-வை அடிப்படையா வச்ச இந்த map-ல snow வரதுக்கான வாய்ப்பு ரொம்பக் குறைவுன்னு reports சொல்லுது.",
-        "visual": "jason and lucia walking",
-        "onscreen": "No Snow?",
-        "start": 18.318,
-        "end": 24.232
+        "narration": "அந்த பகுதி neon lights, retro billboard-கள், 90களின் classic car-களுடன், முழுமையான Vice City vibe-யை தரும்.",
+        "visual": "vice city neon street",
+        "onscreen": "Retro Vibe",
+        "start": 27.294,
+        "end": 34.408
       },
       {
-        "narration": "இது ஒரு theory தான், ஆனாலும் weather system பத்தி Rockstar வேற லெவல்ல யோசிச்சிருக்காங்க.",
-        "visual": "extreme weather storm",
-        "onscreen": "Weather System",
-        "start": 24.232,
-        "end": 30.098
+        "narration": "Jason அல்லது Lucia-யும் missions-ல் இப்பாதையைப் பயன்படுத்தி, புதிய gameplay experience-ஐ அனுபவிக்கலாம்.",
+        "visual": "jason lucia mission",
+        "onscreen": "Character Spot",
+        "start": 34.408,
+        "end": 39.818
       },
       {
-        "narration": "PlayStation 5 மற்றும் Xbox Series X|S-ல நவம்பர் 19, 2026-க்கு game வரப்போகுது.",
-        "visual": "ps5 xbox controller",
-        "onscreen": "Nov 19, 2026",
-        "start": 30.098,
-        "end": 38.052
+        "narration": "map-ல் இதற்கு எந்த marker-மும் இல்லை, ஆகவே கான்டெய்னரை கண்டுபிடித்து, அதை தள்ளி secret-ஐ கண்டுபிடிக்க வேண்டும்.",
+        "visual": "map exploration",
+        "onscreen": "No Marker",
+        "start": 39.818,
+        "end": 46.692
       },
       {
-        "narration": "உங்களுக்கு snow weather பிடிக்குமா இல்ல sunny climate-ஆ? மறக்காம Subscribe பண்ணுங்க.",
-        "visual": "car driving sunset",
-        "onscreen": "Subscribe பண்ணுங்க",
-        "start": 38.052,
-        "end": 43.87
+        "narration": "இந்த சீக்ரெட், Vice City-ன் நினைவு போல, GTA 6-ல் மறுபடியும் உயிர்ப்பிக்கிறது, fans-க்கு nostalgia boost-ஐ தரும்.",
+        "visual": "rockstar tribute",
+        "onscreen": "Nostalgia",
+        "start": 46.692,
+        "end": 54.91
+      },
+      {
+        "narration": "மீண்டும் பாருங்க, Subscribe பண்ணுங்க!",
+        "visual": "replay loop",
+        "onscreen": "Again!",
+        "start": 54.91,
+        "end": 57.8
       }
     ],
-    "thumbnail_text": "GTA 6 SNOW TWIST?!",
-    "end_question": "GTA 6-ல உங்களுக்கு snow weatherடி பிடிக்குமா இல்லை sunny climate-ஆ?",
-    "word_count": 82
+    "thumbnail_text": "VICE SECRET",
+    "end_question": "இந்த சீக்ரெட்டை கண்டுபிடிக்க நீங்க எங்கு போகப் போகிறீர்கள்?",
+    "word_count": 103
   },
   "meta": {
-    "title": "GTA 6 ல Snow வருமா? Shocking Twist! #Shorts",
-    "description": "மச்சி GTA 6 ல ஸ்னோ வருமா? ஆனா அதுல ஒரு ட்விஸ்ட் இருக்கு! என்னன்னு தெரியுமா?\nRockstar Games இன் இந்த லேட்டஸ்ட் GTA 6 கேமில் ஸ்னோ வருமா இல்லையா என்ற லேட்டஸ்ட் ரிப்போர்ட்ஸ் மற்றும் வெதர் சிஸ்டம் பற்றிய தகவல்களை இந்த ஷார்ட்ஸில் பார்க்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல உங்களுக்கு snow weatherடி பிடிக்குமா இல்லை sunny climate-ஆ?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil: Shipping Container-ல் மறைந்த Vice City Secret! #Shorts",
+    "description": "GTA 6 Tamil: Shipping Container-ல் மறைந்த Vice City Secret!\nகேமில் மறைந்துள்ள இந்த சீக்ரெட்டை கண்டுபிடிக்க எப்படி?\n19 நவம்பர் 2026-ல் வெளியான GTA 6-ல், Shipping Container-க்கு பின்னாடி Vice City-வின் சிறிய பகுதி உள்ளது.\nஅந்த பகுதி neon lights, retro billboard-கள், 90களின் classic car-களுடன் Vice City vibe தரும்.\nJason அல்லது Lucia-யும் missions-ல் இந்த பாதையைப் பயன்படுத்தி புதிய gameplay அனுபவிக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த சீக்ரெட்டை கண்டுபிடிக்க நீங்க எங்கு போகப் போகிறீர்கள்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 news tamil",
-      "gta 6 map tamil",
-      "gta 6 snow tamil",
-      "gta 6 facts tamil",
-      "gta 6 updates tamil",
-      "gta 6 release date tamil",
-      "rockstar games tamil",
-      "gta 6 trailer tamil",
-      "vice city tamil",
-      "gta tamil",
-      "tamil gaming",
-      "gta 6 gameplay tamil",
-      "ps5 tamil",
-      "xbox tamil",
+      "GTA6",
+      "GTA 6 Tamil",
+      "Vice City Secret",
+      "Shipping Container",
+      "Gaming Secrets",
+      "Tamil Gaming",
+      "Tamil Gamers",
+      "GTA 6 Tamil Tips",
+      "GTA 6 Tamil Shorts",
+      "GTA 6 Tamil 2026",
+      "Vice City",
+      "Tamil YouTuber",
+      "GTA 6 Tamil Secrets",
+      "GTA 6 Tamil Gameplay",
+      "Gaming in Tamil",
+      "Gaming Tips",
+      "Tamil Gaming Community",
+      "GTA 6 Tamil Trailer",
       "GTA 6",
       "GTA VI"
     ]
