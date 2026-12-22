@@ -1199,6 +1199,18 @@
       "duration": 47.1,
       "published_at": "2026-12-21T22:44:22.743094+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261222-064131-short",
+      "video_id": null,
+      "title": "GTA 6 ல Snow வருமா? Shocking Twist! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 snow feature details",
+      "hook": "மச்சி, GTA 6 ல ஸ்னோ வருமா? ஆனா அதுல ஒரு ட்விஸ்ட் இருக்கு! என்னன்னு தெரியுமா?",
+      "duration": 43.9,
+      "published_at": "2026-12-22T06:43:22.481504+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1391,7 +1403,9 @@
     "34499f551a5f",
     "86370a54cc12",
     "2733f7f58da5",
-    "f79556a96b1b"
+    "f79556a96b1b",
+    "b48933a7624a",
+    "06316c2f8cbb"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1421,6 +1435,7 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   }
 }
