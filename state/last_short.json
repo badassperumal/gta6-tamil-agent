@@ -1,112 +1,103 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "Why GTA 6 Has No Post-Game Mode",
-    "story_key": "3f3073cc3b5b",
-    "angle": "Rockstar's official explanation for the lack of a post‑game mode and its impact on players",
-    "working_title": "GTA 6-ல் பின்‑கதை மோட் இல்லை? Rockstar விளக்கம்! | Why No Post‑Game Mode",
-    "hook_line": "Rockstar சொன்னது, GTA 6-ல் பின்‑கதை மோட் இல்லாததின் காரணம் இதுதான்!",
+    "pillar": "tips",
+    "topic": "Randy Wishlist car locations",
+    "story_key": "7f7c6ad0629b",
+    "angle": "Guide on where to find the cars for Randy's Wishlist in GTA 6",
+    "working_title": "GTA 6-ல் 22 Randy's Wishlist Cars எங்க இருக்கு? 🚗 Tamil #Shorts",
+    "hook_line": "GTA 6-ல Randy's Wishlist 22 கார்களை ஈஸியா கண்டுபிடிக்கணுமா? இந்த இடத்தை மிஸ் பண்ணிடாதீங்க!",
     "footage_tags": [
-      "Rockstar interview",
-      "post-game mode",
-      "GTA 6 story",
-      "gameplay footage",
-      "Tamil commentary"
+      "GTA 6 gameplay",
+      "car locations",
+      "Vice City map",
+      "PS5 gaming"
     ],
     "facts": [
-      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "The game is set in the state of Leonida, which includes Vice City.",
-      "The two main characters are Jason and Lucia.",
-      "Rockstar Explains Why GTA 6 Doesn’t Have a Post-Game Mode After the Story."
+      "There are 22 Randy's Wishlist car locations to find in GTA 6."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ1YtTXo1bVRsZEpNMXI0N0RDcW0xLXJVUGY5cTV0NkZ5T2t2eDN3a181N2tmc0htcHVoNUFZU28wOE13bTc5dzhybFdCX0FzVDhON3BhcHNDMTJnUXJzRERmLTVjSGpWYnB2WmJ3bktFdjcycnNFM2Exd3FpemZXVGdnSFQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByOUdKRXV5OWlzSDBJYkVyZFRkbndLRFFMZFYwZ1lqcno0TERBY21xenk0dDlYY29PdGVLNjZTRVdFOFJTYUt4a01LMmxRcFZlaUg4RHItQzU0MG9OR19vQXdzeDM5Yl9v?oc=5"
     ],
-    "why": "High curiosity about Rockstar's design choice drives clicks, and linking it to the popular characters and setting boosts watch time.",
+    "why": "High search intent for collectible location guides, matching recent gaming site coverage for GTA 6 players looking for completionist tips.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "⚠️ ஸ்பாய்லர் எச்சரிக்கை! Rockstar சொன்னது, GTA 6-ல் பின்‑கதை மோட் இல்லாததின் காரணம் இதுதான்!",
-        "visual": "rockstar interview",
-        "onscreen": "NO POST‑GAME",
+        "narration": "ஹலோ மக்களே! GTA 6-ல Randy's Wishlist-ல இருக்க அந்த 22 கார்களை எப்படி ஈஸியா கண்டுபிடிக்கிறதுன்னு இன்னைக்கு பாக்க போறோம், மச்சான்!",
+        "visual": "Vice City street night",
+        "onscreen": "22 Cars Hunt!",
         "start": 0.0,
-        "end": 7.906
+        "end": 10.546
       },
       {
-        "narration": "GTA 6 19 நவம்பர் 2026-ல் PS5, Xbox Series X|S-ல் வந்துச்சுது, லியோனிடா மாநிலம், Vice City உடன், இந்த release-ல் PC version இல்லை.",
-        "visual": "game launch trailer",
-        "onscreen": "19 NOV",
-        "start": 7.906,
-        "end": 20.684
+        "narration": "இந்த wishlist மிஷின்ல মোট 22 car locations இருக்கு, அதனால map-ஐ சரியா நோட் பண்ணிக்கோங்க.",
+        "visual": "map overview Leonida",
+        "onscreen": "Map Locations",
+        "start": 10.546,
+        "end": 16.988
       },
       {
-        "narration": "முதன்மை கதாபாத்திரம் Jason, Lucia இருவரும் story‑ல் பல பாத்திரங்களை மாற்றி, ஒவ்வொரு முடிவும் வேறுபட்டது.",
-        "visual": "Jason Lucia cutscene",
-        "onscreen": "DUAL HERO",
-        "start": 20.684,
-        "end": 27.75
+        "narration": "முதல் சில கார்கள் Vice City பீச் ஏரியாலையும், ஹைவே ரோடுகள்லயும் அதிகமா spawn ஆகுறதுக்கு chance இருக்கு.",
+        "visual": "beach vice city",
+        "onscreen": "Beach spawns",
+        "start": 16.988,
+        "end": 24.054
       },
       {
-        "narration": "Rockstar கூறியதாவது, கதையை ஒரு முறை மட்டும் முழு immersion-ஆக அனுபவிக்க வேண்டும், அதற்கு பின் தனி post‑game mode போடலாம்னு நினைக்கவில்லை. அதனால் replay-ஐ அதிகம் கவனித்தோம்.",
-        "visual": "rockstar dev talk",
-        "onscreen": "IMMERSION",
-        "start": 27.75,
-        "end": 40.096
+        "narration": "Jason மற்றும் Lucia வச்சு தேடும்போது, லோக்கல் டிராஃபிக்ல இந்த rare car-களை மிஸ் பண்ணாம லாக் பண்ணிடுங்க.",
+        "visual": "Jason and Lucia driving",
+        "onscreen": "Catch rare cars",
+        "start": 24.054,
+        "end": 31.096
       },
       {
-        "narration": "இதனால் story முடித்த பின் open world-ல் missions, side activities, multiplayer-ஐ அதிகம் அனுபவிக்கலாம், replay value அதிகம்.",
-        "visual": "open world missions",
-        "onscreen": "REPLAY",
-        "start": 40.096,
-        "end": 48.026
+        "narration": "சில விசித்திரமான இடங்கள்ல இந்த car-கள் லீக் ஆகி நிக்கும், அதை சரியான நேரத்துல கலெக்ட் பண்ணனும்.",
+        "visual": "car chase night",
+        "onscreen": "Hidden spots",
+        "start": 31.096,
+        "end": 37.538
       },
       {
-        "narration": "அதாவது, GTA 6-ல் story முடிந்தவுடன் map‑இல் தான் எல்லா fun-க்களும்!",
-        "visual": "map overview",
-        "onscreen": "MAP FUN",
-        "start": 48.026,
-        "end": 53.292
+        "narration": "இந்த 22 கார்களையும் சேர்த்துமுடிச்சா mission rewards செமையா இருக்கும், மறக்காம ட்ரை பண்ணுங்க.",
+        "visual": "epic car garage",
+        "onscreen": "Massive Rewards",
+        "start": 37.538,
+        "end": 44.004
       },
       {
-        "narration": "இந்த விஷயம் உங்களுக்கு surprise ஆனா? மீண்டும் பார்க்கவும், Subscribe பண்ணுங்க!",
-        "visual": "subscribe button",
-        "onscreen": "LIKE & SUB",
-        "start": 53.292,
-        "end": 59.326
+        "narration": "இந்த video உங்களுக்கு பிடிச்சிருந்தா, அப்படியே ஒரு Subscribe பண்ணுங்க, அடுத்த update-ல பாக்கலாம்!",
+        "visual": "Rockstar logo end",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 44.004,
+        "end": 50.062
       }
     ],
-    "thumbnail_text": "NO POST‑GAME?",
-    "end_question": "பின்‑கதை மோட் இல்லாமல் நீங்க replay பண்ணீங்களா?",
-    "word_count": 98
+    "thumbnail_text": "22 RANDY CARS",
+    "end_question": "உங்கள் favorite car எது?",
+    "word_count": 93
   },
   "meta": {
-    "title": "GTA 6 Tamil: Post‑Game Mode இல்லாதது ஏன்? #Shorts",
-    "description": "⚠️ GTA 6 Tamil ஸ்பாய்லர்! Rockstar சொன்னது, post‑game mode ஏன் இல்லை?\nஇது உங்கள் gameplay‑ஐ எப்படி மாற்றும்? முழு விவரம் இங்கே!\nGTA 6 19 நவம்பர் 2026-ல் PS5, Xbox Series X|S-ல் வெளியாகும், PC பதிப்பு இல்லை.\nலியோனிடா மாநிலம், Vice City ஆகியவை ஒருங்கிணைந்து, Jason & Lucia இருவரும் கதையை வழிநடத்துகிறார்கள்.\nRockstar கூறியது, ஒரு முறை முழு immersion‑ஆக கதையை அனுபவிக்க post‑game mode வேண்டாம் என்பதே.\nStory முடிந்தவுடன் map‑இல் missions, side activities, multiplayer-ஐ முழுமையாக அனுபவிக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 பின்‑கதை மோட் இல்லாமல் நீங்க replay பண்ணீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Randy's Wishlist 22 Cars Locations Tamil #Shorts",
+    "description": "GTA 6 Randy's Wishlist-ல இருக்க அந்த 22 கார்களை எப்படி ஈஸியா கண்டுபிடிக்கிறதுன்னு இந்த வீடியோல பாக்கலாம் மச்சான்.\n\nVice City பீச் ஏரியா மற்றும் ஹைவே ரோடுகளில் இந்த rare car-களை எப்படி லாக் பண்றதுன்னு தமிழ்ல தெரிஞ்சுக்கோங்க. மிஷன் ரிவார்ட்ஸை மிஸ் பண்ணாம கலெக்ட் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்கள் favorite car எது?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
+      "gta 6 tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 tips tamil",
+      "gta 6 car locations tamil",
+      "randys wishlist gta 6",
+      "gta vi tamil",
+      "gta 6 secrets tamil",
+      "tamil gaming",
+      "gta 6 missions tamil",
+      "vice city gta 6 tamil",
+      "gta 6 short tamil",
+      "gta 6 update tamil",
+      "jason and lucia gta 6",
+      "gta 6 car spots tamil",
+      "tamil gamers",
       "GTA 6",
-      "GTA6 Tamil",
-      "GTA6 Tamil Spoiler",
-      "Rockstar Games",
-      "Post Game Mode",
-      "GTA 6 Tamil News",
-      "GTA 6 Release Date",
-      "GTA 6 PS5",
-      "GTA 6 Xbox",
-      "GTA 6 Tamil Gameplay",
-      "GTA 6 Tamil Story",
-      "Tamil Gaming",
-      "Tamil Gamers",
-      "GTA 6 Secrets Tamil",
-      "GTA 6 Tips Tamil",
-      "GTA 6 Tamil Update",
-      "GTA 6 Tamil Short",
-      "GTA 6 Immersion",
-      "GTA 6 Open World",
-      "GTA 6 Multiplayer",
-      "GTA 6 Tamil",
       "GTA VI"
     ]
   }

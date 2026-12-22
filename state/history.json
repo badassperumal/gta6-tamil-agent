@@ -1235,6 +1235,18 @@
       "duration": 59.3,
       "published_at": "2026-12-22T16:45:56.868981+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261222-205509-short",
+      "video_id": null,
+      "title": "GTA 6 Randy's Wishlist 22 Cars Locations Tamil #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "Randy Wishlist car locations",
+      "hook": "ஹலோ மக்களே! GTA 6-ல Randy's Wishlist-ல இருக்க அந்த 22 கார்களை எப்படி ஈஸியா கண்டுபிடிக்கிறதுன்னு இன்னைக்கு பாக்க போறோம், ",
+      "duration": 50.1,
+      "published_at": "2026-12-22T20:58:48.927073+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1433,7 +1445,9 @@
     "8789ae5a17ef",
     "083c36aa326c",
     "3f3073cc3b5b",
-    "07f176efeba6"
+    "07f176efeba6",
+    "7f7c6ad0629b",
+    "6794db69a798"
   ],
   "breaking_days": {
     "2026-11-18": 1,
