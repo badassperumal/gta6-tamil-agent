@@ -1,114 +1,112 @@
 {
   "plan": {
-    "pillar": "secrets",
-    "topic": "GTA 6 secret Vice City shipping container throwback",
-    "story_key": "8789ae5a17ef",
-    "angle": "Highlighting the secret Vice City throwback hidden behind a shipping container in GTA 6 that players need to move",
-    "working_title": "GTA 6-ல Vice City செம Secret! 😱 Shipping Container-க்கு பின்னாடி என்ன இருக்கு? Tamil #Shorts",
-    "hook_line": "GTA 6-ல Shipping Container-க்கு பின்னாடி ஒரு செம Vice City சீக்ரெட் ஒளிய வெச்சிருக்காங்க! அது என்னன்னு பாருங்க!",
+    "pillar": "news",
+    "topic": "Why GTA 6 Has No Post-Game Mode",
+    "story_key": "3f3073cc3b5b",
+    "angle": "Rockstar's official explanation for the lack of a post‑game mode and its impact on players",
+    "working_title": "GTA 6-ல் பின்‑கதை மோட் இல்லை? Rockstar விளக்கம்! | Why No Post‑Game Mode",
+    "hook_line": "Rockstar சொன்னது, GTA 6-ல் பின்‑கதை மோட் இல்லாததின் காரணம் இதுதான்!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "shipping container",
-      "Vice City throwback",
-      "Leonida map",
-      "secret location"
+      "Rockstar interview",
+      "post-game mode",
+      "GTA 6 story",
+      "gameplay footage",
+      "Tamil commentary"
     ],
     "facts": [
-      "GTA 6 features a secret Vice City throwback hidden behind a shipping container that you have to move."
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "The game is set in the state of Leonida, which includes Vice City.",
+      "The two main characters are Jason and Lucia.",
+      "Rockstar Explains Why GTA 6 Doesn’t Have a Post-Game Mode After the Story."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFBFWEN1OGh2cVR4TFVSZzFRU25ZSWxwWEU4V3FGOGZ6bGxjVGRJbHRFcm1SUDhZdC1GbXM0SmtKWVVMWmdtTDRpUnJmaVZ6d1VNc1o5YUd1SlVISnFPWDIwWlhhTkhNSXlQNnUwZFQ5UTN5dV8tNV8xX21qa0x1T0p1VVBNRWJK?oc=5"
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ1YtTXo1bVRsZEpNMXI0N0RDcW0xLXJVUGY5cTV0NkZ5T2t2eDN3a181N2tmc0htcHVoNUFZU28wOE13bTc5dzhybFdCX0FzVDhON3BhcHNDMTJnUXJzRERmLTVjSGpWYnB2WmJ3bktFdjcycnNFM2Exd3FpemZXVGdnSFQ?oc=5"
     ],
-    "why": "Capitalizes on trending fresh gameplay discovery news about a hidden classic Easter egg, perfect for a high-retention Tamil YouTube Short.",
+    "why": "High curiosity about Rockstar's design choice drives clicks, and linking it to the popular characters and setting boosts watch time.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "⚠️ SPOILER ALERT! GTA 6-ல் Shipping Container-க்கு பின்னாடி ஒரு செம Vice City சீக்ரெட் ஒளிய வெச்சிருக்காங்க! அது என்னன்னு பாருங்க!",
-        "visual": "shipping container reveal",
-        "onscreen": "SPOILER",
+        "narration": "⚠️ ஸ்பாய்லர் எச்சரிக்கை! Rockstar சொன்னது, GTA 6-ல் பின்‑கதை மோட் இல்லாததின் காரணம் இதுதான்!",
+        "visual": "rockstar interview",
+        "onscreen": "NO POST‑GAME",
         "start": 0.0,
-        "end": 10.09
+        "end": 7.906
       },
       {
-        "narration": "GTA 6 19 நவம்பர் 2026-ல் PlayStation 5, Xbox Series X|S-ல் ரிலீஸ் ஆனது, இப்போ தான் இந்த சீக்ரெட் கண்டுபிடிக்கலாம்.",
-        "visual": "gta 6 release",
-        "onscreen": "",
-        "start": 10.09,
-        "end": 21.188
+        "narration": "GTA 6 19 நவம்பர் 2026-ல் PS5, Xbox Series X|S-ல் வந்துச்சுது, லியோனிடா மாநிலம், Vice City உடன், இந்த release-ல் PC version இல்லை.",
+        "visual": "game launch trailer",
+        "onscreen": "19 NOV",
+        "start": 7.906,
+        "end": 20.684
       },
       {
-        "narration": "Shipping Container-க்கு பின்னாடி மறைந்த Vice City-வின் ஒரு சிறிய பகுதி, அதை நகர்த்தும் போது திறக்கும்.",
-        "visual": "container push",
-        "onscreen": "Move It!",
-        "start": 21.188,
-        "end": 27.294
+        "narration": "முதன்மை கதாபாத்திரம் Jason, Lucia இருவரும் story‑ல் பல பாத்திரங்களை மாற்றி, ஒவ்வொரு முடிவும் வேறுபட்டது.",
+        "visual": "Jason Lucia cutscene",
+        "onscreen": "DUAL HERO",
+        "start": 20.684,
+        "end": 27.75
       },
       {
-        "narration": "அந்த பகுதி neon lights, retro billboard-கள், 90களின் classic car-களுடன், முழுமையான Vice City vibe-யை தரும்.",
-        "visual": "vice city neon street",
-        "onscreen": "Retro Vibe",
-        "start": 27.294,
-        "end": 34.408
+        "narration": "Rockstar கூறியதாவது, கதையை ஒரு முறை மட்டும் முழு immersion-ஆக அனுபவிக்க வேண்டும், அதற்கு பின் தனி post‑game mode போடலாம்னு நினைக்கவில்லை. அதனால் replay-ஐ அதிகம் கவனித்தோம்.",
+        "visual": "rockstar dev talk",
+        "onscreen": "IMMERSION",
+        "start": 27.75,
+        "end": 40.096
       },
       {
-        "narration": "Jason அல்லது Lucia-யும் missions-ல் இப்பாதையைப் பயன்படுத்தி, புதிய gameplay experience-ஐ அனுபவிக்கலாம்.",
-        "visual": "jason lucia mission",
-        "onscreen": "Character Spot",
-        "start": 34.408,
-        "end": 39.818
+        "narration": "இதனால் story முடித்த பின் open world-ல் missions, side activities, multiplayer-ஐ அதிகம் அனுபவிக்கலாம், replay value அதிகம்.",
+        "visual": "open world missions",
+        "onscreen": "REPLAY",
+        "start": 40.096,
+        "end": 48.026
       },
       {
-        "narration": "map-ல் இதற்கு எந்த marker-மும் இல்லை, ஆகவே கான்டெய்னரை கண்டுபிடித்து, அதை தள்ளி secret-ஐ கண்டுபிடிக்க வேண்டும்.",
-        "visual": "map exploration",
-        "onscreen": "No Marker",
-        "start": 39.818,
-        "end": 46.692
+        "narration": "அதாவது, GTA 6-ல் story முடிந்தவுடன் map‑இல் தான் எல்லா fun-க்களும்!",
+        "visual": "map overview",
+        "onscreen": "MAP FUN",
+        "start": 48.026,
+        "end": 53.292
       },
       {
-        "narration": "இந்த சீக்ரெட், Vice City-ன் நினைவு போல, GTA 6-ல் மறுபடியும் உயிர்ப்பிக்கிறது, fans-க்கு nostalgia boost-ஐ தரும்.",
-        "visual": "rockstar tribute",
-        "onscreen": "Nostalgia",
-        "start": 46.692,
-        "end": 54.91
-      },
-      {
-        "narration": "மீண்டும் பாருங்க, Subscribe பண்ணுங்க!",
-        "visual": "replay loop",
-        "onscreen": "Again!",
-        "start": 54.91,
-        "end": 57.8
+        "narration": "இந்த விஷயம் உங்களுக்கு surprise ஆனா? மீண்டும் பார்க்கவும், Subscribe பண்ணுங்க!",
+        "visual": "subscribe button",
+        "onscreen": "LIKE & SUB",
+        "start": 53.292,
+        "end": 59.326
       }
     ],
-    "thumbnail_text": "VICE SECRET",
-    "end_question": "இந்த சீக்ரெட்டை கண்டுபிடிக்க நீங்க எங்கு போகப் போகிறீர்கள்?",
-    "word_count": 103
+    "thumbnail_text": "NO POST‑GAME?",
+    "end_question": "பின்‑கதை மோட் இல்லாமல் நீங்க replay பண்ணீங்களா?",
+    "word_count": 98
   },
   "meta": {
-    "title": "GTA 6 Tamil: Shipping Container-ல் மறைந்த Vice City Secret! #Shorts",
-    "description": "GTA 6 Tamil: Shipping Container-ல் மறைந்த Vice City Secret!\nகேமில் மறைந்துள்ள இந்த சீக்ரெட்டை கண்டுபிடிக்க எப்படி?\n19 நவம்பர் 2026-ல் வெளியான GTA 6-ல், Shipping Container-க்கு பின்னாடி Vice City-வின் சிறிய பகுதி உள்ளது.\nஅந்த பகுதி neon lights, retro billboard-கள், 90களின் classic car-களுடன் Vice City vibe தரும்.\nJason அல்லது Lucia-யும் missions-ல் இந்த பாதையைப் பயன்படுத்தி புதிய gameplay அனுபவிக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த சீக்ரெட்டை கண்டுபிடிக்க நீங்க எங்கு போகப் போகிறீர்கள்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Tamil: Post‑Game Mode இல்லாதது ஏன்? #Shorts",
+    "description": "⚠️ GTA 6 Tamil ஸ்பாய்லர்! Rockstar சொன்னது, post‑game mode ஏன் இல்லை?\nஇது உங்கள் gameplay‑ஐ எப்படி மாற்றும்? முழு விவரம் இங்கே!\nGTA 6 19 நவம்பர் 2026-ல் PS5, Xbox Series X|S-ல் வெளியாகும், PC பதிப்பு இல்லை.\nலியோனிடா மாநிலம், Vice City ஆகியவை ஒருங்கிணைந்து, Jason & Lucia இருவரும் கதையை வழிநடத்துகிறார்கள்.\nRockstar கூறியது, ஒரு முறை முழு immersion‑ஆக கதையை அனுபவிக்க post‑game mode வேண்டாம் என்பதே.\nStory முடிந்தவுடன் map‑இல் missions, side activities, multiplayer-ஐ முழுமையாக அனுபவிக்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 பின்‑கதை மோட் இல்லாமல் நீங்க replay பண்ணீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA6",
-      "GTA 6 Tamil",
-      "Vice City Secret",
-      "Shipping Container",
-      "Gaming Secrets",
+      "GTA 6",
+      "GTA6 Tamil",
+      "GTA6 Tamil Spoiler",
+      "Rockstar Games",
+      "Post Game Mode",
+      "GTA 6 Tamil News",
+      "GTA 6 Release Date",
+      "GTA 6 PS5",
+      "GTA 6 Xbox",
+      "GTA 6 Tamil Gameplay",
+      "GTA 6 Tamil Story",
       "Tamil Gaming",
       "Tamil Gamers",
-      "GTA 6 Tamil Tips",
-      "GTA 6 Tamil Shorts",
-      "GTA 6 Tamil 2026",
-      "Vice City",
-      "Tamil YouTuber",
-      "GTA 6 Tamil Secrets",
-      "GTA 6 Tamil Gameplay",
-      "Gaming in Tamil",
-      "Gaming Tips",
-      "Tamil Gaming Community",
-      "GTA 6 Tamil Trailer",
-      "GTA 6",
+      "GTA 6 Secrets Tamil",
+      "GTA 6 Tips Tamil",
+      "GTA 6 Tamil Update",
+      "GTA 6 Tamil Short",
+      "GTA 6 Immersion",
+      "GTA 6 Open World",
+      "GTA 6 Multiplayer",
+      "GTA 6 Tamil",
       "GTA VI"
     ]
   }
