@@ -1,168 +1,167 @@
 {
   "plan": {
-    "pillar": "story",
-    "topic": "Jason and Lucia Story Dynamic and Lore Theory",
-    "story_key": null,
-    "angle": "A dedicated story theory and character breakdown analyzing Jason and Lucia's partnership across Leonida and Vice City, labelled clearly as community speculation and character lore analysis.",
-    "working_title": "GTA 6 Story Explained Tamil: Jason & Lucia கதை என்ன? Leonida Lore & Story Theory",
-    "hook_line": "GTA 6-ல Jason மற்றும் Lucia ஜோடி ஒண்ணா தப்பிப்பாங்களா இல்ல பிரியப்போறாங்களா? Leonida-ல இவங்க கதையோட முழு Story Theory பாக்கலாம்!",
+    "pillar": "comparison",
+    "topic": "GTA Online Christmas Update vs GTA 6",
+    "story_key": "62e8ef688df8",
+    "angle": "Comparing Rockstar's first post-GTA 6 Christmas update in GTA Online against playing GTA 6 on PS5 and Xbox Series X|S, breaking down what both offer players this holiday season.",
+    "working_title": "GTA Online vs GTA 6 Tamil: GTA 6 வந்த பின் வந்த முதல் Christmas Update! எது Best?",
+    "hook_line": "GTA 6 ரிலீஸாகி ஒரு மாசத்துலயே Rockstar GTA Online-க்கு புது Christmas Update கொடுத்திருக்காங்க! இப்போ எது விளையாடலாம்?",
     "footage_tags": [
-      "GTA 6 Jason and Lucia cutscene",
-      "GTA 6 Vice City night driving",
-      "Lucia and Jason robbery getaway",
-      "Leonida map exploration gameplay"
+      "GTA Online Christmas update gameplay",
+      "GTA 6 PS5 gameplay",
+      "Vice City Leonida free roam",
+      "Los Santos snow update"
     ],
     "facts": [
-      "GTA 6 is set in the state of Leonida, which includes Vice City.",
-      "The two main characters are Jason and Lucia.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+      "GTA Online’s First Post-GTA 6 Christmas Update Has Officially Landed",
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "The game is set in the state of Leonida, which includes Vice City. The two main characters are Jason and Lucia.",
+      "There is no PC version at launch."
     ],
-    "sources": [],
-    "why": "Taps into strong viewer demand for Jason and Lucia character theories post-launch, matching the suggested story pillar without inventing unverified plot spoilers.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2OXViTGV4QUpsYl9yV0U2TENTOThiVHJvbkNJcTdRUTVWaWw5ZkRJQ1ZaSF9EUFJBUlAyR1Rfa2E0TTYzWjc4ZjJSUjFVeEhsZlNVeUt2anZFNkxzckxIUG1IMk5jMU1o?oc=5"
+    ],
+    "why": "Post-launch Tamil players during Christmas holidays want to know how GTA Online's new update compares to playing GTA 6 on consoles, delivering high search CTR and watch time.",
     "format": "long",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல Jason மற்றும் Lucia ஜோடி ஒண்ணா தப்பிச்சு ஜெயிப்பாங்களா இல்ல ஒருத்தரை ஒருத்தர் போட்டு தள்ளிட்டு பிரியப்போறாங்களா? Leonida மாநிலத்துல இவங்க கதையோட முழுமையான breakdown மற்றும் Story Theory தான் இன்னைக்கு வீடியோல அக்குவேறா ஆணிவேறா பார்க்க போறோம்! அதுக்கு முன்னாடி ஒரு முக்கியமான spoiler warning மக்களே, இந்த வீடியோல story elements பத்தி பேச போறதால கதையை நீங்களே சொந்தமா விளையாடி தெரிஞ்சுக்கணும்னு நினைச்சா இப்பவே இந்த வீடியோவை pause பண்ணிடுங்க!",
-        "visual": "jason lucia cinematic",
-        "onscreen": "SPOILER WARNING",
+        "narration": "நம்ம GTA 6 ரிலீஸாகி சரியா ஒரு மாசம் ஆச்சு, இப்போ Rockstar Games திடீர்னு அவங்களோட GTA Online-க்கு புதுசா முதல் post-GTA 6 Christmas Update-ஐ இறக்கியிருக்காங்க! ஒரு பக்கம் brand new Vice City, இன்னொரு பக்கம் snow மூடியிருக்கிற பழைய Los Santos! இந்த holiday season-ல நாம Leonida-ல Jason மற்றும் Lucia கூட chill பண்ண போறோமா இல்ல GTA Online Christmas snowfall-க்கு திரும்ப போறோமா? ரெண்டுல எது இந்த லீவுக்கு செம்ம fun தரப்போகுதுன்னு இந்த வீடியோல புட்டு புட்டு வைக்கிறேன், வாங்க பாக்கலாம்!",
+        "visual": "gta online snow vice city split",
+        "onscreen": "CHRISTMAS UPDATE VS GTA 6",
         "start": 0.0,
-        "end": 31.114
+        "end": 32.578
       },
       {
-        "narration": "எல்லாருக்கும் வணக்கம் நண்பா, நான் உங்க gamer அண்ணா, வெல்கம் டு GTA 6 Tamil! போன மாசம் November 19, 2026 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S consoles-ல GTA 6 release ஆகி ஒட்டுமொத்த கேமிங் உலகத்தையே அதிர வச்சிட்டு இருக்கு. இந்த வீடியோல நம்ம பேசப்போற விஷயங்கள் எல்லாமே கேம்ல காட்டுற hints மற்றும் கேமிங் community-ல பேசப்படுற செம exciting story lore theories தான் மக்களே.",
-        "visual": "vice city neon night",
-        "onscreen": "GTA 6 TAMIL",
-        "start": 31.114,
-        "end": 59.588
+        "narration": "எல்லாருக்கும் வணக்கம் நண்பா, வெல்கம் பேக் டு GTA 6 Tamil! இன்னைக்கு நாம பார்க்க போறது இந்த December-ஓட மிக முக்கியமான ஒரு comparison breakdown. Rockstar Games இப்போ ரெண்டு பெரிய content-ஐ gamers முன்னாடி வச்சிருக்காங்க. இந்த ரெண்டு gaming experience-லயும் என்னென்ன features இருக்கு, யாருக்கு எது ரொம்ப செட் ஆகும்னு நம்பர் வாரியா பாக்கலாம். குறிப்பா கடைசியா சொல்ல போற platform verdict தான் மிக முக்கியம், வீடியோவை முழுசா பாருங்க!",
+        "visual": "gamer intro neon setup",
+        "onscreen": "WHICH ONE TO PLAY?",
+        "start": 32.578,
+        "end": 60.476
       },
       {
-        "narration": "Leonida முழுக்க இவங்க ரெண்டு பேரும் பண்ற அட்ராசிட்டிக்கு பின்னாடி ஒரு பயங்கரமான emotional connect இருக்குன்னு நமக்கு நல்லாவே புரியுது. Jason யாரு, Lucia-வோட backstory என்ன, இவங்க partnership எப்படி ஆரம்பிச்சதுன்னு மூணு முக்கியமான points வச்சு தெளிவா பாக்கலாம். இதுல மூணாவது point தான் மிக முக்கியம், அது மொத்த storyline-யையுமே தலைகீழா மாத்துற அளவுக்கு ஒரு தரமான விஷயம்!",
-        "visual": "jason lucia diner robbery",
-        "onscreen": "3 BIG THEORIES",
-        "start": 59.588,
-        "end": 85.23
+        "narration": "முதல்ல நாம இதோட context-ஐ கிளியரா புரிஞ்சுக்கணும் மக்களே. போன மாசம் November 19, 2026 அன்னைக்கு தான் ஒட்டுமொத்த gaming உலகமே காத்துட்டிருந்த GTA 6 officially PlayStation 5 மற்றும் Xbox Series X|S consoles-ல launch ஆச்சு. மக்கள் எல்லாரும் Leonida state-க்குள்ள இறங்கி Vice City-ஐ அலசி ஆராய்ஞ்சுட்டு இருக்காங்க. அந்த நேரத்துல, Rockstar அவங்களோட classic GTA Online-ஐ அப்படியே விட்ருவாங்கன்னு நிறைய பேர் நெனச்சாங்க.",
+        "visual": "gta 6 official launch footage",
+        "onscreen": "NOV 19 LAUNCH",
+        "start": 60.476,
+        "end": 89.79
       },
       {
-        "narration": "முதல்ல பாயிண்ட் நம்பர் ஒன், Leonida state மற்றும் Vice City-யோட background setup. Rockstar Games நமக்கு உருவாக்கி கொடுத்திருக்கிற இந்த Leonida state சும்மா சாதா map கிடையாது நண்பா, அது ஒரு மிகப்பெரிய crime playground. மியாமியை மையமா வச்சு Vice City-யும், அதை சுத்தி இருக்கிற swamps, beaches, neon clubs எல்லாமே இவங்களோட robbery missions-க்கு ஒரு செம base-ஆ அமைஞ்சிருக்கு.",
-        "visual": "leonida swamps airboat",
-        "onscreen": "POINT 1: LEONIDA",
-        "start": 85.23,
-        "end": 109.48
+        "narration": "ஆனா Rockstar Games என்ன பண்ணியிருக்காங்க தெரியுமா? GTA 6 launch ஆன பிறகு வர்ற முதல் Christmas update-ஐ GTA Online-க்கு officially இப்போ release பண்ணிட்டாங்க! GTA 6-ல இவ்வளவு பிஸியா இருந்தாலும், பழைய GTA Online community-ஐ மறக்காம Rockstar இந்த festive content-ஐ கொண்டு வந்திருக்கிறது பல gamers-க்கு ஒரு பெரிய surprise-ஆ அமைஞ்சிருக்கு. 'அடடே, புது கேம் வந்த பிறகும் Online-க்கு update குடுக்குறாங்களே'ன்னு community-ல செம்ம பேச்சு ஓடிட்டு இருக்கு.",
+        "visual": "gta online christmas update screen",
+        "onscreen": "POST-GTA 6 UPDATE",
+        "start": 89.79,
+        "end": 117.688
       },
       {
-        "narration": "இப்போ நம்ம Lucia-வோட character arc பத்தி பாப்போம், இவங்க தான் உண்மையிலேயே இந்த கதையோட absolute powerhouse! ட்ரெய்லர்லயே கவனிச்சிருப்பீங்க, ஜெயில் யூனிபார்ம்ல ஆரம்பிச்சு Vice City streets-ல மாஸா துப்பாக்கியை தூக்குற வரைக்கும் Lucia-வோட characterization செம raw-ஆ காட்டுறாங்க. இவங்க சும்மா ஒரு sidekick கிடையாது, திட்டங்களை முன்னாடி நின்னு வழிநடத்துற ஒரு bold mastermind-ஆ கதையை நகர்த்துவாங்கன்னு பலரும் நம்புறாங்க.",
-        "visual": "lucia prison jumpsuit",
-        "onscreen": "LUCIA THE MASTERMIND",
-        "start": 109.48,
-        "end": 135.242
+        "narration": "Section 1: GTA Online Christmas Update என்ன கொடுக்குது? வழக்கம் போல இந்த வருஷமும் Los Santos முழுக்க பனி கொட்டி, snow festival vibe-ஐ பக்காவா கொண்டு வந்திருக்காங்க. உங்க friends கூட சேர்ந்து snowball சண்டை போடுறது, festive themed cars ஓட்டுறது, அப்புறம் seasonal holiday rewards எடுக்கிறதுன்னு அந்த classic Christmas கொண்டாட்டம் GTA Online-ல கலக்கலா வந்திருக்கு.",
+        "visual": "gta online snowball fight cars",
+        "onscreen": "1. GTA ONLINE SNOW",
+        "start": 117.688,
+        "end": 141.578
       },
       {
-        "narration": "ஆனா இது ஒரு theory தான் நண்பா, Lucia-வோட past வாழ்க்கையில நடந்த ஒரு பெரிய குடும்ப பிரச்சனை இல்ல ஏதோ ஒரு துரோகம் தான் அவங்களை ஜெயிலுக்கு அனுப்பி இருக்குன்னு பேசப்படுது. ஜெயில்ல இருந்து வெளிய வந்த அப்புறம், மொத்த Leonida underworld-யும் தன் கைக்குள்ள கொண்டு வர ஒரு பெரிய robbery plan போடுறாங்க. அந்த plan-க்கு ஒரு பக்காவான getaway driver மற்றும் துணையா நிக்க ஒரு ஆள் வேணும்ங்கிறப்பதான் Jason உள்ள என்ட்ரி ஆகுறாரு.",
-        "visual": "vice city police chase",
-        "onscreen": "LORE SPECULATION",
-        "start": 135.242,
-        "end": 160.668
+        "narration": "பல வருஷமா நாம விளையாடி பழகின நம்ம gang, நம்ம சொந்த garage-ல அடுக்கி வச்சிருக்கிற luxury cars, அப்புறம் நண்பர்களோட சேர்ந்து பண்ற crazy missions... இது எல்லாமே இந்த Christmas update-ல ஒரு nostalgic feel-ஐ கொடுக்குது. புது கேம் வந்தாலும், வருஷக் கணக்கா நாம கஷ்டப்பட்டு build பண்ணின அந்த GTA Online empire-க்கு பனி காலத்துல திரும்ப போறது ஒரு தனி சுகம் தான் பாஸ்!",
+        "visual": "gta online garage luxury cars",
+        "onscreen": "NOSTALGIC FUN",
+        "start": 141.578,
+        "end": 165.636
       },
       {
-        "narration": "அடுத்து நம்ம Jason, இவரோட character vibe ரொம்ப calm ஆனா அதே சமயம் deadly-ஆ தெரியுது. Jason ஒரு முன்னாள் military ஆளா இல்ல Vice City-ல பல வருஷமா சின்ன சின்ன குற்றங்களை பண்ணி வாழ்ந்து பழகிய local crook-ஆன்னு நிறைய community theories போயிட்டு இருக்கு. ஆனா ஒன்னு மட்டும் நிச்சயம், தேவையில்லாத சண்டைகளை தவிர்த்து ரொம்ப calculate பண்ணி யோசிக்கிற ஒரு practical character-ஆ Jason இருக்காரு.",
-        "visual": "jason driving car night",
-        "onscreen": "JASON'S ORIGIN",
-        "start": 160.668,
-        "end": 186.094
+        "narration": "Section 2: GTA 6-ஓட Next-Gen பிரம்மாண்டம்! ஆனா இன்னொரு பக்கம் தராசை வச்சு பாத்தீங்கன்னா, அங்க நிக்கிறது gaming history-யோட biggest beast நம்ம GTA 6! PlayStation 5 மற்றும் Xbox Series X|S-ல November 19 அன்னைக்கு launch ஆன இந்த கேம், gaming standards-ஐயே டோட்டலா வேற லெவலுக்கு தூக்கி நிறுத்தியிருக்கு. அந்த graphics, அந்த physics, அந்த detail-ஐ ஒரு தடவ அனுபவிச்சு பாத்துட்டா போதும், கண்ணு அங்கேயே lock ஆயிடும்.",
+        "visual": "gta 6 high graphics showcase",
+        "onscreen": "2. NEXT-GEN POWER",
+        "start": 165.636,
+        "end": 196.63
       },
       {
-        "narration": "Rockstar Games இவங்க ரெண்டு பேரையும் ஒரு classic Bonnie and Clyde inspired couple-ஆ ரொம்ப நேர்த்தியா பில்டப் பண்ணிருக்காங்க. இவங்க ரெண்டு பேருக்கும் நடுவுல இருக்கிற chemistry சும்மா சாதா லவ் ரொ romance மட்டும் கிடையாது, உயிர் வாழணும்ங்கிற survival instinct மற்றும் பேராசை கலந்த ஒரு deadly combo. ஒருத்தர் இல்லாம இன்னொருத்தரால Leonida police department-ஐ சமாளிக்கவே முடியாதுங்கிற ஒரு கட்டாய சூழல் இவங்களுக்கு வருது.",
-        "visual": "jason lucia motel room",
-        "onscreen": "BONNIE & CLYDE DYNAMIC",
-        "start": 186.094,
-        "end": 211.16
+        "narration": "GTA 6 செட் ஆகியிருக்கிற state of Leonida மற்றும் Vice City-ஐ பாருங்க நண்பா! சுத்தி கிடக்கிற tropical beaches, neon lights மின்னும் Vice City streets, அப்புறம் alligator நிறைந்த காட்டுப் பகுதிகள்னு எல்லாமே அம்புட்டு real-ஆ இருக்கு. GTA Online-ல பனி பெய்ஞ்சா, Leonida-ல வெயில் கொளுத்தும், திடீர்னு செம்ம மழை பெய்யும், ரோட்ல போற மக்கள் dynamic-ஆ react பண்ணுவாங்க. அந்த living world experience வேற எங்கயும் கிடைக்காது!",
+        "visual": "vice city neon beach night",
+        "onscreen": "STATE OF LEONIDA",
+        "start": 196.63,
+        "end": 223.472
       },
       {
-        "narration": "மக்களே, இந்த story breakdown உங்களுக்கு பிடிச்சிருந்தா மறக்காம இந்த வீடியோக்கு ஒரு Like தட்டி விட்டுடுங்க! அப்படியே நம்ம GTA 6 Tamil சேனலை Subscribe பண்ணி பெல் ஐகானை தட்டி வச்சுக்கோங்க, அப்பதான் நம்ம போடுற அடுத்தடுத்த analysis வீடியோஸ் உடனே உங்களை வந்து சேரும். நீங்க பண்ற ஒவ்வொரு Like-ம் நமக்கு அடுத்த தரமான content ரெடி பண்ண மிகப்பெரிய boost நண்பா!",
-        "visual": "gta 6 gameplay montage",
-        "onscreen": "LIKE & SUBSCRIBE",
-        "start": 211.16,
-        "end": 235.89
+        "narration": "மச்சி, comparison-ஓட அடுத்த முக்கியமான point-க்கு போறதுக்கு முன்னாடி, நம்ம 'GTA 6 Tamil' channel-க்கு இன்னும் subscribe பண்ணலன்னா மறக்காம இப்பவே subscribe பண்ணிடுங்க! உங்களுக்காக உடனுக்குடன் genuine gaming updates கொண்டு வர ரொம்ப hard work பண்றோம். இந்த வீடியோ பிடிச்சிருந்தா ஒரு like-ஐ தட்டி விட்டுட்டு உங்க நண்பர்களுக்கும் share பண்ணுங்க. சரி வாங்க, இப்போ character story comparison-க்கு போவோம்!",
+        "visual": "youtube channel subscribe animation",
+        "onscreen": "SUBSCRIBE TO GTA 6 TAMIL",
+        "start": 223.472,
+        "end": 248.826
       },
       {
-        "narration": "இப்போ ரெண்டாவது பாயிண்ட்டுக்கு வருவோம், அதாவது இவங்களோட Trust Factor மற்றும் emotional tension. கேம் ட்ரெய்லர்ல கூட ஒரு ஐகானிக் டயலாக் வரும், Trust? Trust. அப்படின்னு ரெண்டு பேரும் ஒருத்தர் கண்ணை ஒருத்தர் பார்த்து பேசிப்பாங்க. இந்த பரஸ்பர நம்பிக்கை Leonida-வோட ஆபத்தான crime world-ல கடைசி வரைக்கும் நீடிக்குமா இல்ல பல கோடி ரூபாய் பணமும் பவரும் கண்ணை மறைக்கும் போது உடையுமாங்கிறதுதான் கதையோட மெயின் mystery.",
-        "visual": "jason lucia staring eyes",
-        "onscreen": "POINT 2: TRUST FACTOR",
-        "start": 235.89,
-        "end": 262.924
+        "narration": "Section 3: Story & Characters - Jason & Lucia! GTA 6-ல இருக்கிற ஆகச்சிறந்த பலமே அதோட main characters Jason மற்றும் Lucia தான். இந்த ரெண்டு கதாபாத்திரங்களுக்கு நடுவுல இருக்கிற bond, அவங்க பண்ற robbery missions, அப்புறம் Leonida underworld-ல அவங்க போடுற திட்டம்னு ஒரு ஹாலிவுட் சினிமா மாதிரி dynamic-ஆ போயிட்டே இருக்கும். நாம தான் அந்த உலகத்துல வாழுற மாதிரி ஒரு deep connection உருவாகிடும்.",
+        "visual": "jason and lucia cutscene action",
+        "onscreen": "3. JASON & LUCIA",
+        "start": 248.826,
+        "end": 276.076
       },
       {
-        "narration": "இங்க தான் ஒரு செம dark theory உருவாகுது மக்களே, இதுவும் முழுக்க முழுக்க ரசிகர்கள் மத்தியில பேசப்படுற speculation தான். Rockstar Games எப்பவுமே அவங்களோட மெயின் கேம்கள்ல ஒரு நெஞ்சை உருக்குற betrayal ட்விஸ்ட் வைப்பாங்க. GTA 6-லயும் கதையோட பிற்பகுதியில இவங்க ரெண்டு பேருக்குள்ளயே ஒரு பெரிய clash வரலாம், இல்ல சூழ்நிலை காரணமா யாராவது ஒருத்தர் Leonida-வ விட்டு தனியா தப்பிக்க வேண்டிய நிலைமை வரலாம்னு பேசிக்கிறாங்க.",
-        "visual": "vice city sunset skyline",
-        "onscreen": "BETRAYAL THEORY",
-        "start": 262.924,
-        "end": 290.006
+        "narration": "ஆனா GTA Online-ல உங்களுக்கு ஒரு silent protagonist தான், அவங்களுக்கு voice கிடையாது, deep emotional story கிடையாது. அங்க முழுக்க முழுக்க friends கூட சேர்ந்து grind பண்ற missions, heists மட்டும் தான் focus. ஆனா GTA 6-ல Jason மற்றும் Lucia வழியா Rockstar உருவாக்கியிருக்கிற அந்த rich storyline experience-க்கு இணையா எதுவுமே நிக்க முடியாது. இந்த holiday vacation-ல ஒரு தரமான story வேணும்னா GTA 6 தான் King!",
+        "visual": "gta 6 cinematic heist gameplay",
+        "onscreen": "RICH STORYLINE",
+        "start": 276.076,
+        "end": 303.806
       },
       {
-        "narration": "இப்போ நான் ஆரம்பத்துல சொன்ன அந்த மிக முக்கியமான மூணாவது பாயிண்ட், Multiple Endings possibility! ஒரு வேளை GTA 5 மாதிரியே கிளைமாக்ஸ்ல Jason-ஐ காப்பாத்த போறோமா, Lucia-வை ஜெயிக்க வைக்க போறோமா, இல்ல ரெண்டு பேரையும் ஒண்ணா காப்பாத்த போறோமான்னு நம்மகிட்ட சாய்ஸ் கொடுப்பாங்களா? இந்த choice-driven narrative concept Leonida map முழுக்க player எடுக்குற முடிவுகளை பொறுத்து character relationships-ஐ மாத்தும்னு ஒரு பெரிய theory இருக்கு.",
-        "visual": "dual character switch concept",
-        "onscreen": "POINT 3: MULTIPLE ENDINGS",
-        "start": 290.006,
-        "end": 317.616
+        "narration": "Section 4: Platform Reality - யார் எதை விளையாட முடியும்? இங்க தான் நாம ஒரு மிக முக்கியமான உண்மையை பாக்க வேண்டியிருக்கு. Rockstar Games தெளிவா சொல்லிட்டாங்க, GTA 6 இப்போதைக்கு PlayStation 5 மற்றும் Xbox Series X|S consoles-ல மட்டுமே release ஆகியிருக்கு. Launch-ல PC version கிடையாதுன்றது confirmed fact! இதனால கம்ப்யூட்டர் gamers இப்போதைக்கு GTA 6 உள்ள போகவே முடியாது.",
+        "visual": "ps5 and xbox console setup",
+        "onscreen": "4. PLATFORMS MATTER",
+        "start": 303.806,
+        "end": 331.656
       },
       {
-        "narration": "Leonida-ல இருக்கிற போதைப்பொருள் cartels, local gangs, மற்றும் corrupt officials இவங்க ரெண்டு பேரையும் எப்படியாவது அழிக்க துரத்திட்டே இருப்பாங்க. இவங்களோட heist missions மற்றும் high-speed getaway chases எல்லாமே இவங்க காதலையும் பார்ட்னர்ஷிப்பையும் செமையா சோதிக்கும். ஒருத்தர் மாட்டிக்கிட்டா இன்னொருத்தர் ரிஸ்க் எடுத்து காப்பாத்த போவாங்களா இல்ல பணப்பையை தூக்கிட்டு எஸ்கேப் ஆவாங்களான்னு ஒவ்வொரு mission-லயும் பக் பக்-னு tension இருக்கும்.",
-        "visual": "heist getaway fast car",
-        "onscreen": "CRIME UNDERWORLD",
-        "start": 317.616,
-        "end": 343.834
+        "narration": "அப்போ PC players மற்றும் பழைய consoles வச்சிருக்கிற நண்பர்களுக்கு என்ன வழி? அவங்களுக்கு இந்த Christmas holiday-ஐ gaming vibe-ல கொண்டாட Rockstar குடுத்திருக்கிற ஒரே gift இந்த GTA Online Christmas Update தான்! PC-ல இருக்கிற உங்க gang-ஐ கூப்பிட்டு, Los Santos snow map-ல ஜாலியா வண்டி ஓட்டி festive missions முடிக்க இந்த update ஒரு வரப்பிரசாதம்னு சொல்லலாம்.",
+        "visual": "pc gaming keyboard mouse gameplay",
+        "onscreen": "PC PLAYERS CHOICE",
+        "start": 331.656,
+        "end": 353.53
       },
       {
-        "narration": "இன்னொரு முக்கியமான aspect என்னன்னா, Vice City-யோட nightlife மற்றும் social media culture இவங்க கதையில பெரிய பங்கு வகிக்குது. இவங்க பண்ற குற்றங்கள் social media-ல viral ஆகும்போது Leonida police இவங்களை ஈஸியா track பண்ண ஆரம்பிப்பாங்க. இதனால Jason கொஞ்சம் stealth-ஆ மறைஞ்சு வாழ நினைக்க, Lucia இன்னும் fearless-ஆ களத்துல இறங்க நினைக்கும் போது ரெண்டு பேருக்குள்ளயும் கருத்து வேறுபாடுகள் வெடிக்க வாய்ப்பு இருக்கு.",
-        "visual": "vice city club viral",
-        "onscreen": "VIRAL FAME TENSION",
-        "start": 343.834,
-        "end": 369.212
+        "narration": "Section 5: Final Verdict - இந்த லீவுக்கு எதை தேர்ந்தெடுக்கலாம்? இப்போ final முடிவுக்கு வருவோம். உங்ககிட்ட ஒரு PS5 இல்லனா Xbox Series X|S இருக்கு, நீங்க latest world-class gaming visual, realistic physics, அப்புறம் Jason & Lucia-வோட gripping story-ஐ அனுபவிக்கணும்னு ஆசைப்பட்டா, யோசிக்கவே யோசிக்காதீங்க, GTA 6 Leonida-ல தான் உங்க Christmas அமையணும்!",
+        "visual": "gta 6 gameplay action driving",
+        "onscreen": "FINAL VERDICT",
+        "start": 353.53,
+        "end": 378.812
       },
       {
-        "narration": "ஆக மொத்தம், Jason மற்றும் Lucia-வோட பயணம் வெறும் ஒரு robbery கதை மட்டும் இல்லாம, மனித உணர்வுகள், நம்பிக்கை மற்றும் பேராசையோட ஒரு deeper travel-ஆ இருக்கும். இதுல நம்ம பேசின எல்லாமே community lore theories மற்றும் analysis தான், கேமோட official storyline-ஐ Rockstar Games ரொம்ப ரகசியமா செதுக்கி வச்சிருக்காங்க. ஆனா கண்டிப்பா இந்த duo ஒட்டுமொத்த gaming history-லயே ஒரு மறக்க முடியாத ஜோடியா நிக்க போறாங்க!",
-        "visual": "jason lucia walking together",
-        "onscreen": "LEGENDARY DUO",
-        "start": 369.212,
-        "end": 395.022
+        "narration": "அதே நேரம், உங்க gang முழுக்க PC-ல தான் இருக்காங்க, உங்களுக்கு story-ஐ விட friends கூட சேர்ந்து online-ல லூட்டி அடிக்கிறது தான் பிடிக்கும்னா, GTA Online-ஓட இந்த முதல் post-GTA 6 Christmas update செம்ம fun குடுக்கும். சுருக்கமா சொன்னா, Rockstar Games ரெண்டு விதமான gamers-க்கும் content குறைவில்லாம சமோசா மாதிரி சூடா பரிமாறியிருக்காங்க மக்களே!",
+        "visual": "gta online friends celebration snow",
+        "onscreen": "DOUBLE DHAMAKA",
+        "start": 378.812,
+        "end": 400.59
       },
       {
-        "narration": "அவ்ளோதான் நண்பா இந்த video! அடுத்த வீடியோல Leonida map-ல இருக்கிற secret hidden locations மற்றும் crazy easter eggs பத்தி டீடைலா explore பண்ண போறோம், கண்டிப்பா மிஸ் பண்ணிடாதீங்க. இந்த Jason and Lucia story theory பத்தி நீங்க என்ன நினைக்கிறீங்கன்னு மறக்காம கீழ கமெண்ட் பண்ணுங்க, அடுத்த வீடியோல உங்களை வந்து சந்திக்கிறேன், signing off உங்க GTA 6 Tamil அண்ணா!",
-        "visual": "leonida map overview",
-        "onscreen": "NEXT: HIDDEN SECRETS",
-        "start": 395.022,
-        "end": 420.04
+        "narration": "இந்த festive season-ல நீங்க Leonida Vice City-ல Jason & Lucia கூட கார் ஓட்ட போறீங்களா, இல்ல GTA Online snow-ல friends கூட drift அடிக்க போறீங்களான்னு கீழ comment-ல சொல்லுங்க! அடுத்த video-ல Leonida state-ல மறைஞ்சிருக்கிற top secret exploration spots பத்தி முழுசா பாக்க போறோம், stay tuned to GTA 6 Tamil. அடுத்த வீடியோல சந்திக்கிறேன், நன்றி வணக்கம்!",
+        "visual": "vice city sunset car driving",
+        "onscreen": "SEE YOU NEXT VIDEO!",
+        "start": 400.59,
+        "end": 423.16
       }
     ],
-    "thumbnail_text": "JASON & LUCIA STORY SECRET!",
-    "end_question": "GTA 6 கதையோட முடிவுல Jason மற்றும் Lucia ஒண்ணா தப்பிப்பாங்களா இல்ல பிரியப்போறாங்களா? உங்க கருத்தை கமெண்ட் பண்ணுங்க!",
-    "word_count": 818
+    "thumbnail_text": "CHRISTMAS UPDATE VS GTA 6",
+    "end_question": "இந்த Christmas லீவுக்கு நீங்க GTA Online-ஆ இல்ல GTA 6-ஆ, எதை விளையாட போறீங்க?",
+    "word_count": 835
   },
   "meta": {
-    "title": "GTA 6 Jason & Lucia Story Theory Tamil! Leonida கதை Breakdown",
-    "description": "GTA 6 Tamil story theory and full breakdown! Jason மற்றும் Lucia-வோட Leonida storyline secrets இந்த வீடியோவில் முழுசா தெரிஞ்சுக்கோங்க.\n\nRockstar Games-ன் GTA 6-ல் Leonida மற்றும் Vice City பின்னணியில் Jason & Lucia ஜோடியின் பயணம் எப்படி அமையப்போகிறது? Lucia-வின் ஜெயில் பின்னணி, robbery plans மற்றும் Jason உடனான பார்ட்னர்ஷிப் பற்றிய exciting story lore theories மற்றும் hints-ஐ இந்த வீடியோவில் தெளிவாக அலசுகிறோம்!\n\n⏱️ Chapters\n0:00 SPOILER WARNING\n0:31 GTA 6 TAMIL\n1:25 POINT 1: LEONIDA\n2:15 LORE SPECULATION\n3:06 BONNIE & CLYDE DYNAMIC\n3:55 POINT 2: TRUST FACTOR\n4:50 POINT 3: MULTIPLE ENDINGS\n5:43 VIRAL FAME TENSION\n6:35 NEXT: HIDDEN SECRETS\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 கதையோட முடிவுல Jason மற்றும் Lucia ஒண்ணா தப்பிப்பாங்களா இல்ல பிரியப்போறாங்களா? உங்க கருத்தை கமெண்ட் பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 vs GTA Online Christmas Update Tamil Comparison",
+    "description": "GTA 6 ரிலீஸ்க்கு அப்புறம் Rockstar கொடுத்த முதல் Christmas Update-ம், புது Vice City அனுபவமும் ஒப்பிட்டு பார்க்கிறோம்.\nGTA Online பனி மழை festive vibes vs GTA 6 Leonida - இந்த holiday-ல எது செம்ம fun? முழு விவரம் தமிழில்.\nஇந்த வீடியோவில் GTA 6 launch-க்கு பிறகு GTA Online Christmas Update என்ன தருகிறது மற்றும் gamers-க்கு எது பெஸ்ட் என்று அலசுகிறோம்.\n\n⏱️ Chapters\n0:00 CHRISTMAS UPDATE VS GTA 6\n0:32 WHICH ONE TO PLAY?\n1:29 POST-GTA 6 UPDATE\n2:21 NOSTALGIC FUN\n3:16 STATE OF LEONIDA\n4:08 3. JASON & LUCIA\n5:03 4. PLATFORMS MATTER\n5:53 FINAL VERDICT\n6:40 SEE YOU NEXT VIDEO!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த Christmas லீவுக்கு நீங்க GTA Online-ஆ இல்ல GTA 6-ஆ, எதை விளையாட போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 story tamil",
-      "gta 6 jason and lucia",
-      "gta 6 lucia tamil",
-      "gta 6 story breakdown tamil",
-      "gta 6 leonida tamil",
-      "gta vi tamil",
-      "gta 6 vice city tamil",
-      "gta 6 lore tamil",
-      "gta 6 theories tamil",
-      "tamil gaming",
-      "gta 6 tamil story theory",
-      "gta 6 jason tamil",
-      "gta 6 character story tamil",
-      "tamil gta 6",
-      "gta 6 tamil gaming",
+      "gta online christmas update tamil",
+      "gta 6 vs gta online",
+      "gta 6 gameplay tamil",
+      "gta tamil gaming",
+      "gta v christmas update tamil",
+      "vice city tamil",
+      "gta 6 news tamil",
+      "gta 6 updates tamil",
+      "tamil gaming channel",
+      "gta 6 comparison tamil",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

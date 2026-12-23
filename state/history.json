@@ -1271,6 +1271,18 @@
       "duration": 56.3,
       "published_at": "2026-12-23T12:40:36.234887+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261223-191502-long",
+      "video_id": null,
+      "title": "GTA 6 vs GTA Online Christmas Update Tamil Comparison",
+      "format": "long",
+      "pillar": "comparison",
+      "topic": "GTA Online Christmas Update vs GTA 6",
+      "hook": "நம்ம GTA 6 ரிலீஸாகி சரியா ஒரு மாசம் ஆச்சு, இப்போ Rockstar Games திடீர்னு அவங்களோட GTA Online-க்கு புதுசா முதல் post-GTA ",
+      "duration": 423.2,
+      "published_at": "2026-12-23T19:31:05.826076+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1475,7 +1487,9 @@
     "af154b7b1632",
     "523063e7adaf",
     "5db9efcda109",
-    "6bdf42a34820"
+    "6bdf42a34820",
+    "62e8ef688df8",
+    "71750432b0f1"
   ],
   "breaking_days": {
     "2026-11-18": 1,
