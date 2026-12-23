@@ -1,103 +1,103 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Ex-Rockstar dev says GTA 6 is the last 90% human-engineered game",
-    "story_key": "5db9efcda109",
-    "angle": "Highlighting ex-Rockstar developer's claim that GTA 6 represents the end of predominantly human-made games due to AI advancements",
-    "working_title": "GTA 6 தான் கடைசி Human Game-ஆ? 🤯 Ex-Dev சொன்ன AI உண்மை! #Shorts",
-    "hook_line": "GTA 6-க்கு அப்புறம் வரப்போற கேம்ஸ் எல்லாம் AI தான் உருவாக்குமா? Ex-Rockstar Dev சொன்ன ஷாக்கிங் உண்மை!",
+    "topic": "GTA Online First Christmas Update After GTA 6 Launch",
+    "story_key": "62e8ef688df8",
+    "angle": "Discussing GTA Online's first Christmas update arriving after the launch of GTA 6",
+    "working_title": "GTA 6 வந்தாச்சு! GTA Online-ன் முதல் Christmas Update 🎄 Tamil #Shorts",
+    "hook_line": "GTA 6 ரிலீசுக்கு அப்புறம் GTA Online-ல என்ன மாறி இருக்கு தெரியுமா?",
     "footage_tags": [
-      "gta 6 gameplay",
-      "rockstar games",
-      "ai gaming",
-      "jason and lucia",
-      "vice city street"
+      "gta online",
+      "christmas update",
+      "vice city",
+      "leonida",
+      "ps5"
     ],
     "facts": [
-      "An ex-Rockstar developer stated that Grand Theft Auto VI is the last '90% human-engineered' game due to AI.",
-      "The former developer mentioned that an AI-assisted 'GTA-Lite' game could arrive within 18 months.",
-      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+      "GTA Online’s first post-GTA 6 Christmas update has officially landed."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak9LaFNhZ1o4VUtXYW1fRHlIUzdmbl9yU09RR2tEZGxJcUxiUlY4SjdqTVpKQ1JuMnpZNGVjU09BNTNuNndXZVpIUVE1OTNwNUhaSnBZLWFDMWs4RVVLY1l2WmR0bXFRSnY0Mm1TRzRqWjFGdmgwd0xNNTlpNkVuckhDSHp5R2xWb1R4Z3ZNVnTSAZYBQVVfeXFMUFdicWd1OW5KSHNBdHMtb2VVMWlnMGFldDZqV2ZTNjhQUGI5LVRpYWdJdF81bnQzTEFnSWVIY01HZmRBSnlxTTA5cEVyNHhYanFEVm5GMUlTZ1pKVDk1X0xiVE9VVHdMN1QwOGlVWnFIWXlDeDRWZl9nRVl6TFNJNDhGY2ZGajVYaG5ST1Ziang5MFZydHJn?oc=5"
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2OXViTGV4QUpsYl9yV0U2TENTOThiVHJvbkNJcTdRUTVWaWw5ZkRJQ1ZaSF9EUFJBUlAyR1Rfa2E0TTYzWjc4ZjJSUjFVeEhsZlNVeUt2anZFNkxzckxIUG1IMk5jMU1o?oc=5"
     ],
-    "why": "The claim that GTA 6 is the final 90% human-crafted game taps directly into high-curiosity tech discussions among Tamil gamers with strong viral potential.",
+    "why": "Capitalizes on trending fresh holiday content immediately following the game's launch window, perfect for a high-performing Tamil Short.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 தான் மனிதர்கள் உழைச்சு உருவாக்குன கடைசி மாபெரும் கேமா? ஒரு Ex-Rockstar dev சொன்ன விஷயம் இப்போ கேமிங் உலகத்துல பெரிய புயலை கிளப்பிருக்கு!",
-        "visual": "rockstar games logo",
-        "onscreen": "LAST HUMAN GAME?",
+        "narration": "மச்சான்ஸ், GTA 6 ரிலீசுக்கு அப்புறம் வரப்போற முதல் GTA Online Christmas update பத்தி தெரியுமா?",
+        "visual": "vice city snow christmas update",
+        "onscreen": "GTA Online XMas!",
         "start": 0.0,
-        "end": 10.546
+        "end": 7.114
       },
       {
-        "narration": "ஆமாங்க, Grand Theft Auto VI தான் 90% மனுஷங்களோட உழைப்புல உருவான கடைசி கேம்னு அந்த முன்னாள் Rockstar developer சொல்லிருக்காரு.",
-        "visual": "vice city gameplay",
-        "onscreen": "90% HUMAN MADE",
-        "start": 10.546,
-        "end": 20.444
+        "narration": "Rockstar Games இந்த தடவை செம mass-ஆ சில விஷயங்களை plan பண்ணி இருக்காங்க.",
+        "visual": "rockstar games logo neon",
+        "onscreen": "Massive Update",
+        "start": 7.114,
+        "end": 12.14
       },
       {
-        "narration": "AI டெக்னாலஜி ரொம்ப வேகமா வளர்றதால, இனிமேல் வரப்போற பெரிய கேம்ஸ் எல்லாத்துலயும் AI-யோட பங்குதான் ரொம்ப அதிகமா இருக்கும்னு விளக்கியிருக்காரு.",
-        "visual": "futuristic tech coding",
-        "onscreen": "AI GAME REVOLUTION",
-        "start": 20.444,
-        "end": 30.006
+        "narration": "Leonida map முழுசும் சும்மா festive look-ல செமயா மாறப் போகுது மச்சான்.",
+        "visual": "leonida map snow winter",
+        "onscreen": "Leonida Snow",
+        "start": 12.14,
+        "end": 16.71
       },
       {
-        "narration": "அதுமட்டுமில்லாம, AI உதவியோட உருவாக்கப்படுற ஒரு GTA-Lite கேம் அடுத்த 18 மாசத்துக்குள்ளயே வர வாய்ப்பு இருக்காம்!",
-        "visual": "sports car night",
-        "onscreen": "GTA-LITE SOON?",
-        "start": 30.006,
-        "end": 38.176
+        "narration": "Jason மற்றும் Lucia இருக்கிற இந்த Vice City உலகத்துல online player-களுக்கு செம fun இருக்கப் போகுது.",
+        "visual": "jason and lucia vice city",
+        "onscreen": "Vice City Snow",
+        "start": 16.71,
+        "end": 23.128
       },
       {
-        "narration": "போன November 19 அன்னைக்கு PlayStation 5 மற்றும் Xbox Series X|S-ல ரிலீஸான GTA 6, நிஜமாவே ஒரு வரலாற்று சாதனையா மாறியிருக்கு!",
-        "visual": "jason lucia vice city",
-        "onscreen": "HISTORIC GTA 6",
-        "start": 38.176,
-        "end": 48.242
+        "narration": "புதிய cars, special missions எல்லாமே இந்த Christmas event-ல இருக்குனு சொல்லியிருக்காங்க.",
+        "visual": "gta online christmas cars",
+        "onscreen": "New Cars & Missions",
+        "start": 23.128,
+        "end": 28.442
       },
       {
-        "narration": "என்னதான் எதிர்காலத்துல AI கேம்ஸ் வந்தாலும், மனுஷங்க செஞ்ச GTA 6 அளவுக்கு வருமா? Subscribe பண்ணுங்க!",
-        "visual": "vice city neon skyline",
-        "onscreen": "SUBSCRIBE பண்ணுங்க",
-        "start": 48.242,
-        "end": 56.316
+        "narration": "ஆனால் PC-ல இப்போதைக்கு விளையாட முடியாது, PlayStation 5 மற்றும் Xbox Series X|S-ல மட்டும் தான்.",
+        "visual": "ps5 xbox series x controllers",
+        "onscreen": "PS5 & Xbox Only",
+        "start": 28.442,
+        "end": 35.436
+      },
+      {
+        "narration": "இந்த update உங்களுக்குப் பிடிச்சிருக்கா? மறக்காம Subscribe பண்ணுங்க, சப்ஸ்கிரைப் பண்ணுங்க!",
+        "visual": "gta online winter gameplay",
+        "onscreen": "Subscribe Now",
+        "start": 35.436,
+        "end": 41.854
       }
     ],
-    "thumbnail_text": "LAST HUMAN GAME?",
-    "end_question": "AI உருவாக்குற கேம்ஸ், GTA 6 ஃபீலை கொடுக்குமா? உங்க கருத்தை கமெண்ட் பண்ணுங்க!",
-    "word_count": 97
+    "thumbnail_text": "GTA ONLINE XMAS",
+    "end_question": "இந்த Christmas update-ல உங்களுக்கு எந்த car ரொம்பப் பிடிக்கும்?",
+    "word_count": 80
   },
   "meta": {
-    "title": "GTA 6 தான் கடைசி மனித உழைப்பு கேமா? Shocking News Tamil #Shorts",
-    "description": "GTA 6 மனிதர்கள் உழைத்து உருவாக்கிய கடைசி மாபெரும் கேமா? ஒரு முன்னாள் Rockstar developer சொன்ன ஷாக்கிங் தகவல்.\n\nAI வளர்ச்சியால் இனி வரவிருக்கும் கேம்களில் AI-ன் பங்கு அதிகமாக இருக்கும் என்றும், அடுத்த 18 மாதங்களில் GTA-Lite கேம் வர வாய்ப்புள்ளதாகவும் கூறியுள்ளார். இதன் விவரங்களை தமிழில் பார்க்கலாம்.\n\nPlayStation 5 மற்றும் Xbox Series X|S-ல் வெளியான GTA 6 ஒரு வரலாற்று சாதனையாக மாறியுள்ளது.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 AI உருவாக்குற கேம்ஸ், GTA 6 ஃபீலை கொடுக்குமா? உங்க கருத்தை கமெண்ட் பண்ணுங்க!\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Online Christmas Update செம Mass! #Shorts",
+    "description": "GTA 6 online christmas update details in tamil. Rockstar games planning festive look, new cars and missions for playstation 5 and xbox series xs.\n\nGTA 6 ரிலீசுக்கு அப்புறம் வரப்போற முதல் GTA Online Christmas update பத்தி இந்த வீடியோவில் பார்க்கலாம். Leonida map மற்றும் Vice City-ல் என்னவெல்லாம் வரப்போகிறது என்று தெரிந்து கொள்ளுங்கள். பிளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் பிளேயர்களுக்கு செம ஃபன் இருக்கப் போகுது.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த Christmas update-ல உங்களுக்கு எந்த car ரொம்பப் பிடிக்கும்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
+      "gta 6 online tamil",
+      "gta 6 christmas update",
       "gta 6 news tamil",
-      "gta 6 rockstar dev",
-      "gta 6 ai games",
-      "gta 6 tamil gaming",
-      "gta6 updates tamil",
+      "gta 6 tamil gameplay",
+      "gta 6 updates tamil",
+      "gta 6 vice city tamil",
+      "gta 6 ps5 tamil",
+      "gta 6 leaks tamil",
       "gta 6 latest news",
+      "gta 6 tamil gaming",
       "rockstar games tamil",
-      "gaming news tamil",
-      "gta 6 facts tamil",
+      "gta online christmas",
+      "gta 6 short",
       "gta 6 shorts tamil",
-      "ps5 gta 6 tamil",
-      "xbox series x gta 6",
-      "gta 6 trailer tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 history tamil",
-      "gaming facts tamil",
-      "gta 6 tamil channel",
-      "gta 6 release tamil",
-      "gta 6 rumors tamil",
       "GTA 6",
       "GTA VI",
       "Tamil Gaming"

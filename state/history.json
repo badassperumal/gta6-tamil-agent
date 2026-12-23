@@ -1283,6 +1283,18 @@
       "duration": 423.2,
       "published_at": "2026-12-23T19:31:05.826076+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261223-204028-short",
+      "video_id": null,
+      "title": "GTA 6 Online Christmas Update செம Mass! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA Online First Christmas Update After GTA 6 Launch",
+      "hook": "மச்சான்ஸ், GTA 6 ரிலீசுக்கு அப்புறம் வரப்போற முதல் GTA Online Christmas update பத்தி தெரியுமா?",
+      "duration": 41.9,
+      "published_at": "2026-12-23T20:42:27.624127+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1489,7 +1501,9 @@
     "5db9efcda109",
     "6bdf42a34820",
     "62e8ef688df8",
-    "71750432b0f1"
+    "71750432b0f1",
+    "62e8ef688df8",
+    "1ba13e862d03"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1521,6 +1535,6 @@
     "2026-12-20": 2,
     "2026-12-21": 1,
     "2026-12-22": 2,
-    "2026-12-23": 1
+    "2026-12-23": 2
   }
 }
