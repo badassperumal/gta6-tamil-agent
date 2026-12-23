@@ -1259,6 +1259,18 @@
       "duration": 51.9,
       "published_at": "2026-12-23T05:59:28.361368+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261223-123637-short",
+      "video_id": null,
+      "title": "GTA 6 தான் கடைசி மனித உழைப்பு கேமா? Shocking News Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Ex-Rockstar dev says GTA 6 is the last 90% human-engineered game",
+      "hook": "GTA 6 தான் மனிதர்கள் உழைச்சு உருவாக்குன கடைசி மாபெரும் கேமா? ஒரு Ex-Rockstar dev சொன்ன விஷயம் இப்போ கேமிங் உலகத்துல பெரி",
+      "duration": 56.3,
+      "published_at": "2026-12-23T12:40:36.234887+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1461,7 +1473,9 @@
     "7f7c6ad0629b",
     "6794db69a798",
     "af154b7b1632",
-    "523063e7adaf"
+    "523063e7adaf",
+    "5db9efcda109",
+    "6bdf42a34820"
   ],
   "breaking_days": {
     "2026-11-18": 1,
