@@ -1,102 +1,102 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "Randy Wishlist car locations",
-    "story_key": "7f7c6ad0629b",
-    "angle": "Guide on where to find the cars for Randy's Wishlist in GTA 6",
-    "working_title": "GTA 6-ல் 22 Randy's Wishlist Cars எங்க இருக்கு? 🚗 Tamil #Shorts",
-    "hook_line": "GTA 6-ல Randy's Wishlist 22 கார்களை ஈஸியா கண்டுபிடிக்கணுமா? இந்த இடத்தை மிஸ் பண்ணிடாதீங்க!",
+    "pillar": "news",
+    "topic": "gta 6 story expansion plan news",
+    "story_key": "af154b7b1632",
+    "angle": "report on recent news regarding rockstar's plans for a potential story expansion for gta 6, explaining what players should know based on current industry reports",
+    "working_title": "GTA 6 Story Expansion வரப்போகுதா? Rockstar செம Plan! 😱 Tamil #Shorts",
+    "hook_line": "GTA 6 ரிலீசுக்கு அப்புறம் Rockstar என்ன செய்யப் போறாங்க தெரியுமா? செம Update!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "car locations",
-      "Vice City map",
-      "PS5 gaming"
+      "gta 6 vice city",
+      "jason and lucia",
+      "rockstar games logo",
+      "leonida map"
     ],
     "facts": [
-      "There are 22 Randy's Wishlist car locations to find in GTA 6."
+      "The Times of India reported on GTA 6 story expansion potential release window, story details, and Rockstar's plans."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByOUdKRXV5OWlzSDBJYkVyZFRkbndLRFFMZFYwZ1lqcno0TERBY21xenk0dDlYY29PdGVLNjZTRVdFOFJTYUt4a01LMmxRcFZlaUg4RHItQzU0MG9OR19vQXdzeDM5Yl9v?oc=5"
+      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR3hPeFBQeURSVmJZcjlfdEg3VE9yUVNzZzFzczFfVS1PZ244cF9nVHl4QlRIUkdzYVFxNElPZjRPLXlTcW1mWW5OSWpKT0tTdUE1LTlzTUc0dzlHVDZ1R3hmR3ZMSlFPLWw0TVJ1OWxwV3hZOTlSdm8yb1daTDFpRVV0b0ZrWmYyd3gwR1FmYUxZeFpBcm5zeWRHQVVkT0poZmtRQ3V3RXNiandXbXYxbDVCSThvdkFEeWhBa29PZll0TF8xNENnY2d6S1hjM21IOWFIUEpNT0pqdU1wTDVYQ1RmSXpEc0t3bFFzS3IwYXhwODTSAfgBQVVfeXFMTVZHRGVuVnRLb2pGVDJZemVFYWhoVW9GU1B0TXNoZVh1TGpuSF9uTkxzUVVwU1hCN3VoZ0VOSmhBSk5rUjdyZHBoZVFKTjEyMUlJUE45MmEwSUNxQjd1bU1GcTZXS2M4NC1IdDJWTkZ6Nkp6bmRaeVpiMTZSR25KMmY2aWhyc3Joc1JkMk1hY3RGaDV1Y0FfdDZubU5GN0FHNGw2dnRGc05LUzRHV2czVlZTeTZEWlBmS0N5ZkF6enBHUnFBS29YZmk1U2tlbC1ZVVVReHRaazJfcko0WlVzM3FsV1pTQVdnUkF0NDhUMnc1Rkd1ZHRMM0c?oc=5"
     ],
-    "why": "High search intent for collectible location guides, matching recent gaming site coverage for GTA 6 players looking for completionist tips.",
+    "why": "Capitalizes on trending news coverage regarding future story expansions for GTA 6, keeping Tamil viewers informed with a high-curiosity Shorts hook without violating post-launch roleplay restrictions.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மக்களே! GTA 6-ல Randy's Wishlist-ல இருக்க அந்த 22 கார்களை எப்படி ஈஸியா கண்டுபிடிக்கிறதுன்னு இன்னைக்கு பாக்க போறோம், மச்சான்!",
-        "visual": "Vice City street night",
-        "onscreen": "22 Cars Hunt!",
+        "narration": "ஹலோ மக்களே! GTA 6 ஸ்டோரி எக்ஸ்பான்ஷன் பத்தி இப்போ ஒரு சூடான செய்தி வந்திருக்கு! வீடியோவுக்குள்ள போறதுக்கு முன்னாடி சின்னதா ஒரு spoiler warning!",
+        "visual": "vice city neon night street",
+        "onscreen": "Spoiler Alert!",
         "start": 0.0,
-        "end": 10.546
+        "end": 11.05
       },
       {
-        "narration": "இந்த wishlist மிஷின்ல মোট 22 car locations இருக்கு, அதனால map-ஐ சரியா நோட் பண்ணிக்கோங்க.",
-        "visual": "map overview Leonida",
-        "onscreen": "Map Locations",
-        "start": 10.546,
-        "end": 16.988
+        "narration": "Times of India reports படி, Rockstar Games இப்போவே GTA 6-வோட future plans பத்தி யோசிக்க ஆரம்பிச்சிட்டாங்களாம்!",
+        "visual": "rockstar games logo animation",
+        "onscreen": "Rockstar Plans",
+        "start": 11.05,
+        "end": 19.556
       },
       {
-        "narration": "முதல் சில கார்கள் Vice City பீச் ஏரியாலையும், ஹைவே ரோடுகள்லயும் அதிகமா spawn ஆகுறதுக்கு chance இருக்கு.",
-        "visual": "beach vice city",
-        "onscreen": "Beach spawns",
-        "start": 16.988,
-        "end": 24.054
+        "narration": "ஆனா இது இப்போதைக்கு ஒரு theory மற்றும் report மட்டும்தான். அதிகாரப்பூர்வமா இன்னும் confirm பண்ணல.",
+        "visual": "jason and lucia leaning car",
+        "onscreen": "Rumour Alert",
+        "start": 19.556,
+        "end": 26.862
       },
       {
-        "narration": "Jason மற்றும் Lucia வச்சு தேடும்போது, லோக்கல் டிராஃபிக்ல இந்த rare car-களை மிஸ் பண்ணாம லாக் பண்ணிடுங்க.",
-        "visual": "Jason and Lucia driving",
-        "onscreen": "Catch rare cars",
-        "start": 24.054,
-        "end": 31.096
+        "narration": "ஜேசன் மற்றும் லூசியா வச்சு வரப்போற இந்த missions செம மாசா இருக்கும்னு இண்டஸ்ட்ரில பேசிக்கிறாங்க.",
+        "visual": "lucia holding gun cinematic",
+        "onscreen": "Jason & Lucia",
+        "start": 26.862,
+        "end": 33.376
       },
       {
-        "narration": "சில விசித்திரமான இடங்கள்ல இந்த car-கள் லீக் ஆகி நிக்கும், அதை சரியான நேரத்துல கலெக்ட் பண்ணனும்.",
-        "visual": "car chase night",
-        "onscreen": "Hidden spots",
-        "start": 31.096,
-        "end": 37.538
+        "narration": "Leonida map குள்ள புதுசா என்னலாம் story details வரப்போகுதுன்னு கேமர்ஸ் ரொம்ப எதிர்பார்த்துட்டு இருக்காங்க.",
+        "visual": "leonida map overview gta 6",
+        "onscreen": "Leonida Map",
+        "start": 33.376,
+        "end": 39.962
       },
       {
-        "narration": "இந்த 22 கார்களையும் சேர்த்துமுடிச்சா mission rewards செமையா இருக்கும், மறக்காம ட்ரை பண்ணுங்க.",
-        "visual": "epic car garage",
-        "onscreen": "Massive Rewards",
-        "start": 37.538,
-        "end": 44.004
+        "narration": "ஒரிஜினல் game ரிலீசுக்கு அப்புறம் இந்த expansion வருமான்னு பொறுத்திருந்துதான் பார்க்கணும்.",
+        "visual": "gta 6 trailer beach scene",
+        "onscreen": "Future Update",
+        "start": 39.962,
+        "end": 45.3
       },
       {
-        "narration": "இந்த video உங்களுக்கு பிடிச்சிருந்தா, அப்படியே ஒரு Subscribe பண்ணுங்க, அடுத்த update-ல பாக்கலாம்!",
-        "visual": "Rockstar logo end",
+        "narration": "இந்த story expansion வந்தா நீங்க வாங்குவீங்களா இல்லையா? மறக்காம Subscribe பண்ணுங்க.",
+        "visual": "subscribe button animation gta",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 44.004,
-        "end": 50.062
+        "start": 45.3,
+        "end": 51.862
       }
     ],
-    "thumbnail_text": "22 RANDY CARS",
-    "end_question": "உங்கள் favorite car எது?",
-    "word_count": 93
+    "thumbnail_text": "GTA 6 STORY EXPANSION?",
+    "end_question": "GTA 6-ல story expansion வந்தா நீங்க வாங்குவீங்களா?",
+    "word_count": 89
   },
   "meta": {
-    "title": "GTA 6 Randy's Wishlist 22 Cars Locations Tamil #Shorts",
-    "description": "GTA 6 Randy's Wishlist-ல இருக்க அந்த 22 கார்களை எப்படி ஈஸியா கண்டுபிடிக்கிறதுன்னு இந்த வீடியோல பாக்கலாம் மச்சான்.\n\nVice City பீச் ஏரியா மற்றும் ஹைவே ரோடுகளில் இந்த rare car-களை எப்படி லாக் பண்றதுன்னு தமிழ்ல தெரிஞ்சுக்கோங்க. மிஷன் ரிவார்ட்ஸை மிஸ் பண்ணாம கலெக்ட் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 உங்கள் favorite car எது?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Story Expansion Updates in Tamil #Shorts",
+    "description": "GTA 6 future plans பத்தி செம செய்தி வந்துருக்கு! Times of India report படி Rockstar Games யோசிச்சிட்டு இருக்காங்களாம்.\n\nஇந்த ஷார்ட்ஸில் GTA 6 story expansion மற்றும் Jason Lucia missions பத்தின லேட்டஸ்ட் தகவல்களைத் தமிழில் பார்க்கிறோம். அதிகாரப்பூர்வ அறிவிப்பு வருமான்னு பொறுத்திருந்து பார்ப்போம்.\n\nLike and Subscribe for more updates!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6-ல story expansion வந்தா நீங்க வாங்குவீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 tips tamil",
-      "gta 6 car locations tamil",
-      "randys wishlist gta 6",
+      "gta 6 news tamil",
+      "gta 6 story tamil",
+      "gta 6 updates tamil",
+      "rockstar games tamil",
       "gta vi tamil",
-      "gta 6 secrets tamil",
+      "gta 6 leaks tamil",
       "tamil gaming",
-      "gta 6 missions tamil",
-      "vice city gta 6 tamil",
-      "gta 6 short tamil",
-      "gta 6 update tamil",
-      "jason and lucia gta 6",
-      "gta 6 car spots tamil",
+      "gta 6 tamil gameplay",
+      "gta 6 rumors tamil",
+      "gta 6 map tamil",
+      "jason and lucia tamil",
+      "gta 6 short",
       "tamil gamers",
+      "gta 6 tamil news",
       "GTA 6",
       "GTA VI"
     ]

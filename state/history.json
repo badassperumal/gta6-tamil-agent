@@ -1247,6 +1247,18 @@
       "duration": 50.1,
       "published_at": "2026-12-22T20:58:48.927073+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261223-055737-short",
+      "video_id": null,
+      "title": "GTA 6 Story Expansion Updates in Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "gta 6 story expansion plan news",
+      "hook": "ஹலோ மக்களே! GTA 6 ஸ்டோரி எக்ஸ்பான்ஷன் பத்தி இப்போ ஒரு சூடான செய்தி வந்திருக்கு! வீடியோவுக்குள்ள போறதுக்கு முன்னாடி சின்ன",
+      "duration": 51.9,
+      "published_at": "2026-12-23T05:59:28.361368+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1447,7 +1459,9 @@
     "3f3073cc3b5b",
     "07f176efeba6",
     "7f7c6ad0629b",
-    "6794db69a798"
+    "6794db69a798",
+    "af154b7b1632",
+    "523063e7adaf"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1478,6 +1492,7 @@
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 1,
-    "2026-12-22": 2
+    "2026-12-22": 2,
+    "2026-12-23": 1
   }
 }
