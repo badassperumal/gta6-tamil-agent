@@ -1,106 +1,99 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA Online First Christmas Update After GTA 6 Launch",
-    "story_key": "62e8ef688df8",
-    "angle": "Discussing GTA Online's first Christmas update arriving after the launch of GTA 6",
-    "working_title": "GTA 6 வந்தாச்சு! GTA Online-ன் முதல் Christmas Update 🎄 Tamil #Shorts",
-    "hook_line": "GTA 6 ரிலீசுக்கு அப்புறம் GTA Online-ல என்ன மாறி இருக்கு தெரியுமா?",
+    "pillar": "tips",
+    "topic": "How to get bulletproof cars in GTA 6",
+    "story_key": "0c7a7f244df1",
+    "angle": "Essential survival tip on finding and using bulletproof cars in GTA 6 to withstand intense gunfire and police chases across Leonida.",
+    "working_title": "GTA 6-ல Bulletproof Car எடுப்பது எப்படி? 🛡️🚗 Tamil Tips #Shorts",
+    "hook_line": "GTA 6-ல போலீஸ் சுடும்போது சாகாம தப்பிக்க Bulletproof Car எப்படி எடுக்கிறதுன்னு தெரியுமா?",
     "footage_tags": [
-      "gta online",
-      "christmas update",
-      "vice city",
-      "leonida",
-      "ps5"
+      "bulletproof car gameplay",
+      "gta 6 police shootout",
+      "car armor customization",
+      "leonida high speed chase"
     ],
     "facts": [
-      "GTA Online’s first post-GTA 6 Christmas update has officially landed."
+      "GamesRadar+ published a guide detailing how players can obtain bulletproof cars in GTA 6 to stay protected from gunfire.",
+      "GTA 6 is set in the state of Leonida, featuring protagonists Jason and Lucia, playable on PlayStation 5 and Xbox Series X|S."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2OXViTGV4QUpsYl9yV0U2TENTOThiVHJvbkNJcTdRUTVWaWw5ZkRJQ1ZaSF9EUFJBUlAyR1Rfa2E0TTYzWjc4ZjJSUjFVeEhsZlNVeUt2anZFNkxzckxIUG1IMk5jMU1o?oc=5"
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdzVOckF4d1NKUEQ0eVdoSXk2NXZLWl9RVTJDMGN0Q3QzQUdxa3oyZUZraVpBRkxycVVEa1R6a1NZZEYtSk4tWlNHMzZjeUJEWDluNXdQOFY0aklXRXdsNGhNbS1yOFJKRTF3TXQxakJnR3h0Vm1LQWxZbmdvQQ?oc=5"
     ],
-    "why": "Capitalizes on trending fresh holiday content immediately following the game's launch window, perfect for a high-performing Tamil Short.",
+    "why": "Matches the suggested 'tips' pillar with high-utility gameplay content that solves a common post-launch problem without repeating recent topics.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "மச்சான்ஸ், GTA 6 ரிலீசுக்கு அப்புறம் வரப்போற முதல் GTA Online Christmas update பத்தி தெரியுமா?",
-        "visual": "vice city snow christmas update",
-        "onscreen": "GTA Online XMas!",
+        "narration": "GTA 6-ல Leonida போலீஸ் சரமாரியா சுடும்போது சாகாம தப்பிக்க Bulletproof Car எப்படி எடுக்குறதுன்னு உங்களுக்கு தெரியுமா நண்பா?",
+        "visual": "police shootout car",
+        "onscreen": "BULLETPROOF CAR?",
         "start": 0.0,
-        "end": 7.114
+        "end": 9.418
       },
       {
-        "narration": "Rockstar Games இந்த தடவை செம mass-ஆ சில விஷயங்களை plan பண்ணி இருக்காங்க.",
-        "visual": "rockstar games logo neon",
-        "onscreen": "Massive Update",
-        "start": 7.114,
-        "end": 12.14
+        "narration": "நம்ம GamesRadar+ இப்போ ஒரு தரமான guide publish பண்ணிருக்காங்க. அதுல heavy gunfire-ல இருந்து தப்பிக்க bulletproof cars எப்படி எடுக்கணும்னு detailed-ஆ சொல்லிருக்காங்க.",
+        "visual": "gamesradar website guide",
+        "onscreen": "OFFICIAL GUIDE",
+        "start": 9.418,
+        "end": 19.052
       },
       {
-        "narration": "Leonida map முழுசும் சும்மா festive look-ல செமயா மாறப் போகுது மச்சான்.",
-        "visual": "leonida map snow winter",
-        "onscreen": "Leonida Snow",
-        "start": 12.14,
-        "end": 16.71
+        "narration": "Leonida state முழுக்க நடக்குற பயங்கரமான police chases மற்றும் gang shootouts-ல survive பண்ண இந்த armored cars ரொம்பவே முக்கியம்.",
+        "visual": "police chase night",
+        "onscreen": "SURVIVE CHASES",
+        "start": 19.052,
+        "end": 27.246
       },
       {
-        "narration": "Jason மற்றும் Lucia இருக்கிற இந்த Vice City உலகத்துல online player-களுக்கு செம fun இருக்கப் போகுது.",
-        "visual": "jason and lucia vice city",
-        "onscreen": "Vice City Snow",
-        "start": 16.71,
-        "end": 23.128
+        "narration": "PlayStation 5 மற்றும் Xbox Series X|S-ல விளையாடும்போது, நம்ம Jason மற்றும் Lucia ரெண்டு பேரோட survival-க்கும் இது பெரிய protection கொடுக்கும்.",
+        "visual": "jason lucia car",
+        "onscreen": "JASON AND LUCIA",
+        "start": 27.246,
+        "end": 36.52
       },
       {
-        "narration": "புதிய cars, special missions எல்லாமே இந்த Christmas event-ல இருக்குனு சொல்லியிருக்காங்க.",
-        "visual": "gta online christmas cars",
-        "onscreen": "New Cars & Missions",
-        "start": 23.128,
-        "end": 28.442
+        "narration": "Vice City ரோடுகள்ல சாதாரண car-ல போனா எனிமி சுட்ட உடனே வெடிச்சிடும், ஆனா bulletproof car இருந்தா safe-ஆ mission முடிக்கலாம்.",
+        "visual": "car explosion vice city",
+        "onscreen": "HEAVY ARMOR",
+        "start": 36.52,
+        "end": 44.354
       },
       {
-        "narration": "ஆனால் PC-ல இப்போதைக்கு விளையாட முடியாது, PlayStation 5 மற்றும் Xbox Series X|S-ல மட்டும் தான்.",
-        "visual": "ps5 xbox series x controllers",
-        "onscreen": "PS5 & Xbox Only",
-        "start": 28.442,
-        "end": 35.436
-      },
-      {
-        "narration": "இந்த update உங்களுக்குப் பிடிச்சிருக்கா? மறக்காம Subscribe பண்ணுங்க, சப்ஸ்கிரைப் பண்ணுங்க!",
-        "visual": "gta online winter gameplay",
-        "onscreen": "Subscribe Now",
-        "start": 35.436,
-        "end": 41.854
+        "narration": "Leonida-ல நீங்க bulletproof car எடுத்துட்டீங்களான்னு சொல்லுங்க. Subscribe பண்ணுங்க! ஆனா முதல்ல கேட்டது ஞாபகம் இருக்கா,",
+        "visual": "armored car driving",
+        "onscreen": "SUBSCRIBE PANNUNGA",
+        "start": 44.354,
+        "end": 52.284
       }
     ],
-    "thumbnail_text": "GTA ONLINE XMAS",
-    "end_question": "இந்த Christmas update-ல உங்களுக்கு எந்த car ரொம்பப் பிடிக்கும்?",
-    "word_count": 80
+    "thumbnail_text": "BULLETPROOF CAR GUIDE",
+    "end_question": "Leonida-ல நீங்க Bulletproof Car கண்டுபிடிச்சிட்டீங்களா நண்பா?",
+    "word_count": 99
   },
   "meta": {
-    "title": "GTA 6 Online Christmas Update செம Mass! #Shorts",
-    "description": "GTA 6 online christmas update details in tamil. Rockstar games planning festive look, new cars and missions for playstation 5 and xbox series xs.\n\nGTA 6 ரிலீசுக்கு அப்புறம் வரப்போற முதல் GTA Online Christmas update பத்தி இந்த வீடியோவில் பார்க்கலாம். Leonida map மற்றும் Vice City-ல் என்னவெல்லாம் வரப்போகிறது என்று தெரிந்து கொள்ளுங்கள். பிளேஸ்டேஷன் மற்றும் எக்ஸ்பாக்ஸ் பிளேயர்களுக்கு செம ஃபன் இருக்கப் போகுது.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த Christmas update-ல உங்களுக்கு எந்த car ரொம்பப் பிடிக்கும்?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6-ல Bulletproof Car எடுப்பது எப்படி? Tamil Guide #Shorts",
+    "description": "GTA 6-ல போலீஸ் சுடும்போது தப்பிக்க Bulletproof Car எப்படி எடுக்குறது?\nBest armored car survival tips in Tamil for GTA 6 players!\n\nGamesRadar+ வெளியிட்டுள்ள தகவல்படி, Leonida மாநிலத்துல நடக்கிற பயங்கரமான police chase மற்றும் gang shootout-ல தப்பிக்க armored cars ரொம்ப அவசியம். Jason மற்றும் Lucia இருவரையும் heavy gunfire-ல இருந்து பாதுகாக்க இந்த bulletproof cars எப்படி உதவும்னு இந்த வீடியோல தெரிஞ்சுக்கோங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Leonida-ல நீங்க Bulletproof Car கண்டுபிடிச்சிட்டீங்களா நண்பா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 online tamil",
-      "gta 6 christmas update",
-      "gta 6 news tamil",
-      "gta 6 tamil gameplay",
-      "gta 6 updates tamil",
-      "gta 6 vice city tamil",
-      "gta 6 ps5 tamil",
-      "gta 6 leaks tamil",
-      "gta 6 latest news",
-      "gta 6 tamil gaming",
-      "rockstar games tamil",
-      "gta online christmas",
-      "gta 6 short",
-      "gta 6 shorts tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA 6 Tamil",
+      "GTA 6 bulletproof car",
+      "GTA 6 tips tamil",
+      "GTA 6 armored car",
+      "GTA 6 Tamil gameplay",
+      "GTA 6 secrets tamil",
+      "GTA 6 Leonida",
+      "GTA 6 Jason Lucia",
+      "GTA 6 police chase",
+      "GTA VI Tamil",
+      "GTA 6 PS5 Tamil",
+      "Tamil Gaming",
+      "Tamil Gaming Channel",
+      "GTA 6 car guide tamil",
+      "GTA 6 survival tips tamil",
+      "GamesRadar GTA 6",
+      "GTA VI"
     ]
   }
 }
