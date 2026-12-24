@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:51:17.671268+00:00",
+  "updated": "2026-12-24T06:58:33.599676+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,20 +9,16 @@
     "reaction": 1
   },
   "notes": [
-    "Your channel has no uploads in the last 28 days – re‑establish a posting cadence (at least 3 videos/week) to regain algorithm favor.",
-    "Competitors succeed with short, hook‑heavy titles (e.g., \"GTA 6 Creepy Detail\", \"Can You Travel Like a Real Passenger\"). Use curiosity‑driven questions and emojis.",
-    "Include \"Tamil\" and \"#gta6\" tags early in the title; they appear in 90% of top competitor videos.",
-    "Leverage \"Part X\" series and \"Epi Y\" labeling to encourage binge‑watching and higher watch‑time.",
-    "Shorts with eye‑catching emojis and a clear single‑action hook (e.g., \"🔥\", \"🤯\") get higher CTR; aim for 60% shorts, 40% long‑form.",
-    "Highlight unique in‑game mechanics (e.g., physics, NPC behavior, hidden locations) – these are common high‑performing topics.",
-    "Cross‑promote with Tamil gaming communities on Discord/Telegram; competitor channels often have community links boosting repeat viewers."
+    "Shorts format dominates Tamil GTA 6 content, focusing on hyper-specific physics and bizarre details (e.g., snake bites, shaking soft drinks, dead bodies).",
+    "Thumbnails and titles rely heavily on shock value with Tamil transliterated slang and expressive emojis (🤯, 😱, 🥵).",
+    "Long-form gameplay videos focus on specific milestones (heists, military base break-ins, story mode days) to retain audience watch time.",
+    "Competitors like 5 RubaGamer and Chocolate Gamer capture high-velocity traffic using 15-30 second myth-busting Shorts.",
+    "Story explanations and lore breakdown videos are capturing high search intent alongside gameplay content."
   ],
   "title_patterns": [
-    "\"GTA 6\" + specific in‑game element + emoji + \"#tamil\" (e.g., \"GTA 6: Mutated Birds in Toxic Water 🤢 #tamil\")",
-    "Question format: \"Can You … in GTA 6?\" (e.g., \"Can You Wash a Car with a Fire Truck? 🤔\")",
-    "Comparison: \"GTA 6 vs GTA 5 – Which Has Better Physics?\"",
-    "Series label: \"Part X\" or \"Epi Y\" with a hook (e.g., \"Epi 20 | GTA 6 Tanker & NPC Revenge 🤩\")",
-    "Shorts tag placement: \"#shorts #gta6 #tamil\" at the end of the title"
+    "GTA 6 [Specific Crazy Detail/Myth] + [Tamil Hook/Slang] + #shorts #tamil",
+    "Can You [Action] in GTA 6? 🤯",
+    "WE [Extreme Action] in GTA 6 😱 | Tamil Gameplay"
   ],
   "competitors": [
     {
@@ -31,19 +27,9 @@
       "id": "lASTPOc42ts"
     },
     {
-      "title": "GTA 6: Free the Polar Bear… It Attacks Everyone #gta6 #shorts #trending #tamil #gta #gaming #ps5 #ps",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "8J_scRMcSPU"
-    },
-    {
       "title": "GTA 6 Tanker &amp; NPC Revenge, Zoo, Marshland Park &amp; Others 🤩| Epi 20 | Manguni Gamer",
       "channel": "Manguni Gamer",
       "id": "VDwXvh6Erx0"
-    },
-    {
-      "title": "GTA 6 promoting Steroid for  Body bulding #gta6 #gaming #tamil",
-      "channel": "Nisan",
-      "id": "RMBw3E98zdA"
     },
     {
       "title": "Can You Travel Like a Real Passenger in GTA 6? 🤯",
@@ -51,24 +37,24 @@
       "id": "c5gTYsnEUns"
     },
     {
+      "title": "GTA 6 Bear Attack: What Happens If You Tell Him to Play Dead #gta6 #shorts #trending #tamil #gaming",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "jA967C8hrtU"
+    },
+    {
       "title": "GTA 6 Detail: Shaken Soft Drink Sprays Like Real Life #gta6 #shorts #trending #tamil #gaming #gta",
       "channel": "5 RubaGamer தமிழ்",
       "id": "sumlc_Uki38"
     },
     {
-      "title": "doremon playing GTA 6 in Tamil version",
-      "channel": "KUTTY A2D PAYALONGA",
-      "id": "7-fxW6PMucc"
+      "title": "GTA 6 promoting Steroid for  Body bulding #gta6 #gaming #tamil",
+      "channel": "Nisan",
+      "id": "RMBw3E98zdA"
     },
     {
-      "title": "GTA 6 VS GTA 5 -  which has best physics?   gta 6 shorts tamil  #gta6 #gta6shorts  #gta6  #tamil",
-      "channel": "original npc gaming",
-      "id": "P9bv4TkyYqE"
-    },
-    {
-      "title": "I Became a PRO ROBBER in GTA 6! 💰",
-      "channel": "Black FOX Tamil Gaming",
-      "id": "CRV6kZVzLiE"
+      "title": "I Stole a Passenger Plane in GTA 6! 😱✈️",
+      "channel": "Rocky Tamil Gaming",
+      "id": "dPTugZCzB08"
     },
     {
       "title": "GTA 6 Dead Body Petrol Oothi Earikanu🔥 #shorts #gta6 #gta6clips #gta6vsgta5 #gta6funny #tamilgaming",
@@ -76,14 +62,24 @@
       "id": "NQGziQ3L6WI"
     },
     {
+      "title": "GTA 6 VS GTA 5 -  which has best physics?   gta 6 shorts tamil  #gta6 #gta6shorts  #gta6  #tamil",
+      "channel": "original npc gaming",
+      "id": "P9bv4TkyYqE"
+    },
+    {
       "title": "💥🤔GTA 6 ல பாம்பு கிட்ட கடி வாங்கினா எண்ணாகும் 💥😱 #gta6 #gta #gtavi #gta5 #rdr2 #gta6funny #shorts",
       "channel": "Chocolate Gamer",
       "id": "iZzuZqPT2W0"
     },
     {
-      "title": "Grand theft auto 6 bank heist preparation! Grand theft auto 6 tamil gameplay | Mr IG #11",
-      "channel": "Mr IG",
-      "id": "eQMVVhQ6R_w"
+      "title": "😱💥GTA 6 ல‌ சுறா மீன் எல்லாத்தையும் யாரோ வேட்டையாடிருக்காங்க💥😱 #gta6 #gta #gtavi #gta5 #rdr2 #shorts",
+      "channel": "Chocolate Gamer",
+      "id": "z4MlMPMvPW4"
+    },
+    {
+      "title": "Can You Blow Up a Dead NPC in GTA 6? 💀💥",
+      "channel": "Rocky Tamil Gaming",
+      "id": "7dkau_1XImc"
     },
     {
       "title": "WE ROBBED EVERY BANK IN VICE CITY 😱 | GTA 6 Tamil Gameplay – Part 32",
@@ -91,9 +87,9 @@
       "id": "QRUoFy2CtWo"
     },
     {
-      "title": "The Pigeon That Holds GTA 6 Together",
-      "channel": "Side Quest GG",
-      "id": "ia47v6ula3c"
+      "title": "GTA 6 FULL Story - Explained in Tamil(தமிழ்) #mrkk #a2d #gta6",
+      "channel": "Mr. KK - GNS",
+      "id": "6_1FmLGiJh4"
     },
     {
       "title": "Can you wash car with fire truck in gta 6? 🥵#tamilgaming #gta #gta6 #gta6tamil #tamil #shorts",
@@ -101,14 +97,9 @@
       "id": "wmNNQXQTaaY"
     },
     {
-      "title": "GTA Foot Placement Evolution 👣🤯 | From GTA 3 to GTA 6! @rockstargames #rockstargames #gaming",
-      "channel": "Tamil gamer",
-      "id": "h5ZS4PI5w5Q"
-    },
-    {
-      "title": "😨Strange NPC Behaviour | GTA 6 Secrets | #gta6 #live #ps5pro #tamil",
-      "channel": "Namma Story Gaming",
-      "id": "wCbgmBSn1sQ"
+      "title": "can u go back to jason&#39;s house in gta 6? 🥵#tamilgaming #gta #gta6 #gta6tamil #tamil #shorts",
+      "channel": "original npc tamil",
+      "id": "KdRWjnZsN5Q"
     },
     {
       "title": "WE BROKE INTO A MILITARY BASE 😱 | GTA 6 Tamil Gameplay – Part 33",
@@ -116,14 +107,19 @@
       "id": "3eZCGETNjI8"
     },
     {
-      "title": "🚌 முதல் பஸ், முதல் கடன் – Part 6 💔 | வாழ்க்கையின் அடுத்த திருப்பம்! | Tamil Emotional Story",
-      "channel": "Cinemagictamil",
-      "id": "Ji0WtYYVQ5o"
+      "title": "😱💥GTA 6 ல 6 பாட்டிலில் இருக்க சரக்கு முழுக்க குடிச்சா எண்ணாகும் 💥😱 #gta6 #gta #gtavi #gta5 #shorts",
+      "channel": "Chocolate Gamer",
+      "id": "oxzQp7u6kPE"
     },
     {
-      "title": "I STOLE a MASSIVE Cargo Ship Using a Helicopter in GTA 6! 😱",
-      "channel": "Aboywithheadset",
-      "id": "CMjlHQqEwV4"
+      "title": "സൈക്കോ ജേസൺ PART 3| HAPPY 2027😝 #gta6malayalam  #shorts",
+      "channel": "CAPTAIN ROCKY",
+      "id": "c_HgGwxssh0"
+    },
+    {
+      "title": "GTA 6 FULL STORY MODE ! 🔥 DAY 9 – Tamil Gameplay (2K 60FPS)",
+      "channel": "AJGamestation",
+      "id": "RbrqO2YUGsw"
     }
   ]
 }
