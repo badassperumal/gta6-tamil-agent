@@ -1319,6 +1319,18 @@
       "duration": 50.0,
       "published_at": "2026-12-24T01:32:07.025168+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261224-101722-short",
+      "video_id": null,
+      "title": "Pregnancy Test ல GTA 6 கேம்! 😱 #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 running on pregnancy test",
+      "hook": "ஹலோ மாப்ளஸ்! பிரக்னன்சி டெஸ்ட் கிட்ல GTA 6 கேம் ஓடுதுன்னு சொன்னா நம்புவீங்களா?",
+      "duration": 53.9,
+      "published_at": "2026-12-24T10:19:05.725076+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1531,7 +1543,9 @@
     "0c7a7f244df1",
     "64f1fb05508f",
     "b27839788d8a",
-    "e10adce6a8df"
+    "e10adce6a8df",
+    "0e18410a1aca",
+    "7de1cdd6a6ae"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1564,6 +1578,6 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 2
   }
 }

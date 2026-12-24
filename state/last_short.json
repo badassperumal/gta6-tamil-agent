@@ -1,106 +1,111 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Take-Two DMCA removes GTA 6 PC port project from GitHub",
-    "story_key": "b27839788d8a",
-    "angle": "Highlighting Take-Two's strict action against unofficial PC port projects like Vodka on GitHub, reinforcing PC version status",
-    "working_title": "GTA 6 PC Port Project-ஐ தூக்கிய Take-Two! 😱 🤯 #Shorts",
-    "hook_line": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து அதிரடியா தூக்கியாச்சு! என்ன நடக்குது?",
+    "topic": "GTA 6 running on pregnancy test",
+    "story_key": "0e18410a1aca",
+    "angle": "Bizarre news breakdown of a YouTuber getting GTA 6 to play on a pregnancy test",
+    "working_title": "Pregnancy Test-ல GTA 6 ஓடுதா? 🤯 என்ன நடக்குது பாருங்க! #Shorts",
+    "hook_line": "பிரக்னன்சி டெஸ்ட் கிட்ல GTA 6 கேம் ஓடுதா? நம்ப முடியலல!",
     "footage_tags": [
-      "Take-Two logo",
-      "GitHub website",
-      "PC gaming setup",
-      "GTA 6 trailers"
+      "pregnancy test gadget",
+      "gaming setup",
+      "shocked face",
+      "tech experiment"
     ],
     "facts": [
-      "Take-Two issued a DMCA notice removing the GTA 6 PC port project named Vodka from GitHub.",
-      "GTA 6 releases on PlayStation 5 and Xbox Series X|S, with no PC version at launch."
+      "A YouTuber got GTA 6 on a pregnancy test, and it actually plays."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2w0aVFrdzhMT2kxUFBVbDR6SjdDaTJJQWtfcWRwLTg2dFBEemdRU2R6SWxSOWIyZGZNNFBIaVAwTW9faVhwOC1iQkc4eVNCb2oyMHRkNXpKcWQ2QnRwYjRvbEk4UC1Jd05KZ0ZOWkZTOWNmQzhfby1RbWxhVGExZXU1NVU2QTNDS2xWcnc0Ukx0UmFfcGJkMkdtSk9XNVRreGkw0gGoAUFVX3lxTE1kWUgyalg1aTdPWTVsdWl2RjBDa3NGcnVHdFBZRTJuMFFVU1hZME8zcnJRMlNtbE01eEhYX051Qk00UWpLVDdUaUhqSEkyV3pJS1ZtdGkxRGFFemY2azJDOVVkZHNiOWpPSXV0YUxKeXZrTWV6RGh5SldueUtjQ1NHMkdYNEV2a2hCR0FhN09UTXNWSUNBeGdNR3g3N1VxWURXeUFvYW80Wg?oc=5"
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXczeVM1dG4wYjU0NEJodjg3dzlEX3FBNGFzSjB4VlhlZTBDQVVyZzlrMHNhUHBiRmdTSU5NY1BLd0Q0b1pBZEIxalhXWXV1WEYwTkhyZHJUeTFrWWxEQjdWOHBrSDJqOVVzY2RaYW1JWXBGMXJXdWthaE9XdzR3anRDNWZJdTAyUWItWGtwbU9SLUdxSkRSV0RWYUhqT1Ywdk14SlR0YnNXR1U?oc=5"
     ],
-    "why": "Capitalizes on breaking news regarding Take-Two's DMCA action while addressing PC players' curiosity in Tamil.",
+    "why": "Extremely weird and viral headline fits the high-performing Shorts myth-busting and bizarre details style perfectly for Tamil audiences.",
     "format": "short",
     "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து அதிரடியா தூக்கியாச்சு! என்ன நடக்குது?",
-        "visual": "github logo website error",
-        "onscreen": "PC Port Deleted! 😱",
+        "narration": "ஹலோ மாப்ளஸ்! பிரக்னன்சி டெஸ்ட் கிட்ல GTA 6 கேம் ஓடுதுன்னு சொன்னா நம்புவீங்களா?",
+        "visual": "pregnancy test gaming meme",
+        "onscreen": "GTA 6 on Pregnancy Test",
         "start": 0.0,
-        "end": 6.61
+        "end": 6.538
       },
       {
-        "narration": "Rockstar-ன் பேரண்ட் கம்பெனி ஆன Take-Two, 'Vodka'ங்குற பெயருல வந்த அந்த unofficial PC port ப்ராஜெக்டுக்கு DMCA notice கொடுத்துட்டாங்க.",
-        "visual": "taketwo interactive logo gta",
-        "onscreen": "DMCA Notice 🚨",
-        "start": 6.61,
-        "end": 14.852
+        "narration": "இது என்ன புதுக் கூத்துன்னு கேக்குறீங்களா? ஆமா பாஸ், ஒரு டெக்கீ யூடியூபர் செம வேலை பண்ணியிருக்காரு.",
+        "visual": "tech creator setup lab",
+        "onscreen": "Crazy Youtuber Mod",
+        "start": 6.538,
+        "end": 13.916
       },
       {
-        "narration": "இதனால GitHub-ல இருந்த அந்த சோர்ஸ் கோடு எல்லாமே இப்போ முழுசா ரிமூவ் ஆயிடுச்சு நண்பா.",
-        "visual": "coding screen delete error",
-        "onscreen": "Source Code Gone",
-        "start": 14.852,
-        "end": 20.43
+        "narration": "சின்னதா இருக்க அந்த டிஸ்ப்ளேல, எப்படிடா இந்த கிராபிக்ஸ் ஒர்க் ஆகுதுன்னு எல்லாரும் ஷாக் ஆகி நிக்கிறாங்க.",
+        "visual": "tiny screen gameplay zoom",
+        "onscreen": "How Is This Possible?",
+        "start": 13.916,
+        "end": 20.958
       },
       {
-        "narration": "இப்போதைக்கு கன்ஃபார்ம் ஆன விஷயம் என்னன்னா, இந்த கேம் வருஷம் நவம்பர் 19-ந்தேதி PlayStation 5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான் வருது.",
-        "visual": "ps5 xbox series x controllers",
+        "narration": "ஆனா இதுல என்ன ட்விஸ்ட்ன்னா, இது ஆக்சுவல் GTA 6 ரிலீஸ் ஆகுறதுக்கு முன்னாடி நடக்குற லேட்டஸ்ட் டெக் மேஜிக்.",
+        "visual": "jason lucia vice city art",
+        "onscreen": "Before 19 November 2026",
+        "start": 20.958,
+        "end": 28.72
+      },
+      {
+        "narration": "Rockstar Games ல இருந்து அதிகாரப்பூர்வமா இன்னும் GTA 6 கன்சோல்ஸ்க்கு மட்டும்தான் வரப்போகுது.",
+        "visual": "playstation 5 xbox series x",
         "onscreen": "PS5 & Xbox Only",
-        "start": 20.43,
-        "end": 30.952
+        "start": 28.72,
+        "end": 35.21
       },
       {
-        "narration": "அதிகாரப்பூர்வமா PC வெர்ஷன் ரிலீஸ் பத்தி Rockstar எதையுமே இன்னும் சொல்லல. இது ஒரு பக்கத்துல பெரிய விவாதமா போயிட்டு இருக்கு.",
-        "visual": "rockstar games logo animation",
-        "onscreen": "No PC At Launch",
-        "start": 30.952,
-        "end": 39.746
+        "narration": "அதேபோல இந்த கேம்ல லியோனிடா மேப்ல Jason, Lucia கேரக்டர்ஸ் வச்சு செம missions விளையாடலாம்.",
+        "visual": "leonida map vice city beach",
+        "onscreen": "Leonida & Vice City",
+        "start": 35.21,
+        "end": 41.964
       },
       {
-        "narration": "அப்போ PC பிளேயர்ஸ் ரொம்ப நாள் வெயிட் பண்ணனும் போலயே? PC-ல எப்ப வரும்னு நீங்க நினைக்கிறீங்க?",
-        "visual": "pc gaming setup dark room",
-        "onscreen": "PC Version When?",
-        "start": 39.746,
-        "end": 46.5
+        "narration": "சாதாரண கிட்லையே கேம் ஓடும்போது, யோசிச்சு பாருங்க PS5ல கிராபிக்ஸ் எப்படி வெடிக்கும்னு!",
+        "visual": "next gen graphics gameplay",
+        "onscreen": "Next Gen Hype",
+        "start": 41.964,
+        "end": 47.638
       },
       {
-        "narration": "கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க!",
-        "visual": "subscribe button animation youtube",
+        "narration": "இந்த பிரக்னன்சி டெஸ்ட் கேமிங் பத்தி என்ன நினைக்கிறீங்க? மறக்காம Subscribe பண்ணுங்க.",
+        "visual": "subscribe button animation",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 46.5,
-        "end": 49.966
+        "start": 47.638,
+        "end": 53.864
       }
     ],
-    "thumbnail_text": "GTA 6 PC PORT DELETED!",
-    "end_question": "GTA 6 PC-ல எப்போ ரிலீஸ் ஆகும்னு நினைக்கிறீங்க?",
-    "word_count": 92
+    "thumbnail_text": "GTA 6 ON PREGNANCY TEST",
+    "end_question": "இந்த மாதிரி டெக் எக்ஸ்பிரிமெண்ட்ஸ்லாம் உங்களுக்குப் பிடிக்குமா?",
+    "word_count": 95
   },
   "meta": {
-    "title": "GTA 6 Unofficial PC Port Deleted! என்ன நடக்குது? #Shorts",
-    "description": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து Take-Two கம்பெனி அதிரடியா தூக்கியாச்சு!\nRockstar-ன் லேட்டஸ்ட் GTA 6 நியூஸ் மற்றும் PC வெர்ஷன் நிலவரம் என்னனு இந்த ஷார்ட்ஸ்ல பார்க்கலாம்.\n\nGitHub-ல 'Vodka' பெயரில் வந்த அந்த ப்ராஜெக்டுக்கு DMCA notice கொடுத்துட்டாங்க.\nநவம்பர் 19-ந்தேதி PS5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான் கேம் வருது.\nPC வெர்ஷன் ரிலீஸ் பத்தி இன்னும் அதிகாரப்பூர்வ தகவல் வரல.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 PC-ல எப்போ ரிலீஸ் ஆகும்னு நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "Pregnancy Test ல GTA 6 கேம்! 😱 #Shorts",
+    "description": "Pregnancy test kitல GTA 6 ஓடுதா? செம டெக் மேஜிக் பத்தி பார்க்கலாம்.\nபிரக்னன்சி டெஸ்ட் கிட்ல எப்படி GTA 6 கிராபிக்ஸ் ஒர்க் ஆகுது, லியோனிடா மேப், Jason மற்றும் Lucia மிஷன்ஸ் பத்தி இந்த ஷார்ட்ஸில் பார்க்கலாம். PS5ல கிராபிக்ஸ் எப்படி இருக்கும்னு யோசிச்சு பாருங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த மாதிரி டெக் எக்ஸ்பிரிமெண்ட்ஸ்லாம் உங்களுக்குப் பிடிக்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 pc port",
-      "gta 6 news tamil",
-      "gta 6 update tamil",
-      "gta 6 tamil gaming",
-      "rockstar games tamil",
-      "gta 6 leak tamil",
-      "gta 6 pc version",
-      "take two dmca",
-      "gta 6 shorts tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 release date tamil",
-      "gta 6 facts tamil",
-      "tamil gamer",
-      "gta 6 trailer tamil",
+      "GTA 6 Tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA 6 Gameplay Tamil",
+      "GTA 6 News Tamil",
+      "GTA 6 Trailer Tamil",
+      "Pregnancy Test Gaming",
+      "GTA 6 leaks Tamil",
+      "GTA 6 PS5 Tamil",
+      "Tamil Gaming",
+      "GTA 6 facts Tamil",
+      "GTA VI Tamil",
+      "GTA 6 updates Tamil",
+      "GTA 6 secrets Tamil",
+      "GTA 6 story Tamil",
+      "GTA 6 tech Tamil",
+      "GTA 6 Tamil channel",
+      "GTA VI"
     ]
   }
 }
