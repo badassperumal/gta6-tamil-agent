@@ -1331,6 +1331,18 @@
       "duration": 53.9,
       "published_at": "2026-12-24T10:19:05.725076+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261224-124426-short",
+      "video_id": null,
+      "title": "GTA 6 Map Secrets Tamil | நீங்க இதை பாத்தீங்களா? #Shorts",
+      "format": "short",
+      "pillar": "tips",
+      "topic": "GTA 6 weird secrets and hidden details discovered by players",
+      "hook": "GTA 6-ல எல்லாரும் போற வழியிலயே இருக்குற இந்த 3 சீக்ரெட்ஸ் நீங்க பாத்தீங்களா?",
+      "duration": 40.3,
+      "published_at": "2026-12-24T12:46:04.577226+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1545,7 +1557,9 @@
     "b27839788d8a",
     "e10adce6a8df",
     "0e18410a1aca",
-    "7de1cdd6a6ae"
+    "7de1cdd6a6ae",
+    "2206f69d6f8b",
+    "ff86653888cd"
   ],
   "breaking_days": {
     "2026-11-18": 1,

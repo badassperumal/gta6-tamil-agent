@@ -1,111 +1,106 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "GTA 6 running on pregnancy test",
-    "story_key": "0e18410a1aca",
-    "angle": "Bizarre news breakdown of a YouTuber getting GTA 6 to play on a pregnancy test",
-    "working_title": "Pregnancy Test-ல GTA 6 ஓடுதா? 🤯 என்ன நடக்குது பாருங்க! #Shorts",
-    "hook_line": "பிரக்னன்சி டெஸ்ட் கிட்ல GTA 6 கேம் ஓடுதா? நம்ப முடியலல!",
+    "pillar": "tips",
+    "topic": "GTA 6 weird secrets and hidden details discovered by players",
+    "story_key": "2206f69d6f8b",
+    "angle": "Highlighting weird and wonderful secrets players are finding in Leonida that most people walked straight past.",
+    "working_title": "GTA 6 Map-ல நீங்க மிஸ் பண்ண 3 செம Secrets! 😱 #Shorts",
+    "hook_line": "GTA 6-ல எல்லாரும் போற வழியிலயே இருக்கிற இந்த 3 சீக்ரெட்ஸ் நீங்க பாத்தீங்களா?",
     "footage_tags": [
-      "pregnancy test gadget",
-      "gaming setup",
-      "shocked face",
-      "tech experiment"
+      "GTA 6 gameplay",
+      "Leonida map",
+      "hidden secrets",
+      "Vice City"
     ],
     "facts": [
-      "A YouTuber got GTA 6 on a pregnancy test, and it actually plays."
+      "GTA 6 players uncover 12 weird and wonderful secrets you probably walked straight past",
+      "The game is set in the state of Leonida, which includes Vice City."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXczeVM1dG4wYjU0NEJodjg3dzlEX3FBNGFzSjB4VlhlZTBDQVVyZzlrMHNhUHBiRmdTSU5NY1BLd0Q0b1pBZEIxalhXWXV1WEYwTkhyZHJUeTFrWWxEQjdWOHBrSDJqOVVzY2RaYW1JWXBGMXJXdWthaE9XdzR3anRDNWZJdTAyUWItWGtwbU9SLUdxSkRSV0RWYUhqT1Ywdk14SlR0YnNXR1U?oc=5"
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUpkQTFxT3FKY2ROSTI1ZG1aWDdEQ3hMbW10TElfWjFPdkM4ZjZxN0NNUXFpTkUteEc1MFNvRVhmWUhtRkxTSW90Uk1zLWVxYWdtZHVNSW1na1NLd1JCdU9iMWM5YVF4UlFaY0hGOV9wUkk5NnI2ZDd4QVZzNTJPY1ZseHRPOTFHQWNxc1BTQVZVZFgwSi1uSzhOWjA4aHhkamc?oc=5"
     ],
-    "why": "Extremely weird and viral headline fits the high-performing Shorts myth-busting and bizarre details style perfectly for Tamil audiences.",
+    "why": "Capitalizes on high search and viewer interest for hidden secrets and map discoveries in GTA 6, perfectly suited for the Shorts format with high engagement.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மாப்ளஸ்! பிரக்னன்சி டெஸ்ட் கிட்ல GTA 6 கேம் ஓடுதுன்னு சொன்னா நம்புவீங்களா?",
-        "visual": "pregnancy test gaming meme",
-        "onscreen": "GTA 6 on Pregnancy Test",
+        "narration": "GTA 6-ல எல்லாரும் போற வழியிலயே இருக்குற இந்த 3 சீக்ரெட்ஸ் நீங்க பாத்தீங்களா?",
+        "visual": "vice city neon night street",
+        "onscreen": "Miss Pannadhaingappa!",
         "start": 0.0,
-        "end": 6.538
+        "end": 6.754
       },
       {
-        "narration": "இது என்ன புதுக் கூத்துன்னு கேக்குறீங்களா? ஆமா பாஸ், ஒரு டெக்கீ யூடியூபர் செம வேலை பண்ணியிருக்காரு.",
-        "visual": "tech creator setup lab",
-        "onscreen": "Crazy Youtuber Mod",
-        "start": 6.538,
-        "end": 13.916
+        "narration": "இந்த Leonida மேப்ல சுத்தும் போது நம்ம players கண்டுபிடிக்கிற weird விஷயங்கள் செம horror-ஆ இருக்கு.",
+        "visual": "leonida swamp creep zone",
+        "onscreen": "Weird Secrets",
+        "start": 6.754,
+        "end": 12.764
       },
       {
-        "narration": "சின்னதா இருக்க அந்த டிஸ்ப்ளேல, எப்படிடா இந்த கிராபிக்ஸ் ஒர்க் ஆகுதுன்னு எல்லாரும் ஷாக் ஆகி நிக்கிறாங்க.",
-        "visual": "tiny screen gameplay zoom",
-        "onscreen": "How Is This Possible?",
-        "start": 13.916,
-        "end": 20.958
+        "narration": "Rockstar இந்த Vice City ரோடு ஓரத்துல வச்சிருக்கற hidden details-லாம் வேற லெவல்.",
+        "visual": "vice city beach day",
+        "onscreen": "Hidden Details",
+        "start": 12.764,
+        "end": 17.67
       },
       {
-        "narration": "ஆனா இதுல என்ன ட்விஸ்ட்ன்னா, இது ஆக்சுவல் GTA 6 ரிலீஸ் ஆகுறதுக்கு முன்னாடி நடக்குற லேட்டஸ்ட் டெக் மேஜிக்.",
-        "visual": "jason lucia vice city art",
-        "onscreen": "Before 19 November 2026",
-        "start": 20.958,
-        "end": 28.72
+        "narration": "முதsல் விஷயம், அந்த பாழடைந்த motel ரூம்குள்ள கேக்குற அந்த விசித்திரமான சத்தம்.",
+        "visual": "creepy motel room interior",
+        "onscreen": "Creepy Room",
+        "start": 17.67,
+        "end": 23.368
       },
       {
-        "narration": "Rockstar Games ல இருந்து அதிகாரப்பூர்வமா இன்னும் GTA 6 கன்சோல்ஸ்க்கு மட்டும்தான் வரப்போகுது.",
-        "visual": "playstation 5 xbox series x",
-        "onscreen": "PS5 & Xbox Only",
-        "start": 28.72,
-        "end": 35.21
+        "narration": "இரண்டாவது, அந்த swamp ஏரியால ராத்திரி நேரத்துல நடக்குற அந்த மர்மமான சம்பவம்.",
+        "visual": "swamp at night fog",
+        "onscreen": "Swamp Mystery",
+        "start": 23.368,
+        "end": 29.162
       },
       {
-        "narration": "அதேபோல இந்த கேம்ல லியோனிடா மேப்ல Jason, Lucia கேரக்டர்ஸ் வச்சு செம missions விளையாடலாம்.",
-        "visual": "leonida map vice city beach",
-        "onscreen": "Leonida & Vice City",
-        "start": 35.21,
-        "end": 41.964
+        "narration": "மூன்றாவது, Jason-ஐ வச்சு நம்ம தேடும் போது கிடைக்கிற அந்த old easter egg.",
+        "visual": "jason character close up",
+        "onscreen": "Easter Egg",
+        "start": 29.162,
+        "end": 34.188
       },
       {
-        "narration": "சாதாரண கிட்லையே கேம் ஓடும்போது, யோசிச்சு பாருங்க PS5ல கிராபிக்ஸ் எப்படி வெடிக்கும்னு!",
-        "visual": "next gen graphics gameplay",
-        "onscreen": "Next Gen Hype",
-        "start": 41.964,
-        "end": 47.638
-      },
-      {
-        "narration": "இந்த பிரக்னன்சி டெஸ்ட் கேமிங் பத்தி என்ன நினைக்கிறீங்க? மறக்காம Subscribe பண்ணுங்க.",
-        "visual": "subscribe button animation",
+        "narration": "இதுல எந்த சீக்ரெட்ஸ் உங்களுக்கு பிடிச்சிருக்குனு கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க.",
+        "visual": "lucia driving fast car",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 47.638,
-        "end": 53.864
+        "start": 34.188,
+        "end": 40.294
       }
     ],
-    "thumbnail_text": "GTA 6 ON PREGNANCY TEST",
-    "end_question": "இந்த மாதிரி டெக் எக்ஸ்பிரிமெண்ட்ஸ்லாம் உங்களுக்குப் பிடிக்குமா?",
-    "word_count": 95
+    "thumbnail_text": "GTA 6 SECRETS",
+    "end_question": "இந்த 3 secrets-ல நீங்க எந்த இடத்தை ஃபர்ஸ்ட் பாக்க போறீங்க?",
+    "word_count": 76
   },
   "meta": {
-    "title": "Pregnancy Test ல GTA 6 கேம்! 😱 #Shorts",
-    "description": "Pregnancy test kitல GTA 6 ஓடுதா? செம டெக் மேஜிக் பத்தி பார்க்கலாம்.\nபிரக்னன்சி டெஸ்ட் கிட்ல எப்படி GTA 6 கிராபிக்ஸ் ஒர்க் ஆகுது, லியோனிடா மேப், Jason மற்றும் Lucia மிஷன்ஸ் பத்தி இந்த ஷார்ட்ஸில் பார்க்கலாம். PS5ல கிராபிக்ஸ் எப்படி இருக்கும்னு யோசிச்சு பாருங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த மாதிரி டெக் எக்ஸ்பிரிமெண்ட்ஸ்லாம் உங்களுக்குப் பிடிக்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Map Secrets Tamil | நீங்க இதை பாத்தீங்களா? #Shorts",
+    "description": "GTA 6 mapல இருக்குற இந்த 3 சீக்ரெட்ஸ் செம horror-ஆ இருக்கு. Rockstar வச்சிருக்கற hidden details பத்தி இந்த வீடியோல பாக்கலாம். Leonida மேப் சுத்தும் போது நம்ம கண்டுபிடிக்கிற weird விஷயங்கள் மற்றும் easter eggs பத்தி தமிழ்ல தெரிஞ்சிக்கோங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த 3 secrets-ல நீங்க எந்த இடத்தை ஃபர்ஸ்ட் பாக்க போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "GTA 6 Tamil",
+      "gta 6 tamil",
+      "gta 6 secrets tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 map tamil",
+      "gta 6 hidden details",
+      "gta 6 easter eggs tamil",
+      "gta 6 shorts tamil",
+      "gta 6 tamil gaming",
+      "vice city gta 6 tamil",
+      "gta vi tamil",
+      "gta 6 horror secrets",
+      "gta 6 tips tamil",
+      "gta 6 facts tamil",
+      "tamil gaming channel",
+      "gta 6 update tamil",
       "GTA 6",
-      "GTA 6 Gameplay Tamil",
-      "GTA 6 News Tamil",
-      "GTA 6 Trailer Tamil",
-      "Pregnancy Test Gaming",
-      "GTA 6 leaks Tamil",
-      "GTA 6 PS5 Tamil",
-      "Tamil Gaming",
-      "GTA 6 facts Tamil",
-      "GTA VI Tamil",
-      "GTA 6 updates Tamil",
-      "GTA 6 secrets Tamil",
-      "GTA 6 story Tamil",
-      "GTA 6 tech Tamil",
-      "GTA 6 Tamil channel",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
