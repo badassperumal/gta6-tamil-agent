@@ -1307,6 +1307,18 @@
       "duration": 52.3,
       "published_at": "2026-12-23T20:52:20.762336+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261224-012748-short",
+      "video_id": null,
+      "title": "GTA 6 Unofficial PC Port Deleted! என்ன நடக்குது? #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "Take-Two DMCA removes GTA 6 PC port project from GitHub",
+      "hook": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து அதிரடியா தூக்கியாச்சு! என்ன நடக்குது?",
+      "duration": 50.0,
+      "published_at": "2026-12-24T01:32:07.025168+00:00",
+      "breaking": true
     }
   ],
   "topic_keys": [
@@ -1517,7 +1529,9 @@
     "62e8ef688df8",
     "1ba13e862d03",
     "0c7a7f244df1",
-    "64f1fb05508f"
+    "64f1fb05508f",
+    "b27839788d8a",
+    "e10adce6a8df"
   ],
   "breaking_days": {
     "2026-11-18": 1,
@@ -1549,6 +1563,7 @@
     "2026-12-20": 2,
     "2026-12-21": 1,
     "2026-12-22": 2,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-24": 1
   }
 }

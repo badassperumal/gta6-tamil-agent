@@ -1,99 +1,106 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "How to get bulletproof cars in GTA 6",
-    "story_key": "0c7a7f244df1",
-    "angle": "Essential survival tip on finding and using bulletproof cars in GTA 6 to withstand intense gunfire and police chases across Leonida.",
-    "working_title": "GTA 6-ல Bulletproof Car எடுப்பது எப்படி? 🛡️🚗 Tamil Tips #Shorts",
-    "hook_line": "GTA 6-ல போலீஸ் சுடும்போது சாகாம தப்பிக்க Bulletproof Car எப்படி எடுக்கிறதுன்னு தெரியுமா?",
+    "pillar": "news",
+    "topic": "Take-Two DMCA removes GTA 6 PC port project from GitHub",
+    "story_key": "b27839788d8a",
+    "angle": "Highlighting Take-Two's strict action against unofficial PC port projects like Vodka on GitHub, reinforcing PC version status",
+    "working_title": "GTA 6 PC Port Project-ஐ தூக்கிய Take-Two! 😱 🤯 #Shorts",
+    "hook_line": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து அதிரடியா தூக்கியாச்சு! என்ன நடக்குது?",
     "footage_tags": [
-      "bulletproof car gameplay",
-      "gta 6 police shootout",
-      "car armor customization",
-      "leonida high speed chase"
+      "Take-Two logo",
+      "GitHub website",
+      "PC gaming setup",
+      "GTA 6 trailers"
     ],
     "facts": [
-      "GamesRadar+ published a guide detailing how players can obtain bulletproof cars in GTA 6 to stay protected from gunfire.",
-      "GTA 6 is set in the state of Leonida, featuring protagonists Jason and Lucia, playable on PlayStation 5 and Xbox Series X|S."
+      "Take-Two issued a DMCA notice removing the GTA 6 PC port project named Vodka from GitHub.",
+      "GTA 6 releases on PlayStation 5 and Xbox Series X|S, with no PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdzVOckF4d1NKUEQ0eVdoSXk2NXZLWl9RVTJDMGN0Q3QzQUdxa3oyZUZraVpBRkxycVVEa1R6a1NZZEYtSk4tWlNHMzZjeUJEWDluNXdQOFY0aklXRXdsNGhNbS1yOFJKRTF3TXQxakJnR3h0Vm1LQWxZbmdvQQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2w0aVFrdzhMT2kxUFBVbDR6SjdDaTJJQWtfcWRwLTg2dFBEemdRU2R6SWxSOWIyZGZNNFBIaVAwTW9faVhwOC1iQkc4eVNCb2oyMHRkNXpKcWQ2QnRwYjRvbEk4UC1Jd05KZ0ZOWkZTOWNmQzhfby1RbWxhVGExZXU1NVU2QTNDS2xWcnc0Ukx0UmFfcGJkMkdtSk9XNVRreGkw0gGoAUFVX3lxTE1kWUgyalg1aTdPWTVsdWl2RjBDa3NGcnVHdFBZRTJuMFFVU1hZME8zcnJRMlNtbE01eEhYX051Qk00UWpLVDdUaUhqSEkyV3pJS1ZtdGkxRGFFemY2azJDOVVkZHNiOWpPSXV0YUxKeXZrTWV6RGh5SldueUtjQ1NHMkdYNEV2a2hCR0FhN09UTXNWSUNBeGdNR3g3N1VxWURXeUFvYW80Wg?oc=5"
     ],
-    "why": "Matches the suggested 'tips' pillar with high-utility gameplay content that solves a common post-launch problem without repeating recent topics.",
+    "why": "Capitalizes on breaking news regarding Take-Two's DMCA action while addressing PC players' curiosity in Tamil.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல Leonida போலீஸ் சரமாரியா சுடும்போது சாகாம தப்பிக்க Bulletproof Car எப்படி எடுக்குறதுன்னு உங்களுக்கு தெரியுமா நண்பா?",
-        "visual": "police shootout car",
-        "onscreen": "BULLETPROOF CAR?",
+        "narration": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து அதிரடியா தூக்கியாச்சு! என்ன நடக்குது?",
+        "visual": "github logo website error",
+        "onscreen": "PC Port Deleted! 😱",
         "start": 0.0,
-        "end": 9.418
+        "end": 6.61
       },
       {
-        "narration": "நம்ம GamesRadar+ இப்போ ஒரு தரமான guide publish பண்ணிருக்காங்க. அதுல heavy gunfire-ல இருந்து தப்பிக்க bulletproof cars எப்படி எடுக்கணும்னு detailed-ஆ சொல்லிருக்காங்க.",
-        "visual": "gamesradar website guide",
-        "onscreen": "OFFICIAL GUIDE",
-        "start": 9.418,
-        "end": 19.052
+        "narration": "Rockstar-ன் பேரண்ட் கம்பெனி ஆன Take-Two, 'Vodka'ங்குற பெயருல வந்த அந்த unofficial PC port ப்ராஜெக்டுக்கு DMCA notice கொடுத்துட்டாங்க.",
+        "visual": "taketwo interactive logo gta",
+        "onscreen": "DMCA Notice 🚨",
+        "start": 6.61,
+        "end": 14.852
       },
       {
-        "narration": "Leonida state முழுக்க நடக்குற பயங்கரமான police chases மற்றும் gang shootouts-ல survive பண்ண இந்த armored cars ரொம்பவே முக்கியம்.",
-        "visual": "police chase night",
-        "onscreen": "SURVIVE CHASES",
-        "start": 19.052,
-        "end": 27.246
+        "narration": "இதனால GitHub-ல இருந்த அந்த சோர்ஸ் கோடு எல்லாமே இப்போ முழுசா ரிமூவ் ஆயிடுச்சு நண்பா.",
+        "visual": "coding screen delete error",
+        "onscreen": "Source Code Gone",
+        "start": 14.852,
+        "end": 20.43
       },
       {
-        "narration": "PlayStation 5 மற்றும் Xbox Series X|S-ல விளையாடும்போது, நம்ம Jason மற்றும் Lucia ரெண்டு பேரோட survival-க்கும் இது பெரிய protection கொடுக்கும்.",
-        "visual": "jason lucia car",
-        "onscreen": "JASON AND LUCIA",
-        "start": 27.246,
-        "end": 36.52
+        "narration": "இப்போதைக்கு கன்ஃபார்ம் ஆன விஷயம் என்னன்னா, இந்த கேம் வருஷம் நவம்பர் 19-ந்தேதி PlayStation 5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான் வருது.",
+        "visual": "ps5 xbox series x controllers",
+        "onscreen": "PS5 & Xbox Only",
+        "start": 20.43,
+        "end": 30.952
       },
       {
-        "narration": "Vice City ரோடுகள்ல சாதாரண car-ல போனா எனிமி சுட்ட உடனே வெடிச்சிடும், ஆனா bulletproof car இருந்தா safe-ஆ mission முடிக்கலாம்.",
-        "visual": "car explosion vice city",
-        "onscreen": "HEAVY ARMOR",
-        "start": 36.52,
-        "end": 44.354
+        "narration": "அதிகாரப்பூர்வமா PC வெர்ஷன் ரிலீஸ் பத்தி Rockstar எதையுமே இன்னும் சொல்லல. இது ஒரு பக்கத்துல பெரிய விவாதமா போயிட்டு இருக்கு.",
+        "visual": "rockstar games logo animation",
+        "onscreen": "No PC At Launch",
+        "start": 30.952,
+        "end": 39.746
       },
       {
-        "narration": "Leonida-ல நீங்க bulletproof car எடுத்துட்டீங்களான்னு சொல்லுங்க. Subscribe பண்ணுங்க! ஆனா முதல்ல கேட்டது ஞாபகம் இருக்கா,",
-        "visual": "armored car driving",
-        "onscreen": "SUBSCRIBE PANNUNGA",
-        "start": 44.354,
-        "end": 52.284
+        "narration": "அப்போ PC பிளேயர்ஸ் ரொம்ப நாள் வெயிட் பண்ணனும் போலயே? PC-ல எப்ப வரும்னு நீங்க நினைக்கிறீங்க?",
+        "visual": "pc gaming setup dark room",
+        "onscreen": "PC Version When?",
+        "start": 39.746,
+        "end": 46.5
+      },
+      {
+        "narration": "கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க!",
+        "visual": "subscribe button animation youtube",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 46.5,
+        "end": 49.966
       }
     ],
-    "thumbnail_text": "BULLETPROOF CAR GUIDE",
-    "end_question": "Leonida-ல நீங்க Bulletproof Car கண்டுபிடிச்சிட்டீங்களா நண்பா?",
-    "word_count": 99
+    "thumbnail_text": "GTA 6 PC PORT DELETED!",
+    "end_question": "GTA 6 PC-ல எப்போ ரிலீஸ் ஆகும்னு நினைக்கிறீங்க?",
+    "word_count": 92
   },
   "meta": {
-    "title": "GTA 6-ல Bulletproof Car எடுப்பது எப்படி? Tamil Guide #Shorts",
-    "description": "GTA 6-ல போலீஸ் சுடும்போது தப்பிக்க Bulletproof Car எப்படி எடுக்குறது?\nBest armored car survival tips in Tamil for GTA 6 players!\n\nGamesRadar+ வெளியிட்டுள்ள தகவல்படி, Leonida மாநிலத்துல நடக்கிற பயங்கரமான police chase மற்றும் gang shootout-ல தப்பிக்க armored cars ரொம்ப அவசியம். Jason மற்றும் Lucia இருவரையும் heavy gunfire-ல இருந்து பாதுகாக்க இந்த bulletproof cars எப்படி உதவும்னு இந்த வீடியோல தெரிஞ்சுக்கோங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 Leonida-ல நீங்க Bulletproof Car கண்டுபிடிச்சிட்டீங்களா நண்பா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Unofficial PC Port Deleted! என்ன நடக்குது? #Shorts",
+    "description": "GTA 6 unofficial PC port-ஆஹ் GitHub-ல இருந்து Take-Two கம்பெனி அதிரடியா தூக்கியாச்சு!\nRockstar-ன் லேட்டஸ்ட் GTA 6 நியூஸ் மற்றும் PC வெர்ஷன் நிலவரம் என்னனு இந்த ஷார்ட்ஸ்ல பார்க்கலாம்.\n\nGitHub-ல 'Vodka' பெயரில் வந்த அந்த ப்ராஜெக்டுக்கு DMCA notice கொடுத்துட்டாங்க.\nநவம்பர் 19-ந்தேதி PS5 மற்றும் Xbox Series X|S-க்கு மட்டும் தான் கேம் வருது.\nPC வெர்ஷன் ரிலீஸ் பத்தி இன்னும் அதிகாரப்பூர்வ தகவல் வரல.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 PC-ல எப்போ ரிலீஸ் ஆகும்னு நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
+      "gta 6 tamil",
+      "gta 6 pc port",
+      "gta 6 news tamil",
+      "gta 6 update tamil",
+      "gta 6 tamil gaming",
+      "rockstar games tamil",
+      "gta 6 leak tamil",
+      "gta 6 pc version",
+      "take two dmca",
+      "gta 6 shorts tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 release date tamil",
+      "gta 6 facts tamil",
+      "tamil gamer",
+      "gta 6 trailer tamil",
       "GTA 6",
-      "GTA 6 Tamil",
-      "GTA 6 bulletproof car",
-      "GTA 6 tips tamil",
-      "GTA 6 armored car",
-      "GTA 6 Tamil gameplay",
-      "GTA 6 secrets tamil",
-      "GTA 6 Leonida",
-      "GTA 6 Jason Lucia",
-      "GTA 6 police chase",
-      "GTA VI Tamil",
-      "GTA 6 PS5 Tamil",
-      "Tamil Gaming",
-      "Tamil Gaming Channel",
-      "GTA 6 car guide tamil",
-      "GTA 6 survival tips tamil",
-      "GamesRadar GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }
