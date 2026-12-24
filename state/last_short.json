@@ -1,106 +1,99 @@
 {
   "plan": {
-    "pillar": "tips",
-    "topic": "GTA 6 weird secrets and hidden details discovered by players",
-    "story_key": "2206f69d6f8b",
-    "angle": "Highlighting weird and wonderful secrets players are finding in Leonida that most people walked straight past.",
-    "working_title": "GTA 6 Map-ல நீங்க மிஸ் பண்ண 3 செம Secrets! 😱 #Shorts",
-    "hook_line": "GTA 6-ல எல்லாரும் போற வழியிலயே இருக்கிற இந்த 3 சீக்ரெட்ஸ் நீங்க பாத்தீங்களா?",
+    "pillar": "news",
+    "topic": "SixM unofficial GTA 6 multiplayer mod",
+    "story_key": "cf824b27ff24",
+    "angle": "Explaining what SixM is and how this unofficial 512-player roleplay project is trending before the official GTA 6 Online launch.",
+    "working_title": "GTA 6-ல் 512 Players Roleplay-ஆ? SixM என்றால் என்ன? #Shorts",
+    "hook_line": "GTA 6-க்கு அதிகாரப்பூர்வ Online வர்றதுக்கு முன்னாடியே FiveM மாதிரி 512 Players Roleplay Mod வந்திருக்கா?",
     "footage_tags": [
       "GTA 6 gameplay",
-      "Leonida map",
-      "hidden secrets",
-      "Vice City"
+      "GTA 6 Vice City streets",
+      "FiveM roleplay server",
+      "GTA 6 multiplayer mod"
     ],
     "facts": [
-      "GTA 6 players uncover 12 weird and wonderful secrets you probably walked straight past",
-      "The game is set in the state of Leonida, which includes Vice City."
+      "An unofficial GTA 6 multiplayer mod called SixM has surfaced online.",
+      "The SixM mod promises FiveM-style 512-player roleplay servers ahead of Rockstar's official GTA Online release.",
+      "GTA 6 released on 19 November 2026 on PlayStation 5 and Xbox Series X|S without a PC version at launch."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUpkQTFxT3FKY2ROSTI1ZG1aWDdEQ3hMbW10TElfWjFPdkM4ZjZxN0NNUXFpTkUteEc1MFNvRVhmWUhtRkxTSW90Uk1zLWVxYWdtZHVNSW1na1NLd1JCdU9iMWM5YVF4UlFaY0hGOV9wUkk5NnI2ZDd4QVZzNTJPY1ZseHRPOTFHQWNxc1BTQVZVZFgwSi1uSzhOWjA4aHhkamc?oc=5"
+      "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdjBoRXZ0YndheW1EaGtITjlHYWdneXh5OEN0eHZOb1N1b0R4LWQya1RkUnJjblE3VmtBQUZkUWgwOHd2VkVLdFlUTVJwbjNEQVB5UmtWU1dVdG5MQlAwRXZQaWN0RmgwWUZ2UnRGMmlOMlpvblJjX2pIZEVyYXJKdDBWZzdxekIzMGFpZm8xSXUzZ2hnbkZOckhfeUNHN3RVWU9RUlJJdFFsaFB6VmpjMDBOSHpSZHhILTgwOXlUTEJKdEVLQjRsdGtRVlVhSGZ3elZxNDBkQ3hhalJCRnlpVDV1M0pSc3Y4OVpsczJ1N1ZZQU1PdVVyQWpyS0VBQjhrc1Z5bDM1RDNJOElCQi1XSmxaRdIBmAJBVV95cUxOMHItSnBkZjJEVGhtbmV5YUd4Nk9USGpPRHlhaUdtUnZObmx5S3o3eUt0UXVHcnROTVNUS3hmaU9OY0dQalZHU2doa1hHaUM0VmdmUDdmZk4yM3pKUHpudWFiVTVpdHZwaUIxUURiOEQxVmkwWWYtbGcwQ3h3QXVUemM1dHVObTYwcWZSZHp6ZlV1R2l0eE8xOVJEVjlPS2dYRzRiNWVZQkRUWFpMOWtZbHVaWko5dGhEQWxJa1lQU3lSSkFZb01IaE9vcU8yMWJ5bkpKZ0JDVFZvTHpiQThlSEJHenJLcTFreFJuVG4xTk1fYTdydE43N2ZwQV9ma1RhZEYtbVJ5cmJLVVVUYWtWWVRRdEhGNW9x?oc=5"
     ],
-    "why": "Capitalizes on high search and viewer interest for hidden secrets and map discoveries in GTA 6, perfectly suited for the Shorts format with high engagement.",
+    "why": "Tamil gamers have huge interest in GTA RP; breaking down what the viral 512-player SixM project is guarantees high CTR and retention.",
     "format": "short",
     "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "GTA 6-ல எல்லாரும் போற வழியிலயே இருக்குற இந்த 3 சீக்ரெட்ஸ் நீங்க பாத்தீங்களா?",
-        "visual": "vice city neon night street",
-        "onscreen": "Miss Pannadhaingappa!",
+        "narration": "GTA 6-க்கு அதிகாரப்பூர்வ Online வர்றதுக்கு முன்னாடியே FiveM மாதிரி 512 Players Roleplay Mod வந்திருக்கா?",
+        "visual": "sixm mod multiplayer concept",
+        "onscreen": "SixM Mod?",
         "start": 0.0,
-        "end": 6.754
+        "end": 8.674
       },
       {
-        "narration": "இந்த Leonida மேப்ல சுத்தும் போது நம்ம players கண்டுபிடிக்கிற weird விஷயங்கள் செம horror-ஆ இருக்கு.",
-        "visual": "leonida swamp creep zone",
-        "onscreen": "Weird Secrets",
-        "start": 6.754,
-        "end": 12.764
+        "narration": "Rockstar-ன் official GTA Online வருவதற்கு முன்பே, SixM என்ற பெயரில் ஒரு unofficial multiplayer mod ஆன்லைனில் செம வைரலாக பரவி வருது.",
+        "visual": "vice city night aerial",
+        "onscreen": "Unofficial Mod",
+        "start": 8.674,
+        "end": 17.732
       },
       {
-        "narration": "Rockstar இந்த Vice City ரோடு ஓரத்துல வச்சிருக்கற hidden details-லாம் வேற லெவல்.",
-        "visual": "vice city beach day",
-        "onscreen": "Hidden Details",
-        "start": 12.764,
-        "end": 17.67
+        "narration": "இந்த mod-ன் மூலம் ஒரே server-ல் 512 players வரை இணைந்து mass-ஆ roleplay செய்ய முடியும் என்று சொல்லப்படுகிறது.",
+        "visual": "crowd players roleplay gaming",
+        "onscreen": "512 Players",
+        "start": 17.732,
+        "end": 24.726
       },
       {
-        "narration": "முதsல் விஷயம், அந்த பாழடைந்த motel ரூம்குள்ள கேக்குற அந்த விசித்திரமான சத்தம்.",
-        "visual": "creepy motel room interior",
-        "onscreen": "Creepy Room",
-        "start": 17.67,
-        "end": 23.368
+        "narration": "ஆனா GTA 6 கேம் PS5 மற்றும் Xbox Series X|S-ல் வரும் நவம்பர் 19, 2026 அன்று ரிலீஸ் ஆகுது, and launch-ல் PC வெர்ஷன் கிடையாது.",
+        "visual": "playstation 5 console box",
+        "onscreen": "No PC at Launch",
+        "start": 24.726,
+        "end": 35.92
       },
       {
-        "narration": "இரண்டாவது, அந்த swamp ஏரியால ராத்திரி நேரத்துல நடக்குற அந்த மர்மமான சம்பவம்.",
-        "visual": "swamp at night fog",
-        "onscreen": "Swamp Mystery",
-        "start": 23.368,
-        "end": 29.162
+        "narration": "PC-யே இல்லாதபோது இந்த mod எப்படி வேலை செய்யும் என்பது ஒரு பெரிய கேள்விக்குறிதான், இது ஒரு theory அல்லது early concept ஆக இருக்க வாய்ப்பு உண்டு.",
+        "visual": "question mark glitch effect",
+        "onscreen": "Big Doubt",
+        "start": 35.92,
+        "end": 45.314
       },
       {
-        "narration": "மூன்றாவது, Jason-ஐ வச்சு நம்ம தேடும் போது கிடைக்கிற அந்த old easter egg.",
-        "visual": "jason character close up",
-        "onscreen": "Easter Egg",
-        "start": 29.162,
-        "end": 34.188
-      },
-      {
-        "narration": "இதுல எந்த சீக்ரெட்ஸ் உங்களுக்கு பிடிச்சிருக்குனு கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க.",
-        "visual": "lucia driving fast car",
-        "onscreen": "Subscribe பண்ணுங்க",
-        "start": 34.188,
-        "end": 40.294
+        "narration": "மறக்காம Subscribe பண்ணுங்க!",
+        "visual": "subscribe animation gaming",
+        "onscreen": "Subscribe!",
+        "start": 45.314,
+        "end": 47.532
       }
     ],
-    "thumbnail_text": "GTA 6 SECRETS",
-    "end_question": "இந்த 3 secrets-ல நீங்க எந்த இடத்தை ஃபர்ஸ்ட் பாக்க போறீங்க?",
-    "word_count": 76
+    "thumbnail_text": "SIXH MOD 512 PLAYERS",
+    "end_question": "இந்த SixM mod உண்மையிலேயே சாத்தியமானு நீங்க என்ன நினைக்கிறீங்க?",
+    "word_count": 91
   },
   "meta": {
-    "title": "GTA 6 Map Secrets Tamil | நீங்க இதை பாத்தீங்களா? #Shorts",
-    "description": "GTA 6 mapல இருக்குற இந்த 3 சீக்ரெட்ஸ் செம horror-ஆ இருக்கு. Rockstar வச்சிருக்கற hidden details பத்தி இந்த வீடியோல பாக்கலாம். Leonida மேப் சுத்தும் போது நம்ம கண்டுபிடிக்கிற weird விஷயங்கள் மற்றும் easter eggs பத்தி தமிழ்ல தெரிஞ்சிக்கோங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த 3 secrets-ல நீங்க எந்த இடத்தை ஃபர்ஸ்ட் பாக்க போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 SixM Mod 512 Players Roleplay உண்மை என்ன? | GTA 6 Tamil #Shorts",
+    "description": "Rockstar-ன் official GTA Online வருவதற்கு முன்பே SixM என்ற unofficial multiplayer mod வைரலாகி வருகிறது.\nஇந்த SixM mod மூலம் ஒரே server-ல் 512 players வரை roleplay செய்ய முடியுமா? PC வெர்ஷன் இல்லாதபோது இது எப்படி சாத்தியம் என்ற முழு உண்மையை இந்த வீடியோவில் பார்க்கலாம்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்த SixM mod உண்மையிலேயே சாத்தியமானு நீங்க என்ன நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 secrets tamil",
-      "gta 6 gameplay tamil",
-      "gta 6 map tamil",
-      "gta 6 hidden details",
-      "gta 6 easter eggs tamil",
-      "gta 6 shorts tamil",
-      "gta 6 tamil gaming",
-      "vice city gta 6 tamil",
-      "gta vi tamil",
-      "gta 6 horror secrets",
-      "gta 6 tips tamil",
-      "gta 6 facts tamil",
-      "tamil gaming channel",
-      "gta 6 update tamil",
+      "gta 6 sixm mod",
+      "gta 6 fivem",
+      "gta 6 roleplay tamil",
+      "gta 6 online tamil",
+      "gta 6 news tamil",
+      "gta 6 leaks tamil",
+      "gta 6 ps5",
+      "gta 6 xbox",
+      "gta 6 release date",
+      "gta 6 pc version",
+      "rockstar games tamil",
+      "gta 6 tamil gameplay",
+      "tamil gaming",
+      "gta 6 shorts",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }

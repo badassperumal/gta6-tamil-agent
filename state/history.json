@@ -1343,6 +1343,18 @@
       "duration": 40.3,
       "published_at": "2026-12-24T12:46:04.577226+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261224-204512-short",
+      "video_id": null,
+      "title": "GTA 6 SixM Mod 512 Players Roleplay உண்மை என்ன? | GTA 6 Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "SixM unofficial GTA 6 multiplayer mod",
+      "hook": "GTA 6-க்கு அதிகாரப்பூர்வ Online வர்றதுக்கு முன்னாடியே FiveM மாதிரி 512 Players Roleplay Mod வந்திருக்கா?",
+      "duration": 47.5,
+      "published_at": "2026-12-24T20:47:55.846137+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1559,7 +1571,9 @@
     "0e18410a1aca",
     "7de1cdd6a6ae",
     "2206f69d6f8b",
-    "ff86653888cd"
+    "ff86653888cd",
+    "cf824b27ff24",
+    "2af3a15b7be2"
   ],
   "breaking_days": {
     "2026-11-18": 1,
