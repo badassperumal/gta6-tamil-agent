@@ -1,105 +1,107 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "Take-Two Stock and GTA 6 Day One Sales",
-    "story_key": "69302b658090",
-    "angle": "Discussing the massive $3.79 billion day one sales of GTA 6 and the surprising drop in Take-Two stock price",
-    "working_title": "GTA 6 செய்த $3.79 Billion சாதனை! 😱 Share Market-ல் இறங்குமுகம் ஏன்? #Shorts",
-    "hook_line": "GTA 6 முதல் நாளிலேயே 3.79 பில்லியன் டாலர் வசூல் பண்ணுச்சு... ஆனா Share மட்டும் ஏன் கீழ இறங்குது?",
+    "topic": "GTA 6 vehicle leak pointing to Online and DLC plans",
+    "story_key": "91e57be9143b",
+    "angle": "Reporting on the newly discovered leak of hundreds of vehicle entries in GTA 6 files, hinting at massive upcoming content for Online or DLC.",
+    "working_title": "🔥 GTA 6-ல் 100+ புது கார்கள் Leak? Online & DLC Plans! #Shorts",
+    "hook_line": "GTA 6-ல நூத்துக்கணக்கான புது கார்கள் பத்தின பயங்கரமான Leak இப்போ வெளியாகி Gamers-ஐ மிரள வச்சிருக்கு!",
     "footage_tags": [
-      "GTA 6 gameplay",
-      "Vice City Leonida",
-      "Jason and Lucia",
-      "Stock market chart"
+      "GTA 6 garage",
+      "Vice City supercars",
+      "Lucia driving fast car",
+      "GTA 6 gameplay action"
     ],
     "facts": [
-      "Take-Two stock is lower than the day before GTA 6 launch despite making $3.79 billion on day one."
+      "GTA 6 (Grand Theft Auto VI) by Rockstar Games releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+      "A new GTA 6 leak has revealed hundreds of vehicle entries in the game.",
+      "The discovered vehicle entries may point to future content plans for GTA 6 Online or DLC expansions."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjQ5XzVDWXlCTGNIUXJtMTlKeEtuTEprQ2tqa2pDdy1ZamdnUDN0QjVneE1EVjdyS3QyWUpDVHFTQjRDTXlHU2xRNTBtc0d4WGpLbHcxZkZfVExLWWlaOGlNbjQyMFRCTTg5MzBXXzFCQnowbUVSaUxIWW9NQmJYZXBtMEZsdUU5QUQ1QmpfM2ZwQXhyNi16dXMya08tcENmQXVhbUNuR2JBd21WcmN1Mml5N2U0OHRSLUQwVkVOSVA2T25TbXRLNjJaR21yclhMYzlHa3p6cl9qZw?oc=5"
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVDJxTVFJQ3F2dDFYbHdzekw3ZG9Fa1UyakZJUmE4eDU5aFVOSlBLRktsUWs5UDBIckhOeFZIS1QwTHc1cDlKSlNaWml4RFUwQ3JrTEhyMmZoUjNkRm5BS3I5VEpBRE41M0VZWHN4eEp0LUJVdGo4Z3h3Nmx0QkE?oc=5"
     ],
-    "why": "Combines massive financial milestone news with a curiosity-driven market mystery that appeals to Tamil gamers looking for trending industry insights.",
+    "why": "High search interest around future DLC and Online cars among Tamil gamers, fitting the suggested news pillar without repeating recent Christmas or PC ban topics.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மச்சான்ஸ்! GTA 6 ரிலீஸ் ஆன முதல் நாளே செம மாஸா 3.79 பில்லியன் டாலர் வசூல் பண்ணி இருக்கு! ஆனா இதைக் கேட்ட உடனே ஷாக் ஆகிற மாதிரி ஒரு மேட்டர் நடந்திடுக்கு.",
-        "visual": "vice city neon night street",
-        "onscreen": "3.79 Billion Sales! 😱",
+        "narration": "GTA 6-ல நூத்துக்கணக்கான புது கார்கள் பத்தின பயங்கரமான Leak இப்போ வெளியாகி Gamers-ஐ மிரள வச்சிருக்கு!",
+        "visual": "car chase night vice city",
+        "onscreen": "100+ CARS LEAK?!",
         "start": 0.0,
-        "end": 14.242
+        "end": 7.378
       },
       {
-        "narration": "Rockstar Games பண்ணிய இந்த பிரம்மாண்டமான சாதனையை பார்த்த எல்லாரும் Take-Two கம்பெனியோட share விலை ராக்கெட் மாதிரி ஏறும்னு நினைச்சாங்க.",
-        "visual": "rockstar games logo animation",
-        "onscreen": "Take-Two Stock Drop",
-        "start": 14.242,
-        "end": 23.396
+        "narration": "Rockstar-ன் இந்த upcoming game-ல இருக்கிற file-களைத் தட்டித் தூக்கின leak-படையினர், நூற்றுக்கும் மேற்பட்ட vehicle entry-களை கண்டுபிடிச்சிருக்காங்க.",
+        "visual": "map overview leonida",
+        "onscreen": "Massive Leak",
+        "start": 7.378,
+        "end": 14.444
       },
       {
-        "narration": "ஆனா உண்மை என்னன்னா, கேம் ரிலீஸ் ஆகுறதுக்கு முன்னாடி இருந்த stock விலையை விட இப்போ கீழ தான் இறங்கி இருக்கு மச்சான்.",
-        "visual": "stock market crash red graph",
-        "onscreen": "Why Stock Is Down?",
-        "start": 23.396,
-        "end": 31.158
+        "narration": "இந்த list-ல நார்மல் car மட்டும் இல்லாம, future Online mode மற்றும் DLC-க்காக plan பண்ணின பலவகை rides-ம் அடங்கும்னு சொல்லப்படுது.",
+        "visual": "jason lucia car scene",
+        "onscreen": "Online & DLC Plans",
+        "start": 14.444,
+        "end": 22.422
       },
       {
-        "narration": "Wall Street-ல இதுக்கு என்ன காரணம் சொல்றாங்கன்னா, ஏற்கனவே investor-கள் இந்த பிரம்மாண்டமான லாபத்தை எதிர்பார்த்து stock-களை வாங்கி வச்சிருந்தாங்களாம்.",
-        "visual": "wall street digital stock board",
-        "onscreen": "Expected Profits",
-        "start": 31.158,
-        "end": 39.784
+        "narration": "அфіஷியலா வரப்போற இந்த game வருகிற November 19, 2026 அன்று PS5 மற்றும் Xbox Series X|S-ல launch ஆகுது.",
+        "visual": "playstation 5 xbox series s",
+        "onscreen": "Nov 19, 2026",
+        "start": 22.422,
+        "end": 31.84
       },
       {
-        "narration": "அதனால ரிலீஸ் ஆனதும் 'Sell the news' கான்செப்ட்ல எல்லாரும் வித்துட்டாங்க, இது ஒரு நார்மலான market correction தான்.",
-        "visual": "jason and lucia car drive",
-        "onscreen": "Market Correction",
-        "start": 39.784,
-        "end": 47.618
+        "narration": "ஆனா PC-க்கு launch நேரத்தில் கிடையாது என்பது குறிப்பிடத்தக்கது.",
+        "visual": "vice city beach day",
+        "onscreen": "No PC at Launch",
+        "start": 31.84,
+        "end": 35.714
       },
       {
-        "narration": "அடுத்த சில வாரங்கள்ல இந்த வசூல் சாதனை கண்டிப்பா stock விலையை மேல தூக்கும்னு எதிர்பார்க்கலாம்.",
-        "visual": "leonida map overview daylight",
-        "onscreen": "Future Boom",
-        "start": 47.618,
-        "end": 53.724
+        "narration": "இந்தக் கார்களில் உங்களோட ஃபேவரட் எதை ஓட்டப் போறீங்க?",
+        "visual": "fast sports car drift",
+        "onscreen": "Your Favorite?",
+        "start": 35.714,
+        "end": 39.372
       },
       {
-        "narration": "உங்களுக்கு என்ன தோணுது? இந்த share விலை திரும்ப ஏறுமா இல்ல இறங்குமா? கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க.",
-        "visual": "lucia close up face reaction",
+        "narration": "மறக்காம Subscribe பண்ணுங்க.",
+        "visual": "rockstar logo animation",
         "onscreen": "Subscribe பண்ணுங்க",
-        "start": 53.724,
-        "end": 63.118
+        "start": 39.372,
+        "end": 41.662
       }
     ],
-    "thumbnail_text": "GTA 6 $3.79B SALES",
-    "end_question": "GTA 6 stock விலை திரும்ப ஏறுமா இல்ல இறங்குமா?",
-    "word_count": 116
+    "thumbnail_text": "GTA 6 CARS LEAK!",
+    "end_question": "இந்தக் கார்களில் உங்களோட ஃபேவரட் எதை ஓட்டப் போறீங்க?",
+    "word_count": 77
   },
   "meta": {
-    "title": "GTA 6 $3.79 Billion வசூல்! ஆனா Share விலை இறங்க காரணம் என்ன? #Shorts",
-    "description": "GTA 6 ரிலீஸ் ஆன முதல் நாளே 3.79 பில்லியன் டாலர் வசூல் சாதனை படைத்துள்ளது. ஆனால் Take-Two ஷேர் விலை ஏன் கீழ இறங்கியது?\n\nராக்பார் இவ்வளவு பெரிய லாபம் ஈட்டியும் வால் ஸ்ட்ரீட்டில் நடப்பது என்ன? 'Sell the news' கான்செப்ட் பற்றிய முழு விவரம் தமிழ்ல.\n\nஇந்த ஷேர் விலை திரும்ப ஏறுமா? வீடியோவை பார்த்து தெரிஞ்சுக்கோங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 stock விலை திரும்ப ஏறுமா இல்ல இறங்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 New Cars Leak Tamil | கார் கலெக்ஷன் செம! #Shorts",
+    "description": "GTA 6-ல நூத்துக்கணக்கான புது கார்கள் பத்தின பயங்கரமான Leak இப்போ வெளியாகி Gamers-ஐ மிரள வச்சிருக்கு!\nRockstar-ன் இந்த upcoming game-ல இருக்கிற file-களைத் தட்டித் தூக்கின leak-படையினர், நூற்றுக்கும் மேற்பட்ட vehicle entry-களை கண்டுபிடிச்சிருக்காங்க.\nஇந்த ஷார்ட்ஸில் GTA 6-ல் லீக் ஆன புதிய கார்கள் பற்றிய தகவல்களைத் தமிழில் பார்க்கலாம்.\nநார்மல் கார் முதல் ஆன்லைன் மோட் வண்டிகள் வரை பல லீக் ஆகியுள்ளன.\nஇது போன்ற மேலும் பல தமிழ் கேமிங் தகவல்களுக்கு சப்ஸ்கிரைப் செய்யவும்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 இந்தக் கார்களில் உங்களோட ஃபேவரட் எதை ஓட்டப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 news tamil",
-      "gta 6 sales tamil",
-      "gta 6 share price",
-      "rockstar games tamil",
-      "take two interactive",
-      "gta 6 updates tamil",
-      "gta 6 facts tamil",
-      "gta 6 launch tamil",
-      "gaming news tamil",
-      "gta 6 stock market",
-      "tamil gaming",
+      "gta 6 cars leak tamil",
+      "gta 6 leak tamil",
+      "gta 6 new cars tamil",
       "gta 6 tamil gaming",
-      "gta 6 records tamil",
-      "gta 6 money tamil",
-      "gta 6 details tamil",
+      "gta 6 news tamil",
+      "gta 6 updates tamil",
+      "gta 6 gameplay tamil",
+      "gta 6 release date tamil",
+      "gta 6 vehicles tamil",
+      "gta 6 ps5 tamil",
+      "gta 6 trailer tamil",
+      "tamil gaming shorts",
+      "gta tamil",
+      "gta 6 leaks",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

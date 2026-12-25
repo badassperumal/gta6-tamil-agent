@@ -1379,6 +1379,18 @@
       "duration": 63.1,
       "published_at": "2026-12-25T18:45:44.818878+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261225-204352-short",
+      "video_id": null,
+      "title": "GTA 6 New Cars Leak Tamil | கார் கலெக்ஷன் செம! #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 vehicle leak pointing to Online and DLC plans",
+      "hook": "GTA 6-ல நூத்துக்கணக்கான புது கார்கள் பத்தின பயங்கரமான Leak இப்போ வெளியாகி Gamers-ஐ மிரள வச்சிருக்கு!",
+      "duration": 41.7,
+      "published_at": "2026-12-25T20:48:13.422682+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1601,7 +1613,9 @@
     "6a8d6cef050a",
     "bb7e031514d6",
     "69302b658090",
-    "ac6dd29944a2"
+    "ac6dd29944a2",
+    "91e57be9143b",
+    "65528d9b5eb6"
   ],
   "breaking_days": {
     "2026-11-18": 1,
