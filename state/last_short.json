@@ -1,115 +1,105 @@
 {
   "plan": {
     "pillar": "news",
-    "topic": "GTA 6 unofficial PC port VODKA taken down by Take-Two",
-    "story_key": "6a8d6cef050a",
-    "angle": "Reporting on Take-Two taking down the unofficial VODKA PC port after Rockstar's launch on PS5 and Xbox Series X|S, while confirming no official PC version exists yet.",
-    "working_title": "GTA 6 Unofficial PC Port-க்கு ஆப்பு! Take-Two அதிரடி நடவடிக்கை 🛑 #Shorts",
-    "hook_link": "GTA 6 unofficial PC port-ஐ Take-Two திடீர்னு Block பண்ணிட்டாங்க! என்ன நடக்குதுனு பாருங்க!",
+    "topic": "Take-Two Stock and GTA 6 Day One Sales",
+    "story_key": "69302b658090",
+    "angle": "Discussing the massive $3.79 billion day one sales of GTA 6 and the surprising drop in Take-Two stock price",
+    "working_title": "GTA 6 செய்த $3.79 Billion சாதனை! 😱 Share Market-ல் இறங்குமுகம் ஏன்? #Shorts",
+    "hook_line": "GTA 6 முதல் நாளிலேயே 3.79 பில்லியன் டாலர் வசூல் பண்ணுச்சு... ஆனா Share மட்டும் ஏன் கீழ இறங்குது?",
     "footage_tags": [
-      "gta 6",
-      "take-two",
-      "pc port",
-      "playstation 5",
-      "xbox series x"
+      "GTA 6 gameplay",
+      "Vice City Leonida",
+      "Jason and Lucia",
+      "Stock market chart"
     ],
     "facts": [
-      "GTA 6 releases on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
-      "There is no PC version at launch.",
-      "Take-Two has taken action against unofficial PC ports and projects."
+      "Take-Two stock is lower than the day before GTA 6 launch despite making $3.79 billion on day one."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQl9GQ3RXdlFWbGp4VlBlRmt5MjBBWWozZWxrVjdfQ3NWS1NTai1SLXJJWWZZV2Vad1lOOEFMRFJHeXlmZ3FBRXRZY1VSb0RlTlJaOXE5S0tpay1MN25oSDFVQWhEcHM0S2Q0ajdnRzdQR2JkajJCLXZnM3Z0MktBT1kyQmZIZVNCMWhOQWpGWkVZYTNvX3ZTVTFhSExqTFp4dWlPZk8tLUtjTTFsRmF2VFRQeFNpb1VvUHBkcmNNMlU0dnM0Tm1n?oc=5"
+      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjQ5XzVDWXlCTGNIUXJtMTlKeEtuTEprQ2tqa2pDdy1ZamdnUDN0QjVneE1EVjdyS3QyWUpDVHFTQjRDTXlHU2xRNTBtc0d4WGpLbHcxZkZfVExLWWlaOGlNbjQyMFRCTTg5MzBXXzFCQnowbUVSaUxIWW9NQmJYZXBtMEZsdUU5QUQ1QmpfM2ZwQXhyNi16dXMya08tcENmQXVhbUNuR2JBd21WcmN1Mml5N2U0OHRSLUQwVkVOSVA2T25TbXRLNjJaR21yclhMYzlHa3p6cl9qZw?oc=5"
     ],
-    "why": "Capitalizes on trending news about Take-Two's enforcement against unofficial PC ports, perfectly aligning with the confirmed fact that GTA 6 is currently only available on PS5 and Xbox Series X|S without an official PC release.",
+    "why": "Combines massive financial milestone news with a curiosity-driven market mystery that appeals to Tamil gamers looking for trending industry insights.",
     "format": "short",
-    "breaking": false
+    "breaking": true
   },
   "script": {
     "scenes": [
       {
-        "narration": "டேய் மக்களே, GTA 6 console-ல வந்தாச்சு, ஆனா PC-க்கு வருமான்னு கேட்டா இன்னும் இல்லை தான்!",
-        "visual": "PS5 Xbox Series X logo",
-        "onscreen": "NO PC VERSION!",
+        "narration": "ஹலோ மச்சான்ஸ்! GTA 6 ரிலீஸ் ஆன முதல் நாளே செம மாஸா 3.79 பில்லியன் டாலர் வசூல் பண்ணி இருக்கு! ஆனா இதைக் கேட்ட உடனே ஷாக் ஆகிற மாதிரி ஒரு மேட்டர் நடந்திடுக்கு.",
+        "visual": "vice city neon night street",
+        "onscreen": "3.79 Billion Sales! 😱",
         "start": 0.0,
-        "end": 6.01
+        "end": 14.242
       },
       {
-        "narration": "ஆனா PC gamers-க்காக VODKAனு ஒரு unofficial port project-ஐ கொண்டு வந்தாங்க பார்த்தீங்களா?",
-        "visual": "PC gaming setup room",
-        "onscreen": "UNOFFICIAL PORT",
-        "start": 6.01,
-        "end": 10.988
+        "narration": "Rockstar Games பண்ணிய இந்த பிரம்மாண்டமான சாதனையை பார்த்த எல்லாரும் Take-Two கம்பெனியோட share விலை ராக்கெட் மாதிரி ஏறும்னு நினைச்சாங்க.",
+        "visual": "rockstar games logo animation",
+        "onscreen": "Take-Two Stock Drop",
+        "start": 14.242,
+        "end": 23.396
       },
       {
-        "narration": "அதை பார்த்த உடனே Rockstar-ன் parent company ஆன Take-Two சும்மா இருக்குமா?",
-        "visual": "Rockstar Games logo red",
-        "onscreen": "TAKE-TWO ACTION",
-        "start": 10.988,
-        "end": 15.51
+        "narration": "ஆனா உண்மை என்னன்னா, கேம் ரிலீஸ் ஆகுறதுக்கு முன்னாடி இருந்த stock விலையை விட இப்போ கீழ தான் இறங்கி இருக்கு மச்சான்.",
+        "visual": "stock market crash red graph",
+        "onscreen": "Why Stock Is Down?",
+        "start": 23.396,
+        "end": 31.158
       },
       {
-        "narration": "உடனே அந்த unofficial PC port மீது அதிரடியா copyright strike கொடுத்து தூக்கியாச்சு!",
-        "visual": "error screen loading fail",
-        "onscreen": "PROJECT TAKEDOWN",
-        "start": 15.51,
-        "end": 21.256
+        "narration": "Wall Street-ல இதுக்கு என்ன காரணம் சொல்றாங்கன்னா, ஏற்கனவே investor-கள் இந்த பிரம்மாண்டமான லாபத்தை எதிர்பார்த்து stock-களை வாங்கி வச்சிருந்தாங்களாம்.",
+        "visual": "wall street digital stock board",
+        "onscreen": "Expected Profits",
+        "start": 31.158,
+        "end": 39.784
       },
       {
-        "narration": "Rockstar ஏற்கனவே சொன்ன மாதிரி 19 November 2026-ல் PS5 மற்றும் Xbox Series X|S-ல் மட்டும்தான் game இருக்கு.",
-        "visual": "Jason and Lucia gameplay",
-        "onscreen": "CONSOLE ONLY",
-        "start": 21.256,
-        "end": 30.722
+        "narration": "அதனால ரிலீஸ் ஆனதும் 'Sell the news' கான்செப்ட்ல எல்லாரும் வித்துட்டாங்க, இது ஒரு நார்மலான market correction தான்.",
+        "visual": "jason and lucia car drive",
+        "onscreen": "Market Correction",
+        "start": 39.784,
+        "end": 47.618
       },
       {
-        "narration": "Official PC version பத்தி இப்போதைக்கு எந்த update-ம் கம்பெனி தரலை, இது வெறும் rumor-தான்.",
-        "visual": "Vice City map aerial",
-        "onscreen": "WAIT FOR PC",
-        "start": 30.722,
-        "end": 36.348
+        "narration": "அடுத்த சில வாரங்கள்ல இந்த வசூல் சாதனை கண்டிப்பா stock விலையை மேல தூக்கும்னு எதிர்பார்க்கலாம்.",
+        "visual": "leonida map overview daylight",
+        "onscreen": "Future Boom",
+        "start": 47.618,
+        "end": 53.724
       },
       {
-        "narration": "PC player-களுக்கு இந்த news ரொம்ப வருத்தமா இருக்கா இல்லையா?",
-        "visual": "sad gamer reaction",
-        "onscreen": "SAD NEWS",
-        "start": 36.348,
-        "end": 40.078
-      },
-      {
-        "narration": "உங்க கருத்து என்னனு கீழ comment பண்ணுங்க, அப்படியே Subscribe பண்ணுங்க!",
-        "visual": "subscribe button animation",
-        "onscreen": "SUBSCRIBE",
-        "start": 40.078,
-        "end": 45.128
+        "narration": "உங்களுக்கு என்ன தோணுது? இந்த share விலை திரும்ப ஏறுமா இல்ல இறங்குமா? கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க.",
+        "visual": "lucia close up face reaction",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 53.724,
+        "end": 63.118
       }
     ],
-    "thumbnail_text": "GTA 6 PC PORT BANNED!",
-    "end_question": "PC-க்கு GTA 6 எப்போ வரும்னு நினைக்கிறீங்க?",
-    "word_count": 89
+    "thumbnail_text": "GTA 6 $3.79B SALES",
+    "end_question": "GTA 6 stock விலை திரும்ப ஏறுமா இல்ல இறங்குமா?",
+    "word_count": 116
   },
   "meta": {
-    "title": "GTA 6 Unofficial PC Port Banned! அதிர்ச்சி செய்தி Tamil #Shorts",
-    "description": "GTA 6 unofficial PC port-க்கு Take-Two கம்பெனி copyright strike கொடுத்து தூக்கியாச்சு! முழு விவரம் இந்த வீடியோவில்.\n\nRockstar கம்பெனி அறிவித்தபடி GTA 6 விளையாட்டு நவம்பர் 19, 2026 அன்று PS5 மற்றும் Xbox-ல் மட்டுமே வெளியாகிறது. PC version பற்றிய அதிகாரப்பூர்வ தகவல் எதுவும் இன்னும் வரவில்லை.\n\nஉங்களுக்கு இந்த செய்தி வருத்தமா இருக்கா? கமெண்ட் பண்ணுங்க, சப்ஸ்கிரைப் பண்ணுங்க!\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 PC-க்கு GTA 6 எப்போ வரும்னு நினைக்கிறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 $3.79 Billion வசூல்! ஆனா Share விலை இறங்க காரணம் என்ன? #Shorts",
+    "description": "GTA 6 ரிலீஸ் ஆன முதல் நாளே 3.79 பில்லியன் டாலர் வசூல் சாதனை படைத்துள்ளது. ஆனால் Take-Two ஷேர் விலை ஏன் கீழ இறங்கியது?\n\nராக்பார் இவ்வளவு பெரிய லாபம் ஈட்டியும் வால் ஸ்ட்ரீட்டில் நடப்பது என்ன? 'Sell the news' கான்செப்ட் பற்றிய முழு விவரம் தமிழ்ல.\n\nஇந்த ஷேர் விலை திரும்ப ஏறுமா? வீடியோவை பார்த்து தெரிஞ்சுக்கோங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 GTA 6 stock விலை திரும்ப ஏறுமா இல்ல இறங்குமா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
       "gta 6 tamil",
-      "gta 6 pc port",
       "gta 6 news tamil",
-      "gta 6 taketwo",
-      "gta 6 pc version",
-      "gta 6 tamil gaming",
-      "gta 6 updates tamil",
-      "gta 6 banned",
-      "gta 6 shorts tamil",
+      "gta 6 sales tamil",
+      "gta 6 share price",
       "rockstar games tamil",
-      "gta 6 release date",
-      "gta 6 pc delay",
-      "tamil gamer",
-      "gta v tamil",
-      "gta 6 leak tamil",
+      "take two interactive",
+      "gta 6 updates tamil",
+      "gta 6 facts tamil",
+      "gta 6 launch tamil",
+      "gaming news tamil",
+      "gta 6 stock market",
+      "tamil gaming",
+      "gta 6 tamil gaming",
+      "gta 6 records tamil",
+      "gta 6 money tamil",
+      "gta 6 details tamil",
       "GTA 6",
-      "GTA VI",
-      "Tamil Gaming"
+      "GTA VI"
     ]
   }
 }

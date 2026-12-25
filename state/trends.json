@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:42:09.112265+00:00",
+  "updated": "2026-12-25T18:42:44.054229+00:00",
   "stories": [
     {
       "key": "6a8d6cef050a",
@@ -307,30 +307,6 @@
           "source": "google_news",
           "summary": " Jaxe v2026.12.24.2 launched the GTA VI port on graphics cards. AMD Radeon RX 400 and RX 500 &nbsp;&nbsp; GameGPU ",
           "published": "2026-12-25T13:57:43+00:00",
-          "pop": 1
-        }
-      ],
-      "score": 4.0,
-      "covered": false
-    },
-    {
-      "key": "2ef51f3b0e55",
-      "title": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
-      "items": [
-        {
-          "title": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNGhBanBBWDE4UGJHN0tnRWpOaXB6bl9kd0R6VDd1cnhWWFpXaVk4LTd0N0dTb0VZaEs0X3ExMUoySkJ4WUd6cFRIcG16RFFPa1BmRWFwS056Zms1ajRWMjBYVDcwb3A4NWxocV9HUTZqU2ZQNmNFOVFLOA?oc=5",
-          "source": "google_news",
-          "summary": " All Unreleased GTA VI Vehicles List Revealed &nbsp;&nbsp; RockstarINTEL ",
-          "published": "2026-12-24T13:10:58+00:00",
-          "pop": 1
-        },
-        {
-          "title": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNGhBanBBWDE4UGJHN0tnRWpOaXB6bl9kd0R6VDd1cnhWWFpXaVk4LTd0N0dTb0VZaEs0X3ExMUoySkJ4WUd6cFRIcG16RFFPa1BmRWFwS056Zms1ajRWMjBYVDcwb3A4NWxocV9HUTZqU2ZQNmNFOVFLOA?oc=5",
-          "source": "google_news",
-          "summary": " All Unreleased GTA VI Vehicles List Revealed &nbsp;&nbsp; RockstarINTEL ",
-          "published": "2026-12-24T13:10:58+00:00",
           "pop": 1
         }
       ],
@@ -675,6 +651,22 @@
           "source": "google_news",
           "summary": " SixM GTA 6 multiplayer mod to release before GTA Online, with FiveM-like role-playing &nbsp;&nbsp; Notebookcheck ",
           "published": "2026-12-23T23:17:00+00:00",
+          "pop": 1
+        }
+      ],
+      "score": 2.0,
+      "covered": false
+    },
+    {
+      "key": "2ef51f3b0e55",
+      "title": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
+      "items": [
+        {
+          "title": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNGhBanBBWDE4UGJHN0tnRWpOaXB6bl9kd0R6VDd1cnhWWFpXaVk4LTd0N0dTb0VZaEs0X3ExMUoySkJ4WUd6cFRIcG16RFFPa1BmRWFwS056Zms1ajRWMjBYVDcwb3A4NWxocV9HUTZqU2ZQNmNFOVFLOA?oc=5",
+          "source": "google_news",
+          "summary": " All Unreleased GTA VI Vehicles List Revealed &nbsp;&nbsp; RockstarINTEL ",
+          "published": "2026-12-24T13:10:58+00:00",
           "pop": 1
         }
       ],
