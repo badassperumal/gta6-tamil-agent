@@ -1355,6 +1355,18 @@
       "duration": 47.5,
       "published_at": "2026-12-24T20:47:55.846137+00:00",
       "breaking": false
+    },
+    {
+      "run": "20261225-123208-short",
+      "video_id": null,
+      "title": "GTA 6 Unofficial PC Port Banned! அதிர்ச்சி செய்தி Tamil #Shorts",
+      "format": "short",
+      "pillar": "news",
+      "topic": "GTA 6 unofficial PC port VODKA taken down by Take-Two",
+      "hook": "டேய் மக்களே, GTA 6 console-ல வந்தாச்சு, ஆனா PC-க்கு வருமான்னு கேட்டா இன்னும் இல்லை தான்!",
+      "duration": 45.1,
+      "published_at": "2026-12-25T12:35:15.188220+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1573,7 +1585,9 @@
     "2206f69d6f8b",
     "ff86653888cd",
     "cf824b27ff24",
-    "2af3a15b7be2"
+    "2af3a15b7be2",
+    "6a8d6cef050a",
+    "bb7e031514d6"
   ],
   "breaking_days": {
     "2026-11-18": 1,
