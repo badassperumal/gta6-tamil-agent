@@ -316,3 +316,5 @@
 {"ts": "2026-12-25T12:35:15.190554+00:00", "run": "20261225-123208-short", "event": "done", "video_id": null, "title": "GTA 6 Unofficial PC Port Banned! அதிர்ச்சி செய்தி Tamil #Shorts"}
 {"ts": "2026-12-25T18:42:42.117252+00:00", "run": "20261225-184242-short", "event": "start", "format": "short", "breaking": true}
 {"ts": "2026-12-25T18:45:44.820123+00:00", "run": "20261225-184242-short", "event": "done", "video_id": null, "title": "GTA 6 $3.79 Billion வசூல்! ஆனா Share விலை இறங்க காரணம் என்ன? #Shorts"}
+{"ts": "2026-12-25T18:55:55.091416+00:00", "run": "20261225-185555-long", "event": "start", "format": "long", "breaking": false}
+{"ts": "2026-12-25T19:00:31.399272+00:00", "run": "20261225-185555-long", "event": "rejected", "feedback": "Too short: 414 words, need at least 900."}
