@@ -1,105 +1,112 @@
 {
   "plan": {
-    "pillar": "news",
-    "topic": "SixM trademark and PC port update",
-    "story_key": "f5895d1bdddd",
-    "angle": "Rockstar registers SixM trademark as preparations ramp up for GTA 6 Online and the upcoming PC port",
-    "working_title": "🚨 GTA 6 Online & PC Port வரப்போகுதா? 'SixM' Trademark Update! #Shorts",
-    "hook_line": "GTA 6 ரிலீசுக்கு அப்புறம் இப்படியொரு செம அப்டேட்டா? Rockstar பதிவு செய்த 'SixM' Trademark ரகசியம் என்ன?",
+    "pillar": "secrets",
+    "topic": "GTA 6 Christmas Easter eggs found in Leonida",
+    "story_key": "7e941885560c",
+    "angle": "Highlighting the secret Christmas Easter eggs discovered across the Leonida map for the holidays",
+    "working_title": "GTA 6 Leonida-ல இந்த Secret Christmas Easter Egg-ஐ பாத்தீங்களா? 🎄 #Shorts",
+    "hook_line": "லியோனிடா மேப்ல யாருமே கவனிக்காத இந்த கிறிஸ்டமஸ் சீக்ரெட்ட பாத்தீங்களா?",
     "footage_tags": [
-      "GTA 6 Online",
-      "Vice City",
-      "PC port concept",
-      "Rockstar Games logo",
-      "Leonida map"
+      "GTA 6 gameplay",
+      "Vice City map",
+      "Christmas Easter egg",
+      "Leonida"
     ],
     "facts": [
-      "SixM trademark filed as Rockstar prepares GTA 6 Online and PC port."
+      "GTA 6 features holiday Easter eggs hidden across the state of Leonida, including Vice City."
     ],
     "sources": [
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm5oQW8zQWxkYk0xN2syOVA4TUYwV2tkRmhBRXl3WjhDME4xd3JUQjR3MDdHSGZTOFV4OVoySHFVclNjUmVqTFhQNG5yZFJ1RDZjMkplUXdNSXhsbDNUaDdfWGJmY0dwT3Qwc1YtVDV5eXNDLXp4XzRpbkRiZTZISE5HV1lvZFo0TEJ3ZDd1QjZTWi1CbkpjTkxEbmtBWjJsN3lVZk1IN1VaWnlpQnpEY21LeE9yZw?oc=5"
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2VW1DU1EtN2d5djJ3MU95d3NLdnZoRUF1anFzenpacnZUZEFGVTBBWHlSVHQ0RnlIdm5udXFpSzRlSHNSSmF6UnFncEZaZXRsVGI3QW5vWlpSMHBBV3Jnbms2WnRDZmJOUThzTC1fd1BfdHpuUU5uNm5n?oc=5"
     ],
-    "why": "Covers the latest breaking news story on the SixM trademark and PC/Online preparations, appealing directly to Tamil gamers waiting for PC updates and online features.",
+    "why": "Capitalizes on ongoing seasonal exploration content with low competition and high search demand for map secrets in Tamil.",
     "format": "short",
-    "breaking": true
+    "breaking": false
   },
   "script": {
     "scenes": [
       {
-        "narration": "ஹலோ மச்சான்ஸ்! GTA 6 ரிலீசுக்கு முன்னாடி Rockstar பண்ணியிருக்க இந்த செம மாஸான வேலை தெரிஞ்சா ஷாக் ஆயிடுவீங்க!",
-        "visual": "rockstar games logo neon, vice city skyline",
-        "onscreen": "SIX-M TRADEMARK!",
+        "narration": "ஹலோ மக்களே! லியோனிடா மேப்ல யாருமே கவனிக்காத இந்த கிறிஸ்டமஸ் சீக்ரெட்ட பாத்தீங்களா?",
+        "visual": "vice city map night christmas",
+        "onscreen": "Secret Christmas!",
         "start": 0.0,
-        "end": 8.794
+        "end": 6.826
       },
       {
-        "narration": "நவம்பர் 19, 2026-ல PlayStation 5 மற்றும் Xbox Series X|S-ல game வரப்போகுதுனு நமக்கு நல்லாவே தெரியும்.",
-        "visual": "jason and lucia artwork, ps5 console",
-        "onscreen": "Nov 19, 2026",
-        "start": 8.794,
-        "end": 18.164
+        "narration": "இந்த GTA 6 holiday update-ல Rockstar செம செம Easter eggs-லாம் ஒழிச்சு வச்சிருக்காங்க பா.",
+        "visual": "rockstar games logo neon",
+        "onscreen": "Hidden Easter Eggs",
+        "start": 6.826,
+        "end": 12.428
       },
       {
-        "narration": "ஆனா இப்போ புதுசா 'SixM' அப்படிங்கிற ஒரு trademark-ஐ Rockstar பதிவு பண்ணியிருக்காங்க மச்சான்ஸ்!",
-        "visual": "official document typing, computer screen gaming",
-        "onscreen": "SixM Filed",
-        "start": 18.164,
-        "end": 24.174
+        "narration": "குறிப்பா அந்த Vice City பீச் ஏரியால செம கூலான விஷயம் ஒன்னு ஒழிஞ்சிருக்கு.",
+        "visual": "vice city beach night lights",
+        "onscreen": "Vice City Beach",
+        "start": 12.428,
+        "end": 17.55
       },
       {
-        "narration": "இது எதை பத்தின அப்டேட் தெரியுமா? நம்ம Leonida மேப்ல வரப்போற GTA 6 Online-க்கு தான் இது.",
-        "visual": "leonida map overview, vice city beach day",
-        "onscreen": "Online Mode",
-        "start": 24.174,
-        "end": 31.24
+        "narration": "Jason மற்றும் Lucia போகிற வழியில ரோடு ஓரமா சில மிரட்டலான festive lights-ஐ பார்க்க முடியுது.",
+        "visual": "jason and lucia car drive",
+        "onscreen": "Jason & Lucia",
+        "start": 17.55,
+        "end": 23.512
       },
       {
-        "narration": "அதுமட்டுமில்லாம, லாஞ்ச் டைம்ல PC வெர்ஷன் இல்லனாலும், ஃியூச்சர்ல வரப்போற PC port-க்கும் இதுதான் ப்ரீபரேஷன் என்கிறார்கள்.",
-        "visual": "pc gaming setup rgb, loading screen gta",
-        "onscreen": "PC Port Soon?",
-        "start": 31.24,
-        "end": 39.506
+        "narration": "இது ஒரு செம தரமான detail-ஆ இருக்குனு gaming வட்டாரத்துல அடிச்சு பேசுறாங்க.",
+        "visual": "leonida countryside sunset",
+        "onscreen": "Massive Details",
+        "start": 23.512,
+        "end": 28.49
       },
       {
-        "narration": "இது ஒரு official confirmation-ஆ இல்ல theory-ஆனு போகப் போகத் தெரியும், பட் கன்பார்ம் செம hype இருக்கு!",
-        "visual": "lucia driving car fast, police chase night",
-        "onscreen": "Massive Hype",
-        "start": 39.506,
-        "end": 45.012
+        "narration": "அடுத்த mission-க்கு போறதுக்கு முன்னாடி இந்த இடத்த போய் மறக்காம செக் பண்ணி பாருங்க.",
+        "visual": "car chase night neon",
+        "onscreen": "Check It Out",
+        "start": 28.49,
+        "end": 33.564
       },
       {
-        "narration": "இந்த SixM அப்டேட் பத்தி நீங்க என்ன நினைக்கிறீங்கனு கமெண்ட்ல சொல்லுங்க, அப்படியே Subscribe பண்ணுங்க!",
-        "visual": "subscribe button animation, gta 6 logo pulse",
-        "onscreen": "Subscribe Now",
-        "start": 45.012,
-        "end": 51.694
+        "narration": "இந்த லியோனிடா கிறிஸ்டமஸ் வைப் உங்களுக்கு பிடிச்சிருக்கா? கமெண்ட்ல சொல்லுங்க.",
+        "visual": "gta 6 characters looking",
+        "onscreen": "Your Vibe?",
+        "start": 33.564,
+        "end": 38.902
+      },
+      {
+        "narration": "இதை நீங்க நோட்டீஸ் பண்ணீங்களா இல்லையா? Subscribe பண்ணுங்க!",
+        "visual": "vice city aerial view",
+        "onscreen": "Subscribe பண்ணுங்க",
+        "start": 38.902,
+        "end": 43.904
       }
     ],
-    "thumbnail_text": "SIX-M TRADEMARK!",
-    "end_question": "நீங்க எந்த platform-ல GTA 6 விளையாடப் போறீங்க?",
-    "word_count": 93
+    "thumbnail_text": "GTA 6 CHRISTMAS SECRETS",
+    "end_question": "நீங்க இந்த Easter egg-ஐ கண்டுபிடிச்சிட்டீங்களா?",
+    "word_count": 83
   },
   "meta": {
-    "title": "GTA 6 செம மாஸ் Update! Rockstar செய்த ரகசிய வேலை #Shorts",
-    "description": "GTA 6 ரிலீசுக்கு முன்னாடி Rockstar பண்ணியிருக்க இந்த மாஸான வேலை தெரிஞ்சா ஷாக் ஆயிடுவீங்க! நவம்பர் 19, 2026-ல PS5 மற்றும் Xbox-ல கேம் வருது. இப்போ புதுசா 'SixM' trademark-ஐ பதிவு பண்ணியிருக்காங்க. இது GTA 6 Online மற்றும் ஃியூச்சர் PC port-க்கான ப்ரீபரேஷனா இருக்கலாம். இந்த செம ஹைப் அப்டேட் பத்தி தெரிஞ்சுகொள்ள இந்த ஷார்ட்ஸைப் பாருங்கள்.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க எந்த platform-ல GTA 6 விளையாடப் போறீங்க?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
+    "title": "GTA 6 Christmas Secret Tamil-ல பாத்தீங்களா? 🎄 #Shorts",
+    "description": "GTA 6 holiday update-ல லியோனிடா மேப்ல இருக்கிற செம Christmas secret-ஐ இந்த வீடியோல பாக்கலாம். Vice City பீச் ஏரியால Jason மற்றும் Lucia போற வழியில ரோடு ஓரமா இருக்குற festive lights Easter egg பத்தி தெரிஞ்சுக்க மறக்காம இந்த ஷார்ட்ஸ ஃபுல்லா பாருங்க.\n\n🔔 Subscribe @GTA6Tamil — daily GTA 6 updates in Tamil!\n💬 நீங்க இந்த Easter egg-ஐ கண்டுபிடிச்சிட்டீங்களா?\n\nGrand Theft Auto VI © Rockstar Games / Take-Two Interactive. This channel is a fan channel and is not affiliated with Rockstar Games.\nNarration uses AI-generated Tamil voice.\n\n#GTA6 #GTA6Tamil #TamilGaming",
     "tags": [
-      "gta 6 tamil",
-      "gta 6 updates tamil",
-      "gta 6 news tamil",
-      "rockstar games tamil",
-      "gta 6 online tamil",
-      "gta 6 ps5 tamil",
-      "gta 6 trailer tamil",
-      "gta 6 release date tamil",
-      "tamil gaming",
-      "gta 6 secrets tamil",
-      "gta 6 leaks tamil",
-      "gta v tamil",
-      "gta tamil",
-      "gaming news tamil",
-      "ps5 games tamil",
+      "GTA 6 Tamil",
+      "GTA 6 secrets Tamil",
+      "GTA 6 holiday update",
+      "GTA 6 Christmas Easter eggs",
+      "GTA 6 Leonida map",
+      "Vice City beach GTA 6",
+      "GTA 6 Jason and Lucia",
+      "GTA 6 Tamil gameplay",
+      "GTA 6 details Tamil",
+      "Tamil gaming shorts",
+      "GTA 6 new update Tamil",
+      "GTA 6 secrets",
+      "Rockstar games Tamil",
+      "GTA 6 Tamil channel",
+      "GTA VI Tamil",
       "GTA 6",
-      "GTA VI"
+      "GTA VI",
+      "Tamil Gaming"
     ]
   }
 }

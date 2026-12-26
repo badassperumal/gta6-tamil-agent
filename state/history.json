@@ -1403,6 +1403,18 @@
       "duration": 51.7,
       "published_at": "2026-12-26T01:12:03.088771+00:00",
       "breaking": true
+    },
+    {
+      "run": "20261226-115256-short",
+      "video_id": null,
+      "title": "GTA 6 Christmas Secret Tamil-ல பாத்தீங்களா? 🎄 #Shorts",
+      "format": "short",
+      "pillar": "secrets",
+      "topic": "GTA 6 Christmas Easter eggs found in Leonida",
+      "hook": "ஹலோ மக்களே! லியோனிடா மேப்ல யாருமே கவனிக்காத இந்த கிறிஸ்டமஸ் சீக்ரெட்ட பாத்தீங்களா?",
+      "duration": 43.9,
+      "published_at": "2026-12-26T11:54:21.563721+00:00",
+      "breaking": false
     }
   ],
   "topic_keys": [
@@ -1629,7 +1641,9 @@
     "91e57be9143b",
     "65528d9b5eb6",
     "f5895d1bdddd",
-    "f4657920856e"
+    "f4657920856e",
+    "7e941885560c",
+    "55233fc21c10"
   ],
   "breaking_days": {
     "2026-11-18": 1,
