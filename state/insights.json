@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:16:03.658641+00:00",
+  "updated": "2026-12-26T06:55:31.571902+00:00",
   "pillar_weights": {
     "news": 3,
     "tips": 3,
@@ -9,36 +9,23 @@
     "reaction": 1
   },
   "notes": [
-    "Upload consistently: 3-4 videos per week to regain algorithm momentum (current 0 videos in last 28d).",
-    "Prioritize Shorts (<60s) with high‑impact hooks; competitors get >150k views on 15‑30s clips.",
-    "Use Tamil keywords + English GTA 6 terms in titles (e.g., \"GTA 6\", \"Tamil Gameplay\").",
-    "Add eye‑catching emojis (🔥, 😱, 💥) at the start of titles; 80% of top titles include 1‑2 emojis.",
-    "Leverage curiosity gaps: \"What Happens If…\", \"Hidden\", \"Secret\", \"Crazy\" – drives higher click‑through rates.",
-    "Thumbnail formula: bold Tamil text, bright GTA 6 screenshot, and a reaction face; competitors with this get 1.5× CTR.",
-    "Cross‑promote Shorts in community posts and end screens to funnel viewers to longer gameplay videos."
+    "Shorts dominate competitor velocity using shock-value experiments (bear attacks, drinking alcohol, blowing up NPCs)",
+    "Local relevance hooks work exceptionally well (comparing Vice City to Chennai/Tamil Nadu)",
+    "High curiosity gap titles (military bases, hidden containers) drive long-form CTR",
+    "Live streaming free-roam explorations maintain channel baseline engagement",
+    "Emotional and nostalgic hooks (Niko Bellic return) outperform generic gameplay parts"
   ],
   "title_patterns": [
-    "🔥 GTA 6 <Tamil Keyword> – <Hook> 😱",
-    "😱💥 GTA 6 ல <Tamil Phrase> – <Surprise Outcome>",
-    "GTA 6 <English Keyword>: <What Happens If…> #shorts #tamil",
-    "GTA 6 FULL Story – Explained in Tamil (தமிழ்) #gta6",
-    "I <Action> in GTA 6! 😱✈️"
+    "GTA 6 [Shocking Experiment/Result] in Tamil",
+    "GTA 6 Tamil Nadu la irundha? 😂 [Local Hook]",
+    "What Happens If You [Crazy Action] in GTA 6? 💀💥",
+    "I Opened Hidden [Secret] in GTA 6 and Found THIS!"
   ],
   "competitors": [
     {
-      "title": "Franklin &amp; Shinchan Cry After Baby Lion&#39;s Car Accident! 💔IN GTA V TAMIL",
-      "channel": "MOHAN GTA",
-      "id": "u2g163V0-9Q"
-    },
-    {
-      "title": "IT&#39;S TIME TO SAY GOODBYE 🔥 | Gta 6 edit | #shorts #gta5 #gta #gta6",
-      "channel": "Rynex Aditz",
-      "id": "GFCmaXjz9JY"
-    },
-    {
-      "title": "GTA 6 Tanker &amp; NPC Revenge, Zoo, Marshland Park &amp; Others 🤩| Epi 20 | Manguni Gamer",
-      "channel": "Manguni Gamer",
-      "id": "VDwXvh6Erx0"
+      "title": "I Opened Hidden Containers in GTA 6 and Found THIS!",
+      "channel": "Sharp Tamil Gaming",
+      "id": "wSliX2x4I0Q"
     },
     {
       "title": "GTA 6 Bear Attack: What Happens If You Tell Him to Play Dead #gta6 #shorts #trending #tamil #gaming",
@@ -46,49 +33,9 @@
       "id": "jA967C8hrtU"
     },
     {
-      "title": "I Opened Hidden Containers in GTA 6 and Found THIS!",
-      "channel": "Sharp Tamil Gaming",
-      "id": "wSliX2x4I0Q"
-    },
-    {
-      "title": "GTA 6 Detail: Shaken Soft Drink Sprays Like Real Life #gta6 #shorts #trending #tamil #gaming #gta",
-      "channel": "5 RubaGamer தமிழ்",
-      "id": "sumlc_Uki38"
-    },
-    {
-      "title": "GTA 6 Crazy and Weird Influencers",
-      "channel": "MokkaCommentry 2",
-      "id": "Tkn0JT1zAD8"
-    },
-    {
       "title": "😱💥GTA 6 ல 6 பாட்டிலில் இருக்க சரக்கு முழுக்க குடிச்சா எண்ணாகும் 💥😱 #gta6 #gta #gtavi #gta5 #shorts",
       "channel": "Chocolate Gamer",
       "id": "oxzQp7u6kPE"
-    },
-    {
-      "title": "I Stole a Passenger Plane in GTA 6! 😱✈️",
-      "channel": "Rocky Tamil Gaming",
-      "id": "dPTugZCzB08"
-    },
-    {
-      "title": "Can You Blow Up a Dead NPC in GTA 6? 💀💥",
-      "channel": "Rocky Tamil Gaming",
-      "id": "7dkau_1XImc"
-    },
-    {
-      "title": "Never Remove The Water in GTA 6… 🌊😱 #gta6 #shorts",
-      "channel": "Tamil Guy",
-      "id": "rXfQFq0Wc-A"
-    },
-    {
-      "title": "GTA 6 FULL Story - Explained in Tamil(தமிழ்) #mrkk #a2d #gta6",
-      "channel": "Mr. KK - GNS",
-      "id": "6_1FmLGiJh4"
-    },
-    {
-      "title": "can u go back to jason&#39;s house in gta 6? 🥵#tamilgaming #gta #gta6 #gta6tamil #tamil #shorts",
-      "channel": "original npc tamil",
-      "id": "KdRWjnZsN5Q"
     },
     {
       "title": "GTA 6 Belpoint Island Massacre – What Really Happened? #gta6 #shorts #trending #tamil #gta #ps5",
@@ -96,14 +43,59 @@
       "id": "ku6jB8-a9Xg"
     },
     {
-      "title": "😱💥GTA 6 ல‌ சுறா மீன் எல்லாத்தையும் யாரோ வேட்டையாடிருக்காங்க💥😱 #gta6 #gta #gtavi #gta5 #rdr2 #shorts",
-      "channel": "Chocolate Gamer",
-      "id": "z4MlMPMvPW4"
+      "title": "GTA 6 Christmas House with Santa &amp; Rudolph Boat #gta6 #shorts #trending #tamil #gta #ps5 #christmas",
+      "channel": "5 RubaGamer தமிழ்",
+      "id": "R8_F1aCKMQY"
     },
     {
-      "title": "NIKO BELLIC IS BACK 😱 | GTA 6 Tamil Gameplay – Part 34",
+      "title": "GTA 6 Tamil Nadu la irundha? 😂 Vice City Chennai",
+      "channel": "iammugu",
+      "id": "e0nRafzRK90"
+    },
+    {
+      "title": "Can You Blow Up a Dead NPC in GTA 6? 💀💥",
+      "channel": "Rocky Tamil Gaming",
+      "id": "7dkau_1XImc"
+    },
+    {
+      "title": "GTA 6 FULL Story - Explained in Tamil(தமிழ்) #mrkk #a2d #gta6",
+      "channel": "Mr. KK - GNS",
+      "id": "6_1FmLGiJh4"
+    },
+    {
+      "title": "What Happens If You Try to Enter a Church in EVERY GTA Game? #gta6 #gtatamil #gta",
+      "channel": "RespawnRoom",
+      "id": "12KRaA2zAX8"
+    },
+    {
+      "title": "GTA 6 Hunting Legendary Animals &amp; Easter Eggs Live Tamil Gaming",
+      "channel": "Tamil Gaming தமிழ் கேமிங்",
+      "id": "Um3YDRMwPOQ"
+    },
+    {
+      "title": "Gta6 la mattu sani mission😮😭tamil funny #gta #gta6 #shorts",
+      "channel": "suren gamer tamil",
+      "id": "fosOqeb6rL8"
+    },
+    {
+      "title": "can u go back to jason&#39;s house in gta 6? 🥵#tamilgaming #gta #gta6 #gta6tamil #tamil #shorts",
+      "channel": "original npc tamil",
+      "id": "KdRWjnZsN5Q"
+    },
+    {
+      "title": "GTA 5 vs GTA 6: Shooting Out Street Lights! 💡🔫 #shorts",
+      "channel": "Zoro Playz Tamil",
+      "id": "RlbvcCdCKZ8"
+    },
+    {
+      "title": "I Sneaked Into GTA 6’s Most Guarded Military Base!",
+      "channel": "Sharp Tamil Gaming",
+      "id": "iNS3Z6xZcNM"
+    },
+    {
+      "title": "END OF THE ROAD ❤️ | GTA 6 Tamil Gameplay – Part 35",
       "channel": "Tamil Ultimate Gaming",
-      "id": "Y4eaRE3HV-Q"
+      "id": "GvsYfureTpI"
     },
     {
       "title": "I TRIED GTA 6&#39;s CRAZIEST Street Race! 🔥",
@@ -111,19 +103,24 @@
       "id": "cDCkDTqajUQ"
     },
     {
-      "title": "WE BROKE INTO A MILITARY BASE 😱 | GTA 6 Tamil Gameplay – Part 33",
+      "title": "NIKO BELLIC IS BACK 😱 | GTA 6 Tamil Gameplay – Part 34",
       "channel": "Tamil Ultimate Gaming",
-      "id": "3eZCGETNjI8"
+      "id": "Y4eaRE3HV-Q"
     },
     {
-      "title": "GTA 6 FULL STORY MODE ! 🔥 DAY 9 – Tamil Gameplay (2K 60FPS)",
-      "channel": "AJGamestation",
-      "id": "RbrqO2YUGsw"
+      "title": "1000 IQ NPCs in GTA 6! 🧠😂 #gta6 #tamilgaming",
+      "channel": "Varun Plays",
+      "id": "AgAVzm5Ct2E"
     },
     {
-      "title": "END OF THE ROAD ❤️ | GTA 6 Tamil Gameplay – Part 35",
-      "channel": "Tamil Ultimate Gaming",
-      "id": "GvsYfureTpI"
+      "title": "I Stole a Rolls-Royce Mansory from a NOTORIOUS MAFIA Gang in GTA 6! 😱",
+      "channel": "Aboywithheadset",
+      "id": "Zub2oc-E9Ec"
+    },
+    {
+      "title": "🔴GTA VI [2K 60FPS] Free Roam &amp; Explorations Tamil LIVE!!",
+      "channel": "Games Media Tamil",
+      "id": "EwnAJW5HA90"
     }
   ]
 }
